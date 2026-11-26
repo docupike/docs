@@ -20,7 +20,13 @@ The API has its own versioning, starting with version `2`. On major releases wit
 
 Most API requests require an authenticated user account. The preferred authentication method is to use an API token. Each API token is related to a user account. Therefore, it has the same [rights and permissions](../admin/rights-and-permissions.md) as the user account.
 
-Each user account can have multiple API tokens at once. You can manage API tokens in the Web UI at `Settings > Users > <User> > Apps`.
+Each user account can have multiple API tokens at once. You can manage API tokens in the Web UI at `Settings > User management > Users > <User> > Apps`.
+
+If [two-factor authentication](../admin/two-factor-authentication.md) (2FA) is active, creating an API token requires a 2FA verification.
+You must have set up your second factor and enter a current code in **Two-factor code (2fa)** when you add the app.
+The list of apps shows the **2FA status** of each token.
+Tokens created before i-doit up recorded this status are labeled **Legacy** with "verification status unknown".
+For details, see [Effect on API tokens](../admin/two-factor-authentication.md#effect-on-api-tokens).
 
 ## Auto-generated reference
 

@@ -4,9 +4,6 @@ Der Auslöser entscheidet, wann ein Flow startet.
 Jeder Flow hat genau einen Auslöser.
 Diese Seite beschreibt die vier Auslösertypen und wie Buttons an Objekten erscheinen.
 
-!!! info
-    Verfügbar ab i-doit up 3.3.0.
-
 ## Auslösertypen
 
 | Auslöser | Der Flow startet, wenn … |

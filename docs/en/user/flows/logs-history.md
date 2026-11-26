@@ -3,9 +3,6 @@
 Flows records every run of a flow in the **Logs** and every change to a flow in the **History**.
 This page describes both views.
 
-!!! info
-    Available as of i-doit up 3.3.0.
-
 ## Logs
 
 **Logs** in the left panel lists the runs of all flows, newest first.

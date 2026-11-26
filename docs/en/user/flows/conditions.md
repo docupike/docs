@@ -4,9 +4,6 @@ Conditions limit when a flow runs.
 They are optional.
 This page describes the three condition types and how conditions affect buttons on objects.
 
-!!! info
-    Available as of i-doit up 3.3.0.
-
 ## How conditions work
 
 All conditions of a flow must be met.

@@ -8,9 +8,6 @@ Aktionen sind das, was ein Flow tut.
 Ein Flow braucht mindestens eine Aktion.
 Diese Seite beschreibt die fünf Aktionstypen und die Platzhalter, die Sie in ihren Feldern nutzen können.
 
-!!! info
-    Verfügbar ab i-doit up 3.3.0.
-
 ## Aktionstypen
 
 | Aktion | Was sie tut |

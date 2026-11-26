@@ -20,7 +20,7 @@ Permissions, classes, and saved filters are scoped per tenant, switching may sho
 ## Default tenant
 
 Each user has a **default tenant**: the one that is automatically selected on every login.
-Open **Settings > Profile** to change your default tenant if you have access to several.
+If you have access to several tenants, an administrator can change your default tenant in the field **Default tenant** of your user, see [Tenants](../../admin/tenants.md).
 
 ## When you don't see anything
 

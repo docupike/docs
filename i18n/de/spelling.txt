@@ -15,6 +15,7 @@ Attributzeile
 Auslösertyp
 Auslösertypen
 Auswahlen
+Authentifikator
 Behat
 Bitbucket
 Bugfixing
@@ -121,6 +122,7 @@ UTF-8
 Unverknüpfbarkeit
 VSCode
 Validierungsfehler
+Verifizierungsstatus
 Verlaufsansicht
 Versionierung
 WSL

@@ -20,7 +20,7 @@ Berechtigungen, Klassen und gespeicherte Filter gelten mandantenbezogen; beim We
 ## Standardmandant
 
 Jeder Benutzer hat einen **Standard-Mandanten**: denjenigen, der bei jeder Anmeldung automatisch ausgewählt wird.
-Öffnen Sie **Einstellungen > Profil**, um Ihren Standard-Mandanten zu ändern, falls Sie Zugriff auf mehrere haben.
+Haben Sie Zugriff auf mehrere Mandanten, kann ein Administrator Ihren Standard-Mandanten im Feld **Standardmandant** Ihres Benutzers ändern, siehe [Mandanten](../../admin/tenants.md).
 
 ## Wenn Sie nichts sehen
 

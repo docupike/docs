@@ -3,9 +3,6 @@
 Flows hält jede Ausführung eines Flows in den **Logs** fest und jede Änderung an einem Flow im **Verlauf**.
 Diese Seite beschreibt beide Ansichten.
 
-!!! info
-    Verfügbar ab i-doit up 3.3.0.
-
 ## Logs
 
 **Logs** im linken Bereich listet die Ausführungen aller Flows, die neueste zuerst.

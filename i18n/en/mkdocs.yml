@@ -195,6 +195,7 @@ nav:
           - User management: admin/user-management.md
           - Rights and permissions: admin/rights-and-permissions.md
           - Permissions: admin/permissions.md
+          - Two-factor authentication: admin/two-factor-authentication.md
       - Tenant and subscription:
           - Tenants: admin/tenants.md
           - Subscription, billing, and upgrade: admin/subscription.md

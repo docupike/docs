@@ -3,9 +3,6 @@
 Diese Seite beschreibt, wie Sie einen Flow erstellen, wie die Flow-Ansicht aufgebaut ist und wie Sie einen Flow zwischen den Zuständen **Aktiv**, **Testmodus** und **Inaktiv** wechseln.
 Die Teile eines Flows beschreiben [Auslöser](triggers.md), [Bedingungen](conditions.md) und [Aktionen und Platzhalter](actions.md).
 
-!!! info
-    Verfügbar ab i-doit up 3.3.0.
-
 ## Einen Flow erstellen
 
 1. Klicken Sie in der Übersicht auf **Flow hinzufügen**.

@@ -4,9 +4,6 @@ Das Add-on Flows automatisiert wiederkehrende Aufgaben in i-doit up mit Auslöse
 Diese Seite beschreibt, wie das Add-on arbeitet, wo es in i-doit up erscheint und was Sie prüfen, wenn etwas nicht funktioniert.
 Die Sicht der Benutzer beschreibt [Flows](../user/flows.md).
 
-!!! info
-    Verfügbar ab i-doit up 3.3.0.
-
 ## So arbeitet das Add-on
 
 Flows ist ein externes Add-on für i-doit up mit dem Vendor `i-doit` und der ID `flows`.

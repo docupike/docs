@@ -28,3 +28,21 @@ Point your Web browser to the Web UI of i-doit up to see the login screen:
 
 !!! info "Reset password"
     If you forgot your password or simply need to change it, you can use the `Reset Password` button on the login screen.
+
+## Log in with two-factor authentication
+
+If your administrator has turned on [two-factor authentication](../admin/two-factor-authentication.md) (2FA) and you have set up your second factor, i-doit up asks for a code after your password.
+
+1. Enter your username and password.
+2. Enter the six-digit code:
+    -   With the authenticator app method, enter the current code from your authenticator app.
+    -   With the email method, enter the code from the email that i-doit up sends you.
+        Click **Resend code** to receive a new code.
+3. Click **Verify**.
+
+If you do not have your second factor at hand, click **Use a recovery code instead** and enter your recovery code.
+After the login, i-doit up shows a new recovery code that you must save before you can continue.
+If you have no recovery code, contact your administrator, who can reset 2FA for your account.
+After five wrong recovery codes, i-doit up blocks further attempts for 15 minutes and shows when you can try again.
+
+If you have not set up 2FA yet, see [Your profile](basics/profile.md#two-factor-authentication).

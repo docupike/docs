@@ -3,9 +3,6 @@
 You can export flows to a JSON file and import them again, for example to move flows to another i-doit up instance or to keep a backup.
 This page describes both steps.
 
-!!! info
-    Available as of i-doit up 3.3.0.
-
 ## Export flows
 
 1. In the overview, select the flows with the check boxes.

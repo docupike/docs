@@ -4,9 +4,6 @@ Bedingungen schränken ein, wann ein Flow läuft.
 Sie sind optional.
 Diese Seite beschreibt die drei Bedingungstypen und wie Bedingungen Buttons an Objekten beeinflussen.
 
-!!! info
-    Verfügbar ab i-doit up 3.3.0.
-
 ## So wirken Bedingungen
 
 Alle Bedingungen eines Flows müssen erfüllt sein.

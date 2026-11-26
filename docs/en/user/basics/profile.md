@@ -1,33 +1,73 @@
 # Your profile
 
-The **Profile** page lets every user manage their own account, name, e-mail, password, default tenant, and language.
+The **Profile** page holds your personal display settings: time zone, language, and the formats for dates, times, and numbers.
 It is the first sub-page in the **Settings** sidebar (under the *Settings* group).
 
 Open it from the user menu (avatar at the top-right) → **Settings** → **Profile**.
 
-## Account details
+## Language and region
 
-The page is a single form with the following fields.
+The page shows the card **Language and region** with these settings.
 
-| Field | Notes |
-|---|---|
-| **First name** | Your given name. |
-| **Last name** | Your family name. |
-| **E-mail address** | Used as your login and for notifications. Changing the e-mail typically requires a verification step. |
-| **Default language** | The UI language that loads on login. The same picker is also available globally via the **EN** dropdown in the top bar. |
-| **Default tenant** | The tenant that is automatically selected on login. Only shown if you have access to more than one tenant, see [Switch between tenants](tenant-switcher.md). |
+| Setting | Notes |
+| --- | --- |
+| **Time zone** | The time zone in which i-doit up shows dates and times. |
+| **Language** | The language of the user interface: **Browser default**, **English**, or **Deutsch**. |
+| **Date format** | How dates are shown. |
+| **Time format** | How times are shown. |
+| **Number format** | How numbers are shown. |
 
-Click **Save** to persist changes.
+To change a setting, click **Edit** next to it.
 
-## Change your password
+![The Profile page in the i-doit up settings with the card "Language and region" showing the fields "Time zone", "Language", "Date format", "Time format" and "Number format".](../../img/user/basics/profile-page.png)
 
-The **Security** card on the same page lets you change your password.
+## Name, e-mail address, and password
 
-1. Click **Change password** on the *Security* card.
-2. Enter your current password.
-3. Enter the new password twice.
+Your name, e-mail address, and password are not part of the **Profile** page.
+A user with rights for the user management changes them under **Settings > User management > Users**: name and e-mail address on the tab **Account**, the password on the tab **Security**.
+See [User management](../../admin/user-management.md).
 
-Passwords must be at least 8 characters (max 64), contain at least one number, and use a mix of upper- and lower-case letters.
+## Two-factor authentication
+
+If your administrator has turned on [two-factor authentication](../../admin/two-factor-authentication.md) (2FA), you set up your second factor on the **Profile** page.
+The page shows a card for the method your administrator has chosen.
+Until the date shown in the **Set-up 2FA** dialog, you can still log in with your password only.
+After that date, you must set up 2FA before you can continue.
+
+### Set up an authenticator app
+
+1. On the **Authenticator app** card, click **Set up now**.
+2. Scan the QR code with an authenticator app.
+    If you cannot scan the code, enter the setup key shown below the QR code in the app manually.
+3. Enter the current six-digit code from the app and click **Verify**.
+4. Save your recovery code, see [Save your recovery code](#save-your-recovery-code).
+
+### Set up email
+
+1. On the **Email two-factor authentication** card, click **Set up now**.
+2. Click **Send verification code**.
+    i-doit up sends a six-digit code to the email address of your account.
+    The code expires after 10 minutes.
+3. Enter the code and click **Verify email**.
+4. Save your recovery code, see [Save your recovery code](#save-your-recovery-code).
+
+If no email address is configured for your account, ask an administrator to add one.
+
+### Save your recovery code
+
+After the setup, i-doit up shows one recovery code in the format `XXXXX-XXXXX`.
+The code is shown only once.
+It lets you log in if you lose your second factor.
+
+1. Click **Copy**, **Download**, or **Print** and keep the code in a safe place.
+2. Click **I have saved the code**.
+
+2FA counts as set up only after you have confirmed that you saved the code.
+Each recovery code works once.
+After you have logged in with it, i-doit up shows a new code that you must save before you can continue.
+
+To replace your recovery code, click **Generate a new recovery code** on the **Profile** page.
+The previous code is no longer valid as soon as you generate a new one.
 
 ## Sessions and logout
 
@@ -37,3 +77,4 @@ Use **Logout** in the user menu to end the current session immediately.
 
 - [Switch between tenants](tenant-switcher.md)
 - [User management](../../admin/user-management.md), admin-side management of users and roles.
+- [Two-factor authentication](../../admin/two-factor-authentication.md), admin-side configuration of 2FA.

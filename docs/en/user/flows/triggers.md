@@ -4,9 +4,6 @@ The trigger decides when a flow starts.
 Every flow has exactly one trigger.
 This page describes the four trigger types and how buttons appear on objects.
 
-!!! info
-    Available as of i-doit up 3.3.0.
-
 ## Trigger types
 
 | Trigger | The flow starts when … |

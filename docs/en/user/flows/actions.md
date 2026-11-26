@@ -8,9 +8,6 @@ Actions are what a flow does.
 A flow needs at least one action.
 This page describes the five action types and the placeholders you can use in their fields.
 
-!!! info
-    Available as of i-doit up 3.3.0.
-
 ## Action types
 
 | Action | What it does |
