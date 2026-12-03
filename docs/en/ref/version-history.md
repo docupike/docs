@@ -10,6 +10,7 @@ lang: en
 
 | Version | Date       | Release Notes                            | Changelog                                |
 | ------- | ---------- | ---------------------------------------- | ---------------------------------------- |
+| `3.4.0`           | 2026-12-03    | [Release notes](release-notes/v3.4.0.md)  | [Changelog](changelog.md#340-2026-12-03)  |
 | `3.3.0`           | 2026-11-23    | [Release notes](release-notes/v3.3.0.md)  | [Changelog](changelog.md#330-2026-11-23)  |
 | `3.2.1`           | 2026-11-03    | [Release notes](release-notes/v3.2.1.md)  | [Changelog](changelog.md#321-2026-11-03)  |
 | `3.2.0`           | 2026-10-22    | [Release notes](release-notes/v3.2.0.md)  | [Changelog](changelog.md#320-2026-10-22)  |
