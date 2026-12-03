@@ -18,7 +18,13 @@ Die API hat eine eigene Versionierung, beginnend mit Version `2`. Bei größeren
 
 ## Authentifizierung
 
-Die meisten API-Anfragen erfordern ein authentifiziertes Benutzerkonto. Die bevorzugte Authentifizierungsmethode ist die Verwendung eines API-Tokens. Jeder API-Token ist mit einem Benutzerkonto verknüpft. Daher verfügt er über dieselben [Rechte und Berechtigungen](../admin/rights-and-permissions.md) wie das Benutzerkonto. Jedes Benutzerkonto kann mehrere API-Tokens gleichzeitig haben. Sie können API-Tokens in der Web-Benutzeroberfläche unter `Einstellungen > Benutzer > <Benutzer> > Apps` verwalten.
+Die meisten API-Anfragen erfordern ein authentifiziertes Benutzerkonto. Die bevorzugte Authentifizierungsmethode ist die Verwendung eines API-Tokens. Jeder API-Token ist mit einem Benutzerkonto verknüpft. Daher verfügt er über dieselben [Rechte und Berechtigungen](../admin/rights-and-permissions.md) wie das Benutzerkonto. Jedes Benutzerkonto kann mehrere API-Tokens gleichzeitig haben. Sie können API-Tokens in der Web-Benutzeroberfläche unter `Einstellungen > Benutzerverwaltung > Benutzer > <Benutzer> > Apps` verwalten.
+
+Wenn die [Zwei-Faktor-Authentifizierung](../admin/two-factor-authentication.md) (2FA) aktiv ist, erfordert das Erstellen eines API-Tokens eine 2FA-Verifizierung.
+Sie müssen Ihren zweiten Faktor eingerichtet haben und beim Hinzufügen der App einen aktuellen Code in **Zwei-Faktor-Code (2fa)** eingeben.
+Die Liste der Apps zeigt den **2FA-Status** jedes Tokens.
+Tokens, die erstellt wurden, bevor i-doit up diesen Status gespeichert hat, sind mit **Legacy** und "Verifizierungsstatus unbekannt" gekennzeichnet.
+Details finden Sie unter [Auswirkung auf API-Tokens](../admin/two-factor-authentication.md#auswirkung-auf-api-tokens).
 
 ## Automatisch generierte Referenz
 

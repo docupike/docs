@@ -5,9 +5,6 @@ A flow reacts to a trigger, for example a button on an object, a schedule, or a 
 This page explains the building blocks of a flow and how to find and manage your flows.
 Installation and rights are described in [Flows add-on](../admin/flows.md).
 
-!!! info
-    Available as of i-doit up 3.3.0.
-
 ## Building blocks of a flow
 
 Every flow consists of three parts:

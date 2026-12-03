@@ -115,6 +115,22 @@ The default layout contains these 12 widgets.
 An empty field in the grid shows **No data found** and the button **Add widgets**.
 It marks free space for another widget.
 
+## Several currencies and missing values
+
+The cost widgets of the License World and the License Island keep each currency separate.
+
+- If all batches use the same currency, a cost widget shows one total as before.
+- If the batches use several currencies, the widget shows one labeled section per currency with its own total, scale, and trend.
+    i-doit up does not convert amounts between currencies.
+- Batches without a currency appear in their own section **Currency not set**.
+
+Batches with missing values are no longer left out of the totals:
+
+- Batches without a license type appear as **Type not set** in the widget **Subscription vs lifetime cost** of the License World.
+- Batches without a team affiliation appear as **No team** in the per-team widgets, for example **Seat distribution per team** and **Cost distribution per team** in the License World, and **Seat usage per team** in the License Island.
+
+The sums in these widgets therefore match the totals across all batches.
+
 ## Date lists
 
 The widgets with upcoming payments and terminations list the next dates:

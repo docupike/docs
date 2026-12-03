@@ -4,9 +4,6 @@ Two add-on rights control who can use Flows and who can choose the user a flow r
 Flow users are the i-doit up users whose permissions the actions of a flow use.
 This page describes both.
 
-!!! info
-    Available as of i-doit up 3.3.0.
-
 ## Add-on rights
 
 Flows adds two add-on rights:

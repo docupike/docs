@@ -1,33 +1,73 @@
 # Ihr Profil
 
-Auf der Seite **Profil** kann jeder Benutzer sein eigenes Konto, seinen Namen, seine E-Mail-Adresse, sein Passwort, den Standard-Mandanten und die Sprache verwalten.
+Die Seite **Profil** enthält Ihre persönlichen Anzeigeeinstellungen: Zeitzone, Sprache und die Formate für Datum, Uhrzeit und Zahlen.
 Es handelt sich um die erste Unterseite in der Seitenleiste **Einstellungen** (unter der Gruppe *Einstellungen*).
 
 Öffnen Sie die Seite über das Benutzermenü (Avatar oben rechts) → **Einstellungen** → **Profil**.
 
-## Kontodaten
+## Sprache und Region
 
-Die Seite besteht aus einem einzigen Formular mit den folgenden Feldern.
+Die Seite zeigt die Karte **Sprache und Region** mit diesen Einstellungen.
 
-| Feld | Anmerkungen |
-|---|---|
-| **Vorname** | Ihr Vorname. |
-| **Nachname** | Ihr Nachname. |
-| **E-Mail-Adresse** | Wird als Login und für Benachrichtigungen verwendet. Eine Änderung der E-Mail-Adresse erfordert in der Regel einen Bestätigungsschritt. |
-| **Standardsprache** | Die Sprache der Benutzeroberfläche, die beim Anmelden geladen wird. Die gleiche Auswahl ist auch global über das Dropdown-Menü **EN** in der oberen Leiste verfügbar. |
-| **Standard-Mandant** | Der Mandant, der beim Anmelden automatisch ausgewählt wird. Wird nur angezeigt, wenn Sie Zugriff auf mehr als einen Mandanten haben, siehe [Zwischen Mandanten wechseln](tenant-switcher.md). |
+| Einstellung | Anmerkungen |
+| --- | --- |
+| **Zeitzone** | Die Zeitzone, in der i-doit up Datum und Uhrzeit anzeigt. |
+| **Sprache** | Die Sprache der Benutzeroberfläche: **Browserstandard**, **English** oder **Deutsch**. |
+| **Datumsformat** | Wie Datumsangaben angezeigt werden. |
+| **Zeitformat** | Wie Uhrzeiten angezeigt werden. |
+| **Nummernformat** | Wie Zahlen angezeigt werden. |
 
-Klicken Sie auf **Speichern**, um die Änderungen zu übernehmen.
+Um eine Einstellung zu ändern, klicken Sie daneben auf **Bearbeiten**.
 
-## Passwort ändern
+![Die Seite "Profile" (Profil) in den Einstellungen von i-doit up mit der Karte "Language and region" (Sprache und Region) und den Feldern "Time zone" (Zeitzone), "Language" (Sprache), "Date format" (Datumsformat), "Time format" (Zeitformat) und "Number format" (Nummernformat).](../../img/user/basics/profile-page.png)
 
-Über die Registerkarte **Sicherheit** auf derselben Seite können Sie Ihr Passwort ändern.
+## Name, E-Mail-Adresse und Passwort
 
-1. Klicken Sie auf der Registerkarte *Sicherheit* auf **Passwort ändern**.
-2. Geben Sie Ihr aktuelles Passwort ein.
-3. Geben Sie das neue Passwort zweimal ein.
+Name, E-Mail-Adresse und Passwort gehören nicht zur Seite **Profil**.
+Ein Benutzer mit Rechten für die Benutzerverwaltung ändert sie unter **Einstellungen > Benutzerverwaltung > Benutzer**: Name und E-Mail-Adresse auf der Registerkarte **Konto**, das Passwort auf der Registerkarte **Sicherheit**.
+Siehe [Benutzerverwaltung](../../admin/user-management.md).
 
-Passwörter müssen mindestens 8 Zeichen lang sein (maximal 64), mindestens eine Ziffer enthalten und aus einer Kombination aus Groß- und Kleinbuchstaben bestehen.
+## Zwei-Faktor-Authentifizierung
+
+Wenn Ihr Administrator die [Zwei-Faktor-Authentifizierung](../../admin/two-factor-authentication.md) (2FA) eingeschaltet hat, richten Sie Ihren zweiten Faktor auf der Seite **Profil** ein.
+Die Seite zeigt eine Karte für die Methode, die Ihr Administrator gewählt hat.
+Bis zu dem Datum, das im Dialog **2FA einrichten** angezeigt wird, können Sie sich weiterhin nur mit Ihrem Passwort anmelden.
+Nach diesem Datum müssen Sie die 2FA einrichten, bevor Sie fortfahren können.
+
+### Eine Authentifikator-App einrichten
+
+1. Klicken Sie auf der Karte **Authentifikator-App** auf **Jetzt einrichten**.
+2. Scannen Sie den QR-Code mit einer Authentifikator-App.
+    Wenn Sie den Code nicht scannen können, geben Sie den unter dem QR-Code angezeigten Einrichtungsschlüssel manuell in der App ein.
+3. Geben Sie den aktuellen sechsstelligen Code aus der App ein und klicken Sie auf **Prüfen**.
+4. Speichern Sie Ihren Wiederherstellungscode, siehe [Wiederherstellungscode speichern](#wiederherstellungscode-speichern).
+
+### E-Mail einrichten
+
+1. Klicken Sie auf der Karte **Zwei-Faktor-Authentifizierung per E-Mail** auf **Jetzt einrichten**.
+2. Klicken Sie auf **Bestätigungscode senden**.
+    i-doit up sendet einen sechsstelligen Code an die E-Mail-Adresse Ihres Kontos.
+    Der Code läuft nach 10 Minuten ab.
+3. Geben Sie den Code ein und klicken Sie auf **E-Mail bestätigen**.
+4. Speichern Sie Ihren Wiederherstellungscode, siehe [Wiederherstellungscode speichern](#wiederherstellungscode-speichern).
+
+Wenn für Ihr Konto keine E-Mail-Adresse hinterlegt ist, bitten Sie einen Administrator, eine hinzuzufügen.
+
+### Wiederherstellungscode speichern
+
+Nach der Einrichtung zeigt i-doit up einen Wiederherstellungscode im Format `XXXXX-XXXXX` an.
+Der Code wird nur einmal angezeigt.
+Mit ihm können Sie sich anmelden, wenn Sie Ihren zweiten Faktor verlieren.
+
+1. Klicken Sie auf **Kopieren**, **Herunterladen** oder **Drucken** und bewahren Sie den Code an einem sicheren Ort auf.
+2. Klicken Sie auf **Ich habe den Code gespeichert**.
+
+Die 2FA gilt erst als eingerichtet, wenn Sie bestätigt haben, dass Sie den Code gespeichert haben.
+Jeder Wiederherstellungscode funktioniert einmal.
+Nachdem Sie sich damit angemeldet haben, zeigt i-doit up einen neuen Code an, den Sie speichern müssen, bevor Sie fortfahren können.
+
+Um Ihren Wiederherstellungscode zu ersetzen, klicken Sie auf der Seite **Profil** auf **Neuen Wiederherstellungscode erzeugen**.
+Der bisherige Code ist ungültig, sobald Sie einen neuen erzeugen.
 
 ## Sitzungen und Abmeldung
 
@@ -37,3 +77,4 @@ Verwenden Sie im Benutzermenü die Option **Abmelden**, um die aktuelle Sitzung 
 
 - [Zwischen Mandanten wechseln](tenant-switcher.md)
 - [Benutzerverwaltung](../../admin/user-management.md), Verwaltung von Benutzern und Rollen auf der Administrationsseite.
+- [Zwei-Faktor-Authentifizierung](../../admin/two-factor-authentication.md), Konfiguration der 2FA durch Administratoren.

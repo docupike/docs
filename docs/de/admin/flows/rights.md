@@ -4,9 +4,6 @@ Zwei Add-on-Rechte steuern, wer Flows nutzen darf und wer den Benutzer wählen d
 Flow-Benutzer sind die i-doit-up-Benutzer, deren Berechtigungen die Aktionen eines Flows nutzen.
 Diese Seite beschreibt beides.
 
-!!! info
-    Verfügbar ab i-doit up 3.3.0.
-
 ## Add-on-Rechte
 
 Flows bringt zwei Add-on-Rechte mit:

@@ -3,9 +3,6 @@
 Sie können Flows in eine JSON-Datei exportieren und wieder importieren, zum Beispiel um Flows in eine andere i-doit-up-Instanz zu übertragen oder als Sicherung.
 Diese Seite beschreibt beide Schritte.
 
-!!! info
-    Verfügbar ab i-doit up 3.3.0.
-
 ## Flows exportieren
 
 1. Markieren Sie in der Übersicht die Flows über die Kontrollkästchen.

@@ -3,9 +3,6 @@
 This page describes how to create a flow, how the flow screen is built, and how to switch a flow between the states **Active**, **Test mode**, and **Inactive**.
 For the parts of a flow, see [Triggers](triggers.md), [Conditions](conditions.md), and [Actions and placeholders](actions.md).
 
-!!! info
-    Available as of i-doit up 3.3.0.
-
 ## Create a flow
 
 1. In the overview, click **Add flow**.

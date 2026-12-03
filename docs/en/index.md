@@ -3,14 +3,10 @@
 This documentation explains how to install, use, and administer i-doit up.
 It starts with what is new in the current release, then shows where to begin and how the guides are organized.
 
-## What's new in i-doit up 3.3.0
+## What's new in i-doit up 3.4.0
 
-- **Worlds and Islands** add specialized views to i-doit up.
-    The first World and Island are about licenses, see [Worlds and Islands](user/worlds-and-islands.md) and [License World and License Island](user/license-world-and-island.md).
-- **Flows** automate recurring tasks with triggers, conditions, and actions, see [Flows](user/flows.md).
-- **Rights for the admin role**: the admin role receives all rights for Worlds and Islands automatically, see [Rights and permissions](admin/rights-and-permissions.md).
-- **Add-ons** are installed and uninstalled in the add-on overview.
-    Uninstalling deletes all data of the add-on, see [Add-ons](admin/addons.md).
+- **Two-factor authentication** adds a second factor to the login, configured by administrators, see [Two-factor authentication](admin/two-factor-authentication.md).
+- **License World and License Island** keep costs in different currencies separate and include batches without a type or team, see [License World and License Island](user/license-world-and-island.md).
 
 For all changes of a release, see the [Version history](ref/version-history.md).
 

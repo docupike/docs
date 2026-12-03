@@ -28,7 +28,7 @@ Der Abschnitt **Benutzerverwaltung** in den Einstellungen umfasst fünf Seiten: 
 ### Einen Benutzer bearbeiten
 
 Öffnen Sie einen Benutzer aus der Liste und klicken Sie auf **Bearbeiten**.
-Sie können den Namen, die E-Mail-Adresse, das Passwort, die Standardsprache, den Standardmandanten sowie die Rollen- und Gruppenzuweisungen des Benutzers ändern.
+Sie können den Namen, die E-Mail-Adresse, das Passwort, den Standardmandanten sowie die Rollen- und Gruppenzuweisungen des Benutzers ändern.
 
 ### Einem Benutzer Rollen zuweisen
 
@@ -95,6 +95,13 @@ Geben Sie das neue Passwort zur Bestätigung zweimal ein.
 Passwörter müssen mindestens 8 Zeichen lang sein (maximal 64), mindestens eine Ziffer enthalten und eine Mischung aus Groß- und Kleinbuchstaben aufweisen.
 Durch die Verwendung von Sonderzeichen wird das Passwort sicherer.
 
+## Zwei-Faktor-Authentifizierung zurücksetzen
+
+Wenn ein Benutzer den zweiten Faktor und den Wiederherstellungscode verloren hat, können Sie die [Zwei-Faktor-Authentifizierung](two-factor-authentication.md) (2FA) des Benutzers zurücksetzen.
+Öffnen Sie den Benutzer, klicken Sie auf **Sicherheit** und klicken Sie im Abschnitt **Zwei-Faktor-Authentifizierung** auf **Zwei-Faktor-Authentifizierung zurücksetzen**.
+Das Zurücksetzen entfernt Authenticator, E-Mail-Bestätigung und Wiederherstellungscode des Benutzers.
+Der Benutzer muss die 2FA bei der nächsten Anmeldung erneut einrichten.
+
 ## Vererbung
 
 Rechte in i-doit up sind additiv und vererbbar:
@@ -110,3 +117,4 @@ Jane erhält über die Gruppe alle Rechte der Rolle *Admin*.
 - [Rechte und Berechtigungen](rights-and-permissions.md)
 - [Berechtigungen](permissions.md)
 - [Mandanten](tenants.md)
+- [Zwei-Faktor-Authentifizierung](two-factor-authentication.md)

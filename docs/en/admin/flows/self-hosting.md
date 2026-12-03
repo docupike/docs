@@ -7,9 +7,6 @@ render_macros: false
 This page describes how to run the Flows add-on as a Docker container stack and register it with i-doit up.
 It also lists the settings of the add-on service.
 
-!!! info
-    Available as of i-doit up 3.3.0.
-
 !!! warning "Open: delivery and registration"
     This page is based on the deployment files and the documentation of the add-on.
     It is not yet confirmed how Flows is delivered for self-hosted i-doit up and whether customers register it themselves.

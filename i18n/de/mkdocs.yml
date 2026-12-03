@@ -195,6 +195,7 @@ nav:
           - Benutzerverwaltung: admin/user-management.md
           - Rechte und Berechtigungen: admin/rights-and-permissions.md
           - Berechtigungen: admin/permissions.md
+          - Zwei-Faktor-Authentifizierung: admin/two-factor-authentication.md
       - Mandant und Abonnement:
           - Mandanten: admin/tenants.md
           - Abonnement, Abrechnung und Upgrade: admin/subscription.md

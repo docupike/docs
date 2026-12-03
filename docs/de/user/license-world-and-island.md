@@ -107,6 +107,22 @@ Das Standardlayout enthält diese 12 Widgets.
 Ein leeres Feld im Raster zeigt **Keine Daten gefunden** und den Knopf **Widgets hinzufügen**.
 Es markiert freien Platz für ein weiteres Widget.
 
+## Mehrere Währungen und fehlende Werte
+
+Die Kosten-Widgets der Lizenz-Welt und der Lizenz-Insel halten jede Währung getrennt.
+
+- Nutzen alle Batches dieselbe Währung, zeigt ein Kosten-Widget wie bisher eine Summe.
+- Nutzen die Batches mehrere Währungen, zeigt das Widget je Währung einen beschrifteten Abschnitt mit eigener Summe, Skala und Trend.
+    i-doit up rechnet Beträge nicht zwischen Währungen um.
+- Batches ohne Währung erscheinen in einem eigenen Abschnitt **Währung nicht gesetzt**.
+
+Batches mit fehlenden Werten fallen nicht mehr aus den Summen heraus:
+
+- Batches ohne Lizenztyp erscheinen im Widget **Subscription vs. Lifetime** der Lizenz-Welt als **Typ nicht gesetzt**.
+- Batches ohne Teamzugehörigkeit erscheinen in den Team-Widgets als **Kein Team**, zum Beispiel in **Platzverteilung je Team** und **Kostenverteilung je Team** in der Lizenz-Welt und in **Platznutzung pro Team** in der Lizenz-Insel.
+
+Die Summen in diesen Widgets stimmen dadurch mit den Gesamtwerten über alle Batches überein.
+
 ## Terminlisten
 
 Die Widgets mit bevorstehenden Zahlungen und Kündigungen listen die nächsten Termine:

@@ -5,9 +5,6 @@ Ein Flow reagiert auf einen Auslöser, zum Beispiel einen Button an einem Objekt
 Diese Seite erklärt die Bausteine eines Flows und wie Sie Ihre Flows finden und verwalten.
 Installation und Rechte beschreibt [Flows-Add-on](../admin/flows.md).
 
-!!! info
-    Verfügbar ab i-doit up 3.3.0.
-
 ## Bausteine eines Flows
 
 Jeder Flow besteht aus drei Teilen:

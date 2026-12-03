@@ -3,14 +3,10 @@
 Diese Dokumentation beschreibt, wie Sie i-doit up installieren, nutzen und verwalten.
 Sie beginnt mit den Neuerungen des aktuellen Release und zeigt dann, wo Sie anfangen und wie die Handbücher aufgebaut sind.
 
-## Neu in i-doit up 3.3.0
+## Neu in i-doit up 3.4.0
 
-- **Welten und Inseln** ergänzen i-doit up um spezialisierte Ansichten.
-    Die erste Welt und Insel drehen sich um Lizenzen, siehe [Welten und Inseln](user/worlds-and-islands.md) und [Lizenz-Welt und Lizenz-Insel](user/license-world-and-island.md).
-- **Flows** automatisieren wiederkehrende Aufgaben mit Auslösern, Bedingungen und Aktionen, siehe [Flows](user/flows.md).
-- **Rechte der Admin-Rolle**: Die Admin-Rolle erhält alle Rechte für Welten und Inseln automatisch, siehe [Rechte und Berechtigungen](admin/rights-and-permissions.md).
-- **Add-ons** werden in der Add-on-Übersicht installiert und deinstalliert.
-    Beim Deinstallieren werden alle Daten des Add-ons gelöscht, siehe [Add-ons](admin/addons.md).
+- **Zwei-Faktor-Authentifizierung** ergänzt die Anmeldung um einen zweiten Faktor, den Administratoren einrichten, siehe [Zwei-Faktor-Authentifizierung](admin/two-factor-authentication.md).
+- **Lizenz-Welt und Lizenz-Insel** halten Kosten in verschiedenen Währungen getrennt und berücksichtigen Batches ohne Typ oder Team, siehe [Lizenz-Welt und Lizenz-Insel](user/license-world-and-island.md).
 
 ## Erste Schritte
 
