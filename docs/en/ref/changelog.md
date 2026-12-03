@@ -9,6 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 _tbd_
 
+## 3.4.0 – 2026-12-03
+
+### Added
+
+-   Two-Factor Authentication (2FA): Verify Identity via Second Factor at Login (`ID2-5968`)
+-   Two-Factor Authentication (2FA): Enroll an Authenticator App for Two-Factor Authentication (`ID2-5957`)
+-   Two-Factor Authentication (2FA): Add global second-factor method selection with admin-only UI (`ID2-5945`)
+-   Two-Factor Authentication (2FA): Add global 2FA setting with admin-only UI (`ID2-5944`)
+-   Two-Factor Authentication (2FA): Generate and Provide a Recovery Code During Enrollment (`ID2-5972`)
+
 ## 3.3.0 – 2026-11-23
 
 ### Added
