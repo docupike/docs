@@ -1,4 +1,4 @@
-FROM ubuntu:resolute-20261006
+FROM ubuntu:resolute-20261123
 
 ARG DEBIAN_FRONTEND=noninteractive
 ARG HTTP_PROXY
