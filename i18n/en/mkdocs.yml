@@ -158,6 +158,14 @@ nav:
       - Worlds and Islands:
           - Worlds and Islands: user/worlds-and-islands.md
           - License World and License Island: user/license-world-and-island.md
+      - Documents (DMS):
+          - Documents (DMS): user/dms.md
+          - DMS basics: user/dms/basics.md
+          - Files and folders: user/dms/files.md
+          - Share documents: user/dms/sharing.md
+          - Approvals: user/dms/approvals.md
+          - Edit documents: user/dms/editing.md
+          - AI functions: user/dms/ai.md
       - Flows:
           - Flows: user/flows.md
           - Create and edit flows: user/flows/create.md
@@ -210,6 +218,7 @@ nav:
               - Flows add-on: admin/flows.md
               - Rights and flow users: admin/flows/rights.md
               - Run Flows yourself: admin/flows/self-hosting.md
+          - DMS add-on: admin/dms.md
           - n8n integration: admin/n8n.md
   - Developer guide:
       - API: dev/api.md

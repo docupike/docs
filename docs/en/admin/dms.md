@@ -1,0 +1,73 @@
+# DMS add-on
+
+The DMS add-on connects i-doit up to DMS, the document management system of i-doit GmbH.
+This page describes how you get the add-on, what it needs, how sign-in and roles work, and what to do when something does not work.
+How users work with documents is described in [Documents (DMS)](../user/dms.md).
+
+## How the add-on works
+
+The add-on runs as a separate service next to i-doit up and DMS.
+
+-   It adds the menu item **DMS** under **Add-ons**, the widget **Documents** on objects of all classes, and the Island **Documents**.
+-   It embeds DMS in these places.
+-   It signs i-doit up users in to DMS automatically, see [Sign-in and roles](#sign-in-and-roles).
+
+The add-on has no settings page in i-doit up.
+
+## Get the add-on
+
+### i-doit up in the cloud
+
+DMS is available only for i-doit up in the cloud.
+
+!!! info
+    In the SaaS version of i-doit up, add-on installation is handled by i-doit GmbH.
+
+After the installation, **DMS** appears under **Add-ons**.
+
+### Requirements for users
+
+-   Every user who works with DMS needs an e-mail address in the i-doit up user account.
+    Without an e-mail address, the sign-in to DMS fails.
+-   To open the Island **Documents**, users need the right **Access all Islands**, see [Rights for Worlds and Islands](rights-and-permissions.md#rights-for-worlds-and-islands).
+    Without this right, the group **Islands** does not appear on objects.
+    The widget **Documents** and the menu item **DMS** do not depend on this right.
+-   You grant the right under **Settings > User management > Rights > Worlds and islands > Islands** with **Create new right**.
+-   The DMS add-on has no rights of its own in i-doit up.
+
+![The "Create new right" dialog for the "Islands" rights with the options "All available Rights (Including future updates)" and "Access all Islands".](../img/admin/dms/up-rights-islands-new-right-dialog.png)
+
+## Sign-in and roles
+
+When a user opens DMS in i-doit up, the add-on signs the user in to DMS with the i-doit up account.
+The first time, DMS creates a DMS account with the name and e-mail address of the user.
+
+-   The rights and permissions of i-doit up are not transferred to DMS.
+    Access to documents is managed in DMS.
+-   Every i-doit up user receives the DMS role **user**, also i-doit up administrators.
+    The administration pages of DMS are not available through i-doit up.
+-   The language of a new DMS account is the default language that a DMS administrator sets in DMS.
+    Each user can change it in DMS under **Settings**.
+-   The button **Manage in DMS** opens the full DMS in a new browser tab.
+    The add-on creates the sign-in link when the user clicks the button.
+    The link is valid for about 2 minutes.
+
+## Troubleshooting
+
+| Problem | Cause and solution |
+| --- | --- |
+| A user cannot sign in to DMS. | The i-doit up user account has no e-mail address. Add an e-mail address to the user, see [User management](user-management.md). |
+| The sign-in to DMS fails with **Email ... is already used by a local account; SSO cannot take it over.** The embedded DMS can also show **This embedded session has expired.** | DMS already has a local account with the e-mail address of the user. The add-on does not take over local DMS accounts. Ask a DMS administrator to resolve the conflict, or use another e-mail address in i-doit up. |
+| The embedded DMS shows **This embedded session has expired. Please reopen this panel from the host application.** | The session of the embedded view has ended. Click **Try again**, or open the page again in i-doit up. |
+| The full DMS does not open after a click on **Manage in DMS**. | The sign-in link is valid for about 2 minutes and is created with each click. Click the button again. If the browser blocks pop-ups, allow them for i-doit up. |
+| The widget **Documents** shows **Documents could not be loaded.** | The add-on could not read the documents from DMS. Reload the page. If the problem persists, contact support. |
+| A document in the widget shows **No access**. | The user has no access to the document in DMS. The owner of the document can grant access in DMS. |
+| An administrator cannot open the administration of DMS. | i-doit up users always receive the DMS role **user**. Administration through i-doit up is not available. |
+| Island **Documents** is missing on objects. | The user lacks the right **Access all Islands**. |
+
+## Further readings
+
+-   [Documents (DMS)](../user/dms.md)
+-   [Add-ons](addons.md)
+-   [Rights and permissions](rights-and-permissions.md)
+-   [User management](user-management.md)

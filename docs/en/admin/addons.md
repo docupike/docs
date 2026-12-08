@@ -58,6 +58,11 @@ A 30-day trial is available directly from the Add-ons overview.
 
 The **Documents Creator** add-on generates documents from your CMDB data using configurable templates.
 
+### DMS
+
+The **DMS** add-on embeds the document management system DMS in i-doit up and lets you assign documents to objects.
+See [DMS add-on](dms.md).
+
 ## Further readings
 
 - [Rights and permissions](rights-and-permissions.md)
