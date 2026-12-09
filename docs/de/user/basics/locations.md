@@ -48,7 +48,7 @@ Die Kategorie *Standort* jedes verschobenen Objekts wird auf das neue übergeord
 
 ## Objekte per Drag & Drop verschieben
 
-<!-- REVIEW (`cpm358`, 2026-12-09): neu in i-doit up 4.0, aus dem Code von `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`). Die Rechteprüfung für Drag & Drop ist nicht gesondert belegt; die Bestätigung führt dieselbe Verschiebung aus wie der Button Move ⌘. Screenshot des Bestätigungsdialogs fehlt. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): neu in i-doit up 4.0, aus dem Code von `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`). Die Rechteprüfung für Drag & Drop ist nicht gesondert belegt; die Bestätigung führt dieselbe Verschiebung aus wie der Button Move ⌘. Screenshot von der Doku-Instanz (4.0.0-rc.4, 09.12.2026). -->
 
 Sie können Objekte auch mit der Maus verschieben:
 
@@ -61,6 +61,8 @@ Halten Sie ein Objekt einen Moment über einen zugeklappten Standort, klappt der
 Beim Ablegen wird noch nichts geändert.
 i-doit up zeigt zuerst den Dialog **Objekt verschieben** (oder **_n_ Objekte verschieben**) mit dem bisherigen Standort unter **Von**, dem neuen Standort unter **Nach** und der Anzahl der Objekte, die unter den verschobenen liegen.
 Klicken Sie auf **Verschieben**, um die Objekte zu verschieben, oder auf **Abbrechen**, um alles zu lassen, wie es ist.
+
+![Der Dialog „Move object“ für einen Raum: unter „From“ die bisherige Etage, unter „To“ der Raum, auf den er gezogen wurde, dazu die Buttons „Move“ und „Cancel“.](../../img/user/basics/locations-move-object-dialog.png)
 
 Sie können Objekte nicht auf ihrem aktuellen Standort, auf sich selbst, auf einem Standort unterhalb von sich selbst oder auf dem obersten Eintrag **Alle Objekte** ablegen.
 

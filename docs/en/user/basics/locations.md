@@ -48,7 +48,7 @@ Each moved object's *Location* category is updated to the new parent.
 
 ## Move objects by drag and drop
 
-<!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, from the code of `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`). Rights check for drag and drop not verified separately; the confirmation runs the same move as the Move ⌘ button. Screenshot of the confirmation dialog missing. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, from the code of `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`). Rights check for drag and drop not verified separately; the confirmation runs the same move as the Move ⌘ button. Screenshot from the documentation instance (4.0.0-rc.4, 2026-12-09). -->
 
 You can also move objects with the mouse:
 
@@ -61,6 +61,8 @@ If you hold an object over a collapsed location for a moment, the location opens
 Nothing is changed when you drop the object.
 i-doit up first shows the dialog **Move object** (or **Move _n_ objects**) with the old location under **From**, the new location under **To**, and the number of objects placed below the moved ones.
 Click **Move** to move the objects or **Cancel** to keep everything as it is.
+
+![The dialog "Move object" for a room: under From its current floor, under To the room it was dropped on, and the buttons Move and Cancel.](../../img/user/basics/locations-move-object-dialog.png)
 
 You cannot drop objects on their current location, on themselves, on a location below themselves, or on the top entry **All objects**.
 

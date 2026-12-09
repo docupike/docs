@@ -16,7 +16,7 @@ Die Tour wird pro Benutzerkonto einmal angezeigt.
 
 ## Layout
 
-![Objektdetailseite einer 7-Zip-Application: Header (Zurück-Pfeil, Klassen-Icon, Name, Edit-Button, "Active"-Status-Pill, "Search in 7-Zip"-Feld, Widgets-Toggle), Sidebar "Overview" mit den Gruppen "Favorites" und "All categories" links, Felder der Kategorie "General" in der Mitte und der rechte Widgets-Bereich mit dem suite-plus-Widget, dem Information-Widget und dem History-Widget.](../../img/user/basics/object-details.png)
+![Objektdetailseite eines Servers: Kopfzeile mit Zurück-Pfeil, Klassen-Icon, Name, „Edit“, Status „Active“ und Suche im Objekt; links die Seitenleiste „Overview“ mit „Favorites“, „Islands“ und „All categories“; in der Mitte die Felder der Kategorie „General“; rechts der Widget-Bereich „Widgets (3)“ mit den Widgets „Documents“, „History“ und „Information“, jeweils mit Ziehgriff, unten das Zahnrad.](../../img/user/basics/object-details.png)
 
 Die Seite besteht aus drei vertikalen Bereichen.
 
@@ -53,7 +53,7 @@ Standardmäßig sind zwei Widgets eingeblendet:
 - **History**: Liste der letzten Änderungen mit Zeitstempel und Autor.
 - **Information**: Kerndaten zum Objekt, etwa Name, Klasse und Kontakt.
 
-<!-- REVIEW (`cpm358`, 2026-12-09): Die folgenden Absätze beschreiben i-doit up 4.0 (Code `4.0.0-rc.5`, Commits `6a184e54e5` und `a59e2a7099`). Der Screenshot `object-details.png` oben zeigt noch den bisherigen Widgets-Button; ersetzen, sobald die Doku-Instanz lizenziert ist. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): Die folgenden Absätze beschreiben i-doit up 4.0 (Code `4.0.0-rc.5`, Commits `6a184e54e5` und `a59e2a7099`). Screenshots von der Doku-Instanz (4.0.0-rc.4, 09.12.2026). -->
 
 Sie bestimmen selbst, welche Widgets Sie sehen und in welcher Reihenfolge.
 Ihre Auswahl wird für Ihr Benutzerkonto gespeichert und gilt für jedes Objekt.
@@ -61,6 +61,9 @@ Ihre Auswahl wird für Ihr Benutzerkonto gespeichert und gilt für jedes Objekt.
 - **Reihenfolge ändern:** Ziehen Sie ein Widget an seinem Griff (_Ziehen, um die Reihenfolge zu ändern_) an eine neue Position.
 - **Widgets ein- oder ausblenden:** Klicken Sie unter den Widgets auf das Zahnrad **Widgets konfigurieren**, haken Sie die gewünschten Widgets an und klicken Sie auf **Speichern**.
     **Auf Standard zurücksetzen** stellt die Standard-Widgets und ihre Reihenfolge wieder her.
+
+    ![Der Dialog „Configure widgets“ mit dem Text „Choose which widgets are shown. To change their order, drag a widget by its handle in the widget area.“, den aktivierten Kästchen „Documents“, „History“ und „Information“ und den Buttons „Save“, „Cancel“ und „Reset to default“.](../../img/user/basics/object-details-configure-widgets.png)
+
 - **Ganzen Bereich ausblenden:** Klicken Sie auf die Lasche in der Mitte des linken Rands des Widget-Bereichs (_Widgets ausblenden_).
     Solange der Bereich ausgeblendet ist, zeigt der Header den Button **Widgets**, der den Bereich wieder einblendet.
 

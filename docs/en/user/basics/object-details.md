@@ -16,7 +16,7 @@ The tour is shown once per user account.
 
 ## Layout
 
-![Object detail page of a 7-Zip Application: header (back arrow, class icon, name, Edit, Active status pill, search-in-object, Widgets toggle), Overview sidebar with Favorites and All categories tree on the left, the General category fields in the centre, and the right Widgets pane with the suite plus jump widget, the Information widget, and the History widget.](../../img/user/basics/object-details.png)
+![Object detail page of a server: the header with the back arrow, class icon, name, Edit, the status Active, and the search in the object; the Overview sidebar with Favorites, Islands, and All categories on the left; the fields of the General category in the centre; on the right the widget area "Widgets (3)" with the widgets Documents, History, and Information, each with a drag handle, and the gear icon at the bottom.](../../img/user/basics/object-details.png)
 
 The page has three vertical regions.
 
@@ -53,7 +53,7 @@ Two widgets are shown by default:
 - **History**: list of recent changes with timestamp and author.
 - **Information**: key facts about the object such as Name, Class, and Contact.
 
-<!-- REVIEW (`cpm358`, 2026-12-09): the following paragraphs describe i-doit up 4.0 (code `4.0.0-rc.5`, commits `6a184e54e5` and `a59e2a7099`). Screenshot `object-details.png` above still shows the former Widgets button; replace it once the documentation instance is licensed. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): the following paragraphs describe i-doit up 4.0 (code `4.0.0-rc.5`, commits `6a184e54e5` and `a59e2a7099`). Screenshots from the documentation instance (4.0.0-rc.4, 2026-12-09). -->
 
 You decide which widgets you see and in which order.
 Your choice is saved for your user account and applies to every object.
@@ -61,6 +61,9 @@ Your choice is saved for your user account and applies to every object.
 - **Change the order:** drag a widget by its handle (_Drag to change the order_) to a new position.
 - **Show or hide widgets:** click the gear icon **Configure widgets** below the widgets, tick the widgets you want to see, and click **Save**.
     **Reset to default** brings back the default widgets and order.
+
+    ![The dialog "Configure widgets" with the text "Choose which widgets are shown. To change their order, drag a widget by its handle in the widget area.", the checked boxes Documents, History, and Information, and the buttons Save, Cancel, and Reset to default.](../../img/user/basics/object-details-configure-widgets.png)
+
 - **Hide the whole area:** click the notch in the middle of the left border of the widget area (_Hide widgets_).
     While the area is hidden, the header shows the **Widgets** button, which shows the area again.
 

@@ -1,6 +1,6 @@
 # Mobile UI
 
-<!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, written from the code of `4.0.0-rc.5` (mobile/, `docs/frontend/mobile.md`, `MobileController`, `MobileRedirectSubscriber`). Screenshots from the documentation instance (4.0.0-rc.4 with license mock, 2026-12-09), still without sample data. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, written from the code of `4.0.0-rc.5` (mobile/, `docs/frontend/mobile.md`, `MobileController`, `MobileRedirectSubscriber`). Screenshots from the documentation instance (4.0.0-rc.4 with license mock, 2026-12-09). -->
 
 i-doit up has its own user interface for phones and tablets.
 With the mobile UI you search and open objects, browse locations and networks, edit entries, and create objects on the go.
@@ -43,7 +43,7 @@ The mobile UI has four areas, on phones as tabs at the bottom of the screen:
 | **Network** | Browse your networks and create new ones with **Create network**. |
 | **Account** | Choose the **Language**, the **Colour scheme**, and the **Display density**, switch to the desktop UI with **Switch to desktop version**, and log out with **Log out**. |
 
-![Two screens of the mobile UI on a phone. Left: the Finder with the button "Create object", the field "Search by title…", the button "Filters", and quick filters for object classes. Right: the Account area with the user name, the lists "Language", "Colour scheme", and "Display density", and the buttons "Switch to desktop version" and "Log out". The tab bar at the bottom shows Finder, Locations, Network, and Account.](../img/user/mobile.png)
+![Three screens of the mobile UI on a phone, with the tab bar Finder, Locations, Network, and Account at the bottom. Left: the Finder with the button "Create object", the field "Search by title…", the button "Filters", quick filters for object classes, and the results with their lifecycle status. Middle: Locations with the button "Create object" and the list of locations, each with the number of objects inside. Right: the object page of a server with its class, its status, the General section, and the list of categories.](../img/user/mobile.png)
 
 ## Find objects
 
