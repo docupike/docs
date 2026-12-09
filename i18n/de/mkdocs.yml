@@ -34,6 +34,7 @@ nav:
           - Objekte: user/basics/objects.md
           - Objektdetailseite: user/basics/object-details.md
           - Objekt-Tools: user/basics/object-tools.md
+          - Beziehungen: user/basics/relations.md
           - Objekt erstellen: user/basics/create-object.md
           - Klassen: user/basics/classes.md
           - Klassenreferenz:
@@ -154,6 +155,7 @@ nav:
           - Berichte Übersicht: user/reporting.md
           - Berichtsmanager: user/reporting/report-manager.md
       - Datenschutz: user/gdpr.md
+      - Dokumente (DMS): user/dms.md
       - Documents Creator: user/documents-creator.md
       - Documents Creator mit KI: user/documents-creator-ai.md
       - Welten und Inseln:
@@ -207,6 +209,8 @@ nav:
           - Daten exportieren: admin/export-data.md
       - Integrationen:
           - Suite+ Bridge: admin/suite-plus.md
+          - DMS-Add-on: admin/dms.md
+          - Zammad-Integration: admin/zammad.md
           - servereye Integration: admin/servereye.md
           - Model Context Protocol (MCP): admin/mcp.md
           - Flows:

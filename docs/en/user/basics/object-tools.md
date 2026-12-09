@@ -3,7 +3,9 @@
 The **Tools** entry at the bottom of the [object details page](object-details.md) sidebar bundles the per-object housekeeping surfaces that are not regular categories.
 Click **Tools** in the *Overview* sidebar to expand it.
 
-It currently contains two sub-pages.
+It currently contains three sub-pages: **History**, **Permissions**, and **Relations**.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Relations added for i-doit up 4.0 (route in `v4.0.0-rc.5`, see relations.md); entry checked on the documentation instance (2026-12-10). -->
 
 ## History
 
@@ -39,6 +41,7 @@ The per-object view is read-only and exists so you can quickly answer *who can c
 ## Further readings
 
 - [Object details page](object-details.md)
+- [Relations](relations.md)
 - [Top bar reference](top-bar.md), global History feed.
 - [Permissions](../../admin/permissions.md)
 - [Rights and permissions](../../admin/rights-and-permissions.md)

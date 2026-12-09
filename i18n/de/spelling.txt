@@ -212,3 +212,5 @@ von
 webhook
 wochentagsauswahl
 konsolenbefehl
+zammad
+behaviour

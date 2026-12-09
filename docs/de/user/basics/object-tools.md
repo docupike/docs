@@ -3,7 +3,9 @@
 Der Eintrag **Tools** am unteren Rand der Sidebar der [Objektdetailseite](object-details.md) fasst die objektbezogenen Verwaltungsfunktionen zusammen, die nicht zu den regulären Kategorien gehören.
 Klicken Sie in der Sidebar *Overview* auf **Tools**, um die Gruppe aufzuklappen.
 
-Aktuell enthält sie zwei Unterseiten.
+Aktuell enthält sie drei Unterseiten: **History**, **Permissions** und **Relations**.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Relations für i-doit up 4.0 ergänzt (Route in `v4.0.0-rc.5`, siehe relations.md); Eintrag auf der Doku-Instanz geprüft (10.12.2026). -->
 
 ## History
 
@@ -39,6 +41,7 @@ Die objektbezogene Ansicht ist read-only und beantwortet schnell die Frage *"Wer
 ## Siehe auch
 
 - [Objektdetailseite](object-details.md)
+- [Beziehungen](relations.md)
 - [Obere Leiste](top-bar.md): der globale History-Feed.
 - [Berechtigungen](../../admin/permissions.md)
 - [Rechte und Berechtigungen](../../admin/rights-and-permissions.md)
