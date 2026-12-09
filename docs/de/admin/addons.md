@@ -1,6 +1,6 @@
 # Add-on-Verwaltung
 
-<!-- REVIEW (`cpm358`, 2026-12-09): für i-doit up 4.0 neu geschrieben, aus dem Code von `4.0.0-rc.5` (`AddonBundle`, `docs/framework/licensing.md` „Add-on management page“). Die bisherige Seite beschrieb die Liste „Add-ons“ im Benutzermenü mit Installieren/Deinstallieren und Testversionen; in 4.0 ist diese Liste standardmäßig abgeschaltet (`DOCU_LEGACY_ADDONS_ENABLED=false`). Noch ohne Screenshots. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): für i-doit up 4.0 neu geschrieben, aus dem Code von `4.0.0-rc.5` (`AddonBundle`, `docs/framework/licensing.md` „Add-on management page“). Die bisherige Seite beschrieb die Liste „Add-ons“ im Benutzermenü mit Installieren/Deinstallieren und Testversionen; in 4.0 ist diese Liste standardmäßig abgeschaltet (`DOCU_LEGACY_ADDONS_ENABLED=false`). -->
 
 Add-ons erweitern i-doit up um zusätzliche Funktionen.
 Sie können Menüeinträge, Widgets, Inseln, CMDB-Kategorien, Rechte und API-Endpunkte hinzufügen.
@@ -25,7 +25,9 @@ Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Administration > Add-on-Verwaltung**.
 
-<!-- REVIEW: Screenshot der Seite Add-on-Verwaltung, braucht eine lizenzierte Instanz mit mindestens einem Add-on. -->
+![Die Seite Add-on-Verwaltung in den Einstellungen von i-doit up. Die Tabelle hat die Spalten „Add-on“, „Description“, „Status“ und „Action“. Sie enthält das DMS Add-on von i-doit mit dem Hinweis „Not in subscription“, dem Status „Enabled“ und dem Button „Disable“. Über der Tabelle steht der Button „Refresh“.](../img/admin/addon-management.png)
+
+<!-- REVIEW: Screenshot von der Doku-Instanz mit Lizenz-Attrappe (09.12.2026). Das DMS-Add-on zeigt „Not in subscription“, weil die Attrappe keine Produkte verkauft; durch einen Screenshot mit regulärem Abonnement ersetzen, falls der Hinweis hier verwirrt. -->
 
 Die Tabelle listet jedes Add-on Ihres Abonnements und jedes auf der Instanz installierte Add-on:
 

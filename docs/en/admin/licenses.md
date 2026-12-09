@@ -34,7 +34,7 @@ See [Rights and permissions](rights-and-permissions.md).
 
 Open **Settings** from the user menu (top right) and go to **Administration > Licenses**.
 
-<!-- REVIEW: screenshot of the Licenses page with all sections, needs a licensed instance. -->
+<!-- REVIEW: screenshot of the Licenses page needs a real license service. The documentation instance runs a license mock (2026-12-09) that shows a demo license name and raw metric keys, so its screenshots are not publishable. -->
 
 The page contains the following sections:
 
@@ -57,7 +57,8 @@ The page also offers the following buttons:
 
 ## Metrics of i-doit up
 
-The **Metrics** section uses the following names:
+The **Metrics** section shows each metric with the name the license service sends.
+In tooltips, notifications, and banners, i-doit up uses the following names for its own metrics:
 
 | Metric | Type |
 |---|---|

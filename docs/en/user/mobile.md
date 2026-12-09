@@ -1,6 +1,6 @@
 # Mobile UI
 
-<!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, written from the code of `4.0.0-rc.5` (mobile/, `docs/frontend/mobile.md`, `MobileController`, `MobileRedirectSubscriber`). No screenshots yet: the documentation instance has no license, /m/ answers 403. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, written from the code of `4.0.0-rc.5` (mobile/, `docs/frontend/mobile.md`, `MobileController`, `MobileRedirectSubscriber`). Screenshots from the documentation instance (4.0.0-rc.4 with license mock, 2026-12-09), still without sample data. -->
 
 i-doit up has its own user interface for phones and tablets.
 With the mobile UI you search and open objects, browse locations and networks, edit entries, and create objects on the go.
@@ -41,7 +41,9 @@ The mobile UI has four areas, on phones as tabs at the bottom of the screen:
 | **Finder** | Search objects by title, filter them, and open them. |
 | **Locations** | Browse the location tree and the objects in each location. |
 | **Network** | Browse your networks and create new ones with **Create network**. |
-| **Account** | Change the **Display density** and log out with **Log out**. |
+| **Account** | Choose the **Language**, the **Colour scheme**, and the **Display density**, switch to the desktop UI with **Switch to desktop version**, and log out with **Log out**. |
+
+![Two screens of the mobile UI on a phone. Left: the Finder with the button "Create object", the field "Search by title…", the button "Filters", and quick filters for object classes. Right: the Account area with the user name, the lists "Language", "Colour scheme", and "Display density", and the buttons "Switch to desktop version" and "Log out". The tab bar at the bottom shows Finder, Locations, Network, and Account.](../img/user/mobile.png)
 
 ## Find objects
 
@@ -69,7 +71,7 @@ Archived objects cannot be changed in the mobile UI.
 
 ## Create an object
 
-1. Open **Locations** and tap **Create object**, or tap **Create here** in a location to create the object directly there.
+1. Tap **Create object** in the **Finder** or in **Locations**, or tap **Create here** in a location to create the object directly there.
 2. Step 1: choose the object type.
 3. Step 2: enter a **Title** and, if needed, choose a **Location**.
 4. Tap **Create object**.

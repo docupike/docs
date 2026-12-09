@@ -1,6 +1,6 @@
 # Whitelabeling
 
-<!-- REVIEW (`cpm358`, 2026-12-09): neu in i-doit up 4.0, aus dem Code von `4.0.0-rc.5` geschrieben (`WhitelabelBundle`, `pages/Settings/Whitelabeling`, `routes/settings/index.yaml`). Noch ohne Screenshots, weil die Doku-Instanz keine Lizenz hat. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): neu in i-doit up 4.0, aus dem Code von `4.0.0-rc.5` geschrieben (`WhitelabelBundle`, `pages/Settings/Whitelabeling`, `routes/settings/index.yaml`). Screenshot von der Doku-Instanz (4.0.0-rc.4, 09.12.2026). -->
 
 Mit dem Whitelabeling passen Sie i-doit up an Ihre Marke an: das Logo in der Kopfzeile der Anwendung, die Anmeldeseite und den Feedback-Link im Benutzermenü.
 Diese Seite erklärt, welche Einstellungen es gibt, wer sie ändern darf und was die Lizenz enthalten muss.
@@ -20,7 +20,7 @@ Für das Whitelabeling gelten zwei Voraussetzungen:
 
 Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Administration > Whitelabeling**.
 
-<!-- REVIEW: Screenshot der Seite Whitelabeling. -->
+![Die Seite Whitelabeling in den Einstellungen von i-doit up mit den Standardwerten. Der Abschnitt „Application header“ zeigt das Logo mit dem Button „Choose image“. Der Abschnitt „Login page“ zeigt Logo und Hintergrundbild, den Schalter „Show headline and subline“, die Felder „Headline“ und „Subline“ mit ihren Farben und zwei Links, „Imprint“ und „Terms of Service“. Unten stehen die Buttons „Save“ und „Reset to defaults“.](../img/admin/whitelabeling.png)
 
 Leere Felder und Bilder ohne Upload verwenden die Standards von i-doit up.
 Die Änderungen gelten für alle Benutzer und alle Mandanten der Instanz.

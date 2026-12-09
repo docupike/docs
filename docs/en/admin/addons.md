@@ -1,6 +1,6 @@
 # Add-on management
 
-<!-- REVIEW (`cpm358`, 2026-12-09): rewritten for i-doit up 4.0 from the code of `4.0.0-rc.5` (`AddonBundle`, `docs/framework/licensing.md` "Add-on management page"). The former page described the Add-ons list in the user menu with Install/Uninstall and trials; in 4.0 that list is switched off by default (`DOCU_LEGACY_ADDONS_ENABLED=false`). No screenshots yet. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): rewritten for i-doit up 4.0 from the code of `4.0.0-rc.5` (`AddonBundle`, `docs/framework/licensing.md` "Add-on management page"). The former page described the Add-ons list in the user menu with Install/Uninstall and trials; in 4.0 that list is switched off by default (`DOCU_LEGACY_ADDONS_ENABLED=false`). -->
 
 Add-ons extend i-doit up with additional functionality.
 They can add menu entries, widgets, islands, CMDB categories, rights, and API endpoints.
@@ -25,7 +25,9 @@ See [Rights and permissions](rights-and-permissions.md).
 
 Open **Settings** from the user menu (top right) and go to **Administration > Add-on management**.
 
-<!-- REVIEW: screenshot of the Add-on management page, needs a licensed instance with at least one add-on. -->
+![The Add-on management page in the settings of i-doit up. The table has the columns "Add-on", "Description", "Status", and "Action". It lists the DMS Add-on by i-doit with the hint "Not in subscription", the status "Enabled", and the button "Disable". Above the table is the button "Refresh".](../img/admin/addon-management.png)
+
+<!-- REVIEW: screenshot from the documentation instance with the license mock (2026-12-09). The DMS add-on shows "Not in subscription" because the mock sells no products; replace it with a screenshot of a regular subscription if the hint is confusing here. -->
 
 The table lists every add-on of your subscription and every add-on installed on the instance:
 

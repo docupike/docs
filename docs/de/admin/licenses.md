@@ -34,7 +34,7 @@ Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Administration > Lizenzen**.
 
-<!-- REVIEW: Screenshot der Seite Lizenzen mit allen Abschnitten, braucht eine lizenzierte Instanz. -->
+<!-- REVIEW: Der Screenshot der Seite Lizenzen braucht einen echten Lizenzdienst. Die Doku-Instanz läuft mit einer Lizenz-Attrappe (09.12.2026), die einen Demo-Lizenznamen und rohe Metrik-Schlüssel zeigt; ihre Screenshots eignen sich nicht zur Veröffentlichung. -->
 
 Die Seite enthält die folgenden Abschnitte:
 
@@ -57,7 +57,8 @@ Die Seite bietet außerdem diese Buttons:
 
 ## Metriken von i-doit up
 
-Der Abschnitt **Metriken** verwendet die folgenden Namen:
+Der Abschnitt **Metriken** zeigt jede Metrik mit dem Namen, den der Lizenzdienst liefert.
+In Tooltips, Meldungen und Bannern verwendet i-doit up für seine eigenen Metriken die folgenden Namen:
 
 | Metrik | Art |
 |---|---|

@@ -1,6 +1,6 @@
 # Mobile Oberfläche
 
-<!-- REVIEW (`cpm358`, 2026-12-09): neu in i-doit up 4.0, aus dem Code von `4.0.0-rc.5` geschrieben (mobile/, `docs/frontend/mobile.md`, `MobileController`, `MobileRedirectSubscriber`). Noch ohne Screenshots, weil die Doku-Instanz keine Lizenz hat und /m/ mit 403 antwortet. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): neu in i-doit up 4.0, aus dem Code von `4.0.0-rc.5` geschrieben (mobile/, `docs/frontend/mobile.md`, `MobileController`, `MobileRedirectSubscriber`). Screenshots von der Doku-Instanz (4.0.0-rc.4 mit Lizenz-Attrappe, 09.12.2026), noch ohne Musterdaten. -->
 
 i-doit up hat eine eigene Oberfläche für Smartphones und Tablets.
 Mit der mobilen Oberfläche suchen und öffnen Sie Objekte, durchsuchen Standorte und Netze, bearbeiten Einträge und legen unterwegs Objekte an.
@@ -41,7 +41,9 @@ Die mobile Oberfläche hat vier Bereiche, auf Smartphones als Reiter am unteren 
 | **Finder** | Objekte nach Titel suchen, filtern und öffnen. |
 | **Standorte** | Den Standortbaum und die Objekte an jedem Standort durchsuchen. |
 | **Netzwerk** | Ihre Netze durchsuchen und mit **Netz anlegen** neue anlegen. |
-| **Konto** | Die **Anzeigedichte** ändern und sich mit **Abmelden** abmelden. |
+| **Konto** | **Sprache**, **Farbschema** und **Anzeigedichte** wählen, mit **Zur Desktop-Version wechseln** zur Desktop-Oberfläche wechseln und sich mit **Abmelden** abmelden. |
+
+![Zwei Bildschirme der mobilen Oberfläche auf einem Smartphone. Links der Finder mit dem Button „Create object“, dem Feld „Search by title…“, dem Button „Filters“ und Schnellfiltern für Objektklassen. Rechts der Bereich Account mit dem Benutzernamen, den Listen „Language“, „Colour scheme“ und „Display density“ und den Buttons „Switch to desktop version“ und „Log out“. Unten die Tab-Leiste mit Finder, Locations, Network und Account.](../img/user/mobile.png)
 
 ## Objekte finden
 
@@ -69,7 +71,7 @@ Archivierte Objekte lassen sich in der mobilen Oberfläche nicht ändern.
 
 ## Objekt anlegen
 
-1. Öffnen Sie **Standorte** und tippen Sie auf **Objekt anlegen**, oder tippen Sie in einem Standort auf **Hier anlegen**, um das Objekt direkt dort anzulegen.
+1. Tippen Sie im **Finder** oder unter **Standorte** auf **Objekt anlegen**, oder tippen Sie in einem Standort auf **Hier anlegen**, um das Objekt direkt dort anzulegen.
 2. Schritt 1: Wählen Sie den Objekttyp.
 3. Schritt 2: Geben Sie einen **Titel** ein und wählen Sie bei Bedarf einen **Standort**.
 4. Tippen Sie auf **Objekt anlegen**.
