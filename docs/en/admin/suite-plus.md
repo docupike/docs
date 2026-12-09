@@ -111,7 +111,7 @@ To activate the bridge, contact your i-doit GmbH representative; the underlying 
 
 ## Further readings
 
-- [Add-ons](addons.md), the bridge ships as an add-on and is enabled per tenant from the *Add-ons* surface.
+- [Add-on management](addons.md), the bridge ships as an add-on.
 - [Tenants](tenants.md), each tenant has its own bridge.
 - [Notifications](../user/basics/notifications.md), the toast catalog where bridge events surface.
 - [Rights and permissions](rights-and-permissions.md), controls who can reach the Suite+ settings page.

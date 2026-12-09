@@ -53,7 +53,18 @@ Two widgets are shown by default:
 - **History**: list of recent changes with timestamp and author.
 - **Information**: key facts about the object such as Name, Class, and Contact.
 
-The **Widgets** button in the header opens a panel to add or remove widgets.
+<!-- REVIEW (`cpm358`, 2026-12-09): the following paragraphs describe i-doit up 4.0 (code `4.0.0-rc.5`, commits `6a184e54e5` and `a59e2a7099`). Screenshot `object-details.png` above still shows the former Widgets button; replace it once the documentation instance is licensed. -->
+
+You decide which widgets you see and in which order.
+Your choice is saved for your user account and applies to every object.
+
+- **Change the order:** drag a widget by its handle (_Drag to change the order_) to a new position.
+- **Show or hide widgets:** click the gear icon **Configure widgets** below the widgets, tick the widgets you want to see, and click **Save**.
+    **Reset to default** brings back the default widgets and order.
+- **Hide the whole area:** click the notch in the middle of the left border of the widget area (_Hide widgets_).
+    While the area is hidden, the header shows the **Widgets** button, which shows the area again.
+
+If you hide every widget, the area shows _All widgets are hidden_ and the gear icon to show them again.
 
 On tenants that have the [Suite+ bridge](../../admin/suite-plus.md) connected, an additional **suite plus** widget appears in the right pane.
 It shows an **Open in Suite+** button when the current i-doit up object has a matching asset in Suite+, or the placeholder *Object is not available in Suite+* when no mapping exists yet.

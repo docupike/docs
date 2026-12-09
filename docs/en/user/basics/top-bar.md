@@ -37,8 +37,9 @@ Top-level dropdown with two entries:
 
 ## Upgrade
 
-The purple **Upgrade** button opens **Settings ▸ Subscription** so you can review or change your plan, see [Subscription](../../admin/subscription.md).
-The button is shown to every user; the page itself respects rights.
+<!-- REVIEW (`cpm358`, 2026-12-09): adjusted for i-doit up 4.0 (code `4.0.0-rc.5`). -->
+For a free or evaluation subscription, the purple **Upgrade** button opens the **Licenses** page, see [Licenses](../../admin/licenses.md#the-upgrade-button).
+The button is shown only to users with the right **Manage Licenses**.
 
 ## History
 
@@ -85,4 +86,4 @@ The avatar circle (your initial on a colored background) opens the **user menu**
 - [Tenant switcher](tenant-switcher.md)
 - [User menu](user-menu.md)
 - [Notifications](notifications.md)
-- [Subscription](../../admin/subscription.md)
+- [Licenses](../../admin/licenses.md)

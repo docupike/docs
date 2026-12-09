@@ -53,7 +53,18 @@ Standardmäßig sind zwei Widgets eingeblendet:
 - **History**: Liste der letzten Änderungen mit Zeitstempel und Autor.
 - **Information**: Kerndaten zum Objekt, etwa Name, Klasse und Kontakt.
 
-Der **Widgets**-Button im Header öffnet ein Panel, in dem Sie Widgets hinzufügen oder entfernen.
+<!-- REVIEW (`cpm358`, 2026-12-09): Die folgenden Absätze beschreiben i-doit up 4.0 (Code `4.0.0-rc.5`, Commits `6a184e54e5` und `a59e2a7099`). Der Screenshot `object-details.png` oben zeigt noch den bisherigen Widgets-Button; ersetzen, sobald die Doku-Instanz lizenziert ist. -->
+
+Sie bestimmen selbst, welche Widgets Sie sehen und in welcher Reihenfolge.
+Ihre Auswahl wird für Ihr Benutzerkonto gespeichert und gilt für jedes Objekt.
+
+- **Reihenfolge ändern:** Ziehen Sie ein Widget an seinem Griff (_Ziehen, um die Reihenfolge zu ändern_) an eine neue Position.
+- **Widgets ein- oder ausblenden:** Klicken Sie unter den Widgets auf das Zahnrad **Widgets konfigurieren**, haken Sie die gewünschten Widgets an und klicken Sie auf **Speichern**.
+    **Auf Standard zurücksetzen** stellt die Standard-Widgets und ihre Reihenfolge wieder her.
+- **Ganzen Bereich ausblenden:** Klicken Sie auf die Lasche in der Mitte des linken Rands des Widget-Bereichs (_Widgets ausblenden_).
+    Solange der Bereich ausgeblendet ist, zeigt der Header den Button **Widgets**, der den Bereich wieder einblendet.
+
+Blenden Sie alle Widgets aus, zeigt der Bereich _Alle Widgets sind ausgeblendet_ und das Zahnrad, um sie wieder einzublenden.
 
 Auf Mandanten mit verbundener [Suite+ Bridge](../../admin/suite-plus.md) erscheint zusätzlich ein **suite-plus**-Widget im rechten Bereich.
 Es zeigt den Button **In Suite+ öffnen**, wenn das i-doit-up-Objekt ein zugeordnetes Suite+-Asset hat, oder den Platzhalter *Object is not available in Suite+*, solange keine Zuordnung existiert.

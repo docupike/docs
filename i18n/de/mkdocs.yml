@@ -29,6 +29,7 @@ nav:
       - Überblick: installation/index.md
   - Benutzerhandbuch:
       - Anmelden: user/login.md
+      - Mobile Oberfläche: user/mobile.md
       - Grundlagen der Dokumentation:
           - Objekte: user/basics/objects.md
           - Objektdetailseite: user/basics/object-details.md
@@ -197,10 +198,11 @@ nav:
           - Rechte und Berechtigungen: admin/rights-and-permissions.md
           - Berechtigungen: admin/permissions.md
           - Zwei-Faktor-Authentifizierung: admin/two-factor-authentication.md
-      - Mandant und Abonnement:
+      - Mandant und Lizenz:
           - Mandanten: admin/tenants.md
-          - Abonnement, Abrechnung und Upgrade: admin/subscription.md
-          - Add-ons: admin/addons.md
+          - Lizenzen: admin/licenses.md
+          - Add-on-Verwaltung: admin/addons.md
+          - Whitelabeling: admin/whitelabeling.md
       - Daten:
           - Daten exportieren: admin/export-data.md
       - Integrationen:

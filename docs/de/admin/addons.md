@@ -1,65 +1,68 @@
-# Add-ons
+# Add-on-Verwaltung
 
-Add-ons erweitern i-doit um zusätzliche Funktionen.
-Sie können dem Basisprodukt neue Menüeinträge, Widgets, CMDB-Kategorien, Berechtigungen und API-Endpunkte hinzufügen.
+<!-- REVIEW (`cpm358`, 2026-12-09): für i-doit up 4.0 neu geschrieben, aus dem Code von `4.0.0-rc.5` (`AddonBundle`, `docs/framework/licensing.md` „Add-on management page“). Die bisherige Seite beschrieb die Liste „Add-ons“ im Benutzermenü mit Installieren/Deinstallieren und Testversionen; in 4.0 ist diese Liste standardmäßig abgeschaltet (`DOCU_LEGACY_ADDONS_ENABLED=false`). Noch ohne Screenshots. -->
 
-Die verfügbaren Add-ons sind im Benutzermenü (oben rechts) unter **Add-ons** aufgeführt.
-Sie können dieselbe Liste auch über **Einstellungen > Verwaltung > Add-ons** aufrufen.
+Add-ons erweitern i-doit up um zusätzliche Funktionen.
+Sie können Menüeinträge, Widgets, Inseln, CMDB-Kategorien, Rechte und API-Endpunkte hinzufügen.
+Diese Seite erklärt, wie Add-ons auf Ihre Instanz kommen und wie Administratoren sie auf der Seite **Add-on-Verwaltung** ein- und ausschalten.
 
-## Rechte
+## So kommen Add-ons auf Ihre Instanz
 
-Um Add-ons zu verwalten, benötigen Sie die Berechtigung **Rechte > Verwaltung > Add-ons verwalten**.
+Add-ons sind Teil Ihres Abonnements.
+Sie kaufen sie im i-doit-Shop, siehe [Lizenzen](licenses.md#seite-lizenzen-offnen).
+Ein gekauftes Add-on wird automatisch auf Ihrer Instanz installiert.
+Bis die Installation abgeschlossen ist, steht das Add-on mit dem Status _Noch nicht installiert_ in der Liste.
 
-Jedes Add-on kann zudem eigene Berechtigungen festlegen.
-Diese werden nach der Installation des Add-ons unter **Berechtigungen > Add-ons** angezeigt.
+<!-- REVIEW: Selbst betriebene Instanzen registrieren Add-ons mit dem Konsolenbefehl `docu:addons:register` (siehe `admin/flows/self-hosting.md`, `admin/mcp.md`). Ob die automatische Installation auch für selbst betriebene Instanzen gilt, ist offen. -->
 
-Öffnen Sie im Benutzermenü die **Einstellungen** und navigieren Sie zu **Benutzerverwaltung > Rechte**, um die Rechte zu konfigurieren.
+## Benötigtes Recht
 
-## Ein Add-on installieren
+Für die Seite **Add-on-Verwaltung** benötigen Sie das Recht **Verwalten** im Rechtebereich **Add-ons** von i-doit up.
+Die Administratorrolle hat dieses Recht.
+Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
-!!! Info
-    In der SaaS-Version von i-doit up wird die Installation von Add-ons von i-doit GmbH übernommen.
-    Wenden Sie sich an den Support, um ein Add-on anzufordern.
+## Seite Add-on-Verwaltung öffnen
 
-Nach der Installation wird das Add-on automatisch registriert, und seine Menüeinträge, Widgets und CMDB-Strukturen stehen sofort zur Verfügung.
+Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Administration > Add-on-Verwaltung**.
 
-## Installierte Add-ons verwalten
+<!-- REVIEW: Screenshot der Seite Add-on-Verwaltung, braucht eine lizenzierte Instanz mit mindestens einem Add-on. -->
 
-Öffnen Sie im Benutzermenü (oben rechts) den Punkt **Add-ons**, um alle installierten Add-ons und ihren aktuellen Status anzuzeigen.
+Die Tabelle listet jedes Add-on Ihres Abonnements und jedes auf der Instanz installierte Add-on:
 
-### Ein Add-on installieren oder deinstallieren
+| Spalte | Inhalt |
+|---|---|
+| **Add-on** | Name und Hersteller. Der Hinweis _Nicht im Abonnement_ kennzeichnet ein installiertes Add-on, das Ihr Abonnement nicht (mehr) enthält. Der Hinweis _Eingestellt_ kennzeichnet ein Add-on, das nicht mehr angeboten wird. |
+| **Beschreibung** | Kurzbeschreibung des Add-ons. |
+| **Status** | _Aktiviert_, _Deaktiviert_ oder _Noch nicht installiert_. |
+| **Aktion** | **Aktivieren** oder **Deaktivieren**. |
 
-Wählen Sie ein Add-on aus und klicken Sie auf **Install** oder **Uninstall**.
-Beim Deinstallieren fragt i-doit up nach einer Bestätigung und löscht dann alle Daten des Add-ons.
-Beim Add-on Flows sind das alle Flows, Flow-Gruppen, Logs und der Verlauf.
+Klicken Sie auf **Aktualisieren**, um die Lizenz abzuholen und die Liste neu zu lesen, zum Beispiel nach einem Kauf.
 
-!!! warning "Deinstallieren löscht Daten"
-    Gelöschte Daten lassen sich nicht wiederherstellen.
-    Exportieren Sie vor dem Deinstallieren, was Sie behalten möchten, für Flows siehe [Flows exportieren und importieren](../user/flows/export-import.md).
+## Add-on aktivieren oder deaktivieren
 
-## Rechte an Add-ons
+1. Öffnen Sie **Administration > Add-on-Verwaltung**.
+2. Klicken Sie in der Zeile des Add-ons auf **Aktivieren** oder **Deaktivieren**.
+3. Beim Deaktivieren bestätigen Sie den Dialog **Add-on deaktivieren?** mit **Deaktivieren**.
 
-Add-ons beschränken den Zugriff auf ihre Funktionen mithilfe des Standardberechtigungssystems.
-Nach der Installation werden die Add-on-spezifischen Berechtigungen im Abschnitt **Berechtigungen > Add-ons** angezeigt.
+Ein deaktiviertes Add-on behält seine Daten.
+Seine Seiten und Menüeinträge verschwinden, bis Sie es wieder aktivieren.
+Die Änderung ist ohne Neuladen der Seite sichtbar.
 
-Weisen Sie Benutzern, Gruppen oder Rollen Add-on-Rechte auf dieselbe Weise zu wie Standardrechte.
-Weitere Informationen finden Sie unter [Rechte und Berechtigungen](rights-and-permissions.md).
+Aktivieren können Sie ein Add-on nur, wenn es auf der Instanz installiert und Teil Ihres Abonnements ist.
+Ist Ihre Lizenz nicht aktiv, zeigt die Seite _Ihre Lizenz ist nicht aktiv, daher können Add-ons nicht aktiviert werden_ mit einem Link **Zu den Lizenzen**.
+Deaktivieren funktioniert immer.
 
-## Verfügbare Add-ons
+## Rechte von Add-ons
 
-### Datenschutz (DSGVO)
+Add-ons steuern den Zugriff auf ihre Funktionen mit dem normalen Rechtesystem.
+Nach der Installation erscheinen die Rechte eines Add-ons in der Rechteverwaltung unter **Add-ons**.
+Vergeben Sie sie an Benutzer, Gruppen oder Rollen wie andere Rechte.
+Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
-Das Add-on **Datenschutz** hilft Ihnen dabei, Verarbeitungsvorgänge, externe Auftragsverarbeiter und Datenschutzmaßnahmen gemäß den Anforderungen der DSGVO zu dokumentieren.
+## Weiterführende Informationen
 
-Nach der Installation erscheint im Menü „Bestand“ der Eintrag **Datenschutz**.
-Eine 30-tägige Testversion ist direkt über die Add-ons-Übersicht verfügbar.
-
-### Dokumenten-Ersteller
-
-Das Add-on **Documents Creator** erstellt anhand konfigurierbarer Vorlagen Dokumente aus Ihren CMDB-Daten.
-
-## Siehe auch
-
+- [Lizenzen](licenses.md)
 - [Rechte und Berechtigungen](rights-and-permissions.md)
-- [Berechtigungen](permissions.md)
-- [Suite+ Bridge](suite-plus.md)
+- [Flows-Add-on](flows.md)
+- [Model Context Protocol (MCP)](mcp.md)
+- [Suite+-Bridge](suite-plus.md)

@@ -46,6 +46,24 @@ The **Move ⌘** button replaces the *Import from CSV file* upload button you se
 
 Each moved object's *Location* category is updated to the new parent.
 
+## Move objects by drag and drop
+
+<!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, from the code of `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`). Rights check for drag and drop not verified separately; the confirmation runs the same move as the Move ⌘ button. Screenshot of the confirmation dialog missing. -->
+
+You can also move objects with the mouse:
+
+- **In the tree:** drag a location onto another location in the tree.
+- **From the table:** hover over a row and drag it by the handle that appears (_Drag to a location in the tree to move_) onto a location in the tree.
+    If the row is selected, all selected rows are moved together.
+
+If you hold an object over a collapsed location for a moment, the location opens, so you can drop the object deeper in the tree.
+
+Nothing is changed when you drop the object.
+i-doit up first shows the dialog **Move object** (or **Move _n_ objects**) with the old location under **From**, the new location under **To**, and the number of objects placed below the moved ones.
+Click **Move** to move the objects or **Cancel** to keep everything as it is.
+
+You cannot drop objects on their current location, on themselves, on a location below themselves, or on the top entry **All objects**.
+
 ## Further readings
 
 - [Class list](../finder/class-list.md)

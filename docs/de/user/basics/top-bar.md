@@ -37,7 +37,9 @@ Top-Level-Dropdown mit zwei Einträgen:
 
 ## Upgrade
 
-Der violette Button **Upgrade** führt zu **Einstellungen ▸ Abonnement**, wo Sie Ihr Abonnement einsehen oder ändern können; siehe [Abonnement](../../admin/subscription.md).
+<!-- REVIEW (`cpm358`, 2026-12-09): angepasst an i-doit up 4.0 (code `4.0.0-rc.5`). -->
+Bei einem kostenlosen oder einem Test-Abonnement öffnet der violette Button **Upgrade** die Seite **Lizenzen**, siehe [Lizenzen](../../admin/licenses.md#der-button-upgrade).
+Den Button sehen nur Benutzer mit dem Recht **Lizenzen verwalten**.
 Der Button ist für alle Benutzer sichtbar; was Sie auf der Seite ändern dürfen, hängt von Ihren Rechten ab.
 
 ## History
@@ -85,4 +87,4 @@ Der Avatar-Kreis (Ihr Initial auf farbigem Hintergrund) öffnet das **Benutzerme
 - [Mandant wechseln](tenant-switcher.md)
 - [Benutzermenü](user-menu.md)
 - [Benachrichtigungen](notifications.md)
-- [Abonnement](../../admin/subscription.md)
+- [Lizenzen](../../admin/licenses.md)

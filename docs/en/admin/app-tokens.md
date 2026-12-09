@@ -28,8 +28,12 @@ To open this page you need at least one of the rights **Add users**, **Edit user
 To rename or delete an app you need **Add users** or **Edit users**.
 See [Rights and permissions](rights-and-permissions.md).
 
-In the i-doit up freemium plan, the number of app tokens is limited.
-To create more app tokens, upgrade your plan, see [Subscription, billing, and upgrade](subscription.md).
+The number of app tokens is limited by the metric **API tokens** of your license.
+When the limit is reached, **Add app** is disabled, see [Licenses](licenses.md#when-a-limit-is-reached).
+
+If [two-factor authentication](two-factor-authentication.md) is active, you have to confirm your second factor before i-doit up creates a token.
+The list of apps then shows a **2FA status** column, see [Effect on API tokens](two-factor-authentication.md#effect-on-api-tokens).
+<!-- REVIEW (`cpm358`): screenshot `app-tokens-apps-tab.png` was taken before 3.4.0 and probably lacks the 2FA status column; check on the 4.0 instance. -->
 
 ## Create an app token
 

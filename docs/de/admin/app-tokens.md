@@ -28,8 +28,12 @@ Um diese Seite zu öffnen, benötigen Sie mindestens eines der Rechte **Benutzer
 Um eine App umzubenennen oder zu löschen, benötigen Sie **Benutzer hinzufügen** oder **Benutzer bearbeiten**.
 Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
-Im Freemium-Tarif von i-doit up ist die Anzahl der App-Tokens begrenzt.
-Für weitere App-Tokens führen Sie ein Upgrade Ihres Tarifs durch, siehe [Abonnement, Abrechnung und Upgrade](subscription.md).
+Die Anzahl der App-Tokens begrenzt die Metrik **API-Tokens** Ihrer Lizenz.
+Ist das Limit erreicht, ist **App hinzufügen** deaktiviert, siehe [Lizenzen](licenses.md#wenn-ein-limit-erreicht-ist).
+
+Ist die [Zwei-Faktor-Authentifizierung](two-factor-authentication.md) aktiv, bestätigen Sie Ihren zweiten Faktor, bevor i-doit up ein Token erzeugt.
+Die Liste der Apps zeigt dann die Spalte **2FA-Status**, siehe [Auswirkung auf API-Tokens](two-factor-authentication.md#auswirkung-auf-api-tokens).
+<!-- REVIEW (`cpm358`): Screenshot `app-tokens-apps-tab.png` stammt von vor 3.4.0 und zeigt die 2FA-Spalte vermutlich nicht; an der 4.0-Instanz prüfen. -->
 
 ## App-Token erstellen
 

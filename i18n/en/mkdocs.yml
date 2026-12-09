@@ -29,6 +29,7 @@ nav:
       - Overview: installation/index.md
   - User guide:
       - Login: user/login.md
+      - Mobile UI: user/mobile.md
       - Documentation basics:
           - Objects: user/basics/objects.md
           - Object details page: user/basics/object-details.md
@@ -197,10 +198,11 @@ nav:
           - Rights and permissions: admin/rights-and-permissions.md
           - Permissions: admin/permissions.md
           - Two-factor authentication: admin/two-factor-authentication.md
-      - Tenant and subscription:
+      - Tenant and license:
           - Tenants: admin/tenants.md
-          - Subscription, billing, and upgrade: admin/subscription.md
-          - Add-ons: admin/addons.md
+          - Licenses: admin/licenses.md
+          - Add-on management: admin/addons.md
+          - Whitelabeling: admin/whitelabeling.md
       - Data:
           - Export Data: admin/export-data.md
       - Integrations:

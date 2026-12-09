@@ -46,6 +46,24 @@ Die Schaltfläche **Move ⌘** ersetzt die Upload-Schaltfläche *Aus CSV-Datei i
 
 Die Kategorie *Standort* jedes verschobenen Objekts wird auf das neue übergeordnete Objekt aktualisiert.
 
+## Objekte per Drag & Drop verschieben
+
+<!-- REVIEW (`cpm358`, 2026-12-09): neu in i-doit up 4.0, aus dem Code von `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`). Die Rechteprüfung für Drag & Drop ist nicht gesondert belegt; die Bestätigung führt dieselbe Verschiebung aus wie der Button Move ⌘. Screenshot des Bestätigungsdialogs fehlt. -->
+
+Sie können Objekte auch mit der Maus verschieben:
+
+- **Im Baum:** Ziehen Sie einen Standort auf einen anderen Standort im Baum.
+- **Aus der Tabelle:** Fahren Sie mit der Maus über eine Zeile und ziehen Sie sie am erscheinenden Griff (_In einen Standort im Baum ziehen, um zu verschieben_) auf einen Standort im Baum.
+    Ist die Zeile ausgewählt, werden alle ausgewählten Zeilen gemeinsam verschoben.
+
+Halten Sie ein Objekt einen Moment über einen zugeklappten Standort, klappt der Standort auf, sodass Sie das Objekt tiefer im Baum ablegen können.
+
+Beim Ablegen wird noch nichts geändert.
+i-doit up zeigt zuerst den Dialog **Objekt verschieben** (oder **_n_ Objekte verschieben**) mit dem bisherigen Standort unter **Von**, dem neuen Standort unter **Nach** und der Anzahl der Objekte, die unter den verschobenen liegen.
+Klicken Sie auf **Verschieben**, um die Objekte zu verschieben, oder auf **Abbrechen**, um alles zu lassen, wie es ist.
+
+Sie können Objekte nicht auf ihrem aktuellen Standort, auf sich selbst, auf einem Standort unterhalb von sich selbst oder auf dem obersten Eintrag **Alle Objekte** ablegen.
+
 ## Siehe auch
 
 - [Klassenliste](../finder/class-list.md)

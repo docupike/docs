@@ -112,7 +112,7 @@ Zum Aktivieren der Bridge wenden Sie sich an Ihren i-doit GmbH-Ansprechpartner; 
 
 ## Siehe auch
 
-- [Add-ons](addons.md): die Bridge wird als Add-on ausgeliefert und pro Mandant über *Add-ons* aktiviert.
+- [Add-on-Verwaltung](addons.md): die Bridge wird als Add-on ausgeliefert.
 - [Mandanten](tenants.md): jeder Mandant hat seine eigene Bridge.
 - [Benachrichtigungen](../user/basics/notifications.md): hier erscheinen Bridge-Toasts.
 - [Rechte und Berechtigungen](rights-and-permissions.md): regeln, wer die Suite+-Einstellungsseite öffnen darf.
