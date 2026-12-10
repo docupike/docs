@@ -23,6 +23,8 @@ Sie können Dateien auch direkt von Ihrem Computer auf die Liste ziehen.
 Die Meldung **Dateien zum Hochladen ablegen** erscheint, und die Dateien werden in den aktuellen Ordner hochgeladen.
 
 **Hochladen**, **Link hinzufügen** und **Ordner** erscheinen nur, wenn Sie im aktuellen Ordner schreiben dürfen.
+Nutzer, die sich aus i-doit up anmelden, können im obersten Ordner **Dateien & Ordner** keine Dokumente anlegen.
+Ein DMS-Administrator oder der Eigentümer eines Ordners muss zuerst einen Ordner mit ihnen teilen.
 
 ## Links hinzufügen
 

@@ -10,7 +10,8 @@ Sie arbeiten an zwei Stellen mit DMS:
 
 -   **Eingebettet in i-doit up**: Die Seite **DMS** unter **Add-ons** und die Insel **Dokumente** eines Objekts zeigen DMS innerhalb von i-doit up.
     Hier durchsuchen Sie Ordner, öffnen eine Vorschau eines Dokuments, laden Dateien hoch, fügen Links hinzu und legen Ordner an.
-    Die eingebettete Ansicht hat kein Aktionsmenü an den Zeilen, keine Auswahl, keine Favoriten und keine Statusspalte.
+    Die eingebettete Ansicht hat keine Auswahl, keine Favoriten und keine Statusspalte.
+    In der Spalte **Aktionen** zeigt das Augen-Symbol die Details eines Dokuments, das Pfeil-Symbol öffnet es im vollständigen DMS.
 -   **Vollständiges DMS**: Die Schaltfläche **In DMS verwalten** öffnet DMS in einem neuen Browser-Tab.
     Das vollständige DMS bietet alle in diesem Abschnitt beschriebenen Funktionen, zum Beispiel Teilen, Freigaben, Versionsverlauf und den Editor.
 
@@ -50,7 +51,7 @@ Benutzer, die DMS aus i-doit up öffnen, haben die DMS-Rolle **user** und sehen 
 
 **Dateien & Ordner** listet die Ordner und Dokumente des aktuellen Ordners.
 
-![Das vollständige DMS mit der Überschrift "Document Management System", den Bereichen "Home", "Quick Access", "Action Required", "Tools" und "Admin" (nur für DMS-Administratoren sichtbar) in der Seitenleiste und der leeren Liste "Files & Folders" (Dateien & Ordner) mit der Schaltfläche "Manage Access" (Zugriff verwalten) und dem Feld "Filter…".](../../img/user/dms/dms-files-root.png)
+![Das vollständige DMS mit der Überschrift "Document Management System", den Bereichen "Home", "Quick Access", "Action Required" und "Tools" in der Seitenleiste und der leeren Liste "Files & Folders" (Dateien & Ordner) mit dem Feld "Filter…".](../../img/user/dms/dms-files-root.png)
 
 Eine Pfadleiste oben zeigt den Pfad, klicken Sie auf einen Teil davon, um zu diesem Ordner zurückzukehren.
 
@@ -58,6 +59,8 @@ Die Werkzeugleiste bietet:
 
 -   **Hochladen**, **Link hinzufügen** und **Ordner**, um Inhalte hinzuzufügen, siehe [Dateien und Ordner](files.md).
     Diese Schaltflächen erscheinen nur, wenn Sie im aktuellen Ordner schreiben dürfen.
+    Nutzer, die sich aus i-doit up anmelden, können im obersten Ordner **Dateien & Ordner** keine Dokumente anlegen.
+    Ein DMS-Administrator oder der Eigentümer eines Ordners muss zuerst einen Ordner mit ihnen teilen.
 -   **Zugriff verwalten** für den aktuellen Ordner, wenn er Ihnen gehört, siehe [Dokumente teilen](sharing.md).
 -   Das Feld **Filter…**, um die Liste nach Namen zu filtern.
 -   Das Panel **Filter**, um nach **Status**, **Typ** und **Geändert** zu filtern.

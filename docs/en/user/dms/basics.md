@@ -10,7 +10,8 @@ You work with DMS in two places:
 
 -   **Embedded in i-doit up**: the page **DMS** under **Add-ons** and the island **Documents** of an object show DMS inside i-doit up.
     Here you browse folders, open a preview of a document, upload files, add links, and create folders.
-    The embedded view has no actions menu on the rows, no selection, no favorites, and no status column.
+    The embedded view has no selection, no favorites, and no status column.
+    The column **Actions** offers **View details** and **Manage in DMS**.
 -   **Full DMS**: the button **Manage in DMS** opens DMS in a new browser tab.
     The full DMS offers all functions described in this section, for example sharing, approvals, version history, and the editor.
 
@@ -50,7 +51,7 @@ Users who open DMS from i-doit up have the DMS role **user** and do not see this
 
 **Files & Folders** lists the folders and documents of the current folder.
 
-![The full DMS with the headline "Document Management System", the sidebar sections "Home", "Quick Access", "Action Required", "Tools" and "Admin" (shown only to DMS administrators), and the empty "Files & Folders" list with the button "Manage Access" and the field "Filter…".](../../img/user/dms/dms-files-root.png)
+![The full DMS with the headline "Document Management System", the sidebar sections "Home", "Quick Access", "Action Required" and "Tools", and the empty "Files & Folders" list with the field "Filter…".](../../img/user/dms/dms-files-root.png)
 
 A breadcrumb at the top shows the path, click a part of it to go back to that folder.
 
@@ -58,6 +59,8 @@ The toolbar offers:
 
 -   **Upload**, **Add link**, and **Folder** to add content, see [Files and folders](files.md).
     These buttons appear only if you may write in the current folder.
+    Users who sign in from i-doit up cannot create documents in the top folder **Files & Folders**.
+    A DMS administrator or the owner of a folder must share a folder with them first.
 -   **Manage Access** for the current folder, if you own it, see [Share documents](sharing.md).
 -   The field **Filter…** to filter the list by name.
 -   The panel **Filter** to filter by **Status**, **Type**, and **Modified**.

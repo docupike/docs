@@ -35,9 +35,12 @@ The page shows DMS embedded in i-doit up, with your files and folders.
 
 ![The "Add-ons" menu in the i-doit up top bar, opened with the entry "DMS".](../img/user/dms/up-addons-menu.png)
 
-![The page "DMS" in i-doit up with the embedded list of files and folders.](../img/user/dms/up-dms-page.png)
+![The page "DMS" in i-doit up with the empty embedded list "Files & Folders", the field "Filter…", and the button "Manage in DMS".](../img/user/dms/up-dms-page.png)
 
-The toolbar offers **Upload** to upload one or more files, **Link** to save a link to a web page or an online document, and **Folder** to create a folder.
+If you may write in the current folder, the toolbar offers **Upload** to upload one or more files, **Link** to save a link to a web page or an online document, and **Folder** to create a folder.
+Users who sign in from i-doit up cannot create documents in the top folder **Files & Folders**.
+A DMS administrator or the owner of a folder must share a folder with them first.
+Above the list, the field **Filter…** and the button **Filter** filter the documents.
 Inside i-doit up, DMS runs without its own navigation and header.
 For templates, approvals, and the other functions of DMS, use [Manage in DMS](#open-the-full-dms).
 
@@ -67,7 +70,7 @@ The Island **Documents** is available for objects of all classes.
 
 1.  Open the object.
 2.  In the left sidebar of the object, expand the group **Islands**.
-    The entry **Documents** appears only after you expand the group.
+    If the group is collapsed, expand it.
 3.  Click **Documents**.
 
     ![The left sidebar of the object "Server" with the expanded group "Islands" and its entry "Documents".](../img/user/dms/up-object-islands-group.png)
@@ -75,7 +78,8 @@ The Island **Documents** is available for objects of all classes.
 The page **Documents** shows the documents of the object in a table with the columns **Name**, **AI**, **Modified**, **Type**, **Size**, **Authors**, **Access**, and **Actions**.
 Archived documents are not shown.
 In the column **Actions**, **View details** shows the details of a document and **Manage in DMS** opens it in the full DMS.
-The toolbar above the table offers **Upload**, **Link**, **Folder**, and **Assign documents**.
+The toolbar above the table offers **Assign documents** and a filter.
+If you may write in the current folder, it also offers **Upload**, **Link**, and **Folder**.
 
 ![The Island "Documents" of the object "Server" with two assigned documents and the widget "Documents" on the right.](../img/user/dms/up-island-documents.png)
 
@@ -86,7 +90,7 @@ The toolbar above the table offers **Upload**, **Link**, **Folder**, and **Assig
     ![The dialog "Documents for this object" with the list of documents and the buttons "Close" and "Save".](../img/user/dms/up-assign-documents-dialog.png)
 
     Assigning a document only needs view access to it.
--   To add a new document, click **Upload**.
+-   To add a new document, click **Upload**, if it is shown.
     Files, links, and folders that you create here with **Upload**, **Link**, or **Folder** are assigned to the object automatically.
 
 If some documents cannot be assigned, a message shows how many were saved and how many were skipped.

@@ -37,7 +37,10 @@ Die Seite zeigt DMS eingebettet in i-doit up, mit Ihren Dateien und Ordnern.
 
 ![Die Seite "DMS" in i-doit up mit der eingebetteten Liste der Dateien und Ordner.](../img/user/dms/up-dms-page.png)
 
-Die Werkzeugleiste bietet **Hochladen** für eine oder mehrere Dateien, **Link** für einen Link auf eine Webseite oder ein Online-Dokument und **Ordner** für einen neuen Ordner.
+Wenn Sie im aktuellen Ordner schreiben dürfen, bietet die Werkzeugleiste **Hochladen** für eine oder mehrere Dateien, **Link** für einen Link auf eine Webseite oder ein Online-Dokument und **Ordner** für einen neuen Ordner.
+Nutzer, die sich aus i-doit up anmelden, können im obersten Ordner **Dateien & Ordner** keine Dokumente anlegen.
+Ein DMS-Administrator oder der Eigentümer eines Ordners muss zuerst einen Ordner mit ihnen teilen.
+Über der Liste filtern das Feld **Filter…** und die Schaltfläche **Filter** die Dokumente.
 Innerhalb von i-doit up läuft DMS ohne eigene Navigation und Kopfzeile.
 Für Vorlagen, Freigaben und die weiteren Funktionen von DMS nutzen Sie [In DMS verwalten](#das-vollstandige-dms-offnen).
 
@@ -66,7 +69,7 @@ Die Insel **Dokumente** steht für Objekte aller Klassen zur Verfügung.
 
 1.  Öffnen Sie das Objekt.
 2.  Klappen Sie in der linken Seitenleiste des Objekts die Gruppe **Inseln** auf.
-    Der Eintrag **Dokumente** erscheint erst, wenn die Gruppe aufgeklappt ist.
+    Ist die Gruppe zugeklappt, klappen Sie sie auf.
 3.  Klicken Sie auf **Dokumente**.
 
     ![Die linke Seitenleiste des Objekts "Server" mit der aufgeklappten Gruppe "Islands" (Inseln) und ihrem Eintrag "Documents" (Dokumente).](../img/user/dms/up-object-islands-group.png)
@@ -74,7 +77,8 @@ Die Insel **Dokumente** steht für Objekte aller Klassen zur Verfügung.
 Die Seite **Dokumente** zeigt die Dokumente des Objekts in einer Tabelle mit den Spalten **Name**, **KI**, **Geändert**, **Typ**, **Größe**, **Autoren**, **Zugriff** und **Aktionen**.
 Archivierte Dokumente erscheinen hier nicht.
 In der Spalte **Aktionen** zeigt das Augen-Symbol die Details eines Dokuments, das Pfeil-Symbol öffnet es im vollständigen DMS.
-Die Werkzeugleiste über der Tabelle bietet **Hochladen**, **Link**, **Ordner** und **Dokumente zuordnen**.
+Die Werkzeugleiste über der Tabelle bietet **Dokumente zuordnen** und einen Filter.
+Wenn Sie im aktuellen Ordner schreiben dürfen, bietet sie zusätzlich **Hochladen**, **Link** und **Ordner**.
 
 ![Die Insel "Documents" (Dokumente) des Objekts "Server" mit zwei zugeordneten Dokumenten und rechts dem Widget "Documents" (Dokumente).](../img/user/dms/up-island-documents.png)
 
@@ -85,11 +89,11 @@ Die Werkzeugleiste über der Tabelle bietet **Hochladen**, **Link**, **Ordner** 
     ![Der Dialog "Dokumente zu diesem Objekt" mit der Liste der Dokumente und den Schaltflächen "Schließen" und "Speichern".](../img/user/dms/up-assign-documents-dialog.png)
 
     Für das Zuordnen genügt der Lesezugriff auf ein Dokument.
--   Um ein neues Dokument hinzuzufügen, klicken Sie auf **Hochladen**.
+-   Um ein neues Dokument hinzuzufügen, klicken Sie auf **Hochladen**, sofern die Schaltfläche angezeigt wird.
     Dateien, Links und Ordner, die Sie hier mit **Hochladen**, **Link** oder **Ordner** anlegen, werden dem Objekt automatisch zugeordnet.
 
 Die Texte in der eingebetteten DMS-Ansicht folgen der Sprache Ihres DMS-Kontos, nicht der von i-doit up.
-Solange Ihr DMS-Konto auf Englisch steht, bietet die Werkzeugleiste **Upload**, **Link**, **Folder** und **Assign documents**, und der Dialog **Documents for this object** hat die Schaltflächen **Close** und **Save**.
+Solange Ihr DMS-Konto auf Englisch steht, bietet die Werkzeugleiste **Assign documents** und, wenn Sie schreiben dürfen, **Upload**, **Link** und **Folder**, und der Dialog **Documents for this object** hat die Schaltflächen **Close** und **Save**.
 
 Lassen sich einige Dokumente nicht zuordnen, zeigt eine Meldung, wie viele gespeichert und wie viele übersprungen wurden.
 Auf die übersprungenen Dokumente fehlt Ihnen möglicherweise der Zugriff.

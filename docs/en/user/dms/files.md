@@ -23,6 +23,8 @@ You can also drag files from your computer directly onto the list.
 The message **Drop files to upload** appears, and the files are uploaded to the current folder.
 
 **Upload**, **Add link**, and **Folder** only appear if you may write in the current folder.
+Users who sign in from i-doit up cannot create documents in the top folder **Files & Folders**.
+A DMS administrator or the owner of a folder must share a folder with them first.
 
 ## Add links
 
