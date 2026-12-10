@@ -2,7 +2,7 @@
 
 The i-doit up jdisc bridge is the program that passes the requests of the JDisc add-on to JDisc.
 This page describes where to run it, what the JDisc user needs, how to run it as a service, and how to manage bridges in i-doit up.
-The first setup is described in [Install and set up JDisc](setup.md).
+The first setup is described in [Set up JDisc](setup.md).
 
 ## Where to run the bridge
 
@@ -50,7 +50,7 @@ Nothing extra has to be installed on the machine of the bridge.
 
 If the bridge cannot reach the add-on, it keeps trying again, and its log says _The i-doit up jdisc bridge server is temporarily unavailable_.
 Check the clock of the machine and its proxy and firewall.
-If the problem stays, contact support.
+If the problem stays, contact the i-doit support at [help@i-doit.com](mailto:help@i-doit.com).
 
 ## Run the bridge as a service
 
@@ -68,6 +68,7 @@ If macOS blocks the program, allow it in **System Settings → Privacy & Securit
 If it is not registered yet, it says _Waiting for the registration in i-doit up..._ and then _Registration successful._ as soon as the setup in i-doit up has registered it.
 Afterwards you can delete the downloaded files.
 Running `install` again updates the service of this bridge instead of adding a second one.
+The service is named **i-doit up jdisc bridge (<first 8 characters of the bridge ID>)**.
 
 | | Linux | macOS | Windows |
 | --- | --- | --- | --- |
@@ -85,7 +86,7 @@ The bridge stays registered.
 ### Check and control the service
 
 -   `status` shows whether the service runs and starts with the machine, where its files and messages are, and whether the bridge is registered.
-    Run it with administrator rights and the installed program, for example `sudo /opt/jdisc-agent/<agent ID>/jdisc-agent status`.
+    Run it with administrator rights and the installed program, for example `sudo /opt/jdisc-agent/<agent ID>/jdisc-agent status`, or `"C:\Program Files\JDisc Agent\<agent ID>\jdisc-agent.exe" status` on Windows.
 -   `start`, `stop`, and `restart` control the service.
     The system tools work too: `systemctl`, `launchctl`, or **Services** on Windows.
 -   Follow the messages with `journalctl -u jdisc-agent-<agent ID> -f` on Linux or `tail -f /Library/Logs/jdisc-agent/<agent ID>.log` on macOS.
@@ -105,7 +106,7 @@ The Windows programs are signed with Authenticode and the macOS programs with a 
 ## Registration file
 
 **Registration file** in the **i-doit up jdisc bridge settings** downloads `i-doit-up-jdisc-bridge-registration.json` of this bridge again.
-Download it again when the file is lost or when support asks you to.
+Download it again when the file is lost or when the i-doit support asks you to.
 It stays the same bridge: its name, sync logs, schedules, and JDisc connection stay.
 The file contains the secret of the bridge, so keep it like a password.
 
@@ -142,7 +143,8 @@ SOCKS proxies are not supported.
 
 ## Manage bridges in i-doit up
 
-**JDisc** in the i-doit up menu lists your bridges with their status, version, and the time of the last successful sync.
+**Add-ons > JDisc** in the navigation lists your bridges with their status, version, and the time of the last successful sync.
+Search the list with **Search**, sort it by a column header, and page through long lists.
 The icons at the front of each row open the bridge, start a sync, schedule a sync, show the device list of the bridge, or delete the bridge.
 **New i-doit up jdisc bridge** opens the setup steps for another bridge.
 
@@ -150,6 +152,7 @@ The bridge page shows the name and status of the bridge, the buttons **Start syn
 The sidebar switches between these areas:
 
 -   **Sync logs**: the past syncs of this bridge, see [Sync devices](syncs.md#sync-logs).
+    The bridge page opens here.
 -   **Device list**: all devices JDisc has discovered, see [Sync devices](syncs.md#browse-jdisc-and-sync-a-selection).
 -   **Scheduled syncs**: the planned syncs of this bridge, see [Sync devices](syncs.md#scheduled-syncs).
 -   **Discovery Info**: the state of the discovery on the JDisc server and its discovery jobs.
@@ -179,23 +182,25 @@ If it connects again, it is shown as online again and does not have to be regist
     **Check connection** in the header of the section tests the saved connection.
 -   **Registration file**, see [Registration file](#registration-file).
 
-Each value is edited on its own and saved as soon as you confirm it.
+Each value is edited on its own, like a field of a category: double-click it or click the pencil, change it, and confirm with the check mark or **Enter**.
+The value is saved as soon as you confirm it.
 The saved password is never shown or sent to your browser.
 When you change the host address, **Password** opens below it, so the saved password is never sent to another server.
 The connection is stored on the bridge, so it can be changed only while the bridge is online.
 The toolbar holds **Delete i-doit up jdisc bridge**.
 
-Deleting a bridge changes nothing in JDisc.
+Deleting a bridge removes it in i-doit up, together with its sync logs and scheduled syncs, and changes nothing in JDisc.
 A running bridge is told that it was deleted, stops working, and writes the command that removes it from the machine, for example `sudo /opt/jdisc-agent/<agent ID>/jdisc-agent uninstall --purge`.
 A deleted bridge cannot be used again.
 
 ### Discovery Info
 
-**Discovery Info** shows what JDisc is doing, read live from the JDisc server of the bridge and refreshed every 10 seconds:
+**Discovery Info** shows what JDisc is doing, read live from the JDisc server of the bridge and refreshed every 10 seconds.
+It needs the right **View JDisc discovery info**.
 
 -   Four cards: **Discovered devices**, **Process state**, **Avg scan speed**, and **Last discovery scan**.
--   **Device processing queue**: a banner while a discovery job runs, with its progress and **Stop**, the devices JDisc scans right now, and the scheduled and on-demand queues.
--   **Configured discovery jobs**: every job of JDisc with its status, last execution, duration, and the devices it discovered and saw.
+-   **Device processing queue**: a banner while a discovery job runs, with its runtime, a progress bar, and **Stop**, then **Scanning now**, **Scheduled queue**, and **On-demand queue**.
+-   **Configured discovery jobs**: every job of JDisc with **Job details**, **Status**, **Last execution**, **Duration**, and the **Discovered** and **Seen** devices of its last run.
 
 With the right **Start JDisc discovery jobs**, the column **Actions** offers **Run now** and **Stop**.
 JDisc runs only one discovery job at a time.
@@ -233,6 +238,6 @@ After the update, the bridge list shows the new version as soon as the bridge is
 ## Further readings
 
 -   [JDisc add-on](../jdisc.md)
--   [Install and set up JDisc](setup.md)
+-   [Set up JDisc](setup.md)
 -   [Sync devices](syncs.md)
 -   [Troubleshooting JDisc](troubleshooting.md)

@@ -19,6 +19,7 @@ Authentifikator
 Behat
 Bitbucket
 Bugfixing
+CDP
 CMDB
 CMP
 CQRS
@@ -47,6 +48,7 @@ GitHub
 GmbH
 HMAC
 Hostadresse
+IMEI
 IPAM
 IPv4
 IPv6
@@ -74,6 +76,7 @@ Kollektionsliste
 Kollektionszugehörigkeiten
 Kulanzfrist
 LAP-123
+LLDP
 Lebenszyklusphase
 Lebenszyklusphasen
 Lebenszyklusstadien
@@ -118,6 +121,7 @@ Registrierungstoken
 Registrierungsvorgangs
 SEO
 SEPA
+SNMP
 STRG
 Sammlungsdetails
 Sammlungsliste
@@ -127,6 +131,7 @@ ShareAlike
 Strg
 Supportkontakte
 Symfony
+TPM
 Tournamen
 UID
 UMD
@@ -178,7 +183,9 @@ flows
 freetext
 frontend
 fulltext
+gehostete
 iframe
+importierbar
 jdisc
 kommagetrennt
 lifecycle

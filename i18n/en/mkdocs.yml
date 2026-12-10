@@ -213,7 +213,7 @@ nav:
           - n8n integration: admin/n8n.md
           - JDisc:
               - JDisc add-on: admin/jdisc.md
-              - Install and set up: admin/jdisc/setup.md
+              - Set up: admin/jdisc/setup.md
               - i-doit up jdisc bridge: admin/jdisc/bridge.md
               - Sync devices: admin/jdisc/syncs.md
               - Sync and matching profiles: admin/jdisc/profiles.md

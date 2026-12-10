@@ -1,68 +1,28 @@
-# JDisc installieren und einrichten
+# JDisc einrichten
 
-Das JDisc-Add-on wird einmal je i-doit-up-System installiert, danach verbinden Sie es mit dem Einrichtungsassistenten mit JDisc.
-Diese Seite beschreibt die Installation für die Cloud und für selbst betriebenes i-doit up sowie die vier Schritte des Einrichtungsassistenten.
+Mit dem Einrichtungsassistenten verbinden Sie das JDisc-Add-on mit JDisc.
+Diese Seite beschreibt die vier Schritte des Einrichtungsassistenten.
 Wie die Bridge als Dienst läuft, beschreibt [i-doit up jdisc bridge](bridge.md).
 
-## Das Add-on installieren
-
-### i-doit up in der Cloud
-
-!!! info
-    In der SaaS-Version von i-doit up übernimmt die i-doit GmbH die Installation von Add-ons.
-
-Nach der Installation erscheint **JDisc** im Menü von i-doit up.
-Die Lizenz Ihres i-doit up muss das Add-on enthalten, siehe [Lizenz](../jdisc.md#lizenz).
-
-### Selbst betriebenes i-doit up
-
-Das Add-on läuft als eigener Dienst.
-Ein Systemadministrator von i-doit up registriert es einmal je i-doit-up-System, auf der Kommandozeile des i-doit-up-Servers:
-
-```bash
-bin/console docu:addons:register http://<addon-jdisc-address>/addon --force
-```
-
-Der Befehl gibt `Addon synetics.jdisc is successfully registered.` aus.
-Innerhalb weniger Sekunden richtet sich das Add-on im Hintergrund selbst ein:
+Das Add-on richtet sich in i-doit up selbst ein, ohne dass Sie etwas tun müssen:
 
 -   Es legt die Rechte des Add-ons an und gibt der Admin-Rolle alle Rechte des Add-ons.
--   Es verbindet sich sicher mit i-doit up.
 -   Es legt die Vorgabeprofile sowie die Klassen und Kategorien an, die es braucht.
 
-Das geschieht nur bei der ersten Registrierung.
-Wenn das Add-on erneut aktiviert oder aktualisiert wird, bleiben die Rechte so, wie Sie sie gesetzt haben.
-
-Die Adresse des Add-ons muss für die Bridges und für die Browser Ihrer Benutzer erreichbar sein.
-Wenn Sie die Hostnamen Ihres i-doit up kennen, setzen Sie `IDOIT_UP_HOSTS` am Add-on auf diese Namen, zum Beispiel `IDOIT_UP_HOSTS=cmdb.example.com`.
-Trennen Sie mehrere Namen durch Kommas, und verwenden Sie `*.example.com` für Subdomains.
-Das Add-on lehnt dann Registrierungen von anderen Adressen ab.
-Wenn der Registrierungsbefehl einen Fehler des Add-ons meldet, prüfen Sie, ob `DOCU_APP_URL` von i-doit up eine einfache `http://`- oder `https://`-Adresse ist und, bei gesetztem `IDOIT_UP_HOSTS`, ob ihr Host dort aufgeführt ist.
-
-### Das Add-on auf der Kommandozeile verwalten
-
-| Aufgabe | Befehl |
-| --- | --- |
-| Add-on deaktivieren | `bin/console docu:addons:disable synetics.jdisc` |
-| Add-on aktivieren | `bin/console docu:addons:enable synetics.jdisc` |
-| Add-on entfernen | `bin/console docu:addons:unregister synetics.jdisc` |
-
-Solange das Add-on deaktiviert ist, steht **JDisc** in i-doit up nicht zur Verfügung.
-Beim Aktivieren läuft die Einrichtung im Hintergrund erneut, das Aktivieren repariert also auch eine unvollständige Einrichtung.
-
-Führen Sie nach einem Update des Add-ons den Registrierungsbefehl erneut aus.
-Browser laden die neue Version der JDisc-Seiten, sobald das nächste Mal eine JDisc-Seite geöffnet wird.
+Spätere Updates des Add-ons lassen die Rechte so, wie Sie sie gesetzt haben.
 
 ## Die erste Bridge einrichten
 
-Öffnen Sie **JDisc** im Menü von i-doit up.
+Öffnen Sie **JDisc** in der Navigation unter **Add-ons**.
 Solange keine Bridge eingerichtet ist, zeigt die Seite **i-doit up jdisc bridge einrichten** mit vier Schritten: **Downloads**, **Einrichten & Verbinden**, **JDisc-Server** und **Abschluss**.
 Für weitere Bridges klicken Sie in der Bridge-Liste auf **Neue i-doit up jdisc bridge**, das öffnet dieselben Schritte in einem Dialog.
 
 Jeder Schritt besteht aus nummerierten Teilen, die Sie nacheinander erledigen.
-Der aktuelle Teil ist blau, spätere Teile sind grau, und erledigte Teile sind grün mit einem Häkchen.
+Der aktuelle Teil ist blau und mit **Aktueller Schritt** markiert, spätere Teile sind grau, und erledigte Teile sind grün mit einem Häkchen und mit **Erledigt** markiert.
+Ein Teil, der auf die Bridge wartet, ist gelb, pulsiert und ist mit **Wartet** markiert.
 **Weiter** ist verfügbar, sobald alle Teile des Schritts erledigt sind; sein Tooltip nennt, was noch fehlt.
-Die Einrichtung braucht das Recht **Manage i-doit up jdisc bridges**.
+Die Adresse der Seite merkt sich den Schritt, daher setzt ein Neuladen dort fort, wo Sie waren.
+Die Einrichtung braucht das Recht **i-doit up jdisc bridges verwalten**.
 
 ### Schritt 1: Downloads
 
@@ -73,6 +33,7 @@ Die Einrichtung braucht das Recht **Manage i-doit up jdisc bridges**.
     Das Programm ist für jede Bridge dasselbe, und die Programme für Windows und macOS sind signiert.
 3.  **Registrierungsdatei herunterladen**: Klicken Sie auf **Registrierungsdatei herunterladen**.
     Dadurch wird die Bridge angelegt und `i-doit-up-jdisc-bridge-registration.json` gespeichert, die dem Programm mitteilt, welche Bridge es ist.
+    **Erneut herunterladen** speichert die Datei derselben Bridge noch einmal und legt keine neue Bridge an.
 
 !!! warning "Bewahren Sie die Registrierungsdatei wie ein Passwort auf"
     Die Registrierungsdatei enthält die Zugangsdaten der Bridge.
@@ -94,12 +55,13 @@ Lassen Sie den Download in diesem Fall in Ihrem Browser zu.
     Sobald die Bridge läuft, registriert das Add-on sie von selbst.
     Sie geben kein Registrierungstoken ein.
 
-Wenn Sie die Einrichtung geschlossen haben, bevor die Bridge lief, erscheint eine laufende, noch nicht registrierte Bridge oben in der Bridge-Liste mit **i-doit up jdisc bridge registrieren**.
+Wenn Sie die Einrichtung geschlossen haben, bevor die Bridge lief, erscheint eine laufende, noch nicht registrierte Bridge oben in der Bridge-Liste als _i-doit up jdisc bridge … läuft und wartet auf die Registrierung_, mit **i-doit up jdisc bridge registrieren**.
 
 ### Schritt 3: JDisc-Server
 
 1.  **Verbindung konfigurieren**: Geben Sie ein, wie die Bridge JDisc erreicht: Host, Benutzername, Passwort, Port und optional ein CA-Zertifikat.
     Wenn die Bridge auf dem JDisc-Server läuft, geben Sie `localhost` als Host ein.
+    Die Bridge braucht JDisc Discovery 5.0 (Build 5276) oder neuer.
 2.  **Verbindungsparameter prüfen**: Klicken Sie auf **Verbindung prüfen**, um die Werte mit der Bridge zu testen.
     **Weiter** speichert die geprüfte Verbindung.
     Nachdem Sie ein Feld geändert haben, prüfen Sie erneut.

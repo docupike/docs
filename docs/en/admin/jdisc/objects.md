@@ -24,7 +24,7 @@ Before you delete by tag, keep in mind:
 
 ## The JDisc widget
 
-On the object page, open **Widgets** and expand **JDisc**.
+On the object page, open **Widgets** and expand **JDisc**, see [Object details page](../../user/basics/object-details.md#right-pane-widgets).
 The widget shows:
 
 -   **Managed by JDisc** or **Not linked to JDisc** in the header, also while the widget is collapsed.
@@ -44,19 +44,25 @@ The widget has these actions:
     It needs the right **Manage JDisc settings**.
 -   **Sync now** syncs this one device with the chosen profiles.
 -   **More sync options**, then **Discover and sync**, lets JDisc scan the device again first and then syncs it.
+    The JDisc user of the bridge needs the JDisc permissions **DiscoverSingleDevice** and **ControlDiscovery**, see [What the JDisc user needs](bridge.md#what-the-jdisc-user-needs).
 
 **Sync now** and **Discover and sync** need the rights **Start JDisc syncs on objects** and **Start JDisc syncs**.
+A dialog asks for the sync profile and the matching profile first.
+If the matching profile ties the JDisc device to another object or would create a new one, the device is skipped.
+For an object that was never synced, the widget searches the JDisc of every online bridge by title, computer name, MAC address, and IP address; if it finds several devices, choose the right one.
 The last sync and its result come from the newest sync log of the bridge, so syncs started from a schedule, with **Start sync**, or from the widget all count.
 
 Objects that did not come from JDisc show "This object isn't managed by JDisc".
-This also applies to the **Application** and **Person** objects of the information domains, because the widget only knows JDisc devices.
+
+You can still edit an object that comes from JDisc.
+The next sync replaces the data that JDisc writes; everything else stays as you set it.
 
 ## Classes and categories
 
 i-doit up has no classes for tablets, cloud resources, containers, and Kubernetes namespaces and workloads.
 The add-on creates them, together with categories for the data JDisc documents about them and about users, without a step of yours:
 
--   When the add-on is installed, before it creates the preset profiles.
+-   When the add-on is set up, before it creates the preset profiles.
 -   At the start of every sync, if one is missing.
     The sync log names the classes and categories it created.
 
@@ -72,23 +78,25 @@ The add-on creates them, together with categories for the data JDisc documents a
 | Kubernetes namespace | Containerization | Kubernetes namespaces |
 | Kubernetes workload | Containerization | Kubernetes workloads |
 
+A class with the same name that already exists in i-doit up is used instead.
+
 Users become objects of the built-in class **Person**, which the add-on never creates.
 The add-on creates the categories **Directory account** and **Used devices** but does not assign them to **Person**.
 **Check CMDB structure** in the sync profile proposes them, or assign them in the class settings of i-doit up.
 
 Which categories a class has is up to you.
-The add-on never changes the categories of a class that exists, neither when it is installed nor at the start of a sync.
+The add-on never changes the categories of a class that exists, neither when it is set up nor at the start of a sync.
 Only classes the add-on creates get its categories assigned.
 The standard device classes of i-doit up, such as Virtual machine, Server, Switch, and Printer, are never created or changed.
 
 Creating classes and categories needs no right of its own.
-The subscription of i-doit up must include custom classes and categories.
 If something cannot be created, the sync log says why, and the sync continues.
-Classes and categories the add-on created can only be changed or removed in the CMDB settings of i-doit up.
+Classes and categories the add-on created can only be changed or removed in the CMDB settings of i-doit up, see [Create custom classes](../custom-classes.md).
+They stay when you no longer use them.
 
 ### JDisc collection
 
-The add-on keeps a collection named **JDisc** in i-doit up, so you find all classes the JDisc sync uses in one place.
+The add-on keeps a collection named **JDisc** in i-doit up, so you find all classes the JDisc sync uses in one place, see [Manage classes and collections](../class-collection-management.md).
 It contains:
 
 -   The classes the add-on created or reused.

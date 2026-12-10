@@ -1,5 +1,7 @@
 # JDisc rights
 
+<!--alex disable failed-->
+
 The JDisc add-on brings nine rights of its own.
 This page lists them, shows which right opens which page, and explains which i-doit up rights a sync needs besides them.
 
@@ -12,7 +14,7 @@ This page lists them, shows which right opens which page, and explains which i-d
 | **Start JDisc syncs** | Starting, pausing, resuming, and stopping syncs. |
 | **Manage scheduled syncs** | Creating, editing, and deleting scheduled syncs. |
 | **View JDisc discovery info** | Opening **Discovery Info** of a bridge. |
-| **Start JDisc discovery jobs** | Starting discovery jobs in JDisc. |
+| **Start JDisc discovery jobs** | Starting, queueing, and stopping discovery jobs in JDisc. |
 | **Manage sync profiles** | Editing, exporting, and importing sync profiles. |
 | **Manage matching profiles** | Editing matching profiles and using the matching preview. |
 | **Start JDisc syncs on objects** | **Sync now** and **Discover and sync** in the JDisc widget of an object. |
@@ -20,9 +22,9 @@ This page lists them, shows which right opens which page, and explains which i-d
 **Manage JDisc settings** is the base right.
 Users without it cannot see bridges, JDisc devices, or sync logs, also not through the API of the add-on.
 
-To grant the rights, open the rights settings of i-doit up, choose the topic **Add-ons**, and then **JDisc add-on**.
-The names of the rights stay English, also on a German user interface.
-When the add-on is registered for the first time, the admin role receives all rights of the add-on.
+To grant the rights, open **Settings → User management → Rights** and choose _Add-on rights → JDisc Add-on_, see [Rights and permissions](../rights-and-permissions.md).
+When the add-on is set up for the first time, the admin role receives all rights of the add-on.
+Later updates of the add-on keep the rights as you set them.
 
 ## Which right opens which page
 
@@ -31,13 +33,13 @@ A user without the right sees the i-doit up error page for missing access, or a 
 
 | Page or function | Right |
 | --- | --- |
-| **JDisc** in the menu: bridge list, bridge pages, sync logs, device list, estimate, running syncs | **Manage JDisc settings** |
+| **Add-ons > JDisc**: bridge list, bridge pages, sync logs, device list, estimate, running syncs | **Manage JDisc settings** |
 | Setup of a bridge, registration of a bridge | **Manage i-doit up jdisc bridges** |
 | Bridge settings: name, JDisc connection, deleting the bridge | **Manage i-doit up jdisc bridges** and **Manage JDisc settings** |
 | **Start sync**, **Sync selection**, pause, resume, stop | **Start JDisc syncs** and **Manage JDisc settings** |
 | Scheduled syncs on the bridge page | **Manage scheduled syncs**, **Start JDisc syncs**, and **Manage JDisc settings** |
 | **Discovery Info** | **View JDisc discovery info** and **Manage JDisc settings** |
-| Starting discovery jobs | **Start JDisc discovery jobs** and **Manage JDisc settings** |
+| Starting, queueing, and stopping discovery jobs | **Start JDisc discovery jobs**, **View JDisc discovery info**, and **Manage JDisc settings** |
 | Links from a sync log or schedule to its profiles | **Manage sync profiles** or **Manage matching profiles**, otherwise the name is plain text |
 | Settings, **Sync Profile** | **Manage sync profiles** |
 | Settings, **Matching Profile** | **Manage matching profiles** |
@@ -46,15 +48,18 @@ A user without the right sees the i-doit up error page for missing access, or a 
 | Object widget: what is shown | No add-on right, everyone who may open the object |
 
 Buttons and links for actions you do not have the right for are hidden, for example the checkboxes of the device list without **Start JDisc syncs**.
+Without any of the profile rights, the group **JDisc** is not shown in the settings.
 
 ## The add-on acts as you
 
 A sync you start, the actions of the object widget, and the device list read and write i-doit up with your own i-doit up rights, from start to end.
 Someone else opening a JDisc page meanwhile does not change that.
-Besides the rights of the add-on, the person who starts a sync therefore needs the i-doit up rights to read all objects and to create and change the objects the sync writes.
-If these rights are missing, the sync log names the user and the objects i-doit up refused.
+Besides the rights of the add-on, the person who starts a sync therefore needs the i-doit up rights to read, create, and change the objects and categories the sync writes, see [Permissions](../permissions.md).
 
-Scheduled syncs run as the user who saved the schedule, with an API token created for this purpose.
+-   If i-doit up refuses only some objects, the sync goes on with the others, and the sync log names each refused object.
+-   If i-doit up refuses writes on three different objects in a row and accepts nothing in between, the sync stops and fails with one line that names the user, for example _Sync failed: Anna Admin may not create or change objects in i-doit up, so the sync stopped._
+
+Scheduled syncs run as the user who saved the schedule, with an API token created for this purpose, see [Scheduled syncs](syncs.md#scheduled-syncs).
 
 ## Further readings
 
@@ -62,3 +67,4 @@ Scheduled syncs run as the user who saved the schedule, with an API token create
 -   [Sync JDisc devices](syncs.md)
 -   [Troubleshooting JDisc](troubleshooting.md)
 -   [Rights and permissions](../rights-and-permissions.md)
+-   [Permissions](../permissions.md)

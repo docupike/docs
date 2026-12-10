@@ -22,7 +22,7 @@ Bevor Sie nach Tag löschen, beachten Sie:
 
 ## Das JDisc-Widget
 
-Öffnen Sie auf der Objektseite **Widgets** und klappen Sie **JDisc** auf.
+Öffnen Sie auf der Objektseite **Widgets** und klappen Sie **JDisc** auf, siehe [Objektdetailseite](../../user/basics/object-details.md#rechter-bereich-widgets).
 Das Widget zeigt:
 
 -   **Von JDisc verwaltet** oder **Nicht mit JDisc verknüpft** im Kopf, auch solange das Widget zugeklappt ist.
@@ -39,22 +39,28 @@ Das Widget hat diese Aktionen:
 -   **In JDisc öffnen** öffnet das Gerät im JDisc-Webclient in einem neuen Tab.
     Dafür müssen Sie in JDisc angemeldet sein, und die Bridge, die das Objekt synchronisiert hat, muss online sein.
 -   **Synchronisierungsprotokoll öffnen** öffnet das Sync-Protokoll des letzten Syncs.
-    Dafür ist das Recht **Manage JDisc settings** nötig.
+    Dafür ist das Recht **JDisc-Einstellungen verwalten** nötig.
 -   **Jetzt synchronisieren** synchronisiert dieses eine Gerät mit den gewählten Profilen.
 -   **Weitere Synchronisierungsoptionen**, dann **Erfassen und synchronisieren**, lässt JDisc das Gerät zuerst erneut scannen und synchronisiert es dann.
+    Der JDisc-Benutzer der Bridge braucht dafür die JDisc-Berechtigungen **DiscoverSingleDevice** und **ControlDiscovery**, siehe [Was der JDisc-Benutzer braucht](bridge.md#was-der-jdisc-benutzer-braucht).
 
-**Jetzt synchronisieren** und **Erfassen und synchronisieren** erfordern die Rechte **Start JDisc syncs on objects** und **Start JDisc syncs**.
+**Jetzt synchronisieren** und **Erfassen und synchronisieren** erfordern die Rechte **JDisc-Synchronisierungen für Objekte starten** und **JDisc-Synchronisierungen starten**.
+Ein Dialog fragt zuerst nach dem Sync-Profil und dem Matching-Profil.
+Ordnet das Matching-Profil das JDisc-Gerät einem anderen Objekt zu oder würde es ein neues anlegen, wird das Gerät übersprungen.
+Bei einem Objekt, das noch nie synchronisiert wurde, sucht das Widget im JDisc jeder Online-Bridge über Titel, Computernamen, MAC-Adresse und IP-Adresse; findet es mehrere Geräte, wählen Sie das richtige.
 Der letzte Sync und sein Ergebnis stammen aus dem neuesten Sync-Protokoll der Bridge, daher zählen Syncs aus einem Zeitplan, mit **Synchronisierung starten** oder aus dem Widget gleichermaßen.
 
 Objekte, die nicht aus JDisc stammen, zeigen "Dieses Objekt wird nicht von JDisc verwaltet".
-Das gilt auch für die Objekte **Application** und **Person** der Informationsbereiche, denn das Widget kennt nur JDisc-Geräte.
+
+Ein Objekt aus JDisc können Sie weiterhin bearbeiten.
+Der nächste Sync ersetzt die Daten, die JDisc schreibt; alles andere bleibt so, wie Sie es gesetzt haben.
 
 ## Klassen und Kategorien
 
 i-doit up hat keine Klassen für Tablets, Cloud-Ressourcen, Container sowie Kubernetes-Namespaces und -Workloads.
 Das Add-on legt sie an, zusammen mit Kategorien für die Daten, die JDisc über sie und über Benutzer dokumentiert, ohne dass Sie etwas tun müssen:
 
--   Bei der Installation des Add-ons, bevor es die Vorgabeprofile anlegt.
+-   Bei der Einrichtung des Add-ons, bevor es die Vorgabeprofile anlegt.
 -   Zu Beginn jedes Syncs, falls eine fehlt.
     Das Sync-Protokoll nennt die Klassen und Kategorien, die angelegt wurden.
 
@@ -70,23 +76,25 @@ Das Add-on legt sie an, zusammen mit Kategorien für die Daten, die JDisc über 
 | Kubernetes namespace | Containerization | Kubernetes-Namespaces |
 | Kubernetes workload | Containerization | Kubernetes-Workloads |
 
+Existiert in i-doit up bereits eine Klasse mit demselben Namen, wird sie verwendet.
+
 Benutzer werden zu Objekten der eingebauten Klasse **Person**, die das Add-on nie anlegt.
 Das Add-on legt die Kategorien **Directory account** und **Used devices** an, weist sie aber nicht der Klasse **Person** zu.
 **CMDB-Struktur prüfen** im Sync-Profil schlägt das vor, oder Sie weisen sie in den Klasseneinstellungen von i-doit up zu.
 
 Welche Kategorien eine Klasse hat, bestimmen Sie.
-Das Add-on ändert die Kategorien einer vorhandenen Klasse nie, weder bei der Installation noch zu Beginn eines Syncs.
+Das Add-on ändert die Kategorien einer vorhandenen Klasse nie, weder bei der Einrichtung noch zu Beginn eines Syncs.
 Nur Klassen, die das Add-on anlegt, erhalten seine Kategorien zugewiesen.
 Die Standard-Geräteklassen von i-doit up, etwa Virtual machine, Server, Switch und Printer, werden nie angelegt oder geändert.
 
 Klassen und Kategorien anzulegen, erfordert kein eigenes Recht.
-Das Abonnement von i-doit up muss eigene Klassen und Kategorien enthalten.
 Wenn sich etwas nicht anlegen lässt, nennt das Sync-Protokoll den Grund, und der Sync läuft weiter.
-Klassen und Kategorien, die das Add-on angelegt hat, lassen sich nur in den CMDB-Einstellungen von i-doit up ändern oder entfernen.
+Klassen und Kategorien, die das Add-on angelegt hat, lassen sich nur in den CMDB-Einstellungen von i-doit up ändern oder entfernen, siehe [Benutzerdefinierte Klassen erstellen](../custom-classes.md).
+Sie bleiben erhalten, wenn Sie sie nicht mehr verwenden.
 
 ### JDisc-Sammlung
 
-Das Add-on pflegt in i-doit up eine Sammlung mit dem Namen **JDisc**, sodass Sie alle Klassen, die der JDisc-Sync verwendet, an einer Stelle finden.
+Das Add-on pflegt in i-doit up eine Sammlung mit dem Namen **JDisc**, sodass Sie alle Klassen, die der JDisc-Sync verwendet, an einer Stelle finden, siehe [Klassen und Kollektionen verwalten](../class-collection-management.md).
 Sie enthält:
 
 -   Die Klassen, die das Add-on angelegt oder wiederverwendet hat.

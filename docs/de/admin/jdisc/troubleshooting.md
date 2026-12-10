@@ -1,7 +1,7 @@
 # Fehlerbehebung bei JDisc
 
 Wenn das JDisc-Add-on nicht tun kann, worum Sie es gebeten haben, nennt es, was schiefgegangen ist und was Sie tun können.
-Diese Seite listet die Meldungen des Add-ons, die Gründe, aus denen ein Gerät nicht geschrieben wurde, und wie Sie ein Debug-Protokoll für Ihren Support erstellen.
+Diese Seite listet die Meldungen des Add-ons, die Gründe, aus denen ein Gerät nicht geschrieben wurde, und wie Sie ein Debug-Protokoll für den i-doit-Support erstellen.
 
 ## Wenn JDisc nicht erreichbar ist
 
@@ -17,7 +17,7 @@ Schlägt das fehl, zeigt die Seite das Problem, **Was ist schiefgegangen** und *
 | **JDisc hat die Anfrage abgelehnt** | Die Bridge hat JDisc erreicht, aber JDisc hat die Anfrage nicht angenommen. | Prüfen Sie die Verbindung in den Einstellungen, dann die Version von JDisc und die Rechte des JDisc-Benutzers. |
 | **Die i-doit up jdisc bridge antwortet nicht** | Die Bridge läuft nicht oder erreicht i-doit up nicht. | Starten Sie die Bridge oder ihren Dienst. |
 
-Die Einstellungen der Bridge zu öffnen, erfordert die Rechte **Manage i-doit up jdisc bridges** und **Manage JDisc settings**.
+Die Einstellungen der Bridge zu öffnen, erfordert die Rechte **i-doit up jdisc bridges verwalten** und **JDisc-Einstellungen verwalten**.
 
 ## Wenn eine Einstellungsseite nicht lädt
 
@@ -26,7 +26,7 @@ Nach 30 Sekunden ohne Antwort hört sie auf zu warten und nennt, was schiefgegan
 
 | Anzeige | Bedeutung | Was zu tun ist |
 | --- | --- | --- |
-| **Das JDisc-Add-on antwortet nicht** | Das Add-on hat nicht rechtzeitig geantwortet, zum Beispiel während es nach einem Update startet. | Warten Sie eine Minute und klicken Sie auf **Erneut versuchen**. Antwortet es weiterhin nicht, prüft ein Administrator, ob das Add-on installiert ist und läuft. |
+| **Das JDisc-Add-on antwortet nicht** | Das Add-on hat nicht rechtzeitig geantwortet, zum Beispiel während es nach einem Update startet. | Warten Sie eine Minute und klicken Sie auf **Erneut versuchen**. Antwortet es weiterhin nicht, wenden Sie sich an den i-doit-Support unter [help@i-doit.com](mailto:help@i-doit.com). |
 | **Sie können diese Seite nicht öffnen** | Ihnen fehlt das Recht, das die Meldung nennt. | Bitten Sie einen Administrator um dieses Recht und laden Sie die Seite dann neu. |
 | **Die i-doit up jdisc bridge antwortet nicht** | Die Seite brauchte eine Bridge, die offline ist oder nicht antwortet. | Prüfen Sie auf dem Rechner der Bridge, ob sie läuft und i-doit up erreicht. |
 | **JDisc hat die Anfrage abgelehnt** | Die Bridge hat JDisc erreicht, aber JDisc hat die Anfrage abgelehnt. | Prüfen Sie die JDisc-Verbindung der Bridge und ob der JDisc-Server läuft. |
@@ -37,11 +37,6 @@ Aktualisieren Sie die Bridge, siehe [Eine Bridge aktualisieren](bridge.md#eine-b
 
 Andere Anfragen des Add-ons hören spätestens nach 150 Sekunden auf zu warten und melden dann, dass das Add-on nicht rechtzeitig geantwortet hat.
 
-## Das Add-on ist nicht lizenziert
-
-**Das JDisc-Add-on ist nicht lizenziert** bedeutet, dass die Lizenz von i-doit up das Add-on nicht enthält.
-Gelöscht wird nichts, siehe [Lizenz](../jdisc.md#lizenz).
-
 ## Ein Sync ist fehlgeschlagen
 
 Ist ein Sync fehlgeschlagen, nennt die **Übersicht** seines Sync-Protokolls **Was ist schiefgegangen** und was Sie tun können:
@@ -51,7 +46,7 @@ Ist ein Sync fehlgeschlagen, nennt die **Übersicht** seines Sync-Protokolls **W
 -   i-doit up hat nicht rechtzeitig geantwortet: Starten Sie den Sync später erneut.
 -   Der Benutzer, der den Sync gestartet hat, darf in i-doit up keine Objekte anlegen oder ändern: Bitten Sie einen Administrator von i-doit up um die CMDB-Rechte, oder starten Sie den Sync als ein Benutzer, der sie hat, siehe [JDisc-Rechte](rights.md#das-add-on-handelt-in-ihrem-namen).
 -   Ein interner Fehler des Add-ons oder ein anderer Fehler: Starten Sie den Sync erneut.
-    Schlägt er wieder fehl, senden Sie das heruntergeladene Protokoll an Ihren Support.
+    Schlägt er wieder fehl, senden Sie das heruntergeladene Protokoll an den i-doit-Support unter [help@i-doit.com](mailto:help@i-doit.com).
 
 ## Ein Gerät wurde nicht geschrieben
 
@@ -73,7 +68,7 @@ Andere Geräte sind nicht betroffen, und der nächste Sync versucht das Gerät e
 
 ## Debug-Protokoll für den Support
 
-Wenn Ihr Support ein Debug-Protokoll der Bridge anfordert, starten Sie die Bridge mit Debug-Protokollierung:
+Wenn der i-doit-Support ein Debug-Protokoll der Bridge anfordert, starten Sie die Bridge mit Debug-Protokollierung:
 
 -   In einer Konsole gibt `run --debug` die Debug-Zeilen aus, markiert mit `[debug]`, zum Beispiel `./i-doit-up-jdisc-bridge-linux-x64 run --debug`.
     Ergänzen Sie `--debug-file <file>`, um sie zusätzlich in eine Datei zu schreiben.
@@ -84,7 +79,7 @@ Wenn Ihr Support ein Debug-Protokoll der Bridge anfordert, starten Sie die Bridg
 -   `status` meldet, ob die Debug-Protokollierung eingeschaltet ist und wo die Datei liegt.
 
 Passwörter und Tokens werden im Debug-Protokoll durch `***` ersetzt.
-Verwenden Sie `--debug bodies` nur, wenn Ihr Support darum bittet, denn dann werden auch die Antworten von JDisc geschrieben, die Ihre Inventardaten enthalten.
+Verwenden Sie `--debug bodies` nur, wenn der i-doit-Support darum bittet, denn dann werden auch die Antworten von JDisc geschrieben, die Ihre Inventardaten enthalten.
 
 ## Weiterführende Informationen
 

@@ -3,6 +3,7 @@ Authenticode
 Behat
 Bitbucket
 Bugfixing
+CDP
 CLA
 CMDB
 CMP
@@ -26,6 +27,7 @@ GRC
 GitHub
 GmbH
 HMAC
+IMEI
 IPAM
 IPv4
 IPv6
@@ -34,6 +36,7 @@ ITSM
 JBoss
 JS
 LAP-123
+LLDP
 MCP
 MacOS
 MariaDB
@@ -54,6 +57,7 @@ React
 ReactDOM
 SEO
 SEPA
+SNMP
 STARTTLS
 ShareAlike
 Streamable
@@ -62,6 +66,7 @@ Subnetworks
 Supernetwork
 Symfony
 Synetics
+TPM
 UID
 UMD
 UTF-8

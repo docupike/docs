@@ -16,7 +16,7 @@ Ein Sync legt mit einem Sync-Profil fest, welche Geräte in welche Klasse synchr
     Das Sync-Protokoll des Laufs öffnet sich auf seiner **Übersicht** und zeigt den Fortschritt.
     Sie können die Seite verlassen, der Sync läuft weiter.
 
-Einen Sync zu starten, erfordert das Recht **Start JDisc syncs**.
+Einen Sync zu starten, erfordert das Recht **JDisc-Synchronisierungen starten**.
 
 ## JDisc durchsuchen und eine Auswahl synchronisieren
 
@@ -32,18 +32,19 @@ Die Liste zeigt Name, Gerätetyp, Domäne, Betriebssystem, IP-Adresse, Seriennum
 -   **Daten neu laden** liest die Liste erneut aus JDisc.
     Das Add-on hält die Liste eine Minute lang vor.
 
-Mit dem Recht **Start JDisc syncs** wählen Sie Geräte über die Kontrollkästchen in der ersten Spalte aus.
+Mit dem Recht **JDisc-Synchronisierungen starten** wählen Sie Geräte über die Kontrollkästchen in der ersten Spalte aus.
 Die Auswahl bleibt erhalten, während Sie blättern, sortieren oder filtern.
 **Auswahl synchronisieren** öffnet denselben Dialog wie **Synchronisierung starten**, ohne die Schätzung.
 Die Auswahl wird genau wie bei einem vollständigen Sync synchronisiert, mit denselben Zuordnungen, demselben Matching und denselben Schutzmechanismen.
 Geräte, die das gewählte Sync-Profil nicht abdeckt, werden ausgelassen und im Protokoll gezählt.
 Das Play-Symbol am Anfang einer Zeile synchronisiert dieses eine Gerät.
+Benutzer und die Kontakte der Hauptbenutzer werden nur bei einem Sync aller Geräte synchronisiert, nicht bei einem Sync einer Auswahl.
 
 ## Die Schätzung prüfen
 
 Wenn Sie ein Sync-Profil wählen, zeigt der Dialog die Schätzung unter **Erwartetes Ergebnis**:
 
--   Drei ungefähre Zahlen: **Neue Objekte**, **Vorhandene Objekte aktualisiert** und **Objekte nach der Synchronisierung** im Vergleich zum Objektlimit Ihres Abonnements.
+-   Drei ungefähre Zahlen: **Neue Objekte**, **Vorhandene Objekte aktualisiert** und **Objekte nach der Synchronisierung** im Vergleich zum Objektlimit Ihres i-doit up.
 -   Eine Zeile je Objektart, jeweils mit neuen und aktualisierten Objekten: **Geräte** sowie **Anwendungen**, **Personen**, **Betriebssysteme**, **Netze** und **VLANs**, wenn das Sync-Profil diese synchronisiert.
 -   **Nicht mitgezählt** nennt die Objektarten, die die Zahlen auslassen: Datenbanken, Cluster und Kubernetes-Objekte.
     Der Sync legt auch diese Objekte an, er fügt also mehr Objekte hinzu, als die Zahlen zeigen.
@@ -56,8 +57,6 @@ Die Schätzung kann diese Warnungen zeigen:
 
 -   **Nahe an Ihrem Objektlimit** erscheint ab 80 % Ihres Objektlimits.
 -   **Objektlimit überschritten** erscheint, wenn der Sync das Limit überschreiten würde.
-    Das Erreichen des Limits stoppt den Sync nicht: i-doit up legt weiter Objekte an, beginnt eine Kulanzfrist und zeigt ein Banner mit ihrem Enddatum.
-    Erweitern Sie Ihr Abonnement vorher, denn nach der Kulanzfrist sperrt i-doit up seine Oberfläche für alle Benutzer hinter einem Lizenzhinweis.
 -   **i-doit up könnte der Speicher ausgehen** erscheint, wenn Geräte mit vielen installierten Anwendungen bei einem früheren Sync fehlgeschlagen sind.
     Bitten Sie den Administrator von i-doit up, das PHP-`memory_limit` zu erhöhen, zum Beispiel auf 512M, oder lassen Sie Anwendungen mit dem Softwarefilter aus.
 -   **Ausgelassene Zuordnungen** nennt Gerätetypen des Sync-Profils, die Ihr JDisc nicht kennt.
@@ -70,8 +69,8 @@ Für einen kleineren ersten Sync wählen Sie einige Geräte in der **Gerätelist
 | Ergebnis | Bedeutung |
 | --- | --- |
 | **Angelegt** | Kein vorhandenes Objekt passt, und ein neues Objekt wird in der Klasse angelegt, die das Sync-Profil nennt. |
-| **Aktualisiert** | Ein vorhandenes Objekt passt, auch eines, das Sie zuvor von Hand angelegt haben. Es wird mit den JDisc-Daten aktualisiert und behält seinen Titel und seine Klasse. |
-| **Unverändert** | Seit dem letzten Sync hat sich in JDisc nichts geändert, und das Objekt wird nicht angefasst. |
+| **Aktualisiert** | Ein vorhandenes Objekt passt, auch eines, das Sie zuvor von Hand angelegt haben. Es wird mit den JDisc-Daten aktualisiert und behält seinen Titel und seine Klasse. Nennt das Sync-Profil eine andere Klasse, vermerkt das Protokoll das (**Klasse weicht ab**). |
+| **Unverändert** | Seit dem letzten Sync hat sich in JDisc nichts geändert, und das Objekt wird nicht angefasst und erhält keine Logbucheinträge. |
 | **Übersprungen** | Der Abgleich ist nicht sicher: Das Gerät passt zu mehreren Objekten, oder ein anderes Gerät desselben Syncs passt zum selben Objekt. Nichts wird geändert, prüfen Sie diese Objekte also selbst. |
 | **Fehlgeschlagen** | Das Schreiben des Geräts ist fehlgeschlagen. Das Protokoll nennt den Grund, und der nächste Sync versucht es erneut. |
 
@@ -95,13 +94,13 @@ Solange ein Sync läuft oder pausiert ist, zeigen die Bridge-Seiten und die Brid
 **Fortschritt anzeigen** öffnet das Sync-Protokoll dieses Syncs.
 Bis er beendet ist, lässt sich kein weiterer Sync starten, und die Start-Schaltflächen nennen den Grund, wenn Sie auf sie zeigen.
 
-Die **Übersicht** eines laufenden Syncs zeigt die Zeit seit dem Start und einen Fortschrittsbalken mit diesen Schaltflächen:
+Die **Übersicht** eines laufenden Syncs zeigt die Zeit seit dem Start, einen Fortschrittsbalken, den aktuellen Schritt und die neuesten Protokollzeilen, mit diesen Schaltflächen:
 
 -   **Pausieren**: Der Sync pausiert nach dem aktuellen Stapel von Geräten und wartet.
     Ein pausierter Sync wird nach 24 Stunden automatisch gestoppt.
 -   **Fortsetzen**: Der pausierte Sync läuft dort weiter, wo er angehalten hat.
 -   **Stoppen**: Nach Ihrer Bestätigung stoppt der Sync nach dem aktuellen Schritt, in der Regel innerhalb von zwei Minuten.
-    Bis dahin geschriebene Objekte bleiben erhalten.
+    Bis dahin geschriebene Objekte bleiben erhalten, und das Protokoll wird mit dem Status **Gestoppt** gespeichert.
     Ein Gerät, das gerade geschrieben wurde, wird als übersprungen aufgeführt, und der nächste Sync schreibt es vollständig.
 
 Das Verlassen der Seite stoppt den Sync nicht.
@@ -111,7 +110,8 @@ Wenn er endet, meldet eine Benachrichtigung das Ergebnis.
 
 Syncs können selbstständig laufen, zum Beispiel jede Nacht oder einmal im Monat.
 Öffnen Sie **Synchronisierung planen** in der Bridge-Liste oder **Neuer Zeitplan** im Bereich **Geplante Synchronisierungen** der Bridge-Seite.
-Der Dialog fragt nach einem optionalen Namen, dem Sync-Profil, dem Matching-Profil und der Wiederholung:
+Der Dialog fragt nach einem optionalen Namen, dem Sync-Profil, dem Matching-Profil und der Wiederholung.
+Ohne Namen erhält der Zeitplan einen Namen wie _Wöchentliche Synchronisierung (Montag 02:00)_.
 
 -   **Wiederholung**: **Einmalig** mit Datum und Uhrzeit, **Täglich** mit Uhrzeit, **Wöchentlich** mit einem oder mehreren Wochentagen und Uhrzeit oder **Monatlich** mit einem Tag des Monats und Uhrzeit.
     Ein monatlicher Sync an einem Tag, den ein Monat nicht hat, zum Beispiel am 31., läuft am letzten Tag dieses Monats.
@@ -119,27 +119,36 @@ Der Dialog fragt nach einem optionalen Namen, dem Sync-Profil, dem Matching-Prof
     Beim Bearbeiten bleibt sie erhalten, und die Liste zeigt sie immer zusammen mit der Wiederholung.
 -   **Benachrichtigungen**: Wählen Sie i-doit-up-Benutzer mit einer E-Mail-Adresse für **E-Mail senden, wenn die Synchronisierung beendet ist** und **E-Mail senden, wenn die Synchronisierung fehlschlägt**.
     Solange ein Feld leer ist, wird diese E-Mail nicht gesendet.
-    Das Add-on sendet E-Mails nur verschlüsselt: Der Mailserver muss TLS verwenden oder STARTTLS anbieten.
 
 **Zeitplan speichern** speichert den Zeitplan.
-Der Bereich **Geplante Synchronisierungen** listet die Zeitpläne mit ihrer Wiederholung, ihren Profilen, der nächsten Ausführung, der letzten Ausführung und dem Status.
+Der Bereich **Geplante Synchronisierungen** listet die Zeitpläne mit ihrer Wiederholung, ihren Profilen, **Nächste Ausführung**, **Letzte Ausführung** und **Status**: **Aktiv**, **Läuft**, **Nicht ausführbar**, **Inaktiv** oder **Abgeschlossen**.
+Die Symbole in einer Zeile bearbeiten, deaktivieren oder aktivieren oder löschen den Zeitplan oder öffnen das Sync-Protokoll seiner letzten Ausführung.
 Ein Zeitplan, dessen Sync-Profil oder Matching-Profil gelöscht wurde, zeigt **Nicht ausführbar**, bis Sie ein anderes Profil wählen.
 
 Ein geplanter Sync läuft wie ein Sync, den Sie selbst starten, wartet aber nicht auf eine Bestätigung, wenn der Sync das Objektlimit überschreiten würde.
-Läuft ein anderer Sync, wenn ein Zeitplan fällig wird, wartet der Zeitplan und läuft, sobald dieser Sync beendet ist.
+Läuft ein anderer Sync, wenn ein Zeitplan fällig wird, wartet der Zeitplan, **Nächste Ausführung** zeigt **Nach der laufenden Synchronisierung**, und der Zeitplan startet innerhalb einer Minute, nachdem dieser Sync beendet ist.
+Verpasste Termine, zum Beispiel während das Add-on nicht lief, werden nicht nachgeholt.
+
 Weil während der Ausführung niemand angemeldet ist, legt das Speichern eines Zeitplans für Sie ein API-Token von i-doit up mit dem Namen "JDisc scheduled syncs" an, und die Syncs laufen in Ihrem Namen.
-Geplante Syncs erfordern die Rechte **Manage scheduled syncs** und **Start JDisc syncs**.
+Das Token anzulegen, erfordert das i-doit-up-Recht, Benutzer zu verwalten, daher speichert in der Regel ein Administrator die Zeitpläne.
+Bearbeitet jemand anderes einen Zeitplan, läuft er ab dann in dessen Namen.
+Geplante Syncs erfordern die Rechte **Geplante Synchronisierungen verwalten**, **JDisc-Synchronisierungen starten** und **JDisc-Einstellungen verwalten**.
 
 ## Sync-Protokolle
 
-**Sync-Protokolle** auf der Bridge-Seite listet die bisherigen Syncs, die neuesten zuerst, mit ihrem Status, Start und Ende, Auslöser (**Manuell**, **Einzelnes Gerät** oder der Zeitplan), der Person, die sie gestartet hat, und den Profilen.
+**Sync-Protokolle** auf der Bridge-Seite listet die bisherigen Syncs, die neuesten zuerst, mit ihrem Status, Start und Ende, Auslöser (**Manuell**, **Einzelnes Gerät** oder der Zeitplan), der Person, die sie gestartet hat, den Profilen und der Anzahl der Geräte **Angelegt**, **Aktualisiert**, **Übersprungen** und **Fehlgeschlagen**.
+Die Symbole am Anfang einer Zeile öffnen das Protokoll (**Protokoll öffnen**) oder speichern es als Textdatei (**Protokoll herunterladen**).
+Klicken Sie auf das Tab-Symbol neben einer Anzahl, um die Geräte mit diesem Ergebnis zu öffnen.
+
 Öffnen Sie ein Protokoll, um den Lauf nachzulesen.
 Es hat drei Teile:
 
--   **Übersicht**: der Status und die Eckdaten des Laufs.
-    Ist der Sync fehlgeschlagen, nennt das Banner **Was ist schiefgegangen** und was Sie tun können.
--   **Synchronisierte Geräte**: die Geräte des Laufs mit ihrem Ergebnis, 50 je Seite, mit Filtern für Suche, Gerätetyp und Ergebnis.
--   **Protokoll**: das vollständige Protokoll mit Datum und Uhrzeit, Schweregrad und Meldung.
+-   **Übersicht**: der Status und die Eckdaten des Laufs: Auslöser, wer ihn gestartet hat, Profile, Start und Ende, die benötigte Zeit und die Anzahl der angelegten, aktualisierten und übersprungenen Geräte mit **Geräte anzeigen**.
+    Ist der Sync fehlgeschlagen, nennt das Banner **Was ist schiefgegangen** und was Sie tun können, und bietet den nächsten Schritt als Schaltfläche an, zum Beispiel **JDisc-Server-Einstellungen öffnen** oder **Synchronisierung erneut starten**.
+    **Leistung** zeigt, wofür der Sync seine Zeit gebraucht hat.
+-   **Synchronisierte Geräte**: die Geräte des Laufs mit ihrem Ergebnis, ihrem JDisc-Gerät und -Typ, dem Objekt und der Klasse in i-doit up und dem Grund, zum Beispiel wie das Gerät abgeglichen oder warum es übersprungen wurde.
+    Je Seite erscheinen 50 Geräte, mit Filtern für Suche, Gerätetyp und Ergebnis.
+-   **Protokoll**: das vollständige Protokoll mit Datum und Uhrzeit, Schweregrad (**Fehler**, **Warnung**, **Info**) und Meldung, mit Filtern für Suche, Schweregrad und Zeitraum.
     **Protokoll herunterladen** speichert es als Textdatei.
 
 Das Protokoll nennt das Ergebnis jedes Geräts und wie es abgeglichen wurde, zum Beispiel `Updated "srv01" (#00000000abc) from "srv01" (JDisc ID 130), matched by serial number`.
@@ -151,9 +160,8 @@ Warum ein Gerät fehlgeschlagen ist, beschreibt [Fehlerbehebung bei JDisc](troub
 
 Sync-Protokolle werden 30 Tage aufbewahrt und dann automatisch gelöscht.
 Das neueste Protokoll jeder Bridge bleibt immer erhalten, und Protokolle von Syncs, die noch laufen oder pausiert sind, werden nie gelöscht.
-In selbst betriebenem i-doit up ändert die Umgebungsvariable `IMPORT_LOG_RETENTION_DAYS` des Add-ons den Zeitraum, und `0` behält alle Protokolle.
 Laden Sie ein Protokoll herunter, wenn Sie es länger brauchen.
-Das Löschen einer Bridge löscht alle ihre Protokolle.
+Das Löschen einer Bridge löscht alle ihre Protokolle und geplanten Syncs.
 
 ## Große JDisc-Installationen
 

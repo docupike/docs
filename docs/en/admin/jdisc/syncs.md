@@ -40,12 +40,13 @@ The selection is kept while you page, sort, or filter.
 The selection is synced exactly like a full sync, with the same mappings, matching, and safeguards.
 Devices the chosen sync profile does not cover are left out and counted in the log.
 The play icon at the start of a row syncs this one device.
+Users and the contacts of the primary users are synced only by a sync of all devices, not by a sync of a selection.
 
 ## Check the estimate
 
 When you choose a sync profile, the dialog shows the estimate under **Expected result**:
 
--   Three approximate figures: **New objects**, **Existing objects updated**, and **Objects after the sync** against the object limit of your subscription.
+-   Three approximate figures: **New objects**, **Existing objects updated**, and **Objects after the sync** against the object limit of your i-doit up.
 -   One line per kind of object, each with new and updated objects: **Devices**, and **Applications**, **Persons**, **Operating systems**, **Networks**, and **VLANs** when the sync profile syncs them.
 -   **Not counted** names the kinds of objects the figures leave out: databases, clusters, and Kubernetes objects.
     The sync creates these objects as well, so it adds more objects than the figures show.
@@ -58,8 +59,6 @@ The estimate can show these warnings:
 
 -   **Close to your object limit** appears from 80% of your object limit.
 -   **Object limit exceeded** appears when the sync would exceed the limit.
-    Reaching the limit does not stop the sync: i-doit up keeps creating objects, starts a grace period, and shows a banner with the date it ends.
-    Extend your subscription before then, because after the grace period i-doit up locks its interface for all users behind a license notice.
 -   **i-doit up may run out of memory** appears when devices with many installed applications failed on an earlier sync.
     Ask the i-doit up administrator to raise the PHP `memory_limit`, for example to 512M, or leave out applications with the software filter.
 -   **Mappings left out** names device types of the sync profile that your JDisc does not know.
@@ -72,8 +71,8 @@ For a smaller first sync, select a few devices in the **Device list** and use **
 | Result | Meaning |
 | --- | --- |
 | **Created** | No existing object matches, and a new object is created in the class the sync profile names. |
-| **Updated** | An existing object matches, also one you created by hand before. It is updated with the JDisc data and keeps its title and class. |
-| **Unchanged** | Nothing changed in JDisc since the last sync, and the object is not touched. |
+| **Updated** | An existing object matches, also one you created by hand before. It is updated with the JDisc data and keeps its title and class. If the sync profile names another class, the log says so (**Class differs**). |
+| **Unchanged** | Nothing changed in JDisc since the last sync, and the object is not touched and gets no logbook entries. |
 | **Skipped** | The match is not safe: the device matches several objects, or another device of the same sync matches the same object. Nothing is changed, so check these objects yourself. |
 | **Failed** | Writing the device failed. The log says why, and the next sync tries again. |
 
@@ -97,13 +96,13 @@ While a sync runs or is paused, the bridge pages and the bridge list show a noti
 **Show progress** opens the sync log of that sync.
 Until it has finished, nothing can start another sync, and the start buttons say why when you point at them.
 
-The **Overview** of a running sync shows the time since the start and a progress bar with these buttons:
+The **Overview** of a running sync shows the time since the start, a progress bar, the current step, and the latest log lines, with these buttons:
 
 -   **Pause**: the sync pauses after the current batch of devices and waits.
     A paused sync is stopped automatically after 24 hours.
 -   **Resume**: the paused sync continues where it stopped.
 -   **Stop**: after you confirm, the sync stops after the current step, usually within two minutes.
-    Objects written so far stay.
+    Objects written so far stay, and the log is saved with the status **Stopped**.
     A device that was being written is listed as skipped, and the next sync writes it completely.
 
 Leaving the page does not stop the sync.
@@ -113,7 +112,8 @@ When it ends, a notification reports the result.
 
 Syncs can run on their own, for example every night or once a month.
 Open **Schedule sync** in the bridge list, or **New schedule** in the **Scheduled syncs** area of the bridge page.
-The dialog asks for an optional name, the sync profile, the matching profile, and the repetition:
+The dialog asks for an optional name, the sync profile, the matching profile, and the repetition.
+Without a name, the schedule gets a name such as _Weekly sync (Monday 02:00)_.
 
 -   **Repeat**: **Once** with a date and a time, **Daily** with a time, **Weekly** with one or more weekdays and a time, or **Monthly** with a day of the month and a time.
     A monthly sync on a day a month does not have, for example the 31st, runs on the last day of that month.
@@ -121,27 +121,36 @@ The dialog asks for an optional name, the sync profile, the matching profile, an
     Editing keeps it, and the list always shows it with the repetition.
 -   **Notifications**: choose i-doit up users with an e-mail address for **Send an e-mail when the sync has finished** and **Send an e-mail when the sync fails**.
     While a field is empty, that e-mail is not sent.
-    The add-on sends e-mails only encrypted: the mail server must use TLS or offer STARTTLS.
 
 **Save schedule** stores the schedule.
-The **Scheduled syncs** area lists the schedules with their repetition, profiles, next run, last run, and status.
+The **Scheduled syncs** area lists the schedules with their repetition, profiles, **Next run**, **Last run**, and **Status**: **Active**, **Running**, **Can't run**, **Inactive**, or **Completed**.
+The icons in a row edit, deactivate or activate, or delete the schedule, or open the sync log of its last run.
 A schedule whose sync profile or matching profile was deleted shows **Can't run** until you choose another profile.
 
 A scheduled sync runs like a sync you start yourself, but it does not wait for a confirmation when the sync would exceed the object limit.
-If another sync runs when a schedule is due, the schedule waits and runs as soon as that sync has finished.
+If another sync runs when a schedule is due, the schedule waits, **Next run** shows **After the running sync**, and the schedule starts within a minute after that sync has finished.
+Missed times, for example while the add-on was not running, are not caught up.
+
 Because no one is logged in when it runs, saving a schedule creates an i-doit up API token for you named "JDisc scheduled syncs", and the syncs run as you.
-Scheduled syncs need the rights **Manage scheduled syncs** and **Start JDisc syncs**.
+Creating the token needs the i-doit up right to manage users, so usually an administrator saves schedules.
+When someone else edits a schedule, it runs as that person from then on.
+Scheduled syncs need the rights **Manage scheduled syncs**, **Start JDisc syncs**, and **Manage JDisc settings**.
 
 ## Sync logs
 
-**Sync logs** on the bridge page lists the past syncs, newest first, with their status, start and end, trigger (**Manual**, **Single device**, or the schedule), the user who started them, and the profiles.
+**Sync logs** on the bridge page lists the past syncs, newest first, with their status, start and end, trigger (**Manual**, **Single device**, or the schedule), the user who started them, the profiles, and the numbers of devices **Created**, **Updated**, **Skipped**, and **Failed**.
+The icons at the start of a row open the log (**Open log**) or save it as a text file (**Download log**).
+Click the tab icon next to a number to open the devices with that result.
+
 Open a log to read the run.
 It has three parts:
 
--   **Overview**: the status of the run and the facts of the run.
-    When the sync failed, the banner says **What went wrong** and what you can do.
--   **Synced devices**: the devices of the run with their result, 50 per page, with filters for search, device type, and result.
--   **Log**: the complete log with date and time, severity, and message.
+-   **Overview**: the status of the run and the facts of the run: trigger, who started it, profiles, start and end, the time needed, and the numbers of created, updated, and skipped devices with **Show devices**.
+    When the sync failed, the banner says **What went wrong** and what you can do, and offers the next step as a button, for example **Open JDisc server settings** or **Start sync again**.
+    **Performance** shows where the sync spent its time.
+-   **Synced devices**: the devices of the run with their result, their JDisc device and type, the i-doit up object and class, and the reason, for example how the device was matched or why it was skipped.
+    50 devices are shown per page, with filters for search, device type, and result.
+-   **Log**: the complete log with date and time, severity (**Error**, **Warning**, **Info**), and message, with filters for search, severity, and time.
     **Download log** saves it as a text file.
 
 The log names the result of each device and how it was matched, for example `Updated "srv01" (#00000000abc) from "srv01" (JDisc ID 130), matched by serial number`.
@@ -153,9 +162,8 @@ Why a device failed is described in [Troubleshooting JDisc](troubleshooting.md#a
 
 Sync logs are kept for 30 days and then deleted automatically.
 The newest log of every bridge is always kept, and logs of syncs that still run or are paused are never deleted.
-In self-hosted i-doit up, the environment variable `IMPORT_LOG_RETENTION_DAYS` of the add-on changes the period, and `0` keeps all logs.
 Download a log if you need it for longer.
-Deleting a bridge deletes all its logs.
+Deleting a bridge deletes all its logs and scheduled syncs.
 
 ## Large JDisc installations
 

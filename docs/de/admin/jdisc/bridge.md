@@ -2,7 +2,7 @@
 
 Die i-doit up jdisc bridge ist das Programm, das die Anfragen des JDisc-Add-ons an JDisc weitergibt.
 Diese Seite beschreibt, wo Sie sie betreiben, was der JDisc-Benutzer braucht, wie sie als Dienst läuft und wie Sie Bridges in i-doit up verwalten.
-Die erste Einrichtung beschreibt [JDisc installieren und einrichten](setup.md).
+Die erste Einrichtung beschreibt [JDisc einrichten](setup.md).
 
 ## Wo die Bridge laufen sollte
 
@@ -50,7 +50,7 @@ Auf dem Rechner der Bridge muss nichts zusätzlich installiert werden.
 
 Wenn die Bridge das Add-on nicht erreicht, versucht sie es immer wieder, und ihr Protokoll meldet _The i-doit up jdisc bridge server is temporarily unavailable_.
 Prüfen Sie die Uhrzeit des Rechners sowie seinen Proxy und seine Firewall.
-Wenn das Problem bestehen bleibt, wenden Sie sich an den Support.
+Wenn das Problem bestehen bleibt, wenden Sie sich an den i-doit-Support unter [help@i-doit.com](mailto:help@i-doit.com).
 
 ## Die Bridge als Dienst betreiben
 
@@ -68,6 +68,7 @@ Wenn macOS das Programm blockiert, erlauben Sie es unter **System Settings → P
 Ist sie noch nicht registriert, meldet der Befehl _Waiting for the registration in i-doit up..._ und dann _Registration successful._, sobald die Einrichtung in i-doit up sie registriert hat.
 Danach können Sie die heruntergeladenen Dateien löschen.
 Ein erneutes `install` aktualisiert den Dienst dieser Bridge, statt einen zweiten anzulegen.
+Der Dienst heißt **i-doit up jdisc bridge (<die ersten 8 Zeichen der Bridge-ID>)**.
 
 | | Linux | macOS | Windows |
 | --- | --- | --- | --- |
@@ -85,7 +86,7 @@ Die Bridge bleibt registriert.
 ### Den Dienst prüfen und steuern
 
 -   `status` zeigt, ob der Dienst läuft und mit dem Rechner startet, wo seine Dateien und Meldungen liegen und ob die Bridge registriert ist.
-    Führen Sie den Befehl mit Administratorrechten und dem installierten Programm aus, zum Beispiel `sudo /opt/jdisc-agent/<agent ID>/jdisc-agent status`.
+    Führen Sie den Befehl mit Administratorrechten und dem installierten Programm aus, zum Beispiel `sudo /opt/jdisc-agent/<agent ID>/jdisc-agent status`, unter Windows `"C:\Program Files\JDisc Agent\<agent ID>\jdisc-agent.exe" status`.
 -   `start`, `stop` und `restart` steuern den Dienst.
     Die Systemwerkzeuge funktionieren ebenfalls: `systemctl`, `launchctl` oder **Services** unter Windows.
 -   Verfolgen Sie die Meldungen mit `journalctl -u jdisc-agent-<agent ID> -f` unter Linux oder `tail -f /Library/Logs/jdisc-agent/<agent ID>.log` unter macOS.
@@ -105,7 +106,7 @@ Die Windows-Programme sind mit Authenticode signiert, die macOS-Programme mit ei
 ## Registrierungsdatei
 
 **Registrierungsdatei** in den **Einstellungen der i-doit up jdisc bridge** lädt `i-doit-up-jdisc-bridge-registration.json` dieser Bridge erneut herunter.
-Laden Sie die Datei erneut herunter, wenn sie verloren gegangen ist oder der Support Sie darum bittet.
+Laden Sie die Datei erneut herunter, wenn sie verloren gegangen ist oder der i-doit-Support Sie darum bittet.
 Es bleibt dieselbe Bridge: Ihr Name, ihre Sync-Protokolle, Zeitpläne und ihre JDisc-Verbindung bleiben erhalten.
 Die Datei enthält das Geheimnis der Bridge, bewahren Sie sie also wie ein Passwort auf.
 
@@ -142,7 +143,8 @@ SOCKS-Proxys werden nicht unterstützt.
 
 ## Bridges in i-doit up verwalten
 
-**JDisc** im Menü von i-doit up listet Ihre Bridges mit ihrem Status, ihrer Version und dem Zeitpunkt des letzten erfolgreichen Syncs.
+**Add-ons > JDisc** in der Navigation listet Ihre Bridges mit ihrem Status, ihrer Version und dem Zeitpunkt des letzten erfolgreichen Syncs.
+Durchsuchen Sie die Liste mit **Suche**, sortieren Sie sie über einen Spaltenkopf und blättern Sie durch lange Listen.
 Die Symbole am Anfang jeder Zeile öffnen die Bridge, starten einen Sync, planen einen Sync, zeigen die Geräteliste der Bridge oder löschen die Bridge.
 **Neue i-doit up jdisc bridge** öffnet die Einrichtungsschritte für eine weitere Bridge.
 
@@ -150,6 +152,7 @@ Die Seite der Bridge zeigt den Namen und den Status der Bridge, die Schaltfläch
 Die Seitenleiste wechselt zwischen diesen Bereichen:
 
 -   **Sync-Protokolle**: die bisherigen Syncs dieser Bridge, siehe [Geräte synchronisieren](syncs.md#sync-protokolle).
+    Die Seite der Bridge öffnet sich hier.
 -   **Geräteliste**: alle Geräte, die JDisc erkannt hat, siehe [Geräte synchronisieren](syncs.md#jdisc-durchsuchen-und-eine-auswahl-synchronisieren).
 -   **Geplante Synchronisierungen**: die geplanten Syncs dieser Bridge, siehe [Geräte synchronisieren](syncs.md#geplante-syncs).
 -   **Discovery-Info**: der Stand der Discovery auf dem JDisc-Server und seine Discovery-Jobs.
@@ -179,25 +182,27 @@ Verbindet sie sich erneut, wird sie wieder als online angezeigt und muss nicht e
     **Verbindung prüfen** im Kopf des Abschnitts testet die gespeicherte Verbindung.
 -   **Registrierungsdatei**, siehe [Registrierungsdatei](#registrierungsdatei).
 
-Jeder Wert wird einzeln bearbeitet und gespeichert, sobald Sie ihn bestätigen.
+Jeder Wert wird einzeln bearbeitet, wie ein Feld einer Kategorie: Doppelklicken Sie darauf oder klicken Sie auf den Stift, ändern Sie ihn und bestätigen Sie mit dem Häkchen oder **Enter**.
+Der Wert wird gespeichert, sobald Sie ihn bestätigen.
 Das gespeicherte Passwort wird nie angezeigt oder an Ihren Browser gesendet.
 Wenn Sie die Hostadresse ändern, öffnet sich darunter **Passwort**, sodass das gespeicherte Passwort nie an einen anderen Server gesendet wird.
 Die Verbindung ist auf der Bridge gespeichert, sie lässt sich also nur ändern, solange die Bridge online ist.
 Die Werkzeugleiste enthält **i-doit up jdisc bridge löschen**.
 
-Das Löschen einer Bridge ändert nichts in JDisc.
+Das Löschen einer Bridge entfernt sie in i-doit up, zusammen mit ihren Sync-Protokollen und geplanten Syncs, und ändert nichts in JDisc.
 Eine laufende Bridge erfährt, dass sie gelöscht wurde, stellt die Arbeit ein und gibt den Befehl aus, der sie vom Rechner entfernt, zum Beispiel `sudo /opt/jdisc-agent/<agent ID>/jdisc-agent uninstall --purge`.
 Eine gelöschte Bridge lässt sich nicht wieder verwenden.
 
 ### Discovery-Info
 
-**Discovery-Info** zeigt, was JDisc gerade tut, live vom JDisc-Server der Bridge gelesen und alle 10 Sekunden aktualisiert:
+**Discovery-Info** zeigt, was JDisc gerade tut, live vom JDisc-Server der Bridge gelesen und alle 10 Sekunden aktualisiert.
+Dafür ist das Recht **JDisc-Discovery-Info anzeigen** nötig.
 
 -   Vier Karten: **Erkannte Geräte**, **Prozessstatus**, **Durchschn. Scandauer** und **Letzter Discovery-Scan**.
--   **Geräte-Warteschlange**: ein Banner, solange ein Discovery-Job läuft, mit seinem Fortschritt und **Stoppen**, die Geräte, die JDisc gerade scannt, sowie die geplanten Warteschlangen und die Warteschlangen auf Anforderung.
--   **Eingerichtete Discovery-Jobs**: jeder Job von JDisc mit seinem Status, der letzten Ausführung, der Dauer und den Geräten, die er erkannt und gesehen hat.
+-   **Geräte-Warteschlange**: ein Banner, solange ein Discovery-Job läuft, mit seiner Laufzeit, einem Fortschrittsbalken und **Stoppen**, danach **Wird gescannt**, **Geplante Warteschlange** und **Warteschlange auf Anforderung**.
+-   **Eingerichtete Discovery-Jobs**: jeder Job von JDisc mit **Job**, **Status**, **Letzte Ausführung**, **Dauer** sowie den Geräten **Erkannt** und **Gesehen** seines letzten Laufs.
 
-Mit dem Recht **Start JDisc discovery jobs** bietet die Spalte **Aktionen** die Einträge **Jetzt ausführen** und **Stoppen**.
+Mit dem Recht **JDisc-Discovery-Jobs starten** bietet die Spalte **Aktionen** die Einträge **Jetzt ausführen** und **Stoppen**.
 JDisc führt immer nur einen Discovery-Job gleichzeitig aus.
 Solange ein Job läuft, bieten die anderen Jobs **Einreihen** statt **Jetzt ausführen**, und das Add-on startet die eingereihten Jobs nacheinander.
 **Entfernen** nimmt einen Job wieder aus der Warteschlange.
@@ -233,6 +238,6 @@ Nach dem Update zeigt die Bridge-Liste die neue Version, sobald die Bridge wiede
 ## Weiterführende Informationen
 
 -   [JDisc-Add-on](../jdisc.md)
--   [JDisc installieren und einrichten](setup.md)
+-   [JDisc einrichten](setup.md)
 -   [Geräte synchronisieren](syncs.md)
 -   [Fehlerbehebung bei JDisc](troubleshooting.md)

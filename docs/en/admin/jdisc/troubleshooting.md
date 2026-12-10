@@ -3,7 +3,7 @@
 <!--alex disable failed-->
 
 When the JDisc add-on cannot do what you asked, it says what went wrong and what you can do.
-This page lists the messages of the add-on, the reasons a device was not written, and how to collect a debug log for your support.
+This page lists the messages of the add-on, the reasons a device was not written, and how to collect a debug log for the i-doit support.
 
 ## When JDisc cannot be reached
 
@@ -28,7 +28,7 @@ After 30 seconds without an answer, it stops waiting and names what went wrong:
 
 | Shown | What it means | What to do |
 | --- | --- | --- |
-| **The JDisc add-on doesn't answer** | The add-on did not answer in time, for example while it starts after an update. | Wait a minute and click **Try again**. If it still does not answer, an administrator checks that the add-on is installed and running. |
+| **The JDisc add-on doesn't answer** | The add-on did not answer in time, for example while it starts after an update. | Wait a minute and click **Try again**. If it still does not answer, contact the i-doit support at [help@i-doit.com](mailto:help@i-doit.com). |
 | **You can't open this page** | You lack the right named in the message. | Ask an administrator for that right, then reload the page. |
 | **The i-doit up jdisc bridge doesn't answer** | The page needed a bridge that is offline or does not respond. | Check on the machine of the bridge that it runs and can reach i-doit up. |
 | **JDisc rejected the request** | The bridge reached JDisc, but JDisc refused the request. | Check the JDisc connection of the bridge and that the JDisc server runs. |
@@ -39,11 +39,6 @@ Update the bridge, see [Update a bridge](bridge.md#update-a-bridge).
 
 Other requests of the add-on stop waiting after 150 seconds at the latest and then say that the add-on did not answer in time.
 
-## The add-on isn't licensed
-
-**The JDisc add-on isn't licensed** means that the license of i-doit up does not contain the add-on.
-Nothing is deleted, see [License](../jdisc.md#license).
-
 ## A sync failed
 
 When a sync failed, the **Overview** of its sync log says **What went wrong** and what you can do:
@@ -53,7 +48,7 @@ When a sync failed, the **Overview** of its sync log says **What went wrong** an
 -   i-doit up did not answer in time: start the sync again later.
 -   The user who started the sync may not create or change objects in i-doit up: ask an i-doit up administrator for the CMDB rights, or start the sync as a user who has them, see [JDisc rights](rights.md#the-add-on-acts-as-you).
 -   An internal error of the add-on or any other error: start the sync again.
-    If it fails again, send the downloaded log to your support.
+    If it fails again, send the downloaded log to the i-doit support at [help@i-doit.com](mailto:help@i-doit.com).
 
 ## A device was not written
 
@@ -75,7 +70,7 @@ Other devices are not affected, and the next sync tries the device again.
 
 ## Debug logging for support
 
-If your support asks for a debug log of the bridge, start the bridge with debug logging:
+If the i-doit support asks for a debug log of the bridge, start the bridge with debug logging:
 
 -   In a console, `run --debug` prints the debug lines, marked `[debug]`, for example `./i-doit-up-jdisc-bridge-linux-x64 run --debug`.
     Add `--debug-file <file>` to write them to a file too.
@@ -86,7 +81,7 @@ If your support asks for a debug log of the bridge, start the bridge with debug 
 -   `status` says whether debug logging is on and where the file is.
 
 Passwords and tokens are replaced by `***` in the debug log.
-Use `--debug bodies` only when your support asks for it, because it also writes the replies of JDisc, which contain your inventory data.
+Use `--debug bodies` only when the i-doit support asks for it, because it also writes the replies of JDisc, which contain your inventory data.
 
 ## Further readings
 
