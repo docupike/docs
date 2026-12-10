@@ -58,6 +58,11 @@ Eine 30-tägige Testversion ist direkt über die Add-ons-Übersicht verfügbar.
 
 Das Add-on **Documents Creator** erstellt anhand konfigurierbarer Vorlagen Dokumente aus Ihren CMDB-Daten.
 
+### JDisc
+
+Das Add-on **JDisc** übernimmt die Geräte, die JDisc Discovery erkannt hat, als Objekte in Ihre CMDB.
+Siehe [JDisc-Add-on](jdisc.md).
+
 ## Siehe auch
 
 - [Rechte und Berechtigungen](rights-and-permissions.md)

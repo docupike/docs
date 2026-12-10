@@ -32,6 +32,7 @@ DSN
 DVCS
 Dockingstation
 Dockingstationen
+Durchschn
 ECONNREFUSED
 EHOSTUNREACH
 ENOTFOUND
@@ -45,12 +46,14 @@ GRC
 GitHub
 GmbH
 HMAC
+Hostadresse
 IPAM
 IPv4
 IPv6
 ITAM
 ITSM
 Integrationen
+Inventardaten
 JBoss
 JS
 Kaskadenansicht
@@ -61,6 +64,7 @@ Kategoriedesigner
 Kategorieeinträge
 Kategorieereignis
 Kategorieereignissen
+Kategoriekarte
 Kategorieneinstellungen
 Kategorienverwaltung
 Kategorietyp
@@ -68,8 +72,10 @@ Kategoriezeile
 Kollektionsdetails
 Kollektionsliste
 Kollektionszugehörigkeiten
+Kulanzfrist
 LAP-123
 Lebenszyklusphase
+Lebenszyklusphasen
 Lebenszyklusstadien
 Lebenszyklusstatus
 Lokation
@@ -98,6 +104,7 @@ PDU
 PHP
 PRT-456
 Patchfelder
+Platzhalterwerte
 Portverbindungen
 Prüfsummenverifikation
 Qualifizierer
@@ -105,6 +112,9 @@ Rackplanung
 React
 ReactDOM
 Rechnungs
+Registrierungsbefehl
+Registrierungsdatei
+Registrierungstoken
 Registrierungsvorgangs
 SEO
 SEPA
@@ -112,10 +122,13 @@ STRG
 Sammlungsdetails
 Sammlungsliste
 Sammlungszugehörigkeiten
+Scandauer
 ShareAlike
+Strg
 Supportkontakte
 Symfony
 Tournamen
+UID
 UMD
 USV
 UTF-8
@@ -125,6 +138,9 @@ Validierungsfehler
 Verifizierungsstatus
 Verlaufsansicht
 Versionierung
+Vorgabeprofil
+Vorgabeprofile
+Vorgabeprofilen
 WSL
 YAML
 add-on
@@ -163,6 +179,7 @@ freetext
 frontend
 fulltext
 iframe
+jdisc
 kommagetrennt
 lifecycle
 mandantenbezogen
@@ -173,6 +190,7 @@ material-rss
 mcp
 metadata
 netzwerkbezogenen
+notarisiert
 objektbezogene
 objektbezogenen
 objektbezogener
@@ -180,6 +198,7 @@ onboarding
 onspezifischen
 outro
 packagist
+pausierter
 pre-defined
 pre-release
 pre-select
@@ -205,6 +224,7 @@ trigger
 unassigning
 unfocusing
 ungespeicherten
+ungespeicherter
 unregister
 unselect
 versioning

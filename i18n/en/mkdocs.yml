@@ -211,6 +211,15 @@ nav:
               - Rights and flow users: admin/flows/rights.md
               - Run Flows yourself: admin/flows/self-hosting.md
           - n8n integration: admin/n8n.md
+          - JDisc:
+              - JDisc add-on: admin/jdisc.md
+              - Install and set up: admin/jdisc/setup.md
+              - i-doit up jdisc bridge: admin/jdisc/bridge.md
+              - Sync devices: admin/jdisc/syncs.md
+              - Sync and matching profiles: admin/jdisc/profiles.md
+              - JDisc objects and widget: admin/jdisc/objects.md
+              - Rights: admin/jdisc/rights.md
+              - Troubleshooting: admin/jdisc/troubleshooting.md
   - Developer guide:
       - API: dev/api.md
       - Add-ons:

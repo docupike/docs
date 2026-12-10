@@ -58,6 +58,11 @@ A 30-day trial is available directly from the Add-ons overview.
 
 The **Documents Creator** add-on generates documents from your CMDB data using configurable templates.
 
+### JDisc
+
+The **JDisc** add-on brings the devices JDisc Discovery has discovered into your CMDB as objects.
+See [JDisc add-on](jdisc.md).
+
 ## Further readings
 
 - [Rights and permissions](rights-and-permissions.md)
