@@ -63,6 +63,11 @@ Das Add-on **Documents Creator** erstellt anhand konfigurierbarer Vorlagen Dokum
 Das Add-on **DMS** bettet das Dokumentenmanagementsystem DMS in i-doit up ein, sodass Sie Objekten Dokumente zuordnen können.
 Siehe [DMS-Add-on](dms.md).
 
+### JDisc
+
+Das Add-on **JDisc** übernimmt die Geräte, die JDisc Discovery erkannt hat, als Objekte in Ihre CMDB.
+Siehe [JDisc-Add-on](jdisc.md).
+
 ## Siehe auch
 
 - [Rechte und Berechtigungen](rights-and-permissions.md)

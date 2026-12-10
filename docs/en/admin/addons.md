@@ -63,6 +63,11 @@ The **Documents Creator** add-on generates documents from your CMDB data using c
 The **DMS** add-on embeds the document management system DMS in i-doit up and lets you assign documents to objects.
 See [DMS add-on](dms.md).
 
+### JDisc
+
+The **JDisc** add-on brings the devices JDisc Discovery has discovered into your CMDB as objects.
+See [JDisc add-on](jdisc.md).
+
 ## Further readings
 
 - [Rights and permissions](rights-and-permissions.md)
