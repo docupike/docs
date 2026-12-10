@@ -25,7 +25,7 @@ Der Verlauf listet jede Änderung an diesem Objekt: wer was wann geändert hat.
 |---|---|
 | **Aktionen** | Pfeilsymbol, das die Details der Änderung öffnet. |
 | **Änderungsdatum** | Datum und Uhrzeit der Änderung. Die Liste ist danach sortiert, die neueste zuerst. |
-| **Änderungstyp** | Zum Beispiel **Daten gesetzt**, **Eintrag aufgehoben**, **Objekt archiviert** oder **Objekt wiederhergestellt**. |
+| **Änderungstyp** | Zum Beispiel **Daten gesetzt**, **Zuweisung aufgehoben**, **Objekt archiviert** oder **Objekt wiederhergestellt**. |
 | **Betroffene Kategorie** | Die Kategorie, in der die Änderung stattfand. |
 | **Geändert von** | Der Benutzer, der die Änderung vorgenommen hat. |
 
@@ -40,7 +40,7 @@ Der Verlauf listet jede Änderung an diesem Objekt: wer was wann geändert hat.
 ### Details einer Änderung
 
 Klicken Sie auf das Pfeilsymbol in der Spalte **Aktionen**.
-Die Seite **Änderungsdetails in _Name_** zeigt **Betroffene Kategorie**, **Änderungstyp**, **Änderungsdatum** und **Geändert von** und unter **Überblick über Änderungen** jedes geänderte **Attribut** mit seinem Wert vor (**Geändert von**) und nach der Änderung (**Geändert zu**).
+Die Seite **Änderungsdetails in _Name_** zeigt **Betroffene Kategorie**, **Änderungstyp**, **Änderungsdatum** und **Geändert von** und unter **Überblick über Änderungen** jedes geänderte **Attribut** mit seinem Wert vor (**Vorheriger Wert**) und nach der Änderung (**Geändert zu**).
 
 ### Verlauf an anderen Stellen
 
@@ -54,6 +54,8 @@ Damit beantworten Sie die Frage _Wer darf dieses Objekt lesen oder ändern?_, oh
 
 ![Tools > Permissions des Servers SRV-RZ01-U01 mit der Überschrift „Permissions on object“ und einem Symbol, das die Berechtigungseinstellungen öffnet. Die Tabelle hat die Spalten „User / Role / Group“, Scope, Scope Details, Permission und Category und listet drei Berechtigungen: admin mit All Objects und All permissions, admin mit Object lifecycle und Create, Delete sowie user mit All Objects und Read. Unter der Tabelle „3 permissions“.](../../img/user/basics/object-tools-permissions.png)
 
+<!-- REVIEW (`cpm358`, 2026-12-10, Runde 3): object-tools-permissions.png neu aufnehmen, sobald die Spalte Scope Details bei Bereichen ohne Details leer bleibt (Finding in R3-G2). -->
+
 ### Voraussetzungen
 
 Sie brauchen das Recht **Berechtigungen verwalten** in den Rechten **Administration**.
@@ -65,14 +67,12 @@ Ohne dieses Recht zeigt die Seite _Keine Berechtigung_.
 |---|---|
 | **Benutzer / Rolle / Gruppe** | Wem die Berechtigung erteilt ist. |
 | **Bereich** | Was die Berechtigung umfasst, zum Beispiel **Alle Objekte**, **Objekte in Klasse**, **Objekte am Standort (und Unterstandorte)**, **Bestimmtes Objekt**, **Eigene erstellte Objekte** oder **Objektlebenszyklus**. |
-| **Bereichsdetails** | Die Klasse, der Standort oder das Objekt des Geltungsbereichs. |
+| **Bereichsdetails** | Die Klasse, der Standort oder das Objekt des Geltungsbereichs. Bereiche ohne Details, etwa **Alle Objekte** oder **Objektlebenszyklus**, haben hier keinen Wert. |
 | **Berechtigung** | Die Operationen, zum Beispiel **Lesen**, **Bearbeiten**, **Erstellen**, **Löschen**, **Archivieren / Löschen / Wiederherstellen** oder **Alle Berechtigungen**. |
 | **Kategorie** | Die Kategorie, auf die die Berechtigung beschränkt ist; _n. z._, wenn sie für alle Kategorien gilt. |
 
 Die Tabelle ist schreibgeschützt.
 Um Berechtigungen anzulegen oder zu ändern, klicken Sie auf das Symbol neben der Überschrift; es öffnet **Einstellungen > Benutzerverwaltung > Berechtigungen** in einem neuen Tab, siehe [Berechtigungen](../../admin/permissions.md).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Auf der Doku-Instanz zeigt die Spalte „Scope Details“ für die Geltungsbereiche „All Objects“ und „Object lifecycle“, die keine Details haben, „No permission“ mit einem Verbotssymbol (Screenshot object-tools-permissions.png). Das liest sich wie eine verweigerte Berechtigung. Frage an die Entwicklung, siehe Befunde. -->
 
 ## Beziehungen (Relations)
 

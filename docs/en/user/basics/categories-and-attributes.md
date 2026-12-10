@@ -16,7 +16,7 @@ The [class reference](class-reference/index.md) lists the categories of every de
 On the [object details page](object-details.md), the sidebar lists the categories of the object under **All categories**, with the number of entries next to each name.
 Related categories can be grouped under a heading, for example **Storage** with _Controllers_, _Devices_, and _Volumes_.
 
-## Single-value and multi-value categories {#single-value-vs-multi-value-categories}
+## Single-value and multi-value categories { #single-value-vs-multi-value-categories }
 
 | Kind | Holds | Shown as | Examples |
 |---|---|---|---|

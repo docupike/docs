@@ -18,17 +18,15 @@ You reach your i-doit up cloud instance with this address:
 https://<your_subdomain>.docupike.cloud/
 ~~~
 
-Your subdomain is chosen when your organization orders i-doit up and usually matches your organization's name.
+Your subdomain usually matches your organization's name.
 If you do not know it, ask your administrator or the [i-doit up support][helpdesk].
 For a self-hosted instance, use the address your administrator gives you.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): the support address on this page is help@docupike.com, the mails of i-doit up 4.0 name help@i-doit.com and support@i-doit.com (`mails.login-activation.request.questions-text`, `mails.forgot-password.request.ignore-text`). Which address is correct is Martin's decision. -->
 
 Open the address in your web browser to see the login page:
 
 [![The login page of i-doit up with the language selector EN at the top right of the form, the i-doit up logo, the fields Username ("Enter username") and Password ("Enter password") with an eye icon, the link Reset Password and the button Login, and at the bottom the links Imprint, Terms of Service, Data Processing Agreement, Privacy Policy, and i-doit up. On the right the background image with "Welcome to i-doit up. The easy cloud based documentation".](../img/screenshots/login.png)](../img/screenshots/login.png)
 
-[helpdesk]: mailto:help@docupike.com
+[helpdesk]: mailto:help@i-doit.com
 
 | Element | Description |
 |---|---|
@@ -44,17 +42,15 @@ The logo, the background, the texts, and the links can be changed by an administ
 ## Your first login
 
 i-doit up has no default login data.
-When an instance is set up, i-doit up creates the first user and sends an email _Welcome to i-doit up_ with the user name and a link to set the password.
-This user has the admin role with all rights and permissions.
+An administrator creates your user and tells you the username and the initial password, see [User management](../admin/user-management.md#create-a-user).
+i-doit up does not send an invitation email.
 
-1. Open the link in the email.
-2. Under **Set your password.**, enter your new password twice.
-3. Log in with your user name and the new password.
+1. Open the address of your instance.
+2. Enter the username and the initial password.
+3. Click **Login**.
 
-Log in within 48 hours after you receive the email; unclaimed accounts are deleted after this time.
-If the link has expired, i-doit up shows _This link has expired._; enter your email address to receive a new link.
-
-Users that an administrator adds later receive their own email, see [User management](../admin/user-management.md).
+At the first login, i-doit up does not ask you to change the initial password.
+To set a password of your own, use [Reset your password](#reset-your-password).
 
 ## Log in with Google or Microsoft
 

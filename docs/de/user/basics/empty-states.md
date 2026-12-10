@@ -23,7 +23,7 @@ Erscheint im [Finder](../finder/finder.md), in den [Standorten](locations.md) un
 Erscheint auf der [Objektdetailseite](object-details.md), wenn eine mehrwertige Kategorie noch keinen Eintrag hat, zum Beispiel **DHCP-Bereiche**, **Verträge** oder **Speicher**.
 
 - **Überschrift:** *Definieren Sie …* mit dem Namen der Kategorie, zum Beispiel *Definieren Sie DHCP-Bereiche*
-- **Text:** *Für dieses Objekt sind noch keine … definiert. Lassen Sie uns eine erstellen.*
+- **Text:** Für dieses Objekt sind noch keine Einträge in dieser Kategorie definiert, verbunden mit der Aufforderung, den ersten Eintrag anzulegen.
 - **Button:** **Neuer Eintrag** öffnet den Dialog für den ersten Eintrag.
 
 Das Bild auf der Seite [DHCP-Bereiche](dhcp-scopes.md) zeigt diesen leeren Zustand.

@@ -8,7 +8,7 @@ Diese Seite erklärt die Seite **Berechtigungen**, die Bereiche und wie Sie Bere
 
 ## Benötigtes Recht
 
-Sie benötigen das Recht **Berechtigungen verwalten** in der Methode **Administration** und die Lizenzmetrik **Rechteverwaltung**, siehe [Lizenzen](licenses.md#metriken-von-i-doit-up).
+Sie benötigen das Recht **Berechtigungen verwalten** in der Methode **Administration**, siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 ## Seite Berechtigungen öffnen
 
@@ -40,7 +40,7 @@ Der Dialog **Neue Berechtigung erstellen** bietet zwei Arten:
 
 | Art | Was sie steuert | Aktionen |
 |---|---|---|
-| **Kategorie- und Attributseinträge** | Arbeit mit den Kategorieeinträgen von Objekten, optional beschränkt auf Kategorien und Attribute. | **Erstellen**, **Lesen**, **Bearbeiten**, **Löschen** oder **Alle Berechtigungen** |
+| **Kategorie- und Attributeinträge** | Arbeit mit den Kategorieeinträgen von Objekten, optional beschränkt auf Kategorien und Attribute. | **Erstellen**, **Lesen**, **Bearbeiten**, **Löschen** oder **Alle Berechtigungen** |
 | **Objektlebenszyklus: Erstellen, Archivieren, Wiederherstellen und Löschen** | Objekte erstellen und ihren Status ändern, optional beschränkt auf eine Klasse. | **Erstellen**, **Archivieren / Löschen / Wiederherstellen** |
 
 Ein Benutzer braucht beides: Um einen Server anzulegen und seine Kategorien auszufüllen, benötigt er **Erstellen** im **Objektlebenszyklus** für die Klasse und **Erstellen** oder **Bearbeiten** auf Kategorieeinträge.
@@ -49,7 +49,7 @@ Ein Benutzer braucht beides: Um einen Server anzulegen und seine Kategorien ausz
 
 ## Bereiche
 
-Bei **Kategorie- und Attributseinträge** legt der Bereich fest, welche Objekte die Berechtigung umfasst:
+Bei **Kategorie- und Attributeinträge** legt der Bereich fest, welche Objekte die Berechtigung umfasst:
 
 | Bereich | Umfasst | Bereichsdetails |
 |---|---|---|
@@ -66,7 +66,7 @@ Ohne Klasse gilt die Berechtigung für alle Klassen.
 
 1. Klicken Sie auf **Neue Berechtigung**.
     Der Dialog **Neue Berechtigung erstellen** öffnet sich.
-2. Wählen Sie die Art: **Kategorie- und Attributseinträge** oder **Objektlebenszyklus: Erstellen, Archivieren, Wiederherstellen und Löschen**.
+2. Wählen Sie die Art: **Kategorie- und Attributeinträge** oder **Objektlebenszyklus: Erstellen, Archivieren, Wiederherstellen und Löschen**.
 3. Wählen Sie unter **Benutzer / Rolle / Gruppe** einen oder mehrere Benutzer, Rollen oder Gruppen.
     Die weiteren Felder werden erst nach dieser Auswahl aktiv.
 4. Wählen Sie den **Bereich** und, falls der Bereich es verlangt, die Klasse, das Objekt oder den Standort.

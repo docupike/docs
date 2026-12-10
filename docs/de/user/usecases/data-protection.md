@@ -9,6 +9,10 @@ lang: de
 
 <!-- REVIEW (`cpm358`, 2026-12-10): Nicht auf i-doit up 4.0 geprüft: Das Datenschutz-Add-on ist auf der 4.0-Doku-Instanz nicht installiert (GET /api/v2/addon listet nur das DMS-Add-on). Korrigiert wurden nur der Menüname (Inventory statt „Bestandsaufnahme“) und Tippfehler. Die Begriffe wurden mit dem Add-on-Quellcode der Version 1.1.0 verglichen (Menü „Data protection“ im Menü Inventory, Collection „Data protection“, Klassen und Kategorien wie Processing activities, Implemented measures (TOMs), Information security domain, Measure (TOM), Threat, External data processor, Button „Export PDF“). Diese deutsche Seite verwendet übersetzte Bezeichnungen, die Oberfläche des Add-ons ist englisch; ob das Add-on unverändert auf 4.0 läuft und wie die Vorschau-Schaltfläche heißt, bitte mit der aktuellen Add-on-Version bestätigen. -->
 
+!!! note "Alt"
+    Datenschutz (Data protection) ist ein Alt-Add-on.
+    Es ist nur sichtbar, wenn die Instanz mit eingeschalteter Variable `DOCU_LEGACY_ADDONS_ENABLED` betrieben wird (Standard: aus).
+
 Das Add-on **Datenschutz** (in der Oberfläche **Data protection**) finden Sie in der Navigation unter **Inventar**.
 
 Die Klassen des Add-ons finden Sie unter "Finder → Datenschutz". Dies ist eine Kollektion, die alle Klassen enthält, die für eine DSGVO-konforme Dokumentation erforderlich sind.

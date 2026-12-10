@@ -30,8 +30,6 @@ The first tour you ever see starts with a welcome page (*Congratulations!*) with
 After the tour, or if you skip it, a final page *One last thing* points to the documentation and to the Explore guide; close it with **Confirm**.
 The welcome page is shown only once per user.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): The final page says "Just click on the person icon in the upper right corner and press explore guide". In 4.0 the Explore guide is in the help menu (question mark icon), not in the user menu behind the avatar (`OnboardingMenu.js`, `UserMenu.js`). Reported to development; the text here describes the actual place. -->
-
 ## The tours
 
 | Tour | Opens on | Pages |
@@ -44,7 +42,7 @@ The welcome page is shown only once per user.
 | **Documents Creator** | Pages of the add-on Documents Creator | *Create user-friendly documents*, *Design your documents*, *Send documents to audience* |
 | **Data Protection** | Pages of the add-on Data Protection | *GDPR compliant data privacy management* |
 
-The tours **Documents Creator** and **Data Protection** open only if the add-on is available in your installation.
+The tours **Documents Creator** and **Data Protection** belong to legacy add-ons; they open only if the instance runs with the variable `DOCU_LEGACY_ADDONS_ENABLED`.
 The Locations view, the Networks page and the worlds have no tour.
 
 ## Read a tour again: Explore guide

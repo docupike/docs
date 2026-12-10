@@ -24,7 +24,7 @@ Beides finden Sie unter **Einstellungen > Benutzerverwaltung** (öffnen Sie die 
 | **Rechte** | Rechte vergeben, sortiert nach Thema und Methode. |
 | **Berechtigungen** | Berechtigungen auf Objekte vergeben, siehe [Berechtigungen](permissions.md). |
 
-Die Seiten **Rechte** und **Berechtigungen** erfordern die Rechte **Rechte verwalten** und **Berechtigungen verwalten** sowie die Lizenzmetrik **Rechteverwaltung**, siehe [Lizenzen](licenses.md#metriken-von-i-doit-up).
+Die Seiten **Rechte** und **Berechtigungen** erfordern die Rechte **Rechte verwalten** und **Berechtigungen verwalten**.
 
 ## Wie sie zusammenwirken
 
@@ -42,7 +42,7 @@ Jane erhält über *Netzwerktechniker* jedes Recht von *admin*; eine direkte Zuw
 ## Die Seite Rechte
 
 Gehen Sie zu **Einstellungen > Benutzerverwaltung > Rechte**.
-Die linke Spalte listet die Rechte nach Thema und Methode: das Thema **i-doit up**, das Thema **Welten und Inseln** und unter **Add-on rights** einen Eintrag je installiertem Add-on.
+Die linke Spalte listet die Rechte nach Thema und Methode: das Thema **i-doit up**, das Thema **Welten und Inseln** und unter **Add-on-Rechte** einen Eintrag je installiertem Add-on.
 Mit **In Rechten suchen** unten in der Spalte finden Sie eine Methode.
 Klicken Sie auf eine Methode, um zu sehen, wer welche ihrer Rechte hat.
 
@@ -75,8 +75,8 @@ Diese Rechte gibt es in i-doit up 4.0, gruppiert nach Thema und Methode wie auf 
 |---|---|---|
 | **Automatisierung** | **Verwalten** | Automatisierungen anlegen, bearbeiten und löschen. |
 | | **Anzeigen** | Automatisierungen ansehen. |
-| **Administration** | **Lizenzen verwalten** | Die Seite [Lizenzen](licenses.md) öffnen; den Button **Upgrade** sehen. |
-| | **Shop** | Den i-doit-Shop aus i-doit up heraus öffnen. |
+| **Administration** | **Lizenzen verwalten** | Die Seite [Lizenzen](licenses.md) öffnen. |
+| | **Shop** | Zugriff auf die Shop-Funktionen. |
 | | **Berechtigungen verwalten** | Die Seite **Berechtigungen** öffnen und Berechtigungen vergeben oder entfernen. |
 | | **Rechte verwalten** | Die Seite **Rechte** öffnen und Rechte vergeben oder entfernen. |
 | | **Rollen verwalten** | Die Seite **Rollen** öffnen; Rollen anlegen, bearbeiten und löschen. |
@@ -91,7 +91,7 @@ Diese Rechte gibt es in i-doit up 4.0, gruppiert nach Thema und Methode wie auf 
 | | **Benutzergruppen hinzufügen** | Benutzergruppen anlegen. |
 | | **Benutzergruppen bearbeiten** | Benutzergruppen ändern. |
 | | **Benutzergruppen entfernen** | Benutzergruppen löschen. |
-| **Ansichten und Designs** | **Verwalten** | Siehe REVIEW-Hinweis unten. |
+| **Ansichten und Designs** | **Verwalten** | Ansichten und Designs verwalten. |
 | **Berichte** | **Berichte verwalten** | Berichte anlegen, bearbeiten und löschen. |
 | **Mandanten** | **Verwalten** | Die Seite [Mandanten](tenants.md) öffnen; Mandanten anlegen, umbenennen und löschen und Benutzer zuweisen. |
 | **Exportieren** | **Daten exportieren** | [Daten exportieren](export-data.md) verwenden. |
@@ -102,9 +102,9 @@ Diese Rechte gibt es in i-doit up 4.0, gruppiert nach Thema und Methode wie auf 
 | **Welten** | **Zugriff auf alle Welten** | Siehe [Rechte für Welten und Inseln](#rechte-fur-welten-und-inseln). |
 | **Inseln** | **Zugriff auf alle Inseln** | Siehe [Rechte für Welten und Inseln](#rechte-fur-welten-und-inseln). |
 
-Add-ons bringen eigene Rechte unter **Add-on rights** mit, zum Beispiel **DMS Add-on** mit dem Recht **Access DMS**, siehe [Add-on-Verwaltung](addons.md#rechte-von-add-ons).
+Add-ons bringen eigene Rechte unter **Add-on-Rechte** mit, zum Beispiel **DMS Add-on** mit dem Recht **Access DMS**, siehe [Add-on-Verwaltung](addons.md#rechte-von-add-ons).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): „Ansichten und Designs > Verwalten“ (`docu/views/manage`) ist definiert (`AdvancedSecurityBundle/config/default/rights.yaml`), aber keine Route, keine Komponente und keine PHP-Klasse von 4.0.0-rc.5 prüft es (Suche nach `docu/views`). An die Entwicklung gemeldet; Martin: als „derzeit ohne Wirkung“ beschreiben oder weglassen? Die Kurzbeschreibungen von Automatisierung, CMDB-Kollektionen/-Klassen, Berichten, Import und Beziehungen sind aus den Routen-Anforderungen abgeleitet, nicht einzeln in der Oberfläche geprüft. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: welche Funktionen das Recht „Ansichten und Designs > Verwalten“ (`docu/views/manage`) schützt; Entwicklung bitte bestätigen. Die Kurzbeschreibungen von Automatisierung, CMDB-Kollektionen/-Klassen, Berichten, Import und Beziehungen sind aus den Routen-Anforderungen abgeleitet, nicht einzeln in der Oberfläche geprüft. -->
 
 ## Mandanten
 
@@ -118,8 +118,8 @@ Ein Benutzer sieht nur Objekte der ihm zugewiesenen Mandanten, siehe [Mandanten]
 
 | Methode | Recht | Gewährt |
 |---|---|---|
-| Welten | Zugriff auf alle Welten | Den Menüpunkt **Worlds** und jede Welt, zum Beispiel die Lizenz-Welt. |
-| Inseln | Zugriff auf alle Inseln | Die Gruppe **Islands** in der Seitenleiste von Objekten und jede Insel, zum Beispiel die Lizenz-Insel. |
+| Welten | Zugriff auf alle Welten | Den Menüpunkt **Welten** und jede Welt, zum Beispiel die Lizenz-Welt. |
+| Inseln | Zugriff auf alle Inseln | Die Gruppe **Inseln** in der Seitenleiste von Objekten und jede Insel, zum Beispiel die Lizenz-Insel. |
 
 Rechte für einzelne Welten oder einzelne Inseln gibt es nicht.
 Ein Benutzer mit **Zugriff auf alle Inseln** sieht jede Insel, die zur Klasse des geöffneten Objekts gehört, auch Inseln von Add-ons.
@@ -148,8 +148,8 @@ So vergeben Sie ein Recht:
 
 Vergeben und Entziehen dieser Rechte wirkt, sobald der Benutzer die Seite neu lädt.
 Eine neue Anmeldung ist nicht nötig.
-Ohne **Zugriff auf alle Welten** verschwindet der Menüpunkt **Worlds**, und eine Welt-Seite zeigt eine Meldung, die mit "You shall not see!" beginnt.
-Ohne **Zugriff auf alle Inseln** verschwindet die Gruppe **Islands** aus der Seitenleiste von Objekten.
+Ohne **Zugriff auf alle Welten** verschwindet der Menüpunkt **Welten**, und eine Welt-Seite zeigt eine Fehlerseite mit dem Code 403: Der Benutzer hat keine Berechtigung, diese URL aufzurufen.
+Ohne **Zugriff auf alle Inseln** verschwindet die Gruppe **Inseln** aus der Seitenleiste von Objekten.
 
 ## Siehe auch
 

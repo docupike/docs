@@ -3,17 +3,14 @@
 <!-- REVIEW (`cpm358`, 2026-12-10): rewritten from the code of `4.0.0-rc.5` (`js/src/pages/Settings/Category`, `routes/settings/index.yaml`, `GET /api/v2/property-type`) and the documentation instance (4.0.0-rc.4, 2026-12-10). Screenshots show unsaved states: nothing was saved on the instance, so the save notifications, the error banner, and the dialog "Save changes and delete attributes" are described from the code only. -->
 
 The **Category Builder** is the editor for categories in i-doit up.
-You use it to create a [custom category](custom-categories.md) and to change the attributes of an existing category, including the categories that ship with i-doit up.
+You use it to create a [custom category](custom-categories.md) and to change it later.
 This page describes the screen, the attribute types, and the attribute settings.
 The validations of an attribute have their own page, [Attribute validation](attribute-validation.md).
 
-## Requirements
+## Required right
 
-- **Right:** You need the right **Manage Categories** in the **CMDB** rights, see [Rights and permissions](rights-and-permissions.md).
-    The Category Builder and the list **Settings > CMDB Configuration > Categories** are only reachable with this right.
-- **License:** Creating categories and attributes is limited by the metrics **Custom categories** and **Custom properties**, see [Licenses](licenses.md#metrics-of-i-doit-up).
-    When a limit is reached, **New category** and the attribute type buttons are disabled.
-    The **Validations** section is only shown when the license includes the metric **Validation**.
+You need the right **Manage Categories** in the **CMDB** rights, see [Rights and permissions](rights-and-permissions.md).
+The Category Builder and the list **Settings > CMDB Configuration > Categories** are only reachable with this right.
 
 ## Open the Category Builder
 
@@ -21,7 +18,7 @@ Open **Settings** from the user menu (top right) and go to **CMDB Configuration 
 
 - To create a category, click **New category +** above the list.
     The Category Builder opens with the heading **Create category**.
-- To change a category, select it in the list and click **Edit category** next to its name.
+- To change a custom category, select it in the list and click **Edit category** next to its name.
     The Category Builder opens with the heading **Edit category**.
 
 The arrow next to the heading leads back to the previous page.
@@ -46,7 +43,7 @@ Nothing is stored before you click **Save**.
 
 | Field | Description |
 |---|---|
-| **Name** | Required, at most 255 characters. For categories that ship with i-doit up, the name cannot be changed. |
+| **Name** | Required, at most 255 characters. |
 | **Type** | **Single value**: one set of values per object. **Multi value**: a list of entries per object. The type can only be changed as long as the category has no attributes. |
 | **User can create multiple entries at once** | Only for **Multi value**. Allows users to add several entries in one step. |
 | **Classes** | The [classes](../user/basics/classes.md) whose objects show the category. You can also assign the category to classes later, see [Create custom classes](custom-classes.md#add-or-remove-categories). |
@@ -94,10 +91,10 @@ The available validations differ per type, see [Attribute validation](attribute-
 
 | Setting | Description |
 |---|---|
-| **Attribute title** | Required for new attributes, at most 255 characters. Shown as the label of the field. For attributes that ship with i-doit up, the title is fixed. |
+| **Attribute title** | Required, at most 255 characters. Shown as the label of the field. |
 | Type-specific settings | See the table [Attribute types](#attribute-types). |
 | **Hide attribute** | Hides the attribute. In the category list, hidden attributes are listed under **Hidden Attributes**. |
-| **Disable attribute** | Deactivates the attribute. Not available for attributes that i-doit up requires. |
+| **Disable attribute** | Deactivates the attribute. |
 | **Validations** | Rules that a value must meet, see [Attribute validation](attribute-validation.md). |
 
 <!-- REVIEW (`cpm358`, 2026-12-10): what "Hide attribute" and "Disable attribute" change for users on the object (hidden in the category form, kept or removed in reports and the API, existing values) was not checked on the instance, because that needs a save. Code: `GeneralSettings.tsx` sets `hidden` and `status` (`STATUS_INACTIVE`). -->
@@ -109,33 +106,14 @@ In the middle area, a hidden attribute shows an eye icon and a disabled attribut
 - **Change the order:** drag an attribute by the handle on its left side to the new position.
 - **Remove a new attribute:** click the trash icon of the attribute.
     It disappears immediately, because it was never saved.
-- **Remove a saved custom attribute:** click the trash icon of the attribute.
+- **Remove a saved attribute:** click the trash icon of the attribute.
     The attribute is marked for deletion, and the banner _Attribute will be permanently deleted from this category after saving._ appears.
     **Restore** undoes the mark.
     When you click **Save**, the dialog **Save changes and delete attributes** lists the attributes and warns that this cannot be undone.
 
-Attributes that ship with i-doit up are marked **System attribute** and cannot be removed.
-
 !!! warning "Data loss"
     Deleting an attribute deletes its values in all objects.
     This may lead to data loss or dependency issues and cannot be undone.
-
-## Change a category that ships with i-doit up
-
-You can open any category with **Edit category**, also the categories that ship with i-doit up, for example **Contract**.
-
-![The Category Builder with the heading "Edit category" for the category Contract. The Name field shows "Contract" and cannot be changed, the Classes field contains the class Contract. Every attribute in the middle is marked "System attribute" with a lock icon. The attribute Contract ID is selected, and the Attribute Settings on the right show the fixed title, the check boxes Hide attribute and Disable attribute, and the validations Minimum Length, Maximum Length, and Regular expression.](../img/admin/category-builder-standard-category.png)
-
-For such a category you can:
-
-- assign it to further classes or remove classes,
-- reorder, hide, or disable its attributes,
-- add validations to its attributes,
-- add custom attributes.
-
-You cannot rename the category, change its type, or remove its system attributes.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): whether custom attributes on categories that ship with i-doit up are intended for customers and survive updates is a product decision (Martin). The code allows it: the attribute buttons are shown for every existing category (`CategorySettings.tsx`, condition `title || attributesCount > 0 || !isNew`). -->
 
 ## Save
 
@@ -151,9 +129,6 @@ A new category then appears in the list **Settings > CMDB Configuration > Catego
 - The type of a category (**Single value** or **Multi value**) is locked as soon as the category has an attribute.
     Decide on the type first.
 - A category without classes does not appear on any object.
-- Validations are only shown and only take effect if the license includes **Validation**.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): on the documentation instance, the Attribute Settings of a new "Long text" attribute show the text "Component not found" (screenshot `shots/B/b8_Long_text.png`). Cause in the code: `GET /api/v2/property-type` returns `docu.control.options.MultiLineTextOptions`, which is not exported in `js/src/controls/Options/index.ts`. Reported in the findings for development. -->
 
 ## Further readings
 

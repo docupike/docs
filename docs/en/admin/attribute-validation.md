@@ -14,22 +14,19 @@ Ideally, these rules come from your Configuration Management Plan (CMP).
 
 This page describes which validations exist, for which attribute types, and how they behave.
 
-## Requirements
+## Required right
 
-- **License:** The metric **Validation** must be part of your license, see [Licenses](licenses.md#metrics-of-i-doit-up).
-    Without it, the Category Builder does not show the **Validations** section.
-- **Right:** **Manage Categories** in the **CMDB** rights, because validations are set in the [Category Builder](category-builder.md).
+You need the right **Manage Categories** in the **CMDB** rights, because validations are set in the [Category Builder](category-builder.md).
 
 ## Set validations
 
 1. Open **Settings** from the user menu (top right) and go to **CMDB Configuration > Categories**.
-2. Select the category and click **Edit category**, or create a new category with **New category +**.
+2. Select the custom category and click **Edit category**, or create a new category with **New category +**.
 3. Click the attribute in the middle area.
 4. On the right, below the **Attribute Settings**, set the rules in the section **Validations**.
 5. Click **Save**.
 
-Validations can be set for custom attributes and for the attributes that ship with i-doit up.
-They take effect for every new or changed value; users see the error message at the field and cannot save the entry until the value meets all rules.
+Validations take effect for every new or changed value; users see the error message at the field and cannot save the entry until the value meets all rules.
 
 ![The Attribute Settings of a Short text attribute titled "Contract number". Below the fields Attribute title, Prefix, and Suffix and the check boxes Hide attribute and Disable attribute is the section Validations with the text "Validations are additive. Logical conflicts in validations can prevent users from adding values to this attribute." It contains the General validations "Mark as required" and "Mark as unique", the Operator validations Minimum Length and Maximum Length, and under Other validations the field Regular expression between two slashes and the check box Case insensitive.](../img/admin/attribute-validation-text.png)
 
@@ -62,7 +59,7 @@ The section **Validations** groups the rules into three groups.
 | **Equal to**, **Not equal to** | Currency | The value must be, or must not be, exactly the given amount. | _Value must be equal to …_ / _Value can not be equal to …_ |
 | **Later than**, **Earlier than** | Date, Time, Date and time | The value must lie after or before the given date or time. | for example _Date must be later than …_ / _Date must be earlier than …_ |
 
-<!-- REVIEW (`cpm358`, 2026-12-10): for the type Date, the code accepts a date that equals "Later than" but rejects one that equals "Earlier than" (`GreaterLessThanDateType.php`: error if `greaterThan > value`, but if `lessThan <= value`). Development should decide whether "Later than" is meant to be exclusive; reported in the findings. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): expected behavior open (Sollverhalten offen): whether the given date or time itself is accepted for "Later than" and "Earlier than"; development to decide (see the findings). -->
 
 ### Other validations
 
@@ -116,11 +113,8 @@ Examples:
 | Contract number of two capital letters, a hyphen, and six digits | `^[A-Z]{2}-[0-9]{6}$` |
 | Value must not contain spaces | `^\S+$` |
 
-<!-- REVIEW (`cpm358`, 2026-12-10): `RegexType::buildRegex()` (line 99) calls `str_ends_with('/', $regex)` with swapped arguments, so a closing slash is always appended. A pattern entered with its own slashes, for example `/^srv/`, becomes `/^srv//`, which PHP rejects as invalid; such a rule then never reports an error. Hence the advice to enter patterns without delimiters. Reported in the findings. -->
-
 ## Further readings
 
 - [Category Builder](category-builder.md)
 - [Creating custom categories](custom-categories.md)
 - [Categories and attributes](../user/basics/categories-and-attributes.md)
-- [Licenses](licenses.md)

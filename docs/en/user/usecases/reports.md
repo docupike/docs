@@ -17,11 +17,8 @@ The reference for all fields is [Report Manager](../reporting.md) and [Report Ma
 
 - The right **Manage reports** (**Settings > User management > Rights > Reports**).
     Without it, the Report Manager, the creation and the editing of reports are not available.
-- Creating a report also needs a license that includes reports.
 - The report shows the objects that match the filter.
     Make sure the objects and attributes you want to evaluate are documented, here the categories **Location** and **Model** of the printers.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): The license requirement comes from `_license: 'i-doit:reports'` on the route report.create (ReportBundle/config/routes/v2.yaml). Which license editions include it is not documented here; please confirm the wording. -->
 
 ## Open the Report Manager
 
@@ -81,7 +78,7 @@ When you point at a column, two buttons appear:
 
 ## Step 4: Check the preview
 
-The section **Preview** shows the first rows of the result with your columns (**Check if your report fullfills your needs.**).
+The section **Preview** shows the first rows of the result with your columns (hint: check whether the report fulfills your needs).
 Use it to check that the filter and the columns are right before you save.
 The preview only shows a few rows; the full result is available after saving.
 

@@ -131,7 +131,7 @@ Das Protokoll bezieht sich auf den aktiven Mandanten, jede i-doit-up-URL hat als
 **Clear Log** entfernt alle Einträge des Mandanten.
 
 Der Reiter **Logs** ist durch ein Add-on-Recht geschützt, das nicht automatisch vergeben wird, auch nicht an Administratoren, der Eintrag bleibt also verborgen, bis Sie das Recht vergeben.
-Öffnen Sie dazu **Einstellungen → Rechte**, wählen Sie *Add-on rights → MCP* und klicken Sie auf **Neues Recht**.
+Öffnen Sie dazu **Einstellungen → Rechte**, wählen Sie *Add-on-Rechte → MCP* und klicken Sie auf **Neues Recht**.
 Wählen Sie den Benutzer, die Rolle oder die Gruppe, aktivieren Sie **MCP Logs access** (ergänzen Sie **Clear MCP Logs**, um auch das Leeren zu erlauben) und speichern Sie.
 Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 

@@ -27,7 +27,7 @@ Click the caret next to **Edit** for the menu:
 | Action | Effect |
 |---|---|
 | **Edit (n)** | Opens the selected objects in the multi-edit page. All objects must belong to the same class. See [Bulk-action dialogs](bulk-modals.md#multi-edit-page-edit-n). |
-| **Duplicate** | Opens the dialog **Duplicate {object}** for one object. With more than one object selected, i-doit up shows _Cannot duplicate more than one object at once_. See [Bulk-action dialogs](bulk-modals.md#duplicate). |
+| **Duplicate** | Opens the dialog **Duplicate {object}** for the selected object. The action is only available when exactly one object is selected. See [Bulk-action dialogs](bulk-modals.md#duplicate). |
 | **Change class (n)** | Opens the dialog **Change class** for the selected objects. See [Bulk-action dialogs](bulk-modals.md#change-class-change-class-n). |
 
 ### Group Change state
@@ -43,8 +43,6 @@ An action with the count 0 is disabled, for example **Restore (0)** when all sel
 
 Archived and deleted objects remain in the database.
 After a state change, the notification says _See your archived entries by setting the filter for attribute "state"_ (or _deleted_), and **Show** sets this filter for you.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): the code knows a state "Delete forever" (`modules.ranking.actions.purge`, right "Purge" under CMDB), but the Finder menu does not offer it in 4.0.0-rc.5 (`js/src/shared/modules/Ranking/consts/index.js`: purge commented out). Whether and where objects are removed permanently in 4.0 is not documented here; to be clarified. -->
 
 ## Confirm a state change
 

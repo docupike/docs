@@ -14,8 +14,6 @@ See [Permissions](../../admin/permissions.md).
 - Without this permission for any class, i-doit up does not open the dialog and shows _Limited permissions_ with the text _You cannot create object because of limited permissions_.
 - If you can create objects of a class but not read them, i-doit up warns you: _You don’t have a reading permission for the selected class. Therefore you will not be able to see your created objects_.
 
-Object creation is not limited by the license.
-
 ## Open the dialog
 
 - In the [Finder](../finder/finder.md), click **New object** above the object table, or press <kbd>n</kbd>.

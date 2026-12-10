@@ -49,7 +49,6 @@ Was Sie im Finder sehen, hängt von Ihren Berechtigungen für Klassen und Objekt
 Objekte, die Sie nicht lesen dürfen, werden nicht aufgelistet.
 Bearbeiten, Archivieren und Löschen erfordern die passenden Berechtigungen.
 Aktionen, die Sie nicht ausführen dürfen, enden mit dem Hinweis _Eingeschränkte Berechtigung_ oder einer Meldung über fehlende Berechtigung.
-Das Anlegen von Objekten und der CSV-Import können zusätzlich durch die Lizenz begrenzt sein; ein gesperrter Button ist deaktiviert und zeigt die Grenze in einem Tooltip, siehe [Lizenzen](../../admin/licenses.md).
 
 ## Verwandte Ansichten
 

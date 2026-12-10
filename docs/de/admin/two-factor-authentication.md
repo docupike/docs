@@ -29,8 +29,6 @@ Um es zu vergeben, öffnen Sie im Benutzermenü (oben rechts) die **Einstellunge
 
 Um die 2FA eines Benutzers zurückzusetzen, benötigen Sie das Recht **Benutzer bearbeiten**, siehe [2FA eines Benutzers zurücksetzen](#2fa-eines-benutzers-zurucksetzen).
 
-Die Seite **Zwei-Faktor-Authentifizierung** setzt außerdem die Lizenzmetrik **Rechteverwaltung** voraus, die jede Lizenz enthält, solange sie sie nicht ausdrücklich ausschließt, siehe [Lizenzen](licenses.md#metriken-von-i-doit-up).
-
 ## 2FA konfigurieren
 
 Öffnen Sie im Benutzermenü die **Einstellungen** und navigieren Sie zu **Administration > Zwei-Faktor-Authentifizierung**.
@@ -144,8 +142,6 @@ Anhand des Status finden Sie Tokens, die ohne 2FA erstellt wurden, und können s
 Die Spalte gibt es nur auf der Seite **Apps** des jeweiligen Benutzers.
 i-doit up hat keine Liste, die den 2FA-Status aller Tokens auf einmal zeigt, und keine Liste, die zeigt, welche Benutzer ihren zweiten Faktor eingerichtet haben.
 Die Benutzerliste unter **Einstellungen > Benutzerverwaltung > Benutzer** hat keine 2FA-Spalte, auch nicht unter **Mehr**.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): auf der Doku-Instanz und im Code von 4.0.0-rc.5 geprüft: Die einzige 2FA-Status-Spalte steht in `modules/UserApplications/UserApplications.js:69-74` (`twoFactorVerified`); Spalten (`pages/Settings/UserSettings/constants/Columns.js`) und Filter der Benutzerliste haben keine. Martin wollte einen Screenshot einer Liste mit der Spalte „2FA-Status“: Der Screenshot oben (aus 3.4.0, App „Flows default actor“) entspricht weiterhin 4.0. Ein neuer 4.0-Screenshot mit einer App bräuchte ein neues App-Token auf der Doku-Instanz (Schreibzugriff, in dieser Runde nicht erlaubt); die Seite Apps des Benutzers admin zeigt nur den Spaltenkopf („No results found“). Eine Übersicht über die 2FA-Einrichtung je Benutzer ist als Vorschlag für die Entwicklung gemeldet. -->
 
 ## Weiterführende Informationen
 

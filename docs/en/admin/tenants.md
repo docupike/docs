@@ -9,8 +9,6 @@ This page explains how to create, rename, and delete tenants, how to assign user
 ## Required right
 
 To manage tenants you need the right **Manage** in the method **Tenants** (topic **i-doit up**), see [Rights and permissions](rights-and-permissions.md).
-The number of tenants is limited by the metric **Tenants** of your license; when the limit is reached, **New tenant** is disabled, see [Licenses](licenses.md#when-a-limit-is-reached).
-Renaming a tenant also needs the license metric **Rights management**.
 
 ## The Tenants page
 

@@ -10,13 +10,12 @@ Die Oberfläche selbst ist unter [Kategorie-Builder](category-builder.md) beschr
 
 - Das Recht **Kategorien verwalten** (_Manage Categories_) in den Rechten **CMDB**, siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 - Um die Kategorie auf der Klassenseite statt im Kategorie-Builder Klassen zuzuordnen: das Recht **Klassen verwalten** (_Manage Classes_).
-- Eine Lizenz, die noch **Benutzerdefinierte Kategorien** und **Benutzerdefinierte Attribute** zulässt, siehe [Lizenzen](licenses.md#metriken-von-i-doit-up).
 
 ## Kategorie planen
 
 Klären Sie vor dem Start drei Punkte, denn der erste lässt sich später nicht mehr ändern:
 
-1. **Einwertig oder mehrwertig:** Hat ein Objekt genau einen Satz dieser Werte (**Einzelwert**) oder eine Liste von Einträgen (**Mehrwert**)?
+1. **Einwertig oder mehrwertig:** Hat ein Objekt genau einen Satz dieser Werte (**Einwertig**) oder eine Liste von Einträgen (**Mehrwertig**)?
     Ein Wartungsvertrag je Server ist einwertig, mehrere Ansprechpartner je Vertrag sind mehrwertig.
     Siehe [Einwertige vs. mehrwertige Kategorien](../user/basics/categories-and-attributes.md#einwertige-vs-mehrwertige-kategorien).
 2. **Attribute und ihre Typen:** Welche Felder füllen Benutzer aus, und welcher [Attributtyp](category-builder.md#attributtypen) passt zu jedem Feld?
@@ -30,7 +29,7 @@ Das Beispiel legt die Kategorie _Maintenance contract_ mit Vertragsnummer, Vertr
 2. Klicken Sie auf **Neue Kategorie +**.
     Der Kategorie-Builder öffnet sich mit der Überschrift **Kategorie erstellen**.
 3. Geben Sie den **Name** ein, zum Beispiel _Maintenance contract_.
-4. Lassen Sie **Typ** auf **Einzelwert**, oder wählen Sie **Mehrwert**.
+4. Lassen Sie **Typ** auf **Einwertig**, oder wählen Sie **Mehrwertig**.
     Der Typ ist gesperrt, sobald das erste Attribut existiert.
 5. Wählen Sie unter **Klassen** die Klassen aus, deren Objekte die Kategorie zeigen sollen, zum Beispiel _Server_.
 6. Klicken Sie unter **Attribut zur Kategorie hinzufügen** auf den Button eines Attributtyps, zum Beispiel **Kurzer Text**.
@@ -47,7 +46,7 @@ Die Benachrichtigung **Kategorie erstellt** bestätigt das Speichern.
 ## Ergebnis prüfen
 
 1. Wählen Sie in **Einstellungen > CMDB-Konfiguration > Kategorien** die neue Kategorie aus.
-    Sie steht unter **Klassen zugewiesen**, wenn Sie Klassen gewählt haben, sonst unter **Noch nicht Klassen zugewiesen**.
+    Sie steht unter **Klassen zugewiesen**, wenn Sie Klassen gewählt haben, sonst unter **Noch keiner Klasse zugewiesen**.
     Die Zahl neben dem Namen ist die Anzahl der Attribute.
 2. Öffnen Sie ein Objekt einer der zugeordneten Klassen.
     Die Kategorie erscheint unter den Kategorien des Objekts, siehe [Objektdetailseite](../user/basics/object-details.md).
@@ -72,7 +71,7 @@ Eine benutzerdefinierte Kategorie lässt sich nur löschen, wenn kein Objekt sie
 Kategorien, die i-doit up mitbringt, zeigen kein Papierkorbsymbol.
 Siehe [Klassen und Kollektionen verwalten](class-collection-management.md#kategorien).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Der Löschdialog für Kategorien verwendet `DeleteClassificationPopup.js` (über `DeleteCategoryPopup.js`); die Texte stammen aus dieser Komponente und den Übersetzungsschlüsseln `modules.settings.cmdb-configuration.categories.*`. Der Dialog wurde nicht geöffnet, weil die einzige benutzerdefinierte Kategorie der Instanz die interne Kategorie `relation.object` ist. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Der Löschdialog für Kategorien verwendet `DeleteClassificationPopup.js` (über `DeleteCategoryPopup.js`); die Texte stammen aus dieser Komponente und den Übersetzungsschlüsseln `modules.settings.cmdb-configuration.categories.*`. Der Dialog wurde nicht geöffnet, weil die Instanz keine löschbare benutzerdefinierte Kategorie hat. -->
 
 ## Siehe auch
 

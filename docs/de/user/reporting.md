@@ -59,7 +59,7 @@ Die Operatoren hängen vom Typ des Attributs ab:
 | `less than`, `greater than`, `less than or equal`, `greater than or equal` | Vergleicht Zahlen |
 | `earlier than`, `later than` | Trifft zu, wenn der Zeitpunkt vor oder nach dem angegebenen Wert liegt |
 | `not earlier than`, `not later than` | Trifft zu, wenn der Zeitpunkt am oder nach dem angegebenen Wert liegt, beziehungsweise am oder vor dem angegebenen Wert |
-| `in range` | Trifft zu, wenn der Wert zwischen einem Start- und einem Endwert liegt. Der Endwert muss höher sein als der Startwert (_Der Wert muss höher sein als der Wert des Bereichsstarts._) |
+| `in range` | Trifft zu, wenn der Wert zwischen einem Start- und einem Endwert liegt. Der Endwert muss höher sein als der Startwert; sonst zeigt der Dialog eine entsprechende Meldung. |
 
 ## Spalten
 

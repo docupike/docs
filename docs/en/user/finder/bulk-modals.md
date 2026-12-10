@@ -36,7 +36,7 @@ Limits:
 ## Duplicate
 
 **Duplicate** works for one object at a time.
-With several objects selected, i-doit up shows _Cannot duplicate more than one object at once. Please select only one object to duplicate._
+The action is only available when exactly one object is selected.
 
 ![The dialog "Duplicate Abteilung Finanzen" with the field "Name" (required, prefilled with "Abteilung Finanzen"), the ticked checkbox "Duplicate all Object Categories", the toggle "Show Categories", and the buttons "Save" and "Cancel".](../../img/user/finder/duplicate-object.png)
 

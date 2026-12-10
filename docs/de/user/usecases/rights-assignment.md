@@ -36,12 +36,13 @@ Alles, was einem Benutzer direkt, einer seiner Gruppen oder einer seiner Rollen 
 Es gibt keine Regel, die Zugriff wieder entzieht.
 Mehr Hintergrund: [Rechte und Berechtigungen](../../admin/rights-and-permissions.md) und [Berechtigungen](../../admin/permissions.md).
 
-!!! warning "Die Standardrolle user darf bereits alles lesen"
+!!! tip "Berechtigungen von Rollen prüfen"
 
-    Eine neue Installation enthält die Rolle **user** mit der Berechtigung **Lesen** auf **Alle Objekte** (Scope *Alle Objekte*, Mandant *Alle Mandanten*).
-    Weil sich Berechtigungen addieren, kann ein Benutzer mit dieser Rolle – direkt oder über eine Benutzergruppe – jedes Objekt lesen.
-    Weisen Sie den eingeschränkten Gruppen dieses Anwendungsfalls die Rolle **user** daher nicht zu oder ändern Sie vorher ihre Berechtigungen.
-    Prüfen können Sie das unter **Einstellungen > Benutzerverwaltung > Berechtigungen**.
+    Auch Rollen tragen Berechtigungen.
+    Weil sich Berechtigungen addieren, erhält ein Benutzer alle Berechtigungen der Rollen, die ihm direkt oder über eine Benutzergruppe zugewiesen sind.
+    Bevor Sie einer eingeschränkten Gruppe eine Rolle zuweisen, prüfen Sie deren Berechtigungen unter **Einstellungen > Benutzerverwaltung > Berechtigungen** mit dem Filter **Benutzer / Rolle / Gruppe**.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: welche Berechtigungen die Standardrolle user nach der Installation haben soll. Die beobachtete Voreinstellung steht als Finding in der Befundliste. -->
 
 ### Benötigte Rechte
 
@@ -64,7 +65,7 @@ Das Administratorkonto einer neuen Installation hat alle Rechte.
 2. Klicken Sie auf **Neue Benutzergruppe**.
 3. Geben Sie als **Name** `Accounting` ein.
     **Rolle**, **Benutzer** und **Beschreibung** sind optional.
-    Lassen Sie **Rolle** leer, siehe Warnung oben.
+    Lassen Sie **Rolle** leer, damit die Gruppe nur die Berechtigungen dieses Anwendungsfalls erhält, siehe Tipp oben.
 4. Klicken Sie auf **Speichern**.
 
 [![Dialog Create new user group mit dem Namen Accounting, den leeren Feldern Role, Users und Description und den Buttons Save und Cancel](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)
@@ -92,7 +93,7 @@ Der Dialog **Neue Berechtigung erstellen** bietet oben zwei Arten von Berechtigu
 
 | Option | Umfasst |
 |---|---|
-| **Kategorie- und Attributseinträge** | Lesen, Anlegen, Bearbeiten und Löschen von Kategorieeinträgen, optional beschränkt auf eine Kategorie und einzelne Attribute. |
+| **Kategorie- und Attributeinträge** | Lesen, Anlegen, Bearbeiten und Löschen von Kategorieeinträgen, optional beschränkt auf eine Kategorie und einzelne Attribute. |
 | **Objektlebenszyklus: Erstellen, Archivieren, Wiederherstellen und Löschen** | Objekte anlegen sowie archivieren, löschen und wiederherstellen, optional beschränkt auf eine Klasse. |
 
 Darunter wählen Sie **Benutzer / Rolle / Gruppe**, den **Bereich** und bei manchen Scopes das Feld **Mandant**.
@@ -111,7 +112,7 @@ Die Werte für **Berechtigung** sind bei Kategorieeinträgen **Lesen**, **Erstel
 Bei **Objektlebenszyklus** lauten sie **Erstellen** und **Archivieren / Löschen / Wiederherstellen**.
 Für ein einzelnes Attribut werden nur **Lesen** und **Bearbeiten** angeboten.
 
-Legen Sie für die Buchhaltung drei Berechtigungen der Art **Kategorie- und Attributseinträge** an, jeweils mit **Benutzer / Rolle / Gruppe** = **Accounting** und **Bereich** = **Alle Objekte**:
+Legen Sie für die Buchhaltung drei Berechtigungen der Art **Kategorie- und Attributeinträge** an, jeweils mit **Benutzer / Rolle / Gruppe** = **Accounting** und **Bereich** = **Alle Objekte**:
 
 | Category | Attribute | Permission | Warum |
 |---|---|---|---|
@@ -122,7 +123,7 @@ Legen Sie für die Buchhaltung drei Berechtigungen der Art **Kategorie- und Attr
 Für jede Zeile:
 
 1. Klicken Sie auf **Neue Berechtigung**.
-2. Lassen Sie **Kategorie- und Attributseinträge** ausgewählt.
+2. Lassen Sie **Kategorie- und Attributeinträge** ausgewählt.
 3. Wählen Sie unter **Benutzer / Rolle / Gruppe** die Gruppe **Accounting** und unter **Bereich** den Wert **Alle Objekte**.
     **Mandant** steht auf **Alle Mandanten**; wählen Sie einen Mandanten, wenn die Berechtigung nur dort gelten soll.
 4. Wählen Sie **Kategorie**, **Attribut** und die Werte für **Berechtigung** aus der Tabelle.
@@ -181,7 +182,7 @@ Mit **Berichte verwalten** kann die Gruppe **Berichte > Berichtsmanager** öffne
 
 1. Legen Sie die Benutzergruppe **External** wie in Fall 1 an.
 2. Klicken Sie unter **Einstellungen > Benutzerverwaltung > Berechtigungen** auf **Neue Berechtigung**.
-3. Lassen Sie **Kategorie- und Attributseinträge** ausgewählt.
+3. Lassen Sie **Kategorie- und Attributeinträge** ausgewählt.
 4. Wählen Sie unter **Benutzer / Rolle / Gruppe** die Gruppe **External**.
 5. Wählen Sie unter **Bereich** den Wert **Objekte am Standort** (in der Berechtigungstabelle angezeigt als _Objekte am Standort (und Unterstandorte)_).
 6. Wählen Sie unter **Standort** den Standort, zum Beispiel das Gebäude **Hauptverwaltung Hamburg**.
@@ -199,7 +200,7 @@ Mit **Berichte verwalten** kann die Gruppe **Berichte > Berichtsmanager** öffne
 ## Fall 3: Applikationsadministratoren arbeiten nur mit Servern
 
 1. Legen Sie die Benutzergruppe **Application admin** wie in Fall 1 an.
-2. Klicken Sie auf **Neue Berechtigung** und lassen Sie **Kategorie- und Attributseinträge** ausgewählt.
+2. Klicken Sie auf **Neue Berechtigung** und lassen Sie **Kategorie- und Attributeinträge** ausgewählt.
 3. Wählen Sie unter **Benutzer / Rolle / Gruppe** die Gruppe **Application admin** und unter **Bereich** den Wert **Objekte in Klasse**.
 4. Wählen Sie unter **Klasse** die Klasse **Server**.
 5. Wählen Sie **Alle Kategorien**, **Alle Attribute** und die Berechtigungen **Erstellen**, **Lesen**, **Bearbeiten** und **Löschen**. Sind alle vier gewählt, zeigt das Feld **Alle Berechtigungen**.
@@ -214,7 +215,7 @@ Soll die Gruppe auch neue Server anlegen oder Server archivieren und löschen, f
 
 ## Stolperfallen
 
-- **Additives Modell:** Eine einzige weiter gefasste Berechtigung, etwa aus der Rolle **user**, hebt in der Praxis jede Einschränkung auf. Prüfen Sie alle Berechtigungen der Gruppen und Rollen eines Benutzers mit dem Filter **Benutzer / Rolle / Gruppe** auf der Seite **Berechtigungen**.
+- **Additives Modell:** Eine einzige weiter gefasste Berechtigung, etwa aus einer Rolle, hebt in der Praxis jede Einschränkung auf. Prüfen Sie alle Berechtigungen der Gruppen und Rollen eines Benutzers mit dem Filter **Benutzer / Rolle / Gruppe** auf der Seite **Berechtigungen**.
 - **Rechte sind getrennt:** Berechtigungen schalten keine Funktionen frei. Report Manager, CSV-Import (**Importieren > Verarbeiten**) oder Einstellungsseiten brauchen das passende Recht.
 - **Mandanten:** Berechtigungen mit dem Scope **Bestimmtes Objekt** oder **Objekte am Standort** gehören immer zum aktuellen Mandanten. Für mehrere Mandanten legen Sie je Mandant eine Berechtigung an.
 - **Kein Bearbeiten:** Eine vorhandene Berechtigung lässt sich nicht ändern. Löschen Sie sie mit dem Papierkorbsymbol und legen Sie eine neue an.

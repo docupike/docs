@@ -17,11 +17,8 @@ Die Referenz für alle Felder finden Sie unter [Report Manager](../reporting.md)
 
 - Das Recht **Berichte verwalten** (**Einstellungen > Benutzerverwaltung > Rechte > Berichte**).
     Ohne dieses Recht stehen der Report Manager sowie das Anlegen und Bearbeiten von Reports nicht zur Verfügung.
-- Zum Anlegen eines Reports brauchen Sie außerdem eine Lizenz, die Reports enthält.
 - Der Report zeigt die Objekte, die zum Filter passen.
     Achten Sie darauf, dass die Objekte und Attribute, die Sie auswerten möchten, dokumentiert sind – hier die Kategorien **Standort** und **Modell** der Drucker.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Lizenzvoraussetzung stammt aus `_license: 'i-doit:reports'` an der Route report.create (ReportBundle/config/routes/v2.yaml). Welche Lizenzeditionen das enthalten, ist hier nicht dokumentiert; bitte Formulierung bestätigen. -->
 
 ## Report Manager öffnen
 

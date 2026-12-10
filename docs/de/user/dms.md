@@ -42,17 +42,15 @@ Die Insel zeigt die Dokumente, die dem Objekt zugeordnet sind:
 - **Dokumente zuordnen** ordnet Dokumente zu, die schon im DMS liegen.
 - Das Augen-Symbol öffnet eine Vorschau, das Pfeil-Symbol öffnet das Dokument.
 
-### Widget Documents
+### Widget Dokumente
 
-Das Widget **Documents** listet im Widget-Bereich jeder Objektseite die Dokumente des Objekts.
+Das Widget **Dokumente** listet im Widget-Bereich jeder Objektseite die Dokumente des Objekts.
 **In DMS verwalten** öffnet das vollständige DMS.
-Ohne zugeordnete Dokumente zeigt das Widget _No documents assigned to this object._
+Ohne zugeordnete Dokumente zeigt das Widget einen Hinweis, dass dem Objekt keine Dokumente zugeordnet sind.
 
 ![Das Widget „Documents“ im Widget-Bereich eines Objekts: zwei PDF-Dateien mit ihrer Größe und der Button „Manage in DMS“.](../img/user/dms-widget.png)
 
 Wie Sie das Widget ein- oder ausblenden, steht unter [Objektdetails](basics/object-details.md).
-
-<!-- REVIEW: Der Titel des Widgets und der Hinweis ohne Dokumente sind im Add-on nicht übersetzt (Bundle des Add-ons, 10.12.2026). Auf der Doku-Instanz zeigte das Widget neue Dokumente erst nach dem Neuladen der Seite. -->
 
 ## Gemeinsame Dokumente mit Suite+
 
@@ -63,7 +61,7 @@ Dann arbeiten beide Seiten mit denselben Dokumenten:
     Objekt und Asset werden über die Referenz zugeordnet, die die [Suite+-Brücke](../admin/suite-plus.md) speichert.
 - Wer ein Dokument sehen oder ändern darf, entscheidet das DMS, nicht die Rechte in i-doit up oder Suite+.
 
-<!-- REVIEW: aus dem DMS-Faktenblatt, Abschnitt 4.4 (`docs/techops-client-registration.md:66-89`, Commits 0ba48a8, 81edfa8, 9e57f1b in `v2.0.0-rc.2`); nicht auf einer Instanz mit Suite+ getestet. Ob und wie Kunden die Verbindung beantragen, ist offen (Martin). Suite+-Teil der Dokumentation: `cpm44`. -->
+<!-- REVIEW: aus dem DMS-Faktenblatt, Abschnitt 4.4 (`docs/techops-client-registration.md:66-89`, Commits 0ba48a8, 81edfa8, 9e57f1b in `v2.0.0-rc.2`); nicht auf einer Instanz mit Suite+ getestet. Suite+-Teil der Dokumentation: `cpm44`. -->
 
 ## Weiterführende Informationen
 

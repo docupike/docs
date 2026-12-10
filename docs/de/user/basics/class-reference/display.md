@@ -20,7 +20,7 @@ Die Objekte enthalten Anzeigedaten wie Größe und Auflösung, das Modell und ih
 Standardmäßig gehört die Klasse zu den folgenden Kollektionen:
 
 -   Hardware
--   Anzeigegeräte
+-   Anzeigegerät
 -   Endanwendersystem
 
 ## Zugewiesene Kategorien

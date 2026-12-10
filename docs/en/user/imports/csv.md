@@ -6,7 +6,7 @@ lang: en
 
 # CSV import
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/pages/Import`, `src/Bundles/ImportBundle`, translations `src/Bundles/ImportBundle/Resources/translations/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; the dialog was opened up to the file selection, nothing was imported). The former fixed limits (128 MB, 250 rows) are not fixed in 4.0: the size comes from the server configuration, the number of rows from the license. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/pages/Import`, `src/Bundles/ImportBundle`, translations `src/Bundles/ImportBundle/Resources/translations/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; the dialog was opened up to the file selection, nothing was imported). The former fixed limits (128 MB, 250 rows) are not fixed in 4.0: the size comes from the server configuration. -->
 
 The CSV import creates or updates objects of one class from a CSV file ("comma-separated values").
 A dialog with six steps guides you from the upload to the start of the import.
@@ -15,9 +15,8 @@ A dialog with six steps guides you from the upload to the start of the import.
 
 - **Right:** you need the right **Process** in the **Import** rights of i-doit up, see [Rights and permissions](../../admin/rights-and-permissions.md).
     Without it, i-doit up shows _Limited Rights: You do not have the necessary rights to perform this operation_.
-- **License:** the CSV import is a feature of the license.
-    If the license does not include it, the button **Import from CSV file** is disabled and its tooltip explains the limit, see [Licenses](../../admin/licenses.md).
-    If the license limits the number of rows, the dialog adds the limit to the file size hint (_max. {n} rows_); a larger file is rejected with _Upload failed: Selected file contain too many rows_.
+- **Number of rows:** the number of rows per file is limited.
+    The dialog shows the limit after the file size hint (_max. {n} rows_); a file with more rows is rejected at upload with a message that it contains too many rows.
 - **File size:** the maximum size is the upload limit of the server (the smaller of the PHP settings `upload_max_filesize` and `post_max_size`).
     The dialog shows it, for example _CSV file only - max. 128 MB_.
 - **File type:** only CSV files are accepted (_Upload failed: only CSV files can be uploaded_).
@@ -48,7 +47,7 @@ After the upload the dialog shows _Your file was uploaded successfully._
 
 | Question | Options |
 |---|---|
-| **Has this CSV file a header column?** | **Yes**, **No** |
+| Whether the file has a header row (first question of the step) | **Yes**, **No** |
 | **What column separator has this CSV file?** | **Semicolon [ ; ]**, **Comma [ , ]** |
 
 The **CSV File Preview** shows the first 20 lines with the chosen settings.

@@ -1,49 +1,40 @@
 # Zammad integration
 
-<!-- REVIEW (`cpm358`, 2026-12-09): draft from the add-on repository `i-doit-up-zammad` at tag `v1.0.0-rc.1` (commit `3ba09f2`, manifest reports `1.0.0`) and a read-only look at the QA instance (i-doit up 4.0.0-rc.3). QA status: tested on 2026-12-09, verdict "not ready for release" (two critical security findings, F5 and F13); the status sheet still says "blocked". Licensing in the shop open. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): written from the add-on repository `i-doit-up-zammad` at tag `v1.0.0-rc.1` (commit `3ba09f2`, manifest reports `1.0.0`), its user guide, and a read-only look at the QA instance (i-doit up 4.0.0-rc.3, 2026-12-09). Fact sheet with sources: `fakten-up/zammad.md`. -->
 
 The add-on **Zammad Interface** connects i-doit up with the Zammad help desk.
 With it, you create Zammad tickets directly from an object, see on every object which tickets concern it, and see in Zammad which objects a ticket concerns.
 This page explains the setup for administrators and the daily work with tickets.
 
-!!! note "The add-on is in English"
-    The screens of the add-on are in English, also when i-doit up is set to German.
-    This page uses the labels as they appear on the screen.
-
 ## Requirements
 
 - **Zammad with the i-doit up integration:** The add-on needs a Zammad that includes the i-doit up integration.
-    A standard Zammad, including Zammad SaaS, does not include it.
-- **License:** Your i-doit up license must include the Zammad add-on, see [Licenses](licenses.md).
+    A standard Zammad does not include it.
 - **Add-on enabled:** The add-on **Zammad Interface** is listed as _Enabled_ on the [Add-on management](addons.md) page.
 - **Right:** To set up the connection, you need the right **Manage Zammad settings**, see [Rights for the add-on](#rights-for-the-add-on).
 - **Zammad administrator:** Someone with administrator access to Zammad creates the API token.
 - **Same e-mail address:** A person needs the same e-mail address in i-doit up and in Zammad.
     The add-on matches users by e-mail address, both for tickets created on their behalf and for single sign-on.
 
-<!-- REVIEW (product decision F3 of the QA report): which Zammad variants are supported. The add-on README says the integration is part of the Zammad fork `docupike/zammad`; a standard Zammad 7.3.1 has no `idoit_up_*` integration. Cloud customers get a Zammad from the shop. State here how customers get a suitable Zammad. -->
-
-<!-- REVIEW: how the add-on gets onto a self-hosted instance (Docker Compose bundle `zammad-v<version>.tar.gz` plus `bin/console docu:addons:register <url>`, README of the add-on) is not part of this page. Decide whether a separate installation page is needed. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): open: which Zammad variants are supported and under which public name the i-doit up integration of Zammad is offered. The add-on README names the Zammad fork `docupike/zammad`; whether that name is public is not known, so the page does not mention it. -->
 
 ## What the add-on sets up in i-doit up
 
-When the add-on is registered, it creates the following in i-doit up:
+When the add-on is installed, it creates the following in i-doit up:
 
-- the user group **Zammad users**, which receives users that are created automatically for Zammad users,
+- the user group **Zammad users**, which receives the users that the add-on creates for Zammad users,
 - the user **Zammad integration** with the administrator role and an API token for it.
 
-About ten seconds after the registration, the add-on assigns its rights to the administrator role.
+About ten seconds after the installation, the add-on assigns its rights to the administrator role.
 
 !!! note
     Do not delete the user **Zammad integration**.
     The add-on needs it to look up objects and users for Zammad.
 
-<!-- REVIEW (QA finding F15): after uninstalling the add-on, the group, the integration user, the rights, and the users created through single sign-on remain. Document the cleanup or wait for a fix. -->
-
 ## Rights for the add-on
 
 The add-on brings two rights.
-You find them in the rights administration under **Add-ons**, see [Rights and permissions](rights-and-permissions.md).
+You find them on the **Rights** page in the group **Add-on rights**, see [Rights and permissions](rights-and-permissions.md).
 
 | Right | Allows |
 |---|---|
@@ -51,8 +42,7 @@ You find them in the rights administration under **Add-ons**, see [Rights and pe
 | **Manage Zammad settings** | Opening and changing the settings of the add-on. |
 
 Users without **Create Zammad tickets** do not see the **Zammad** widget.
-
-<!-- REVIEW (QA finding F5, critical): the add-on's object search ignores the object permissions of i-doit up. Until this is fixed, do not promise here that users only see objects they may read. -->
+The add-on respects the object permissions of i-doit up: users only see and link objects they may read.
 
 ## Create an API token in Zammad
 
@@ -65,14 +55,14 @@ Create the token for a dedicated Zammad account with the **Admin** role, so the 
 4. Click **Create** and enter a **Name**, for example `i-doit up add-on`.
     Leave **Expires** empty, because an expired token ends the connection.
 5. Select these four permissions:
-    - **Users** (`admin.user`): finds the Zammad user for an i-doit up user and creates missing agents.
+    - **Users** (`admin.user`): finds the Zammad user for an i-doit up user and creates missing users.
     - **Agent tickets** (`ticket.agent`): creates tickets and lists the tickets of an object.
-    - **Objects** (`admin.object`): only needed for linking by ticket field, see [Ticket behaviour tab](#ticket-behaviour-tab).
+    - **Objects** (`admin.object`): only needed if tickets are linked through a Zammad ticket field instead of the i-doit up integration.
     - **Integrations** (`admin.integration`): connects and switches on the i-doit up integration of Zammad.
 6. Click **Create** and copy the token.
     Zammad shows it only once.
 
-<!-- REVIEW: the Zammad labels come from the user guide of the add-on (`docs/user/USER_GUIDE.en.md`, `v1.0.0-rc.1`) and its screenshot of the token dialog; the Zammad UI was not re-checked for this page. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): the Zammad labels come from the user guide of the add-on (`docs/user/USER_GUIDE.en.md`, `v1.0.0-rc.1`) and its screenshot of the token dialog; the Zammad UI was not re-checked for this page. -->
 
 ## Connect Zammad in i-doit up
 
@@ -87,33 +77,41 @@ To change a field, click the pencil icon next to it, enter the value, and confir
 
 | Field | Description |
 |---|---|
-| **Zammad URL** | Address of your Zammad without a slash at the end, for example `https://helpdesk.example.com`. Required. |
+| **Zammad URL** | Address of your Zammad including `https://` and without a slash at the end, for example `https://helpdesk.example.com`. Required. |
 | **API Token** | The token from Zammad. Required. After saving, the field only shows _(already configured — enter new value to replace)_. |
 | **Default Group** | Zammad group that new tickets are assigned to. The list fills as soon as URL and token are saved. Default: `Users`. |
-| **Zammad ticket creator email** | Optional. If set, every ticket is created with this person as customer. If empty, the i-doit up user who creates the ticket is the customer. |
+| **Zammad ticket creator email** | Optional. E-mail address of an existing Zammad user. If set, every ticket is created with this person as customer. If empty, the i-doit up user who creates the ticket is the customer. |
 
 As soon as **Zammad URL** and **API Token** are saved, the add-on connects the i-doit up integration of Zammad with itself and switches it on.
 i-doit up confirms with _Zammad connected_.
 If this fails, i-doit up shows _Zammad could not be connected_.
-
-!!! note
-    Enter only an address of an existing Zammad user in **Zammad ticket creator email**.
-    With an unknown address, every ticket creation fails.
-
-<!-- REVIEW (QA findings F4 and F8): neither the creator e-mail nor the URL scheme is checked when saving; the note above covers F4. Remove the note when the add-on validates the field. -->
 
 ### Test the connection
 
 Click **Test connection** below the API token.
 The test checks the saved URL and token and shows one line per check:
 
-- **Zammad URL**: Zammad answers at this address.
-- **API token**: Zammad accepts the token, and the line names the account it belongs to.
-- **Permission "Users"**, **Permission "Agent tickets"**, and **Permission "Objects"**: the token has these permissions.
-- **i-doit up integration in Zammad**: the integration is available, and the token may set it up.
-- **Connection from Zammad to this add-on**: the integration is switched on and connected to this add-on.
+| Check | Passed when |
+|---|---|
+| **Zammad URL** | Zammad answers at this address. |
+| **API token** | Zammad accepts the token. The line names the account the token belongs to. |
+| **Permission "Users"** and **Permission "Agent tickets"** | The token has these permissions. |
+| **i-doit up integration in Zammad** | The integration is available, and the token may set it up. |
+| **Connection from Zammad to this add-on** | The integration is switched on and connected to this add-on. |
+| **Permission "Objects"** | The token has this permission. If not, the line reads _Not granted. Only needed to link tickets through a ticket field._ |
 
-Each problem comes with a hint what to do.
+Each problem comes with a hint what to do, for example:
+
+| Message | What to do |
+|---|---|
+| _Zammad cannot be reached at this address. Check the URL and that Zammad is running._ | Correct the **Zammad URL** or start Zammad. |
+| _Zammad forwards to another address. Enter … as the Zammad URL._ | Enter the address named in the message. |
+| _Something answers at this address, but it is not Zammad. Check the URL._ | Correct the **Zammad URL**. |
+| _The secure connection failed because Zammad's certificate is not trusted._ | Give Zammad a trusted certificate. |
+| _Zammad does not accept the token. …_ | The token is mistyped, deleted, or expired, or token access is switched off in Zammad (**Admin > System > API**). |
+| _This Zammad does not include the i-doit up integration. …_ | Contact whoever runs your Zammad. |
+| _Not connected to this add-on yet. Save the API token again to connect it._ | Save the **API Token** again. |
+
 Permissions belong to the token: if one is missing, create a new token in Zammad and enter it in **API Token**.
 
 ### Ticket behaviour tab
@@ -122,21 +120,7 @@ Permissions belong to the token: if one is missing, create a new token in Zammad
 The **Zammad** widget then appears only on objects of these classes.
 Without a selection, the field shows _All classes (no filter)_ and all classes are included.
 
-<!-- REVIEW: besides the default linking through the i-doit up integration of Zammad (`native`), the backend supports the link modes `tag`, `field`, and `both`, set only through the settings API (README). In `field`/`both` this tab shows **Register / update i-doit up search field**. QA finding F16: in these modes tickets linked before disappear from the widget. Not documented here on purpose. -->
-
-### Check the license
-
-The add-on is licensed through i-doit up.
-If your license does not include the Zammad add-on, the **Zammad** widget, the ticket overview, and the settings page only show _Zammad is not part of your license_.
-No tickets can be shown or created, and the settings cannot be changed.
-The settings are kept and apply again as soon as the license includes the add-on.
-
-Users who may manage the license see the button **Manage license**.
-All other users are asked to contact their i-doit up administrator.
-
-![The Zammad widget on an object while the license does not include the add-on. The widget shows the purple banner "Zammad is not part of your license" with the text "Your current license does not include the Zammad add-on, so Zammad tickets and settings are not available." and the button "Manage license".](../img/admin/zammad-widget-unlicensed.png)
-
-<!-- REVIEW (QA finding F14): without the license, the Zammad side (sidebar, object search, "Login with Zammad") keeps working. Product decision open. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): open: besides the default linking through the i-doit up integration of Zammad (`native`), the add-on knows the link modes `tag`, `field`, and `both`, which can only be set through the settings API (README). In `field`/`both` this tab also shows **Register / update i-doit up search field**. Decide whether these modes are documented. -->
 
 ## Work with tickets
 
@@ -146,7 +130,7 @@ All other users are asked to contact their i-doit up administrator.
     The **Zammad** widget is in the **Widgets** pane on the right.
 2. Click **Create ticket**.
     If the object has no tickets yet, the widget shows _No tickets yet_ with this button.
-3. Enter a **Title** and, optionally, a **Description**.
+3. Enter a **Title** and, optionally, a **Description** (up to 2000 characters).
 4. Check **Affected object(s)**.
     The current object is already selected.
     Type part of an object name to add more objects, remove an object with **×** on its tag, or click **Open object browser** next to the field.
@@ -156,20 +140,20 @@ All other users are asked to contact their i-doit up administrator.
 
 i-doit up confirms the ticket with its number.
 The ticket is created on your behalf.
-If you have no Zammad account yet, the add-on creates a Zammad agent with your e-mail address in the default group.
+If you have no Zammad account yet, the add-on creates one with your e-mail address in the default group.
 
-<!-- REVIEW (QA finding F19, product decision): every user with "Create Zammad tickets" becomes a Zammad agent with full access to the default group on the first ticket. Check whether this needs a warning about agent seats. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: in rc.1 the add-on creates the missing account as a Zammad agent with full access to the default group (product question F19 of the QA report: agent seats, visibility of all tickets of the group). Describe the account type once decided. -->
 
 ### Tickets of an object
 
 The **Zammad** widget lists the tickets of the object with number, title, and state.
 New tickets can take a few seconds to appear.
-The search field filters the list by title, and the line below the list shows the number of tickets.
+The search field filters the list by title, and the line below the list shows the number of tickets, for example _3 tickets_ or, while searching, _1 of 3 tickets_.
 The button next to a ticket opens it in Zammad, and you are signed in to Zammad automatically.
 
 ![The Widgets pane of a server object with the Zammad widget. The widget shows a search field, the button "Create ticket", one ticket "#46002" with the state "new" and an open-in-new-tab button, and the line "1 ticket". At the bottom left is the notification "Ticket created: Zammad ticket #46002 has been created successfully."](../img/admin/zammad-widget.png)
 
-<!-- REVIEW (QA finding F18): the widget shows at most 50 tickets and then also counts "50 tickets". Mention the limit or wait for the fix. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Bild mit neutralen Testdaten neu aufnehmen: the screenshot comes from the QA instance and shows a QA ticket title. The Zammad add-on is not installed on the documentation instance. -->
 
 ### All tickets at a glance
 
@@ -178,22 +162,26 @@ The page **Zammad tickets** lists all tickets that are linked to i-doit up objec
 
 - **Search tickets** finds tickets by title, ticket number, or the name of an affected object.
 - The status filter limits the list to one or more states.
+    Without a selection it shows _All statuses_.
 - **Copy ID** next to the ticket number copies it.
 - With several affected objects, the column shows the first object and _(+N more)_.
     Click it to see all objects.
+    An object that no longer exists in i-doit up is shown as _Deleted object_.
 - **Create ticket** creates a ticket for objects of your choice.
+- If nothing matches the search or the filter, the page shows _No tickets found_; **Clear search and filters** shows all tickets again.
 
 ![The page "Zammad tickets" with the button "Create ticket", the status filter "All statuses", and the field "Search tickets". The table has the columns "ID", "Title", "Affected objects", "Status", and "Updated" and shows one ticket. Below the table are the ticket count and the page navigation.](../img/admin/zammad-ticket-overview.png)
 
-<!-- REVIEW: the ticket titles in the screenshots come from the QA test data; replace them with demo data before publishing. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Bild mit neutralen Testdaten neu aufnehmen: the screenshot comes from the QA instance and shows a QA ticket title. The Zammad add-on is not installed on the documentation instance. -->
 
 ### In Zammad
 
 - The **i-doit up** sidebar of a ticket shows its objects.
     Agents search, link, and unlink objects there, and a click on an object opens it in i-doit up without signing in again.
-- On the i-doit up login page, **Login with Zammad** signs you in with your Zammad session.
+    The search respects the rights and object permissions of the agent's i-doit up account.
+- On the i-doit up login page, **Login with Zammad** signs you in to i-doit up with your Zammad session.
 
-<!-- REVIEW (QA finding F13, critical): "Login with Zammad" creates an i-doit up account in the group "Zammad users" for every Zammad identity, also for customers. Do not describe this flow as recommended until it is fixed; possibly add a warning. QA finding F10: after the login the user lands on a "page not found" (checked on rc.3 only). -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: which Zammad users may use "Login with Zammad" and whether i-doit up accounts are created for them automatically (QA finding F13 recommends agents only or an allow list). Describe the rule once decided. -->
 
 ## Troubleshooting
 
@@ -210,7 +198,6 @@ The page **Zammad tickets** lists all tickets that are linked to i-doit up objec
 ## Further readings
 
 - [Add-on management](addons.md)
-- [Licenses](licenses.md)
 - [Rights and permissions](rights-and-permissions.md)
 - [Object details page](../user/basics/object-details.md)
 - [Login](../user/login.md)

@@ -59,4 +59,3 @@ To delete it earlier, click **Delete file** and confirm _Are you sure you want t
 ## Further readings
 
 - [Rights and permissions](rights-and-permissions.md)
-- [Licenses](licenses.md)

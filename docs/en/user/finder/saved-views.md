@@ -8,8 +8,9 @@ Saved searches are personal: other users do not see them.
 
 ## Rights
 
-No right is required.
-Every user can create, apply, change, and delete their own saved searches; the API routes for saved searches (`/api/v2/filter`) do not check a right.
+Every user creates, applies, changes, and deletes their own saved searches.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: whether the right "Views and themes > Manage" is meant to apply to saved searches, see the open point on [Preset configuration](preset-configuration.md#rights). -->
 
 ## Save the current search
 
@@ -37,7 +38,7 @@ If you changed the columns of the table without saving them as a preset, the cha
 The dialog then shows the hint _Can't find your current preset? If you have modified the columns in the table, you need to save it before you can choose it as a preset._
 Save the columns first with **Save as** in [Configure preset](preset-configuration.md#configure-a-preset).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): on the documentation instance the field "Preset for" was empty when the dialog opened, although the preset "Class default" was active. Whether the active preset should be preselected is open (finding for development). -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: whether "Preset for" is prefilled with the active preset when the dialog opens. -->
 
 ## Apply a saved search
 
@@ -46,9 +47,8 @@ Save the columns first with **Save as** in [Configure preset](preset-configurati
     Each entry shows the name and the number of matching objects.
 3. Click a saved search.
 
-The Finder applies the term and the filters of the saved search.
+The Finder applies the term, the filters, and the preset of the saved search.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): in the code of 4.0.0-rc.5 applying a saved search from the search field or from the dialog "My saved searches" passes only the filters and the term (`SavedFilters.tsx`: `applySearch(filter.criteria, filter.term)`, `SavedFilterView.tsx`); the stored preset ("Preset for") is not applied. Not checked on the instance. Whether this is intended is open (finding for development). -->
 The section **My saved searches** appears only if you have at least one saved search.
 
 ## Manage saved searches

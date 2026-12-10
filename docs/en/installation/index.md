@@ -134,20 +134,6 @@ DOCU_SESSION_COOKIE_SECURE=Off
 
 When running over HTTPS (recommended for production), the default value `On` stays in place.
 
-### License
-
-<!-- REVIEW (`cpm358`, 2026-12-09): adjusted for i-doit up 4.0 (code `4.0.0-rc.5`). -->
-Starting with i-doit up 4.0, the instance fetches its license from the i-doit license service.
-Set the address of the license service and the API key of the instance in `.env`:
-
-```
-DOCU_IDOIT_GROUP_LICENSE_SERVER=<URL of the license service>
-DOCU_IDOIT_GROUP_LICENSE_API_KEY=<API key of this instance>
-```
-
-The variable `DOCU_LICENSE_TOKEN` of earlier versions is no longer read.
-See [Licenses](../admin/licenses.md#connect-a-self-hosted-instance).
-
 ## Step 5: Start
 
 ```bash
@@ -213,7 +199,6 @@ docker compose down --rmi all --volumes
 
 ## Further readings
 
-- [Licenses](../admin/licenses.md)
 - [User management](../admin/user-management.md)
 - [Rights and permissions](../admin/rights-and-permissions.md)
 - [Suite+ guide to setting up i-doit up](https://suiteplus-wikijs.i-doit.com/de/integration/i-doit-up-einrichtung): installation as part of the Suite+ bundle.

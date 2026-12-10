@@ -3,17 +3,14 @@
 <!-- REVIEW (`cpm358`, 2026-12-10): neu geschrieben aus dem Code von `4.0.0-rc.5` (`js/src/pages/Settings/Category`, `routes/settings/index.yaml`, `GET /api/v2/property-type`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Screenshots zeigen ungespeicherte Zustände: Auf der Instanz wurde nichts gespeichert, daher sind die Speicher-Benachrichtigungen, das Fehlerbanner und der Dialog „Save changes and delete attributes“ nur aus dem Code beschrieben. -->
 
 Der **Kategorie-Builder** ist der Editor für Kategorien in i-doit up.
-Mit ihm legen Sie eine [benutzerdefinierte Kategorie](custom-categories.md) an und ändern die Attribute einer vorhandenen Kategorie, auch der Kategorien, die i-doit up mitbringt.
+Mit ihm legen Sie eine [benutzerdefinierte Kategorie](custom-categories.md) an und ändern sie später.
 Diese Seite beschreibt die Oberfläche, die Attributtypen und die Attributeinstellungen.
 Die Validierungen eines Attributs haben eine eigene Seite, [Attributvalidierung](attribute-validation.md).
 
-## Voraussetzungen
+## Benötigtes Recht
 
-- **Recht:** Sie benötigen das Recht **Kategorien verwalten** (_Manage Categories_) in den Rechten **CMDB**, siehe [Rechte und Berechtigungen](rights-and-permissions.md).
-    Der Kategorie-Builder und die Liste **Einstellungen > CMDB-Konfiguration > Kategorien** sind nur mit diesem Recht erreichbar.
-- **Lizenz:** Das Anlegen von Kategorien und Attributen ist durch die Metriken **Benutzerdefinierte Kategorien** und **Benutzerdefinierte Attribute** begrenzt, siehe [Lizenzen](licenses.md#metriken-von-i-doit-up).
-    Ist ein Limit erreicht, sind **Neue Kategorie** und die Buttons der Attributtypen deaktiviert.
-    Der Abschnitt **Validierungen** erscheint nur, wenn die Lizenz die Metrik **Validierung** enthält.
+Sie benötigen das Recht **Kategorien verwalten** (_Manage Categories_) in den Rechten **CMDB**, siehe [Rechte und Berechtigungen](rights-and-permissions.md).
+Der Kategorie-Builder und die Liste **Einstellungen > CMDB-Konfiguration > Kategorien** sind nur mit diesem Recht erreichbar.
 
 ## Kategorie-Builder öffnen
 
@@ -21,7 +18,7 @@ Die Validierungen eines Attributs haben eine eigene Seite, [Attributvalidierung]
 
 - Um eine Kategorie anzulegen, klicken Sie über der Liste auf **Neue Kategorie +**.
     Der Kategorie-Builder öffnet sich mit der Überschrift **Kategorie erstellen**.
-- Um eine Kategorie zu ändern, wählen Sie sie in der Liste aus und klicken neben ihrem Namen auf **Kategorie bearbeiten**.
+- Um eine benutzerdefinierte Kategorie zu ändern, wählen Sie sie in der Liste aus und klicken neben ihrem Namen auf **Kategorie bearbeiten**.
     Der Kategorie-Builder öffnet sich mit der Überschrift **Kategorie bearbeiten**.
 
 Der Pfeil neben der Überschrift führt zur vorherigen Seite zurück.
@@ -46,9 +43,9 @@ Vor dem Klick auf **Speichern** wird nichts gespeichert.
 
 | Feld | Beschreibung |
 |---|---|
-| **Name** | Pflichtfeld, höchstens 255 Zeichen. Bei Kategorien, die i-doit up mitbringt, lässt sich der Name nicht ändern. |
-| **Typ** | **Einzelwert**: ein Satz Werte je Objekt. **Mehrwert**: eine Liste von Einträgen je Objekt. Der Typ lässt sich nur ändern, solange die Kategorie keine Attribute hat. |
-| **Benutzer kann mehrere Einträge gleichzeitig erstellen** | Nur bei **Mehrwert**. Erlaubt Benutzern, mehrere Einträge in einem Schritt anzulegen. |
+| **Name** | Pflichtfeld, höchstens 255 Zeichen. |
+| **Typ** | **Einwertig**: ein Satz Werte je Objekt. **Mehrwertig**: eine Liste von Einträgen je Objekt. Der Typ lässt sich nur ändern, solange die Kategorie keine Attribute hat. |
+| **Benutzer kann mehrere Einträge gleichzeitig erstellen** | Nur bei **Mehrwertig**. Erlaubt Benutzern, mehrere Einträge in einem Schritt anzulegen. |
 | **Klassen** | Die [Klassen](../user/basics/classes.md), deren Objekte die Kategorie zeigen. Sie können die Kategorie auch später Klassen zuordnen, siehe [Benutzerdefinierte Klassen erstellen](custom-classes.md#kategorien-zuordnen-oder-entfernen). |
 
 Die Buttons der Attributtypen erscheinen, sobald die Kategorie einen Namen hat.
@@ -66,7 +63,7 @@ Das neue Attribut ist sofort ausgewählt, sodass Sie rechts seinen Titel eingebe
 | | **Maskierter Text** | Text, der maskiert angezeigt wird, zum Beispiel ein Passwort | **Präfix**, **Suffix** |
 | | **URL** | Eine Webadresse | keine |
 | | **E-Mail** | Eine E-Mail-Adresse | keine |
-| Zahlenattribute | **Nummer** | Eine Zahl | **Präfix**, **Suffix** |
+| Zahlenattribute | **Zahl** | Eine Zahl | **Präfix**, **Suffix** |
 | | **Datum** | Ein Datum (`YYYY-MM-DD`) | keine |
 | | **Uhrzeit** | Eine Uhrzeit | keine |
 | | **Datum und Uhrzeit** | Ein Datum mit Uhrzeit | keine |
@@ -78,7 +75,7 @@ Das neue Attribut ist sofort ausgewählt, sodass Sie rechts seinen Titel eingebe
 | | **Mehrfachauswahl** | Mehrere Werte aus einer festen Liste | **Pulldown-Optionen** |
 | Objektreferenzattribute | **Einzel-Objektbrowser** | Eine Verknüpfung zu einem Objekt | **Klassen für Objektbereich** |
 | | **Mehrfach-Objektbrowser** | Verknüpfungen zu mehreren Objekten | **Klassen für Objektbereich** |
-| Andere Attribute | **Wahr/Falsch** | Ja oder Nein | **Wahrer Wert**, **Falscher Wert** (Standard _Ja_ und _Nein_) |
+| Andere Attribute | **Wahr/Falsch** | Ja oder Nein | **Wert für Wahr**, **Wert für Falsch** (Standard _Ja_ und _Nein_) |
 | | **Farbe** | Eine Farbe | keine |
 
 <!-- REVIEW (`cpm358`, 2026-12-10): Der Unterschied zwischen „Dialog+“ (Benutzer erweitern die Liste) und „Single select pulldown“ (feste Liste) ist aus den Namen und aus i-doit geschlossen; die Options-Komponenten `DialogPlusOptions` und `SingleSelectOptions` wurden nicht bis in die Objektansicht verfolgt. -->
@@ -94,10 +91,10 @@ Welche Validierungen es gibt, hängt vom Typ ab, siehe [Attributvalidierung](att
 
 | Einstellung | Beschreibung |
 |---|---|
-| **Attributtitel** | Pflichtfeld für neue Attribute, höchstens 255 Zeichen. Wird als Beschriftung des Feldes angezeigt. Bei Attributen, die i-doit up mitbringt, ist der Titel fest. |
+| **Attributtitel** | Pflichtfeld, höchstens 255 Zeichen. Wird als Beschriftung des Feldes angezeigt. |
 | Typspezifische Einstellungen | Siehe die Tabelle [Attributtypen](#attributtypen). |
 | **Attribut ausblenden** | Blendet das Attribut aus. In der Kategorienliste stehen ausgeblendete Attribute unter **Verborgene Attribute**. |
-| **Attribut deaktivieren** | Deaktiviert das Attribut. Nicht verfügbar für Attribute, die i-doit up voraussetzt. |
+| **Attribut deaktivieren** | Deaktiviert das Attribut. |
 | **Validierungen** | Regeln, die ein Wert erfüllen muss, siehe [Attributvalidierung](attribute-validation.md). |
 
 <!-- REVIEW (`cpm358`, 2026-12-10): Was „Hide attribute“ und „Disable attribute“ für Benutzer am Objekt ändern (im Kategorieformular ausgeblendet, in Reports und API erhalten oder nicht, vorhandene Werte), wurde auf der Instanz nicht geprüft, weil dafür gespeichert werden müsste. Code: `GeneralSettings.tsx` setzt `hidden` und `status` (`STATUS_INACTIVE`). -->
@@ -114,28 +111,9 @@ Im mittleren Bereich zeigt ein ausgeblendetes Attribut ein Augensymbol und ein d
     **Wiederherstellen** hebt die Markierung auf.
     Beim Klick auf **Speichern** listet der Dialog **Änderungen speichern und Attribute löschen** die Attribute auf und warnt, dass sich das nicht rückgängig machen lässt.
 
-Attribute, die i-doit up mitbringt, sind als **System attribute** gekennzeichnet und lassen sich nicht entfernen.
-
 !!! warning "Datenverlust"
     Wenn Sie ein Attribut löschen, werden seine Werte in allen Objekten gelöscht.
     Das kann zu Datenverlust oder Abhängigkeitsproblemen führen und lässt sich nicht rückgängig machen.
-
-## Mitgelieferte Kategorien ändern
-
-Mit **Kategorie bearbeiten** öffnen Sie jede Kategorie, auch die Kategorien, die i-doit up mitbringt, zum Beispiel **Vertrag**.
-
-![Der Kategorie-Builder mit der Überschrift „Edit category“ für die Kategorie Contract. Das Feld Name zeigt „Contract“ und lässt sich nicht ändern, das Feld Classes enthält die Klasse Contract. Jedes Attribut in der Mitte ist mit einem Schloss als „System attribute“ gekennzeichnet. Das Attribut Contract ID ist ausgewählt, und die Attribute Settings rechts zeigen den festen Titel, die Checkboxen Hide attribute und Disable attribute sowie die Validierungen Minimum Length, Maximum Length und Regular expression.](../img/admin/category-builder-standard-category.png)
-
-Bei einer solchen Kategorie können Sie:
-
-- sie weiteren Klassen zuordnen oder Klassen entfernen,
-- ihre Attribute umsortieren, ausblenden oder deaktivieren,
-- ihren Attributen Validierungen hinzufügen,
-- benutzerdefinierte Attribute hinzufügen.
-
-Sie können die Kategorie nicht umbenennen, ihren Typ nicht ändern und ihre Systemattribute nicht entfernen.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Ob benutzerdefinierte Attribute an mitgelieferten Kategorien für Kunden vorgesehen sind und Updates überstehen, ist eine Produktentscheidung (Martin). Der Code erlaubt es: Die Attribut-Buttons erscheinen bei jeder vorhandenen Kategorie (`CategorySettings.tsx`, Bedingung `title || attributesCount > 0 || !isNew`). -->
 
 ## Speichern
 
@@ -144,16 +122,13 @@ Bevor etwas gesendet wird, prüft i-doit up den Namen der Kategorie und die Tite
 Fehlt einer oder ist er zu lang, erscheint die Benachrichtigung **Speichern fehlgeschlagen**, und die Felder werden markiert.
 
 Nach dem Speichern erscheint die Benachrichtigung **Kategorie erstellt** oder **Kategorie aktualisiert**.
-Eine neue Kategorie steht danach in der Liste **Einstellungen > CMDB-Konfiguration > Kategorien**, in der Gruppe **Klassen zugewiesen** oder **Noch nicht Klassen zugewiesen**.
+Eine neue Kategorie steht danach in der Liste **Einstellungen > CMDB-Konfiguration > Kategorien**, in der Gruppe **Klassen zugewiesen** oder **Noch keiner Klasse zugewiesen**.
 
 ## Grenzen und Fallstricke
 
-- Der Typ einer Kategorie (**Einzelwert** oder **Mehrwert**) ist gesperrt, sobald die Kategorie ein Attribut hat.
+- Der Typ einer Kategorie (**Einwertig** oder **Mehrwertig**) ist gesperrt, sobald die Kategorie ein Attribut hat.
     Legen Sie den Typ zuerst fest.
 - Eine Kategorie ohne Klassen erscheint an keinem Objekt.
-- Validierungen erscheinen und wirken nur, wenn die Lizenz **Validierung** enthält.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Auf der Doku-Instanz zeigen die Attribute Settings eines neuen „Long text“-Attributs den Text „Component not found“ (Screenshot `shots/B/b8_Long_text.png`). Ursache im Code: `GET /api/v2/property-type` liefert `docu.control.options.MultiLineTextOptions`, das in `js/src/controls/Options/index.ts` nicht exportiert wird. In den Befunden für die Entwicklung gemeldet. -->
 
 ## Siehe auch
 

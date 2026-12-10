@@ -3,18 +3,11 @@
 <!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, written from the code of `4.0.0-rc.5` (`WhitelabelBundle`, `pages/Settings/Whitelabeling`, `routes/settings/index.yaml`). Screenshot from the documentation instance (4.0.0-rc.4, 2026-12-09). -->
 
 With whitelabeling you adapt i-doit up to your brand: the logo in the application header, the login page, and the feedback link in the user menu.
-This page explains which settings exist, who may change them, and what the license has to include.
+This page explains which settings exist and who may change them.
 
-## Requirements
+## Required right
 
-Whitelabeling has two requirements:
-
-- **License:** Your license must include the metric **Whitelabeling**, see [Licenses](licenses.md#metrics-of-i-doit-up).
-    Without it, the page shows _Whitelabeling is not part of your license_ instead of the settings, and changes cannot be saved.
-    A configuration saved earlier stays in effect.
-- **Right:** You need the right **Manage whitelabeling** in the **Administration** rights of i-doit up, see [Rights and permissions](rights-and-permissions.md).
-
-<!-- REVIEW (open with Martin): in which products or plans the metric Whitelabeling is included. The status sheet says "Cloud: not applicable", the code makes it a licensed feature for every instance. -->
+You need the right **Manage whitelabeling** in the **Administration** rights of i-doit up, see [Rights and permissions](rights-and-permissions.md).
 
 ## Open the Whitelabeling page
 
@@ -76,7 +69,6 @@ Click **Use default** to go back to the default image.
 
 ## Further readings
 
-- [Licenses](licenses.md)
 - [Rights and permissions](rights-and-permissions.md)
 - [Login](../user/login.md)
 - [User menu](../user/basics/user-menu.md)

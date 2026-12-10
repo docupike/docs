@@ -52,8 +52,6 @@ Without assigned documents, the widget shows _No documents assigned to this obje
 
 To show or hide the widget, see [Object details](basics/object-details.md).
 
-<!-- REVIEW: on the documentation instance the widget showed new documents only after reloading the page (2026-12-10). -->
-
 ## Documents shared with Suite+
 
 If your organization also uses Suite+, an administrator can connect the DMS of both products.
@@ -63,7 +61,7 @@ Then both sides work with the same documents:
     The object and the asset are matched by the reference that the [Suite+ bridge](../admin/suite-plus.md) stores.
 - Who may see or change a document is decided in the DMS, not by the rights in i-doit up or Suite+.
 
-<!-- REVIEW: from the DMS fact sheet, section 4.4 (`docs/techops-client-registration.md:66-89`, commits 0ba48a8, 81edfa8, 9e57f1b in `v2.0.0-rc.2`); not tested on an instance with Suite+. Whether customers can request the connection, and how, is open (Martin). Suite+ part of the documentation: `cpm44`. -->
+<!-- REVIEW: from the DMS fact sheet, section 4.4 (`docs/techops-client-registration.md:66-89`, commits 0ba48a8, 81edfa8, 9e57f1b in `v2.0.0-rc.2`); not tested on an instance with Suite+. Suite+ part of the documentation: `cpm44`. -->
 
 ## Further readings
 

@@ -37,7 +37,7 @@ You can log in either through servereye or by using your username and password. 
 
 [![Login screen](../img/screenshots/admin/servereye/login.png)](../img/screenshots/admin/servereye/login.png)
 
-[helpdesk]: mailto:help@docupike.com
+[helpdesk]: mailto:help@i-doit.com
 
 !!! info "No default login"
     i-doit up has no default login. Instead, during installation, the first individual user will be created automatically. This user has the admin role with all rights and permissions.

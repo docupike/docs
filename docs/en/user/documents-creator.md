@@ -8,6 +8,10 @@ lang: en
 
 <!-- REVIEW (`cpm358`, 2026-12-10): not verifiable in round 2: the Documents Creator add-on is not installed on the documentation instance (`GET /api/v2/addon` lists only the DMS add-on) and its code is not part of the i-doit up repository. Content unchanged except the menu name (the top navigation is called "Reporting" in 4.0) and typos. To be checked on an instance with the add-on. -->
 
+!!! note "Legacy"
+    The Documents Creator is a legacy add-on.
+    It is only visible if the instance is operated with `DOCU_LEGACY_ADDONS_ENABLED` switched on (default: off).
+
 The Documents Creator converts your documentation data into user-friendly PDF documents. This allows you to reach a diverse audience - from tech-savvy stakeholders to the less digitally fluent decision-makers.
 
 The documents can serve as a documentation basis for audits, conformity checks and customer reporting.

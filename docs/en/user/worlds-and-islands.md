@@ -1,6 +1,6 @@
 # Worlds and Islands
 
-<!-- REVIEW (`cpm358`, 2026-12-10): checked against i-doit up 4.0.0-rc.5 (`src/Bundles/WorldsAndIslandsBundle`, rights in `src/Bundles/AdvancedSecurityBundle/Resources/translations/messages.en.json`) and the documentation instance (4.0.0-rc.4 with DMS add-on 2.0.0-rc.2, 2026-12-10): the World "Licenses" and the islands "Licenses" and "Documents" are present, the dashboard behaves as described. The screenshots from 3.3.0 still match the layout; the top bar in them shows the former button "Upgrade". -->
+<!-- REVIEW (`cpm358`, 2026-12-10): checked against i-doit up 4.0.0-rc.5 (`src/Bundles/WorldsAndIslandsBundle`, rights in `src/Bundles/AdvancedSecurityBundle/Resources/translations/messages.en.json`) and the documentation instance (4.0.0-rc.4 with DMS add-on 2.0.0-rc.2, 2026-12-10): the World "Licenses" and the islands "Licenses" and "Documents" are present, the dashboard behaves as described. The screenshots from 3.3.0 still match the layout; in round 3 the top bar was cropped from them. -->
 
 Worlds and Islands are dashboards with widgets that summarize your documentation.
 

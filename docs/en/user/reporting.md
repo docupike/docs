@@ -84,7 +84,7 @@ Linked attributes are set after the report has been saved (_Set linked attribute
 
 <!-- REVIEW (`cpm358`, 2026-12-10): the chain of linked attributes (formerly the `+` button at the end of the line) was not checked on the instance, because it is only available in a saved report. -->
 
-The section **Preview** shows the result while you build the report (_Check if your report fullfills your needs._).
+The section **Preview** shows the result while you build the report (the hint asks you to check whether the report fulfills your needs).
 
 ## Result
 

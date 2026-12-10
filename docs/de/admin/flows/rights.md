@@ -17,7 +17,7 @@ Flows bringt zwei Add-on-Rechte mit:
 
 Die Namen der Rechte sind englisch, auch in der deutschen Oberfläche.
 
-Um ein Recht zu vergeben, öffnen Sie **Einstellungen → Benutzerverwaltung → Rechte**, wählen Sie *Add-on rights → Flows* und klicken Sie auf **Neues Recht**.
+Um ein Recht zu vergeben, öffnen Sie **Einstellungen → Benutzerverwaltung → Rechte**, wählen Sie *Add-on-Rechte → Flows* und klicken Sie auf **Neues Recht**.
 Wer alle Rechte des Add-ons erhält, hat beide Rechte.
 
 Bei der Installation von Flows erhält die Admin-Rolle **Manage Flows** und **Select Flow Operator** automatisch.

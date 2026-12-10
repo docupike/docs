@@ -47,7 +47,6 @@ The menu **Inventory** also contains **Locations** and **Networks**, which use t
 What you see in the Finder depends on your permissions for classes and objects, see [Rights and permissions](../../admin/rights-and-permissions.md).
 Objects you may not read are not listed.
 Editing, archiving, and deleting need the matching permissions; actions you may not perform end with the notice _Limited permission_ or a permission-denied message.
-Creating objects and the CSV import can additionally be limited by the license; a blocked button is disabled and shows the limit in a tooltip, see [Licenses](../../admin/licenses.md).
 
 ## Related browsers
 

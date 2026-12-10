@@ -134,20 +134,6 @@ DOCU_SESSION_COOKIE_SECURE=Off
 
 Bei HTTPS-Betrieb (empfohlen für Produktion) bleibt der Standardwert `On` bestehen.
 
-### Lizenz
-
-<!-- REVIEW (`cpm358`, 2026-12-09): angepasst an i-doit up 4.0 (code `4.0.0-rc.5`). -->
-Ab i-doit up 4.0 holt die Instanz ihre Lizenz beim Lizenzdienst von i-doit ab.
-Hinterlegen Sie die Adresse des Lizenzdienstes und den API-Schlüssel der Instanz in der `.env`:
-
-```
-DOCU_IDOIT_GROUP_LICENSE_SERVER=<URL des Lizenzdienstes>
-DOCU_IDOIT_GROUP_LICENSE_API_KEY=<API-Schlüssel dieser Instanz>
-```
-
-Die Variable `DOCU_LICENSE_TOKEN` früherer Versionen wird nicht mehr gelesen.
-Siehe [Lizenzen](../admin/licenses.md#selbst-betriebene-instanz-verbinden).
-
 ## Schritt 5: Starten
 
 ```bash
@@ -213,7 +199,6 @@ docker compose down --rmi all --volumes
 
 ## Siehe auch
 
-- [Lizenzen](../admin/licenses.md)
 - [Benutzerverwaltung](../admin/user-management.md)
 - [Rechte und Berechtigungen](../admin/rights-and-permissions.md)
 - [Suite+-Anleitung zur i-doit-up-Einrichtung](https://suiteplus-wikijs.i-doit.com/de/integration/i-doit-up-einrichtung): Installation als Teil des Suite+ Bundles

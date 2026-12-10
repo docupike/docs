@@ -16,12 +16,12 @@ The import creates new objects of one class or updates existing objects, and fil
 | Requirement | Details |
 |---|---|
 | File format | A CSV file (`.csv`) with semicolon or comma as separator. |
-| File size | At most 128 MB; the dialog shows the limit of your installation (_CSV file only - max. …_). |
-| Number of rows | Depends on your license. If the file has more rows than allowed, the upload fails with _Upload failed: Selected file contain too many rows_. |
+| File size | Limited by the upload limit of the server; the dialog shows the limit of your installation (_CSV file only - max. …_). |
+| Number of rows | The number of rows per file is limited. If the file has more rows than allowed, the upload fails with a message that the file contains too many rows. |
 | One class per file | All rows of a file are imported into the same class. Split mixed data into one file per class. |
 | Rights | **Settings > Rights > Import**: **Import** (open the import) and **Process** (run it). You also need the permission to create or edit objects of the target class, see [Rights assignment](rights-assignment.md). |
 
-<!-- REVIEW (`cpm358`, 2026-12-10): the row limit comes from the license feature `i-doit:csv` (`app/js/src/pages/Import/pages/File/redux/file.sagas.js`, `checkCanAccess('i-doit:csv', count)`); the previous text named a fixed limit of 250 rows. Please confirm the limits per license edition. The exact meaning of the two rights Import and Process was not verified in the code. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): The exact meaning of the two rights Import and Process was not verified in the code. -->
 
 !!! tip "Prepare the file"
     - Put one object per row and one attribute per column.
@@ -53,7 +53,7 @@ _What's the format of this CSV file?_
 
 | Field | Options |
 |---|---|
-| **Has this CSV file a header column?** | **Yes** if the first row contains column names, otherwise **No**. |
+| Whether the file has a header row (first question of the step) | **Yes** if the first row contains column names, otherwise **No**. |
 | **What column separator has this CSV file?** | **Semicolon [ ; ]** or **Comma [ , ]**. |
 | **CSV File Preview** | Shows the first 20 lines with the current settings. |
 

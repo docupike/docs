@@ -40,15 +40,14 @@ The page is a single table.
 
 | Column | Notes |
 |---|---|
-| **Actions** | A **Sync** icon button per row. Not actionable in the current release: the icon is always rendered in the disabled state, see *Sync* below for the background. |
+| **Actions** | A **Sync** icon button per row, see *Sync* below. |
 | **Company** | The tenant the row represents. A vertical color bar on the left shows the latest bridge state: **green** means *connected and the last sync succeeded*. |
 
 A third, intentionally empty column is reserved for additional indicators.
 
 ## Sync
 
-The current release does **not** expose a manual Sync trigger.
-The Sync icon in the Actions column is always rendered in its disabled state (hovering shows a "not allowed" cursor), and the page contains no other element that starts a sync.
+<!-- REVIEW (`cpm358`, 2026-12-10): expected behavior open (Sollverhalten offen): whether the Sync button starts a manual sync. In the version described before, it was always disabled (see the findings). -->
 
 Day-to-day sync runs entirely on webhooks:
 
@@ -57,7 +56,7 @@ Day-to-day sync runs entirely on webhooks:
 - user and tenant create / update / delete events flow both ways (registered when the bridge add-on is installed).
 
 So once the bridge is connected, you should not need a manual sync.
-If your tenant ever drifts out of step, contact your i-doit GmbH representative.
+If your tenant ever drifts out of step, contact the i-doit support at [help@i-doit.com](mailto:help@i-doit.com).
 
 ## Per-object jump (Open in Suite+)
 
@@ -110,9 +109,9 @@ The bridge passes the locale (for example `_locale=de` or `_locale=en`) on every
 
 ## When the Suite+ entry is hidden
 
-The *Suite+* sidebar group is contributed by the bridge add-on and is only visible on tenants that have the bridge licensed.
+The *Suite+* sidebar group is contributed by the bridge add-on and is only visible on tenants for which the bridge is set up.
 If your tenant does not show the group, the URL above returns a *Page not found*: see [Empty states](../user/basics/empty-states.md).
-To activate the bridge, contact your i-doit GmbH representative; the underlying connection (endpoint URL, credentials) is *not* configured from this page.
+The underlying connection (endpoint URL, credentials) is *not* configured from this page.
 
 ## Further readings
 

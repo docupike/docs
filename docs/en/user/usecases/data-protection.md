@@ -9,6 +9,10 @@ lang: en
 
 <!-- REVIEW (`cpm358`, 2026-12-10): Not verified on i-doit up 4.0: the Data protection add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on). Only typos were corrected. Terms were compared with the add-on source of version 1.1.0 (menu "Data protection" in the Inventory menu, collection "Data protection", classes and categories such as Processing activities, Implemented measures (TOMs), Information security domain, Measure (TOM), Threat, External data processor, button "Export PDF"); they match. Whether the add-on runs unchanged on 4.0 and the preview label ("Preview" in the text) should be confirmed with the current add-on version. -->
 
+!!! note "Legacy"
+    Data protection is a legacy add-on.
+    It is only visible if the instance is operated with `DOCU_LEGACY_ADDONS_ENABLED` switched on (default: off).
+
 The **Data protection** add-on can be found in the Navigation at **Inventory**.
 The classes of the add-on can be found under `Finder → Data protection`. This is a collection that contains all the classes required for GDPR-compliant documentation.
 

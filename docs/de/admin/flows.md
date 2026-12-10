@@ -37,7 +37,7 @@ Das Add-on selbst folgt der Sprache von i-doit up.
 
 1. Vergeben Sie das Recht **Manage Flows** an die Benutzer, die Flows erstellen.
     Die Admin-Rolle erhält **Manage Flows** und **Select Flow Operator** bei der Installation von Flows automatisch.
-    Anderen Rollen vergeben Sie die Rechte unter **Einstellungen → Benutzerverwaltung → Rechte**, *Add-on rights → Flows*.
+    Anderen Rollen vergeben Sie die Rechte unter **Einstellungen → Benutzerverwaltung → Rechte**, *Add-on-Rechte → Flows*.
 2. Geben Sie dem Standard-Flow-Benutzer den Zugriff, den er braucht.
     Wenn ein Administrator mit dem Recht **Select Flow Operator** Flows zum ersten Mal öffnet, bietet ein Dialog das an.
 3. Fügen Sie optional weitere Flow-Benutzer hinzu und vergeben Sie **Select Flow Operator**.

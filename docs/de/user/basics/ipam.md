@@ -6,7 +6,7 @@ Die Seite **Netzwerke** zeigt einen Baum aller Netzwerke des Mandanten, ihre Aus
 
 Die Kategorie je Objekt, die die Adressen eines Servers, Clients oder anderen Geräts erfasst, beschreibt [IP-Vernetzung](ip-networking.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`NetworkBundle`, `js/src/pages/Network`, Übersetzungen `NetworkBundle/Resources/translations`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Musterdaten enthalten nur ein Netzwerk-Objekt mit Netzwerkdefinition („Clients Arbeitsplätze“); dessen Netzwerkdefinition sagt /22, die gruppierte IP-Liste und die Kopfzeile enden aber bei 10.0.16.254 (siehe Befunde für die Entwicklung). Die Bilder sollten mit stimmigen Musterdaten und einem zweiten Netzwerk als Subnetz neu aufgenommen werden. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`NetworkBundle`, `js/src/pages/Network`, Übersetzungen `NetworkBundle/Resources/translations`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Bilder ipam-overview.png, ipam-donut.png und ipam-network-detail.png müssen neu aufgenommen werden, sobald die Musterdaten ein zweites Netzwerk als Subnetz enthalten und Adressbereich, Sortierung und Nutzungszahlen der Netzwerkansicht dem hier beschriebenen Verhalten entsprechen (Findings in R3-G2). -->
 
 ## Seite Networks öffnen
 
@@ -65,7 +65,7 @@ Eine Tabelle aller Netzwerke im gewählten Eintrag:
 | **Netzwerkdefinition** | Netzwerkadresse und Präfix, zum Beispiel `10.0.16.0/22`. |
 | **Beschreibung** | Beschreibung des Netzwerk-Objekts. |
 | **Adressbereich** | Erste und letzte Adresse des Netzwerks. |
-| **Gesamtnutzung** | Belegte Adressen und Größe des Netzwerks, zum Beispiel `2/1K`. |
+| **Gesamtnutzung** | Belegte Adressen und Größe des Netzwerks, zum Beispiel `3/1K`. |
 | **Nutzung %** | Belegte Adressen in Prozent. |
 
 Über der Tabelle:
@@ -114,6 +114,7 @@ Auf einer Seite mit dem Button **Neues Netzwerk +** öffnet die Taste `n` densel
 
 Klicken Sie im Baum auf ein Netzwerk oder in der Spalte **Aktionen** auf den Pfeil, um seine Detailseite zu öffnen.
 Die Kopfzeile zeigt Objektname, Klasse und Adressbereich, zum Beispiel *Netzwerk (10.10.10.0 - 10.10.10.255)*.
+Der Bereich reicht von der Netzwerkadresse bis zur letzten Adresse des Netzes, wie sie sich aus Netzwerkadresse und Subnetzmaske ergibt.
 Das Symbol neben dem Namen öffnet die [Objektdetailseite](object-details.md) mit allen Kategorien.
 
 Die Detailseite hat drei Tabs:
@@ -125,7 +126,7 @@ Die Detailseite hat drei Tabs:
 Unter jedem Tab zeigt der Bereich **Nutzungsdetails** die Tabelle **Nutzung von IP-Adressen** (Zeilen **Gesamt**, **In DHCP-Bereichen**, **Nicht in DHCP-Bereichen**) neben einem Ringdiagramm mit denselben Werten.
 Mit **Ausblenden** und **Anzeigen** klappen Sie den Bereich ein und aus.
 
-![Der Bereich „Usage details“ eines Netzwerks: die Tabelle „Usage of IP addresses“ mit den Zeilen Total (251 Adressen, 2 belegt, < 1 %), In DHCP scopes und Not in DHCP scopes, daneben ein Ringdiagramm mit denselben Werten und der Legende „Not in DHCP scopes“.](../../img/user/basics/ipam-donut.png)
+![Der Bereich „Usage details“ eines Netzwerks: die Tabelle „Usage of IP addresses“ mit den Zeilen Total, In DHCP scopes und Not in DHCP scopes, jeweils mit Gesamtzahl, belegten Adressen und Nutzung in Prozent, daneben ein Ringdiagramm mit denselben Werten und der Legende „Not in DHCP scopes“.](../../img/user/basics/ipam-donut.png)
 
 ![Die Detailseite des Netzwerks „Clients Arbeitsplätze (10.0.16.0/22)“ mit dem Tab IP addresses: die Buttons Add und Unassign, der Filter „All IP addresses“ und „Expand ranges“, eine Tabelle mit dem Standard-Router 10.0.16.1 (Router-Symbol), den Adressen 10.0.16.10 und 10.0.16.11, statisch zugeordnet zu PC-GF-001 und NB-MOBIL-001, und gruppierten freien Bereichen; darunter der Bereich „Usage details“ mit Tabelle und Ringdiagramm.](../../img/user/basics/ipam-network-detail.png)
 
@@ -135,7 +136,7 @@ Die IP-Adressen eines Netzwerks lassen sich erst verwalten, wenn seine Netzwerkd
 Solange die Kategorie **Netzwerkdefinition** leer ist, zeigen die Tabs *Fehlende Netzwerkdefinition* mit dem Text *Bitte geben Sie zuerst die Netzwerkdefinition ein, um IP-Adressen erstellen zu können.* und einen Button **Hinzufügen**, der die Netzwerkdefinition öffnet.
 Die Attribute der Netzwerkdefinition stehen in [IP-Vernetzung](ip-networking.md#netzwerkdefinition).
 
-## Die Tabelle IP-Adressen {#die-tabelle-ip-addresses}
+## Die Tabelle IP-Adressen { #die-tabelle-ip-addresses }
 
 Dieselbe Tabelle erscheint im Tab **IP-Adressen** der Detailseite und in der Kategorie **IP-Adressen** des Netzwerk-Objekts.
 
@@ -143,7 +144,7 @@ Dieselbe Tabelle erscheint im Tab **IP-Adressen** der Detailseite und in der Kat
 |---|---|
 | (Kontrollkästchen) | Markiert Zeilen für **Zuweisung aufheben**. |
 | **Aktionen** | Der Stift öffnet den Dialog **IP-Zuweisung bearbeiten**. |
-| **IP-Adresse** | Die Adresse oder ein Bereich freier Adressen wie `10.0.16.3 - 10.0.16.253` mit der Anzahl der Adressen (`250 IPs`). Der Standard-Router ist mit einem Router-Symbol markiert. |
+| **IP-Adresse** | Die Adresse oder ein Bereich freier Adressen wie `10.0.16.12 - 10.0.19.254` mit der Anzahl der Adressen (`1011 IPs`). Der Standard-Router ist mit einem Router-Symbol markiert. |
 | **Konfiguration** | Ein farbiger Balken und der Status, zum Beispiel **Statisch zugewiesen**, ein DHCP-Eintragstyp oder **Nicht konfiguriert** für freie Adressen. |
 | **Objekte** | Das Objekt, dem die Adresse zugeordnet ist, mit Link dorthin. |
 
@@ -152,8 +153,10 @@ Bedienelemente über der Tabelle:
 - **Hinzufügen +** öffnet den Dialog **IP-Adresse hinzufügen**.
 - **Zuweisung aufheben** hebt die Zuordnung der markierten Adressen auf. Der Button ist deaktiviert, bis Sie eine zugeordnete Adresse markieren.
 - **Alle IP-Adressen ⌄** filtert die Tabelle: **Alle IP-Adressen**, **Zugewiesene IP-Adressen**, **Nicht zugewiesene IP-Adressen**.
-- **Bereiche erweitern** zeigt jede freie Adresse als eigene Zeile; **Bereiche gruppieren** fasst aufeinanderfolgende freie Adressen wieder zu einer Zeile zusammen.
+- **Bereiche aufklappen** zeigt jede freie Adresse als eigene Zeile; **Bereiche gruppieren** fasst aufeinanderfolgende freie Adressen wieder zu einer Zeile zusammen.
 
+Die Tabelle ist numerisch nach IP-Adresse sortiert, zum Beispiel 10.0.16.2 vor 10.0.16.10.
+Sie umfasst das ganze Netz bis zur letzten nutzbaren Adresse.
 Unter der Tabelle stehen die Anzahl der Ergebnisse, die Blätterfunktion und die Auswahl der Seitengröße.
 
 ### Adresse zuordnen
@@ -203,6 +206,7 @@ Auf der Objektdetailseite hat ein Netzwerk-Objekt diese Kategorien:
     Objekte anderer Klassen, zum Beispiel einer selbst angelegten Klasse *Supernetwork*, erscheinen nicht auf der Seite Netzwerke, auch wenn ihr Name wie ein Netzwerk aussieht.
 - Eine Adresse kann je Netzwerk nur einmal zugeordnet werden.
 - Die Statistik zählt belegte Adressen gegen die Größe des Netzwerks; Netzwerk- und Broadcast-Adresse zählen nicht als nutzbar.
+    Übersicht, Bereich **Nutzungsdetails** und Spalte **Gesamtnutzung** zeigen für ein Netzwerk dieselben Zahlen.
 
 ## Weiterführende Informationen
 

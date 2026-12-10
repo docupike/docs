@@ -9,8 +9,6 @@ Diese Seite erklärt, wie Sie Mandanten anlegen, umbenennen und löschen, wie Si
 ## Benötigtes Recht
 
 Zum Verwalten von Mandanten benötigen Sie das Recht **Verwalten** in der Methode **Mandanten** (Thema **i-doit up**), siehe [Rechte und Berechtigungen](rights-and-permissions.md).
-Die Anzahl der Mandanten begrenzt die Metrik **Mandanten** Ihrer Lizenz; ist die Grenze erreicht, ist **Neuer Mandant** deaktiviert, siehe [Lizenzen](licenses.md#wenn-ein-limit-erreicht-ist).
-Zum Umbenennen eines Mandanten ist außerdem die Lizenzmetrik **Rechteverwaltung** nötig.
 
 ## Die Seite Mandanten
 

@@ -3,7 +3,7 @@
 The dark bar at the top of every page holds the main navigation, the tenant switcher, and the menus for history, help, language, display density, and your account.
 This page describes each element from left to right.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`js/src/containers/NavigationTop.js` and the components it uses, `src/App/config/routes/spa.yaml`, `AddonBundle`, `WorldsAndIslandsBundle`, `ReportBundle` routes) and the documentation instance (4.0.0-rc.4, 10.12.2026). The documentation instance has a bought license, so the Upgrade button is not visible in the screenshot. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`js/src/containers/NavigationTop.js` and the components it uses, `src/App/config/routes/spa.yaml`, `AddonBundle`, `WorldsAndIslandsBundle`, `ReportBundle` routes) and the documentation instance (4.0.0-rc.4, 10.12.2026). -->
 
 ![The i-doit up top bar from left to right: the i-doit up logo, the tenant switcher with "Default" and "Tenant", the menus Inventory, Reporting, Worlds and Add-ons, then on the right History with a clock icon, the help icon (question mark), the language selection EN, the View Mode Menu icon and the round avatar with the letter A.](../../img/user/basics/top-bar.png)
 
@@ -29,11 +29,12 @@ Click it to search for and switch to another tenant.
 
 ![The opened Inventory menu with the entries Finder, Locations and Networks.](../../img/user/basics/top-bar-inventory.png)
 
+If the instance runs with the variable `DOCU_LEGACY_ADDONS_ENABLED`, the menu also contains **Data Protection**, a legacy add-on, see [Data protection](../gdpr.md).
+
 ## Reporting
 
 **Reporting** opens a menu with **Report Manager**, see [Report Manager](../reporting/report-manager.md).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): The entries "Data Protection" (Inventory) and "Documents Creator" (Reporting) of earlier versions are teaser routes of the legacy add-on section. In 4.0 they only exist if the server variable `DOCU_LEGACY_ADDONS_ENABLED` is set (default `false`, `config/packages/parameters.yaml`). Martin to decide whether the documentation mentions them at all. -->
+If the instance runs with the variable `DOCU_LEGACY_ADDONS_ENABLED`, the menu also contains **Documents Creator**, a legacy add-on, see [Documents Creator](../documents-creator.md).
 
 ## Worlds
 
@@ -45,12 +46,6 @@ The entry is shown only if at least one world is available to you; opening world
 
 **Add-ons** opens a menu with the installed add-ons that have their own pages, for example **DMS**, see [Documents (DMS)](../dms.md).
 Installing and configuring add-ons is described in [Add-on management](../../admin/addons.md).
-
-## Upgrade
-
-For a free or evaluation subscription, the purple **Upgrade** button opens the **Licenses** page, see [Licenses](../../admin/licenses.md#the-upgrade-button).
-The button is shown only to users with the right **Manage Licenses**.
-It is hidden while a grace period or expiry banner is shown and for bought subscriptions.
 
 ## History
 
@@ -103,4 +98,3 @@ The round avatar at the far right shows the first letter of your name and opens 
 - [User menu](user-menu.md)
 - [Quick tours](quick-tours.md)
 - [Your profile](profile.md)
-- [Licenses](../../admin/licenses.md)

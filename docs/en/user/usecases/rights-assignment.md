@@ -36,12 +36,13 @@ Everything granted directly to a user, to one of the user's groups or to one of 
 There is no rule that takes access away again.
 More background: [Rights and permissions](../../admin/rights-and-permissions.md) and [Permissions](../../admin/permissions.md).
 
-!!! warning "The default role user can already read everything"
+!!! tip "Check the permissions of roles"
 
-    A new installation contains the role **user** with the permission **Read** on **All Objects** (scope *All Objects*, tenant *All tenants*).
-    Because permissions add up, a user who has this role, directly or through a user group, can read every object.
-    For the restricted groups in this use case, do not assign the role **user**, or change its permissions first.
-    You can check this on **Settings > User management > Permissions**.
+    Roles carry permissions, too.
+    Because permissions add up, a user receives every permission of the roles assigned to them directly or through a user group.
+    Before you assign a role to a restricted group, check the permissions of the role on **Settings > User management > Permissions** with the filter **User / Role / Group**.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: which permissions the default role user is meant to have after installation. The observed default is listed as a finding. -->
 
 ### Required rights
 
@@ -64,7 +65,7 @@ The administrator account of a new installation has **All rights**.
 2. Click **New user group**.
 3. Enter **Accounting** as **Name**.
     **Role**, **Users** and **Description** are optional.
-    Leave **Role** empty, see the warning above.
+    Leave **Role** empty, so that the group receives only the permissions of this use case, see the tip above.
 4. Click **Save**.
 
 [![Dialog Create new user group with the name Accounting](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)
@@ -215,7 +216,7 @@ If the group should also create new servers or archive and delete them, add a se
 
 ## Pitfalls
 
-- **Additive model:** a single broader permission, for example from the role **user**, overrides every restriction in practice. Check all permissions of a user's groups and roles with the filter **User / Role / Group** on the **Permissions** page.
+- **Additive model:** a single broader permission, for example from a role, overrides every restriction in practice. Check all permissions of a user's groups and roles with the filter **User / Role / Group** on the **Permissions** page.
 - **Rights are separate:** permissions do not open functions. Report Manager, CSV import (**Import > Process**) or settings pages need the matching right.
 - **Tenants:** permissions with the scope **Specific Object** or **Objects in location** always belong to the current tenant. For several tenants, create one permission per tenant.
 - **No edit:** an existing permission cannot be changed. Delete it with the trash icon and create a new one.

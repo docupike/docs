@@ -16,16 +16,16 @@ Die [Klassenreferenz](class-reference/index.md) listet die Kategorien jeder Stan
 Auf der [Objektdetailseite](object-details.md) listet die Seitenleiste die Kategorien des Objekts unter **Alle Kategorien**, neben jedem Namen die Zahl der Einträge.
 Verwandte Kategorien können unter einer Überschrift gruppiert sein, zum Beispiel **Speicher** mit _Controller_, _Geräte_ und _Volumes_.
 
-## Einzelwert- und Mehrwert-Kategorien {#einwertige-vs-mehrwertige-kategorien}
+## Einwertige und mehrwertige Kategorien { #einwertige-vs-mehrwertige-kategorien }
 
 | Art | Enthält | Dargestellt als | Beispiele |
 |---|---|---|---|
-| **Einzelwert** (single-value) | Einen Satz Werte pro Objekt | Formular mit einem Feld je Attribut | _Allgemein_, _Formfaktor_, _Modell_, _Standort_ |
-| **Mehrwert** (multi-value) | Beliebig viele Einträge pro Objekt | Tabelle mit einer Zeile je Eintrag | _CPU_, _Speicher_, _IP-Netzwerk_, _Kontakte_ |
+| **Einwertig** (single-value) | Einen Satz Werte pro Objekt | Formular mit einem Feld je Attribut | _Allgemein_, _Formfaktor_, _Modell_, _Standort_ |
+| **Mehrwertig** (multi-value) | Beliebig viele Einträge pro Objekt | Tabelle mit einer Zeile je Eintrag | _CPU_, _Speicher_, _IP-Netzwerk_, _Kontakte_ |
 
-Wie Sie beide Arten bearbeiten, erklärt die Objektdetailseite: [Einzelwert-Kategorien](object-details.md#einzelwert-kategorien) und [Mehrwert-Kategorien](object-details.md#mehrwert-kategorien).
+Wie Sie beide Arten bearbeiten, erklärt die Objektdetailseite: [Einwertige Kategorien](object-details.md#einzelwert-kategorien) und [Mehrwertige Kategorien](object-details.md#mehrwert-kategorien).
 
-![Die Mehrwert-Kategorie CPU eines Servers mit den Buttons New entry, Delete, Columns und Filters und einer Tabelle mit zwei Intel-Prozessoren in den Spalten Vendor, Model, Clock speed, Cores und Threads.](../../img/user/basics/object-details-multi-value.png)
+![Die mehrwertige Kategorie CPU eines Servers mit den Buttons New entry, Delete, Columns und Filters und einer Tabelle mit zwei Intel-Prozessoren in den Spalten Vendor, Model, Clock speed, Cores und Threads.](../../img/user/basics/object-details-multi-value.png)
 
 ## Attribute
 
@@ -43,8 +43,8 @@ Alle folgenden Einstellungen werden für Ihr Benutzerkonto gespeichert und gelte
 | Was | Wo | Wie |
 |---|---|---|
 | Kategorien in der Seitenleiste | Zahnrad **Kategorien bearbeiten** neben **Übersicht** | Haken entfernen, **Bestätigen**. Siehe [Kategorien ein- und ausblenden](object-details.md#kategorien-ein-und-ausblenden). |
-| Attribute in einer Einzelwert-Kategorie | Zahnrad **Attribute konfigurieren** neben dem Namen der Kategorie | Haken entfernen, damit Attribute hinter **Zeigen** verschwinden, **Bestätigen**. Siehe [Angezeigte Attribute wählen](object-details.md#angezeigte-attribute-wahlen). |
-| Spalten einer Mehrwert-Kategorie | **Spalten** über der Tabelle | Siehe [Preset-Konfiguration](../finder/preset-configuration.md). |
+| Attribute in einer einwertigen Kategorie | Zahnrad **Attribute konfigurieren** neben dem Namen der Kategorie | Haken entfernen, damit Attribute hinter **Anzeigen** verschwinden, **Bestätigen**. Siehe [Angezeigte Attribute wählen](object-details.md#angezeigte-attribute-wahlen). |
+| Spalten einer mehrwertigen Kategorie | **Spalten** über der Tabelle | Siehe [Preset-Konfiguration](../finder/preset-configuration.md). |
 | Lieblingsattribute | Stern neben dem Attribut | Siehe [Favoriten](favorites.md#lieblingsattribute). |
 | Spalten im Finder | Spalten-Voreinstellung des Finders | Siehe [Preset-Konfiguration](../finder/preset-configuration.md). |
 

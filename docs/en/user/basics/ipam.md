@@ -6,7 +6,7 @@ The **Networks** page gives you a tree of all networks of the tenant, their usag
 
 For the per-object category that records the addresses of a server, client, or other device, see [IP networking](ip-networking.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`NetworkBundle`, `js/src/pages/Network`, translations `NetworkBundle/Resources/translations`) and the documentation instance (4.0.0-rc.4, 10.12.2026). The sample data contain only one Network object with a network definition ("Clients Arbeitsplätze"); its network definition says /22, but the grouped IP list and the header end at 10.0.16.254 (see findings for development). The screenshots should be retaken with consistent sample data and a second network as subnetwork. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`NetworkBundle`, `js/src/pages/Network`, translations `NetworkBundle/Resources/translations`) and the documentation instance (4.0.0-rc.4, 10.12.2026). The screenshots ipam-overview.png, ipam-donut.png, and ipam-network-detail.png must be retaken once the sample data contain a second network as subnetwork and the address range, sorting, and usage figures of the network view match the behaviour described here (findings in R3-G2). -->
 
 ## Open the Networks page
 
@@ -65,7 +65,7 @@ A table of all networks in the selected entry:
 | **Network definition** | Network address and prefix, for example `10.0.16.0/22`. |
 | **Description** | Description of the Network object. |
 | **Address range** | First and last address of the network. |
-| **Usage total** | Used addresses and size of the network, for example `2/1K`. |
+| **Usage total** | Used addresses and size of the network, for example `3/1K`. |
 | **Usage %** | Used addresses as a percentage. |
 
 Above the table:
@@ -114,6 +114,7 @@ On a page with the button **New network +**, the key `n` opens the same dialog.
 
 Click a network in the tree, or the arrow in the **Actions** column, to open its detail page.
 The header shows the object name, the class, and the address range, for example *Network (10.10.10.0 - 10.10.10.255)*.
+The range runs from the network address to the last address of the network, as given by the network address and the subnet mask.
 The icon next to the name opens the object's [details page](object-details.md) with all categories.
 
 The detail page has three tabs:
@@ -125,7 +126,7 @@ The detail page has three tabs:
 Below each tab, the panel **Usage details** shows the table **Usage of IP addresses** (rows **Total**, **In DHCP scopes**, **Not in DHCP scopes**) next to a donut chart of the same values.
 Use **Hide** and **Show** to collapse and expand the panel.
 
-![The panel "Usage details" of a network: the table "Usage of IP addresses" with the rows Total (251 addresses, 2 used, < 1%), In DHCP scopes and Not in DHCP scopes, and next to it a donut chart of the same values with the legend "Not in DHCP scopes".](../../img/user/basics/ipam-donut.png)
+![The panel "Usage details" of a network: the table "Usage of IP addresses" with the rows Total, In DHCP scopes and Not in DHCP scopes, each with total, used, and usage in percent, and next to it a donut chart of the same values with the legend "Not in DHCP scopes".](../../img/user/basics/ipam-donut.png)
 
 ![The detail page of the network "Clients Arbeitsplätze (10.0.16.0/22)" with the tab IP addresses: the buttons Add and Unassign, the filter "All IP addresses" and "Expand ranges", a table with the default router 10.0.16.1 (router icon), the addresses 10.0.16.10 and 10.0.16.11 assigned statically to PC-GF-001 and NB-MOBIL-001, and grouped free ranges; below it the panel "Usage details" with table and donut chart.](../../img/user/basics/ipam-network-detail.png)
 
@@ -143,7 +144,7 @@ The same table appears in the tab **IP addresses** of the detail page and in the
 |---|---|
 | (check box) | Selects rows for **Unassign**. |
 | **Actions** | The pencil opens the dialog **Edit IP assignment**. |
-| **IP address** | The address, or a range of free addresses such as `10.0.16.3 - 10.0.16.253` with the number of addresses (`250 IPs`). The default router is marked with a router icon. |
+| **IP address** | The address, or a range of free addresses such as `10.0.16.12 - 10.0.19.254` with the number of addresses (`1011 IPs`). The default router is marked with a router icon. |
 | **Configuration** | A colored bar and the status, for example **Statically assigned**, a DHCP entry type, or **Not configured** for free addresses. |
 | **Objects** | The object the address is assigned to, with a link to it. |
 
@@ -154,6 +155,8 @@ Controls above the table:
 - **All IP addresses ⌄** filters the table: **All IP addresses**, **Assigned IP addresses**, **Unassigned IP addresses**.
 - **Expand ranges** shows every free address as its own row; **Group ranges** groups consecutive free addresses into one row again.
 
+The table is sorted numerically by IP address, for example 10.0.16.2 before 10.0.16.10.
+It covers the whole network, up to the last usable address.
 The number of results is shown below the table, with paging and a selector for the page size.
 
 ### Assign an address
@@ -203,6 +206,7 @@ On the object's details page, a Network object has these categories:
     Objects of other classes, for example a class *Supernetwork* you created yourself, do not appear on the Networks page even if their name looks like a network.
 - An address can only be assigned once per network.
 - The statistics count used addresses against the size of the network; network and broadcast address are not counted as usable.
+    The overview, the panel **Usage details**, and the column **Usage total** show the same figures for a network.
 
 ## Further readings
 

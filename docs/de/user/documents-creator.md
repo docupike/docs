@@ -8,6 +8,10 @@ lang: de
 
 <!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar: Das Add-on Documents Creator ist auf der Doku-Instanz nicht installiert (`GET /api/v2/addon` listet nur das DMS-Add-on), und sein Code ist nicht Teil des i-doit-up-Repositorys. Inhalt unverändert bis auf den Menünamen (die obere Navigation heißt in 4.0 „Reporting“). Auf einer Instanz mit dem Add-on zu prüfen. -->
 
+!!! note "Alt"
+    Der Documents Creator ist ein Alt-Add-on.
+    Es ist nur sichtbar, wenn die Instanz mit eingeschalteter Variable `DOCU_LEGACY_ADDONS_ENABLED` betrieben wird (Standard: aus).
+
 Der Documents Creator wandelt Ihre Dokumentationsdaten in benutzerfreundliche PDF-Dokumente um. So erreichen Sie ein vielfältiges Publikum, von technisch versierten Stakeholdern bis hin zu weniger digital versierten Entscheidungsträgern.
 
 Die Dokumente können als Dokumentationsgrundlage für Audits, Konformitätsprüfungen und Kundenberichte dienen.

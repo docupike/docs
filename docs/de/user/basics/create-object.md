@@ -12,9 +12,7 @@ Sie brauchen die Berechtigung, Objekte der Klasse anzulegen: eine Berechtigung m
 Siehe [Berechtigungen](../../admin/permissions.md).
 
 - Fehlt diese Berechtigung für alle Klassen, öffnet i-doit up den Dialog nicht und zeigt _Eingeschränkte Berechtigungen_ mit dem Text _Sie können das Objekt aufgrund eingeschränkter Berechtigungen nicht erstellen_.
-- Dürfen Sie Objekte einer Klasse anlegen, aber nicht lesen, warnt i-doit up: _Sie haben keine Leseberechtigung für die ausgewählte Klasse. Daher können Sie Ihre erstellten Objekte nicht sehen._.
-
-Das Anlegen von Objekten ist nicht durch die Lizenz beschränkt.
+- Dürfen Sie Objekte einer Klasse anlegen, aber nicht lesen, warnt i-doit up: _Sie haben keine Leseberechtigung für die ausgewählte Klasse. Daher können Sie Ihre erstellten Objekte nicht sehen._
 
 ## Dialog öffnen
 

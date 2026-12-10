@@ -7,12 +7,10 @@ Fehlt im Standardmodell ein Konzept, kann ein Administrator eine **benutzerdefin
 Diese Seite beschreibt, wie Sie eine Klasse anlegen und welche Einstellungen eine Klasse hat.
 Das Löschen von Klassen und die Verwaltung von Kollektionen beschreibt [Klassen und Kollektionen verwalten](class-collection-management.md).
 
-## Voraussetzungen
+## Benötigtes Recht
 
-- **Recht:** Sie benötigen das Recht **Klassen verwalten** (_Manage Classes_) in den Rechten **CMDB**, siehe [Rechte und Berechtigungen](rights-and-permissions.md).
-    Die Seite **Einstellungen > CMDB-Konfiguration > Klassen** ist nur mit diesem Recht erreichbar.
-- **Lizenz:** Neue Klassen sind durch die Metrik **Benutzerdefinierte Klassen** begrenzt, siehe [Lizenzen](licenses.md#metriken-von-i-doit-up).
-    Ist das Limit erreicht, ist **Neue Klasse** deaktiviert.
+Sie benötigen das Recht **Klassen verwalten** (_Manage Classes_) in den Rechten **CMDB**, siehe [Rechte und Berechtigungen](rights-and-permissions.md).
+Die Seite **Einstellungen > CMDB-Konfiguration > Klassen** ist nur mit diesem Recht erreichbar.
 
 ## Klassenliste öffnen
 
@@ -43,7 +41,7 @@ Der Reiter **Details** enthält die Einstellungen der Klasse, der Reiter **Stati
 
 ![Die Klasse Server in den Einstellungen. Die Liste links zeigt die Klassen mit Symbol und Anzahl der Kategorien; Server ist ausgewählt. Die Details zeigen den Button Delete, die Reiter Details und Statistics, die Felder Location Class („Disable“) und Collections („Hardware“), den Abschnitt „Table columns“ mit den Buttons Edit und Reset default und einer Vorschautabelle sowie die Liste „Containing categories (19)“ mit dem Button Add category. Die Vorschautabelle ist von einer Ladeanzeige überdeckt.](../img/admin/cmdb-classes.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Auf der Doku-Instanz bleibt die Vorschau der Tabellenspalten im Headless-Browser von einer Ladeanzeige überdeckt (mehrere Versuche, 30 Sekunden). In einem normalen Browser prüfen und den Screenshot neu aufnehmen, falls es ein Artefakt ist; sonst ist es ein Fehler, siehe Befunde. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Screenshot neu aufnehmen: Seine Vorschautabelle ist von einer Ladeanzeige überdeckt (siehe Befunde). -->
 
 | Feld | Beschreibung |
 |---|---|
@@ -52,7 +50,7 @@ Der Reiter **Details** enthält die Einstellungen der Klasse, der Reiter **Stati
 | **Standortklasse** | **Wird als Standort verwendet**: Objekte dieser Klasse können Standort anderer Objekte sein, zum Beispiel Etagen oder Racks, siehe [Standorte](../user/basics/locations.md). **Deaktivieren**: Objekte dieser Klasse können kein Standort sein. |
 | **Kollektionen** | Die Kollektionen, zu denen die Klasse gehört. Eine Klasse ohne Kollektion ist für Benutzer verborgen. |
 | **Tabellenspalten** | Die Standardspalten der Objektliste dieser Klasse, siehe [Tabellenspalten](#tabellenspalten). |
-| **Enthält Kategorien (n)** | Die Kategorien der Klasse, siehe [Kategorien zuordnen oder entfernen](#kategorien-zuordnen-oder-entfernen). |
+| **Enthaltene Kategorien (n)** | Die Kategorien der Klasse, siehe [Kategorien zuordnen oder entfernen](#kategorien-zuordnen-oder-entfernen). |
 
 Bei Klassen, die i-doit up mitbringt, werden **Titel** und **Symbol** nicht angezeigt und lassen sich nicht ändern.
 
@@ -87,7 +85,7 @@ Eine Benachrichtigung bestätigt _Tabellenspalten der Klasse … wurden aktualis
 
 ## Kategorien zuordnen oder entfernen
 
-Die Liste **Enthält Kategorien (n)** zeigt die Kategorien, die Objekte dieser Klasse haben.
+Die Liste **Enthaltene Kategorien (n)** zeigt die Kategorien, die Objekte dieser Klasse haben.
 
 **Kategorien hinzufügen:**
 

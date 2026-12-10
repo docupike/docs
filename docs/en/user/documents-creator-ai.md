@@ -8,6 +8,10 @@ lang: en
 
 <!-- REVIEW (`cpm358`, 2026-12-10): not verifiable in round 2: the Documents Creator add-on is not installed on the documentation instance (`GET /api/v2/addon` lists only the DMS add-on). Open point: the text names the right "Use AI features", the alt text of the rights screenshot names the entry "Use AI"; the exact label is to be checked on an instance with the add-on. -->
 
+!!! note "Legacy"
+    The Documents Creator, including its AI functions, is a legacy add-on.
+    It is only visible if the instance is operated with `DOCU_LEGACY_ADDONS_ENABLED` switched on (default: off).
+
 The [Documents Creator](documents-creator.md) can use an AI model to draft a whole document from a short description, to add a chapter to an existing document, and to improve a text you already wrote.
 The generated chapters are regular chapters with Markdown sections, so you edit, reorder, and export them like any other content.
 Everything the AI wrote stays marked as such, in the document overview, in the editor, and in the PDF.
@@ -28,7 +32,6 @@ The AI never changes CMDB data.
 The AI functions appear only when both conditions are met:
 
 - **AI is available for your instance.**
-    In i-doit up cloud, AI is part of your plan.
     On a self-hosted instance, the Documents Creator service is configured with an OpenAI-compatible endpoint, see [Configure AI on a self-hosted instance](#configure-ai-on-a-self-hosted-instance).
 - **You hold the right _Use AI features_** of the Documents Creator.
 

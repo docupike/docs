@@ -3,7 +3,7 @@
 Die dunkle Leiste am oberen Rand jeder Seite enthält die Hauptnavigation, den Mandantenwechsler und die Menüs für Verlauf, Hilfe, Sprache, Darstellungsdichte und Ihr Benutzerkonto.
 Diese Seite beschreibt jedes Element von links nach rechts.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`js/src/containers/NavigationTop.js` und die dort verwendeten Komponenten, Routen in `src/App/config/routes/spa.yaml`, `AddonBundle`, `WorldsAndIslandsBundle`, `ReportBundle`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Doku-Instanz hat eine gekaufte Lizenz, daher ist der Button Upgrade auf dem Bild nicht zu sehen. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`js/src/containers/NavigationTop.js` und die dort verwendeten Komponenten, Routen in `src/App/config/routes/spa.yaml`, `AddonBundle`, `WorldsAndIslandsBundle`, `ReportBundle`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). -->
 
 ![Die obere Leiste von i-doit up von links nach rechts: das i-doit-up-Logo, der Mandantenwechsler mit „Default“ und „Tenant“, die Menüs Inventory, Reporting, Worlds und Add-ons, rechts History mit Uhr-Symbol, das Hilfe-Symbol (Fragezeichen), die Sprachauswahl EN, das Symbol des View Mode Menu und der runde Avatar mit dem Buchstaben A.](../../img/user/basics/top-bar.png)
 
@@ -31,15 +31,16 @@ Klicken Sie darauf, um einen anderen Mandanten zu suchen und zu ihm zu wechseln.
 
 ![Das geöffnete Menü Inventory mit den Einträgen Finder, Locations und Networks.](../../img/user/basics/top-bar-inventory.png)
 
+Läuft die Instanz mit der Variablen `DOCU_LEGACY_ADDONS_ENABLED`, enthält das Menü zusätzlich **Data Protection**, ein Alt-Add-on, siehe [Data Protection](../gdpr.md).
+
 ## Reporting
 
 **Berichte** öffnet ein Menü mit dem **Berichtsmanager**, siehe [Report Manager](../reporting/report-manager.md).
+Läuft die Instanz mit der Variablen `DOCU_LEGACY_ADDONS_ENABLED`, enthält das Menü zusätzlich **Documents Creator**, ein Alt-Add-on, siehe [Documents Creator](../documents-creator.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Einträge „Data Protection“ (Inventory) und „Documents Creator“ (Reporting) früherer Versionen sind Teaser-Routen des alten Add-on-Bereichs. In 4.0 gibt es sie nur, wenn die Servervariable `DOCU_LEGACY_ADDONS_ENABLED` gesetzt ist (Vorgabe `false`, `config/packages/parameters.yaml`). Entscheidung Martin, ob die Doku sie überhaupt erwähnt. -->
+## Welten
 
-## Worlds
-
-**Worlds** öffnet die erste Welt, auf die Sie Zugriff haben, zum Beispiel die [Lizenz-Welt](../license-world-and-island.md).
+**Welten** öffnet die erste Welt, auf die Sie Zugriff haben, zum Beispiel die [Lizenz-Welt](../license-world-and-island.md).
 Siehe [Welten und Inseln](../worlds-and-islands.md).
 Der Eintrag erscheint nur, wenn Ihnen mindestens eine Welt zur Verfügung steht; das Öffnen von Welten setzt das Recht **Zugriff auf alle Welten** voraus.
 
@@ -48,13 +49,7 @@ Der Eintrag erscheint nur, wenn Ihnen mindestens eine Welt zur Verfügung steht;
 **Add-ons** öffnet ein Menü mit den installierten Add-ons, die eigene Seiten haben, zum Beispiel **DMS**, siehe [Dokumente (DMS)](../dms.md).
 Wie Sie Add-ons installieren und konfigurieren, beschreibt die [Add-on-Verwaltung](../../admin/addons.md).
 
-## Upgrade
-
-Bei einem kostenlosen Abonnement oder einem Testabonnement öffnet der violette Button **Upgrade** die Seite **Lizenzen**, siehe [Lizenzen](../../admin/licenses.md#der-button-upgrade).
-Der Button erscheint nur für Benutzer mit dem Recht **Lizenzen verwalten**.
-Er ist ausgeblendet, solange ein Banner zu Karenzzeit oder Ablauf angezeigt wird, und bei gekauften Abonnements.
-
-## Verlauf {#history}
+## Verlauf { #history }
 
 **Verlauf** öffnet ein Popup mit der Überschrift **Zuletzt geändert**.
 Es listet die drei letzten Änderungen im aktiven Mandanten, jeweils mit Art der Änderung (zum Beispiel *Daten gesetzt:*), Objekt, Benutzer und Zeitpunkt.
@@ -105,4 +100,3 @@ Der runde Avatar ganz rechts zeigt den ersten Buchstaben Ihres Namens und öffne
 - [Benutzermenü](user-menu.md)
 - [Schnelltouren](quick-tours.md)
 - [Ihr Profil](profile.md)
-- [Lizenzen](../../admin/licenses.md)

@@ -9,7 +9,7 @@ Die Einstellungen gelten für Ihr Benutzerkonto in jedem Mandanten und auf jedem
 ## Seite öffnen
 
 Öffnen Sie das [Benutzermenü](user-menu.md) (Avatar oben rechts), wählen Sie **Einstellungen** und dann in der Seitenleiste in der Gruppe **Einstellungen** den Eintrag **Profil**.
-Jeder Benutzer kann die Seite öffnen; sie setzt kein Recht voraus.
+Jeder Benutzer kann die Seite öffnen und seine eigenen Einstellungen ändern; sie setzt kein Recht voraus.
 
 ## Sprache und Region
 
@@ -21,7 +21,7 @@ Die Karte **Sprache und Region** zeigt diese Einstellungen:
 | **Sprache** | **Browserstandard**, **English**, **Deutsch**. Mit **Browserstandard** verwendet i-doit up die Sprache Ihres Browsers. | Die Standardsprache der Installation. |
 | **Datumsformat** | `dd.MM.yy`, `dd/MM/yyyy`, `d/M/yyyy`, `M/d/yyyy`, `dd.MM.yyyy`, `dd-MM-yyyy`, `yyyy/M/d`, `yyyy.MM.dd`, `yyyy-MM-dd`. Jede Option zeigt das heutige Datum als Beispiel, zum Beispiel *2026-12-10 - yyyy-MM-dd*. | `yyyy-MM-dd` |
 | **Zeitformat** | `HH:mm` (24 Stunden) oder `hh:mm a` (12 Stunden mit am/pm). | `HH:mm` |
-| **Nummernformat** | *100.000,00*, *100,000.00*, *100 000.00*, *100 000,00* (Tausendertrennzeichen und Dezimaltrennzeichen). | *100.000,00* |
+| **Zahlenformat** | *100.000,00*, *100,000.00*, *100 000.00*, *100 000,00* (Tausendertrennzeichen und Dezimaltrennzeichen). | *100.000,00* |
 
 ![Die Seite Profile in den Einstellungen von i-doit up: links die Seitenleiste der Einstellungen mit ausgewähltem Eintrag Profile, rechts die Karte „Language and region“ mit Time zone UTC, Language English, Date format „2026-12-10 - yyyy-MM-dd“, Time format „09:36 - HH:mm“ und Number format „100.000,00“.](../../img/user/basics/profile-page.png)
 
@@ -35,13 +35,6 @@ Die Karte **Sprache und Region** zeigt diese Einstellungen:
 ![Die Einstellung „Date format“ im Bearbeitungsmodus: die geöffnete Liste der Datumsformate, jedes mit dem heutigen Datum als Beispiel, der aktuelle Wert „2026-12-10 - yyyy-MM-dd“ hervorgehoben, neben dem Feld die Buttons Häkchen (speichern) und × (verwerfen).](../../img/user/basics/profile-edit.png)
 
 Die Sprache lässt sich auch mit der Sprachauswahl in der [oberen Leiste](top-bar.md#sprache) ändern; beide ändern dieselbe Einstellung.
-
-!!! note "Bearbeiten nur mit dem Recht Benutzer bearbeiten"
-    In i-doit up 4.0 erscheinen die Buttons **Bearbeiten** auf der Seite Profil nur für Benutzer mit dem Recht **Benutzer bearbeiten** (Benutzerverwaltung).
-    Benutzer ohne dieses Recht sehen ihre Einstellungen, können sie hier aber nicht ändern.
-    Die Sprachauswahl in der oberen Leiste funktioniert für jeden Benutzer.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): `Setting.js` setzt `canEdit = useHasRight('docu/users/edit-users')` für alle Profileinstellungen, während `onChangeLanguage` (obere Leiste) die Einstellung `locale` ohne diese Prüfung schreibt. Als Befund an die Entwicklung gemeldet; Entscheidung Martin, ob der Hinweis in der Doku bleibt oder das Verhalten vor dem Release geändert wird. -->
 
 ## Name, E-Mail-Adresse und Passwort
 

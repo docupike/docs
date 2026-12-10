@@ -32,24 +32,22 @@ Die erste Tour, die Sie überhaupt sehen, beginnt mit einer Begrüßungsseite (*
 Nach der Tour oder wenn Sie sie überspringen, verweist eine letzte Seite *Eine letzte Sache* auf die Dokumentation und auf **Anleitung erkunden**; Sie schließen sie mit **Bestätigen**.
 Die Begrüßungsseite erscheint nur einmal je Benutzer.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Die letzte Seite sagt „Just click on the person icon in the upper right corner and press explore guide“. In 4.0 liegt der Explore guide im Hilfe-Menü (Fragezeichen-Symbol), nicht im Benutzermenü hinter dem Avatar (`OnboardingMenu.js`, `UserMenu.js`). An die Entwicklung gemeldet; der Text hier beschreibt den tatsächlichen Ort. -->
-
 ## Die Touren
 
 | Tour | Öffnet sich auf | Seiten |
 |---|---|---|
 | **Finder** | [Finder](../finder/finder.md) | *Assets in Kollektionen gruppieren*, *Assets dokumentieren: Klassen und Kategorien*, *i-doit up befüllen: Import, API und neue Objekte*, *Vorhandenes Objekt bearbeiten* |
-| **Objektdetails** | [Objektdetailseite](object-details.md) jedes Objekts (außer der Lizenz-Kategorie) | *Details deiner Assets*, *Favoriten*, *Widgets und Werkzeuge* |
-| **Lizenz** | Kategorie **Lizenz Batches** eines Lizenz-Objekts | *Lizenzdaten anpassen*, *Lizenzhistorie erfassen* |
+| **Objektdetails** | [Objektdetailseite](object-details.md) jedes Objekts (außer der Lizenz-Kategorie) | *Details Ihrer Assets*, *Favoriten*, *Widgets und Werkzeuge* |
+| **Lizenz** | Kategorie **Lizenz-Batches** eines Lizenz-Objekts | *Lizenzdaten anpassen*, *Lizenzhistorie erfassen* |
 | **Berichte** | [Report Manager](../reporting/report-manager.md) und Berichtsseiten | *Bericht erstellen*, *Bericht ausführen* |
 | **Einstellungen** | Jede Seite unter **Einstellungen** | *Die Datenstruktur von i-doit up anpassen*, *Benutzer, Rollen und Benutzergruppen verwalten*, *Rechte und Berechtigungen zuweisen* |
-| **Documents Creator** | Seiten des Add-ons Documents Creator | *Benutzerfreundliche Dokumente erstellen*, *Gestalte deine Dokumente*, *Dokumente an andere senden* |
+| **Documents Creator** | Seiten des Add-ons Documents Creator | *Benutzerfreundliche Dokumente erstellen*, *Gestalten Sie Ihre Dokumente*, *Dokumente an andere senden* |
 | **Data Protection** | Seiten des Add-ons Data Protection | *DSGVO-konformes Datenschutzmanagement* |
 
-Die Touren **Documents Creator** und **Data Protection** öffnen sich nur, wenn das Add-on in Ihrer Installation verfügbar ist.
+Die Touren **Documents Creator** und **Data Protection** gehören zu Alt-Add-ons; sie öffnen sich nur, wenn die Instanz mit der Variablen `DOCU_LEGACY_ADDONS_ENABLED` läuft.
 Die Standortansicht, die Seite Netzwerke und die Welten haben keine Tour.
 
-## Eine Tour nachlesen: Explore guide
+## Eine Tour nachlesen: Anleitung erkunden
 
 1. Klicken Sie in der [oberen Leiste](top-bar.md#hilfe) auf das Fragezeichen-Symbol.
 2. Wählen Sie **Anleitung erkunden**.

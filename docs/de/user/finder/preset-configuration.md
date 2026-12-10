@@ -8,10 +8,12 @@ Das aktive Preset steht im Dropdown über der Tabelle, zum Beispiel **Default-Pr
 
 ## Rechte
 
-Um Presets zu wechseln oder Ihre eigenen Custom presets anzulegen, zu ändern, umzubenennen und zu löschen, ist kein Recht erforderlich.
-Die API-Routen für Benutzer-Presets (`/api/v2/preset/user`, `/api/v2/preset/{id}`) prüfen kein Recht.
+Jeder Benutzer wechselt Presets und verwaltet seine eigenen benutzerdefinierten Presets: anlegen, ändern, umbenennen und löschen.
+Der Rechtebereich **Ansichten und Designs** enthält das Recht **Verwalten**.
 
-Die Spalten des Presets **Default-Preset** einer Klasse legt ein Administrator in den Einstellungen der Klasse fest, siehe [Spalten des Class default](#spalten-des-class-default).
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: Welche Aktionen das Recht „Ansichten und Designs > Verwalten“ (`docu/views/manage`) erlauben oder einschränken soll (benutzerdefinierte Presets, Spalten des Default-Presets, gespeicherte Suchen). Bis zur Entscheidung neutral beschrieben; das beobachtete Verhalten steht als Finding in der Befundliste. -->
+
+Die Spalten des Presets **Default-Preset** einer Klasse legt ein Administrator in den Einstellungen der Klasse fest, siehe [Spalten des Default-Presets](#spalten-des-class-default).
 
 ## Aktives Preset wechseln
 
@@ -28,7 +30,7 @@ Das Dropdown enthält:
 
 | Eintrag | Bedeutung |
 |---|---|
-| **Preset hinzufügen** | Speichert die aktuellen Spalten als neues Custom preset unter einem Namen (Dialog **Preset hinzufügen**, Feld **Preset Name**). |
+| **Preset hinzufügen** | Speichert die aktuellen Spalten als neues benutzerdefiniertes Preset unter einem Namen (Dialog **Preset hinzufügen**, Feld **Preset-Name**). |
 | **Default-Preset** | Die Standardspalten der Klasse. |
 | **Benutzerdefinierte Presets** | Ihre eigenen Presets, oder _Noch keine benutzerdefinierten Presets_. |
 
@@ -45,9 +47,9 @@ Der Seitenbereich **Preset konfigurieren** öffnet sich am rechten Rand der Seit
 
 | Element | Bedeutung |
 |---|---|
-| Name und Typ des Presets | Der Name des Presets und darunter **Class default** oder **Benutzerdefiniertes Preset** |
-| Stift-Symbol (**Preset umbenennen**) | Benennt ein Custom preset um. Beim Class default ist es deaktiviert: _Das Default-Preset kann nicht umbenannt werden._ |
-| Papierkorb-Symbol (**Löschen**) | Löscht ein Custom preset nach der Rückfrage _Preset löschen?_ (_Das Preset wird permanent gelöscht. Diese Aktion kann nicht rückgängig gemacht werden._, Button **Ja, löschen**). Beim Class default ist es deaktiviert: _Das Entfernen des Default-Presets einer Klasse ist nicht erlaubt._ |
+| Name und Typ des Presets | Der Name des Presets und darunter **Default-Preset** oder **Benutzerdefiniertes Preset** |
+| Stift-Symbol (**Preset umbenennen**) | Benennt ein benutzerdefiniertes Preset um. Beim Default-Preset ist es deaktiviert: _Das Default-Preset kann nicht umbenannt werden._ |
+| Papierkorb-Symbol (**Löschen**) | Löscht ein benutzerdefiniertes Preset nach der Rückfrage _Preset löschen?_ (_Das Preset wird permanent gelöscht. Diese Aktion kann nicht rückgängig gemacht werden._, Button **Ja, löschen**). Beim Default-Preset ist es deaktiviert: _Das Entfernen des Default-Presets einer Klasse ist nicht erlaubt._ |
 | **Alle Attribute** | Schränkt die Listen auf die Attribute einer Klasse ein. |
 | **Nach Attributen suchen** | Filtert beide Listen nach Namen. |
 
@@ -73,11 +75,11 @@ Die rechte Liste **Spalten in der Tabelle (n)** zeigt die Spalten der Tabelle in
 
 | Button | Wirkung |
 |---|---|
-| **Speichern unter** | Speichert die Spalten als neues Custom preset unter einem Namen. |
-| **Aktualisieren** | Speichert die Änderungen im aktiven Custom preset. Beim Class default ist er deaktiviert (_Standard preset kann nicht geändert werden._). |
+| **Speichern unter** | Speichert die Spalten als neues benutzerdefiniertes Preset unter einem Namen. |
+| **Aktualisieren** | Speichert die Änderungen im aktiven benutzerdefinierten Preset. Beim Default-Preset ist er deaktiviert (_Das Default-Preset kann nicht geändert werden._). |
 | **Schließen** | Schließt den Seitenbereich. Nicht gespeicherte Änderungen werden mit _Nicht gespeicherte Änderungen_ markiert. |
 
-Wenn Sie die Spalten des Class default ändern, zeigt der Seitenbereich den Hinweis _Sie können Änderungen am Default als eigenes Preset speichern._: Speichern Sie sie mit **Speichern unter**.
+Wenn Sie die Spalten des Default-Presets ändern, zeigt der Seitenbereich den Hinweis _Sie können Änderungen am Default als eigenes Preset speichern._: Speichern Sie sie mit **Speichern unter**.
 
 ## Typischer Ablauf: eigene Spalten für eine Klasse
 
@@ -89,7 +91,7 @@ Wenn Sie die Spalten des Class default ändern, zeigt der Seitenbereich den Hinw
 
 Das neue Preset erscheint im Preset-Dropdown unter **Benutzerdefinierte Presets** und lässt sich in [Suche speichern](saved-views.md) unter **Voreinstellung für** wählen.
 
-## Spalten des Class default
+## Spalten des Default-Presets { #spalten-des-class-default }
 
 Die Spalten von **Default-Preset** für eine Klasse legen Sie in den Einstellungen der Klasse fest:
 **Einstellungen > CMDB-Konfiguration > Klassen**, öffnen Sie die Klasse und klicken Sie neben ihren Tabellenspalten auf **Bearbeiten**.
@@ -97,8 +99,6 @@ Der Dialog **Tabellenspalten bearbeiten** funktioniert wie der oben beschriebene
 **Zurücksetzen** setzt die Spalten nach der Rückfrage _Tabellenspalten auf den Standard zurücksetzen?_ auf den Standard der Klasse zurück.
 Die Änderung gilt für alle Benutzer.
 Siehe [Klassen und Kollektionen verwalten](../../admin/class-collection-management.md).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Klasseneinstellungen wurden auf der Doku-Instanz nicht geöffnet (Bereich einer anderen Gruppe); Bezeichnungen aus `presets.manageAttributes.editPresetModal.*` und `presets.manageAttributes.resetClassPreset.*`. Welches Recht zum Bearbeiten der Class-default-Spalten nötig ist: Die Route `PUT /api/v2/class/{id}/columns` hat keinen `_rights`-Eintrag; die Einstellungsseite selbst ist vermutlich auf „Manage Classes“ beschränkt. Noch zu prüfen. -->
 
 ## Siehe auch
 

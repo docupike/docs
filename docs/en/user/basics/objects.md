@@ -35,8 +35,6 @@ You change the state for one object in the **Edit** menu of the [object details 
 i-doit up asks for confirmation before it changes the state.
 You need the permission for the object lifecycle, see [Permissions](../../admin/permissions.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): the 4.0 interface offers no action to remove deleted objects permanently ("Delete forever", status 5 `purge`, is commented out in `shared/modules/Ranking/consts/index.js`), although the right "Purge" (`rights.right.cmdb.purge`) exists. Whether and how deleted objects are purged is a question for Martin and development. -->
-
 ## Lifecycle stage
 
 The lifecycle stage is a required attribute in the category _General_.

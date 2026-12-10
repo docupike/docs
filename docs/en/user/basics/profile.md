@@ -9,7 +9,7 @@ The settings apply to your user account in every tenant and on every device.
 ## Open the page
 
 Open the [user menu](user-menu.md) (avatar at the top right), choose **Settings**, and then **Profile** in the group **Settings** of the sidebar.
-Every user can open the page; it needs no right.
+Every user can open the page and change their own settings; it needs no right.
 
 ## Language and region
 
@@ -35,13 +35,6 @@ The card **Language and region** shows these settings:
 ![The setting "Date format" in edit mode: the opened list with the date formats, each with today's date as an example, the current value "2026-12-10 - yyyy-MM-dd" highlighted, and next to the field the buttons check mark (save) and × (discard).](../../img/user/basics/profile-edit.png)
 
 The language can also be changed with the language selection in the [top bar](top-bar.md#language); both change the same setting.
-
-!!! note "Edit only with the right Edit users"
-    In i-doit up 4.0, the **Edit** buttons on the Profile page are shown only to users with the right **Edit users** (user management).
-    Users without this right see their settings but cannot change them here.
-    The language selection in the top bar works for every user.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): `Setting.js` sets `canEdit = useHasRight('docu/users/edit-users')` for all profile settings, while `onChangeLanguage` (top bar) writes the setting `locale` without this check. Reported to development as a finding; Martin to decide whether the note stays in the documentation or the behavior is changed before the release. -->
 
 ## Name, e-mail address, and password
 

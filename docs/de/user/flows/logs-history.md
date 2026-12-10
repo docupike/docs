@@ -16,8 +16,7 @@ Der Status einer Ausführung ist einer dieser Werte:
 - **Übersprungen**: Eine Bedingung war nicht erfüllt.
 - **Fehler**: Eine Aktion ist fehlgeschlagen.
 
-Ausführungen im Testmodus beschreiben, was passiert wäre, zum Beispiel "Would create object …".
-Diese Beschreibungen sind auch in der deutschen Oberfläche englisch.
+Ausführungen im Testmodus beschreiben, was passiert wäre, zum Beispiel, dass ein Objekt erstellt worden wäre.
 
 Die Filterleiste bietet ein Suchfeld und Filter für **Status**, **Aktion**, **Ausgelöst am** (heute, diese Woche, dieser Monat oder ein Zeitraum), **Flow**, **Ausgelöst von**, **Auslöser** und **Details**.
 Die Filter der Logs werden zurückgesetzt, wenn Sie die Ansicht verlassen.

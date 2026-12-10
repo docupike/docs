@@ -67,20 +67,26 @@ See [Widgets](#widgets).
 
 Click the arrow next to **Edit** to open the menu with all actions for this object.
 
-![The open menu of the Edit button. Under the heading Edit the entries Edit, Duplicate, and Change class; under the heading Change state the entries Restore, Archive, and Delete.](../../img/user/basics/object-details-edit-menu.png)
+![The open menu of the Edit button of the active server SRV-RZ01-U01, upper part: under the heading Edit the entries Edit, Duplicate, and Change class.](../../img/user/basics/object-details-edit-menu.png)
 
 | Entry | What it does |
 |---|---|
 | **Edit** | Opens the edit view, in which you change the attribute values of the object; the same view opens for bulk editing in the Finder, see [Bulk actions](../finder/bulk-actions.md). |
 | **Duplicate** | Opens the dialog **Duplicate _name_**, which creates a copy of the object. With **Duplicate all Object Categories** you decide whether the categories are copied as well. Some categories cannot be copied because of technical dependencies; the dialog says so. |
 | **Change class** | Gives the object another class. Categories that the new class does not have are not deleted; their content stays hidden until the categories are assigned to the class. |
-| **Restore** | Sets the documentation state to **Active**. |
+| **Restore** | Sets the documentation state to **Active**. Only for archived or deleted objects. |
 | **Archive** | Sets the documentation state to **Archived**. |
 | **Delete** | Sets the documentation state to **Deleted**. |
 
-Before i-doit up changes the state, it asks for confirmation, for example _Archive object?_ with the button **Yes, archive**.
+Below the heading **Change state**, the menu offers the states the object does not have yet:
 
-<!-- REVIEW (`cpm358`, 2026-12-10): on the documentation instance, the Edit menu of an active object also offers "Restore" (screenshot object-details-edit-menu.png). `useStatusItems` in `shared/modules/Ranking/consts/hooks.js` hides only the current state; the object page apparently does not pass it. Whether this is intended is a question for development, see findings. -->
+| Current state | Entries under **Change state** |
+|---|---|
+| **Active** | **Archive**, **Delete** |
+| **Archived** | **Restore**, **Delete** |
+| **Deleted** | **Restore**, **Archive** |
+
+Before i-doit up changes the state, it asks for confirmation, for example _Archive object?_ with the button **Yes, archive**.
 
 To change the state you need the permission for the object lifecycle (**Object lifecycle: create, archive, restore and delete**), see [Permissions](../../admin/permissions.md).
 Archived objects cannot be edited; restore them first.
@@ -141,7 +147,7 @@ The centre shows the entries as a table:
 | Star in the column header | Adds the attribute to your favorites. |
 | Arrow icon in a row | Opens the entry. |
 
-If the category has no entries yet, the table shows a prompt such as _There are no IP networking for this object defined yet. Let’s create one._
+If the category has no entries yet, the table says that the object has no entries in this category yet and offers to create one.
 The number of entries and the page navigation are below the table.
 
 ## Show and hide categories

@@ -54,6 +54,8 @@ Use it to answer the question _Who can read or change this object?_ without sear
 
 ![Tools > Permissions of the server SRV-RZ01-U01 with the heading "Permissions on object" and an icon that opens the permission settings. The table has the columns "User / Role / Group", Scope, Scope Details, Permission, and Category and lists three permissions: admin with All Objects and All permissions, admin with Object lifecycle and Create, Delete, and user with All Objects and Read. Below the table "3 permissions".](../../img/user/basics/object-tools-permissions.png)
 
+<!-- REVIEW (`cpm358`, 2026-12-10, round 3): retake object-tools-permissions.png once the column Scope Details stays empty for scopes without details (finding in R3-G2). -->
+
 ### Requirements
 
 You need the right **Manage Permissions** in the **Administration** rights.
@@ -65,14 +67,12 @@ Without it, the page shows _No permission_.
 |---|---|
 | **User / Role / Group** | Who the permission is granted to. |
 | **Scope** | What the permission covers, for example **All Objects**, **Objects in class**, **Objects in location (and Sublocations)**, **Specific Object**, **Own created objects**, or **Object lifecycle**. |
-| **Scope Details** | The class, location, or object of the scope. |
+| **Scope Details** | The class, location, or object of the scope. Scopes without details, such as **All Objects** or **Object lifecycle**, have no value here. |
 | **Permission** | The operations, for example **Read**, **Edit**, **Create**, **Delete**, **Archive / Delete / Restore**, or **All permissions**. |
 | **Category** | The category the permission is limited to; _n / a_ if it applies to all categories. |
 
 The table is read-only.
 To add or change permissions, click the icon next to the heading; it opens **Settings > User management > Permissions** in a new tab, see [Permissions](../../admin/permissions.md).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): on the documentation instance the column "Scope Details" shows "No permission" with a prohibition icon for the scopes "All Objects" and "Object lifecycle", which have no details (screenshot object-tools-permissions.png). This reads like a denied permission. Question for development, see findings. -->
 
 ## Relations
 

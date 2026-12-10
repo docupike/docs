@@ -91,8 +91,7 @@ Solange ein Flow im Testmodus ist:
 - löst sein Auslöser wie gewohnt aus,
 - werden seine Bedingungen wie gewohnt geprüft,
 - werden seine Aktionen nur simuliert: Nichts wird erstellt, aktualisiert, eingestuft, gesendet oder aufgerufen,
-- wird jede Ausführung mit einer Beschreibung dessen, was passiert wäre, in die Logs geschrieben, zum Beispiel "Would create object …".
-    Diese Beschreibung ist auch in der deutschen Oberfläche englisch.
+- wird jede Ausführung mit einer Beschreibung dessen, was passiert wäre, in die Logs geschrieben, zum Beispiel, dass ein Objekt erstellt worden wäre.
 
 Um einen Flow in den Testmodus zu versetzen, wählen Sie bei einem aktiven oder inaktiven Flow im Menü **Weitere Aktionen** den Eintrag **In Testmodus wechseln** oder nach dem Speichern im Dialog **Testen** und bestätigen Sie **Flow in Testmodus versetzen?**.
 Aus dem Testmodus heraus können Sie den Flow aktivieren oder deaktivieren.

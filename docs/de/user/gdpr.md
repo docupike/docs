@@ -7,13 +7,13 @@ lang: de
 
 # :bootstrap-data-protection: Data Protection
 
-<!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar: Das Add-on Data protection ist auf der Doku-Instanz nicht installiert (`GET /api/v2/addon` listet nur das DMS-Add-on), und sein Code ist nicht Teil des i-doit-up-Repositorys. Inhalt unverändert. Offene Punkte: (1) Der Abschnitt „Rechte“ nennt Herunterladen, Dokumente verwalten und Mailings verwalten, also die Rechte des Documents Creator; die Rechte des Datenschutz-Add-ons sind zu prüfen. (2) Die Wege `Finder → Data protection` und `Inventory → Data protection` sowie die Aussagen zu Testphase und Paketen (Premium, Pro) sind gegen 4.0 und die aktuelle Preisliste zu prüfen (Martin). -->
+<!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar: Das Add-on Data protection ist auf der Doku-Instanz nicht installiert (`GET /api/v2/addon` listet nur das DMS-Add-on), und sein Code ist nicht Teil des i-doit-up-Repositorys. Inhalt unverändert. Offene Punkte: (1) Der Abschnitt „Rechte“ nennt Herunterladen, Dokumente verwalten und Mailings verwalten, also die Rechte des Documents Creator; die Rechte des Datenschutz-Add-ons sind zu prüfen. (2) Die Wege `Finder → Data protection` und `Inventory → Data protection` sind gegen 4.0 zu prüfen. -->
+
+!!! note "Alt"
+    Data Protection ist ein Alt-Add-on.
+    Es ist nur sichtbar, wenn die Instanz mit eingeschalteter Variable `DOCU_LEGACY_ADDONS_ENABLED` betrieben wird (Standard: aus).
 
 Die **Datenschutz-Grundverordnung (DSGVO)** legt detaillierte Anforderungen für Unternehmen und Organisationen zur Erhebung, Speicherung und Verwaltung personenbezogener Daten fest. Sie gilt für europäische Organisationen, die personenbezogene Daten von Personen in der EU verarbeiten, sowie für Organisationen außerhalb der EU, die sich an Personen mit Wohnsitz in der EU richten. Weitere Informationen finden Sie auf der [offiziellen Website](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm) der EU.
-
-!!! info "Das Datenschutz-Add-on ist für alle **Test**-Nutzer 30 Tage lang verfügbar."
-
-!!! success "Für **Premium**- und **Pro**-Nutzer ist es uneingeschränkt verfügbar."
 
 Risiken und Maßnahmen müssen ebenfalls dokumentiert werden. Maßnahmen für die Risiken können dann in der Organisation gespeichert werden. Zusätzlich kann der Status der Umsetzung der Maßnahmen und eine Überprüfung eingesehen werden.
 

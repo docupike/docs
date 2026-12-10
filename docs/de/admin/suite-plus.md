@@ -42,14 +42,14 @@ Die Seite besteht aus einer einzigen Tabelle.
 
 | Spalte | Anmerkungen |
 |---|---|
-| **Aktionen** | Pro Zeile ein **Sync**-Symbol. In der aktuellen Version nicht klickbar: das Symbol erscheint immer im deaktivierten Zustand; siehe *Sync* weiter unten. |
+| **Aktionen** | Pro Zeile ein **Sync**-Symbol, siehe *Sync* weiter unten. |
 | **Unternehmen** | Der Mandant, den die Zeile repräsentiert. Ein vertikaler Farbbalken links zeigt den Bridge-Status an: **grün** bedeutet *verbunden und letzter Sync erfolgreich*. |
 
 Eine dritte, bewusst leere Spalte ist für zukünftige Indikatoren reserviert.
 
 ## Sync
 
-Die aktuelle Version bietet **keinen** manuellen Sync. Das Sync-Symbol in der Spalte *Aktionen* ist permanent deaktiviert (Mauszeiger zeigt "nicht erlaubt"), und die Seite enthält kein anderes Element, das einen Sync starten würde.
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: ob der Button Sync einen manuellen Sync startet. In der bisher beschriebenen Version war er immer deaktiviert (siehe Befunde). -->
 
 Der Sync läuft im Tagesbetrieb komplett über Webhooks:
 
@@ -58,7 +58,7 @@ Der Sync läuft im Tagesbetrieb komplett über Webhooks:
 - Anlage, Änderung und Löschung von Benutzern und Mandanten fließen in beide Richtungen (die zugehörigen Webhooks werden bei der Installation des Bridge-Add-ons registriert).
 
 Solange die Bridge verbunden ist, sollten Sie nie manuell synchronisieren müssen.
-Sollte Ihr Mandant trotzdem aus dem Tritt geraten, wenden Sie sich an Ihren i-doit GmbH-Ansprechpartner.
+Sollte Ihr Mandant trotzdem aus dem Tritt geraten, wenden Sie sich an den i-doit-Support unter [help@i-doit.com](mailto:help@i-doit.com).
 
 ## Sprung zum Suite+-Objekt
 
@@ -111,9 +111,9 @@ Die Bridge übergibt bei jedem Datenabruf das Locale (zum Beispiel `_locale=de` 
 
 ## Wenn der Suite+-Eintrag fehlt
 
-Die Sidebar-Gruppe *Suite+* wird vom Bridge-Add-on beigesteuert und ist nur auf Mandanten sichtbar, für die die Bridge lizenziert ist.
+Die Sidebar-Gruppe *Suite+* wird vom Bridge-Add-on beigesteuert und ist nur auf Mandanten sichtbar, für die die Bridge eingerichtet ist.
 Zeigt Ihr Mandant die Gruppe nicht, liefert die URL oben *Page not found*; siehe [Leere Zustände](../user/basics/empty-states.md).
-Zum Aktivieren der Bridge wenden Sie sich an Ihren i-doit GmbH-Ansprechpartner; die zugrunde liegende Verbindung (Endpunkt-URL, Credentials) wird *nicht* von dieser Seite aus konfiguriert.
+Die zugrunde liegende Verbindung (Endpunkt-URL, Credentials) wird *nicht* von dieser Seite aus konfiguriert.
 
 ## Siehe auch
 

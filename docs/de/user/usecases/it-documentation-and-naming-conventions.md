@@ -75,7 +75,7 @@ Diese Funktionen von i-doit up unterstützen eine Namenskonvention:
 | Klassen und Collections | Die Klasse sagt bereits, was ein Objekt ist (zum Beispiel **Drucker**). Ein Präfix wie `PRT-` im Namen ist daher optional, hilft aber außerhalb von i-doit up, etwa auf Etiketten oder im DNS. |
 | Standortbaum | Der Standort wird in der Kategorie **Standort** dokumentiert, siehe [Standorte](locations.md). Ein Standortkürzel im Namen (zum Beispiel `HQ-EG`) ist für Etiketten nützlich, maßgeblich bleibt aber der Baum. |
 | Suche und Finder-Filter | Finden Objekte über jeden Teil des Namens; die Filter im Finder grenzen das Ergebnis nach Klasse oder Attribut ein, siehe [Finder](../finder/finder.md). |
-| [Attributvalidierung](../../admin/attribute-validation.md) | Administratoren können Regeln für Attributwerte festlegen, zum Beispiel eine **Regulärer Ausdruck** oder **Als eindeutig markieren**. Prüfen Sie, ob Ihre Lizenz die Attributvalidierung enthält. |
+| [Attributvalidierung](../../admin/attribute-validation.md) | Administratoren können Regeln für Attributwerte festlegen, zum Beispiel eine **Regulärer Ausdruck** oder **Als eindeutig markieren**. |
 
 Die Musterdaten dieser Dokumentation verwenden Namen wie `PC-GF-001` (Client des Geschäftsführungsbüros), `Drucker VER-01` (Drucker im Verwaltungsbüro) oder `HQ - EG` (Erdgeschoss der Hauptverwaltung).
 

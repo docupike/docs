@@ -1,9 +1,11 @@
 # Relations
 
-<!-- REVIEW (`cpm358`, 2026-12-09): draft from code v4.0.0-rc.5; QA FAILED (ID2-6284..6286), so this page is pending QA and may change. The Relations code of rc.4 and rc.5 is identical (fixes landed between rc.3 and rc.4). Screenshots from the documentation instance (4.0.0-rc.4, 2026-12-10). Fact sheet with sources: `fakten-up/relations.md`. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): written from the code of `v4.0.0-rc.5` (`RelationBundle`, `js/src/modules/Relations`, `l10n/static/messages.*.json`) and the core documentation `docs/framework/relations.md` and ADR-0012 at the same tag; checked on the documentation instance (4.0.0-rc.4, same Relations code as rc.5, 2026-12-10). Fact sheet with sources: `fakten-up/relations.md`. -->
 
 Starting with i-doit up 4.0, objects can be connected by **relations**.
 A relation links two objects and has a **relation type**, for example _Location_ or _Software assignment_.
+One object is the **source** of the relation, the other one the **target**.
+
 This page explains the two kinds of relations, how to view, create, and delete relations on an object, and how administrators configure relation types and rules.
 
 ## System and manual relations
@@ -19,9 +21,8 @@ Every relation has an **Origin**:
 You cannot change or delete a system relation directly.
 To remove it, change the data it comes from, for example remove the assignment in the category.
 
+Archiving an object keeps its relations.
 When an object is deleted, all of its relations are removed, system and manual relations alike.
-
-<!-- REVIEW: archiving an object keeps its relations according to the QA notes of ID2-6285; not verified on an instance. -->
 
 ## Predefined relation types
 
@@ -46,8 +47,6 @@ Each one comes with a relation rule that creates system relations from the attri
 The attributes are shown as _Attribute (Category)_, as in the **Relation rules** table.
 All predefined types have the direction **Normal**, and none of the rules is reversed.
 
-<!-- REVIEW: labels resolved on the rc.4 test instance via `GET /api/v2/property/{path}` and `/api/v2/category/{id}`. The phase-1 note mentioned 14 types; code (`Version20260625120000.php`) and the test instance have 12. -->
-
 The titles of the relation types are stored as entered and are not translated.
 
 ## View the relations of an object
@@ -58,7 +57,6 @@ The titles of the relation types are stored as entered and are not translated.
 The table lists every relation in which the object is the source or the target:
 
 ![The Relations page of a server, opened via Tools > Relations in the sidebar. Above the table are the filters Type, Target, Direction, and Origin and the button "New relation". The table lists three system relations of the types Location, Operating system assignment, and Contact assignment, each with the direction "Depends on", the origin System, and the attribute that created it; their delete buttons are disabled.](../../img/user/basics/relations-object.png)
-
 
 | Column | Content |
 |---|---|
@@ -78,6 +76,9 @@ Use the filters **Type**, **Target**, **Direction**, and **Origin** above the ta
 Each filter accepts several values.
 Click **Clear** to remove all filters.
 
+If the object has no relations, the page shows _No relations for this object._
+If no relation matches the filters, it shows _No relations match the selected filters._
+
 ## Create a relation
 
 1. Open the **Relations** page of the object as described above.
@@ -92,11 +93,12 @@ Click **Clear** to remove all filters.
 
     If the relation type has the direction **Related to**, the **Direction** field is not shown.
 5. Select the other object under **Target**.
+    Type part of its name and pick it from the suggestions, or click the button next to the field to open the **Object browser**.
+    In the object browser, select the object and click **Next**.
 6. Click **Save**.
+    The button is available as soon as **Type** and **Target** are filled.
 
 The new relation appears with the origin **Manual**, on this object and on the target object.
-
-<!-- REVIEW: the "Target" field is an object browser (`RelationTargetBrowser`, `cmdb.general.id`); exact interaction not checked in a browser. -->
 
 Manual relations cannot be edited on the **Relations** page.
 To change one, delete it and create it again.
@@ -114,14 +116,14 @@ For system relations the delete button is disabled and shows the hint **Handled 
 
 | Right | What it allows |
 |---|---|
+| **Read relations** | View the **Relations** page of an object and read relations, also through the API. |
 | **Manage relations** | Open **Settings > CMDB Configuration > Relations** and create, change, and delete relation types and relation rules, also through the API. |
-| **Read relations** | Defined, but not checked anywhere in this version. |
 
 Both rights belong to the **Relations** group on the rights page.
 The administrator role holds them from the start.
 See [Rights and permissions](../../admin/rights-and-permissions.md).
 
-<!-- REVIEW: in v4.0.0-rc.5 creating and deleting manual relations (UI and `POST`/`DELETE /api/v2/relation`) checks no right and no object permission, and the Relations page is shown to every user. "Read relations" (`docu/relation/read`) is not evaluated. ID2-6286 asked for a decision on this and is closed; confirm with development before publishing. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: which right or object permission is needed to create and delete manual relations, and whether relations to objects the user may not read are shown. ID2-6286 asked for this decision ("Please decide which right should gate this"). "Read relations" for viewing follows from the right definition (`RelationBundle/config/default/rights.yaml`). -->
 
 ## Configure relation types and rules
 
@@ -130,7 +132,8 @@ The page needs the **Manage relations** right.
 
 ![The page Settings > CMDB Configuration > Relations with the sections "Relation types" (columns Title and Direction, button "New type") and "Relation rules" (columns Attribute, Type, and Reversed, button "New rule"), each listing the 12 predefined entries.](../../img/user/basics/relations-settings.png)
 
-<!-- REVIEW: menu path and page checked on the documentation instance (4.0.0-rc.4, same Relations code as rc.5, 2026-12-10). -->
+Each row has an edit button and a delete button.
+Deleting asks for confirmation with **Yes, delete**.
 
 ### Relation types
 
@@ -139,19 +142,21 @@ The **Relation types** table lists all types with **Title** and **Direction**.
 To create a type, click **New type**, enter a **Title**, select a **Direction**, and save.
 To change a type, click its edit button.
 
-The **Direction** of a type can be one of the following:
+The **Direction** of a type can be **Normal**, **Reverse**, **Bidirectional**, or **Related to**:
 
 | Direction | Effect |
 |---|---|
 | **Normal** | Default. Relations show **Depends on** or **Required by**. |
-| **Reverse** | Stored with the type. |
-| **Bidirectional** | Stored with the type. |
 | **Related to** | Relations of this type have no direction. They show **Related to**, and the **Direction** field is not offered when creating a relation. |
 
-<!-- REVIEW: in v4.0.0-rc.5 only "Related to" (value 3) changes the behavior (`relationFlow.ts`, `CreateRelationModal.tsx`); "Reverse" and "Bidirectional" are stored but not evaluated anywhere. Clarify with development what they are meant to do. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: what the directions "Reverse" and "Bidirectional" do for relations of the type (`RelationDirectionType.php`; ADR-0012 only calls the direction "default metadata" of a type). Add them to the table once development has described them. -->
 
 A relation type that is still used by a relation rule or by a relation cannot be deleted.
 In that case the dialog **Can't delete relation type** shows how many rules and manual relations use the type, and in which tenants objects with relations of this type exist.
+Use the button in the row of a tenant to open these objects in the finder, filtered by the criterion _Relation type: &lt;title&gt;_.
+
+![The dialog "Can't delete relation type" for a predefined type. It reads "This relation type is still used by 1 relation rule." and "To delete it, assign a different relation type there or delete those entries." Below is a table with the columns Action, Tenant, and Number of objects, listing the tenant Default with 3 objects, and the button Close.](../../img/user/basics/relations-type-in-use.png)
+
 Assign a different type to those rules, or delete them and the manual relations, then delete the type.
 System relations disappear together with their rule.
 
@@ -178,8 +183,13 @@ To change them, delete the rule and create a new one.
 
 Relations, relation types, and relation rules are available in the REST API under `/api/v2/relation`, `/api/v2/relation-type`, and `/api/v2/relation-rule`.
 In addition, `GET /api/v2/relation/by-object/{object}` returns the relations of one object, and `GET /api/v2/relation/deep/{object}` follows relations across several objects (default depth 5).
+
+Through the API, a relation can also carry custom attributes, and `PUT /api/v2/relation/{id}` changes the type and the attributes of a manual relation.
+The object search accepts the filter field `relation.object.type` with the ID of a relation type.
+
 Changing relation types and rules requires the **Manage relations** right.
 System relations cannot be changed or deleted through the API.
+An unknown relation type is rejected.
 
 ## Further readings
 

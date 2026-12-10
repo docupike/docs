@@ -3,7 +3,7 @@
 <!-- REVIEW (`cpm358`, 2026-12-10): neu geschrieben aus dem Code von `4.0.0-rc.5` (`js/src/modules/CmdbConfiguration`, `routes/settings/cmdb.yaml`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Gegenüber der vorigen Fassung korrigiert: Die Klassenliste hat die Gruppen „In collection“ und „Without collection“ (nicht drei Gruppen), die Listeneinträge zeigen keine Kollektions-Tags, die Texte der Löschdialoge, und das Symbol einer Klasse lässt sich nur bei benutzerdefinierten Klassen ändern. Dialoge wurden geöffnet und mit Cancel oder Close geschlossen; nichts wurde gespeichert oder gelöscht, daher stammen die Erfolgsmeldungen aus den Übersetzungsschlüsseln. -->
 
 Der Abschnitt **CMDB-Konfiguration** der Einstellungen legt die Struktur Ihrer CMDB fest: **Kollektionen** gruppieren Klassen, **Klassen** sind die Objekttypen, und **Kategorien** enthalten die Attribute.
-Diese Seite beschreibt die drei Listenseiten und die alltäglichen Aufgaben darauf: Kollektionen anlegen und umbenennen, Klassen Kollektionen zuordnen, Kollektionen, Klassen und benutzerdefinierte Kategorien löschen.
+Diese Seite beschreibt die drei Listenseiten und die alltäglichen Aufgaben darauf: Kollektionen anlegen und umbenennen, Klassen Kollektionen zuordnen, Kollektionen, benutzerdefinierte Klassen und benutzerdefinierte Kategorien löschen.
 Wie Sie Klassen und Kategorien anlegen, steht unter [Benutzerdefinierte Klassen erstellen](custom-classes.md) und [Benutzerdefinierte Kategorien erstellen](custom-categories.md).
 Die Konzepte erklären [Klassen](../user/basics/classes.md) und [Kollektionen](../user/basics/collections.md).
 
@@ -47,7 +47,7 @@ Die Details einer Kollektion enthalten:
 |---|---|
 | **Löschen** | Löscht die Kollektion, siehe unten. |
 | **Titel** | Pflichtfeld. Bewegen Sie den Mauszeiger darüber und klicken Sie auf das Bearbeiten-Symbol, um die Kollektion umzubenennen, dann auf **Bestätigen**. |
-| **Enthält Klassen (n)** | Die Klassen der Kollektion in alphabetischer Reihenfolge. **Klasse hinzufügen +** fügt Klassen hinzu. |
+| **Enthaltene Klassen (n)** | Die Klassen der Kollektion in alphabetischer Reihenfolge. **Klasse hinzufügen +** fügt Klassen hinzu. |
 
 ### Kollektion anlegen
 
@@ -67,7 +67,7 @@ Fügen Sie ihr Klassen hinzu, wie im nächsten Abschnitt beschrieben.
 
 ![Der Dialog „Add class“ mit einem Suchfeld und der Liste „Added classes (26)“. Die Klassen der Kollektion Hardware sind angehakt, jede mit ihrem Symbol, zum Beispiel Appliance, Blade server, Client, Printer, Router und Server. Unten stehen die Buttons Confirm und Cancel.](../img/admin/cmdb-collection-add-class.png)
 
-Um eine Klasse aus der Kollektion zu entfernen, bewegen Sie den Mauszeiger in **Enthält Klassen** über die Klasse und klicken auf das runde **×**.
+Um eine Klasse aus der Kollektion zu entfernen, bewegen Sie den Mauszeiger in **Enthaltene Klassen** über die Klasse und klicken auf das runde **×**.
 Die Klasse selbst wird nicht gelöscht.
 Eine Klasse kann mehreren Kollektionen angehören; ihre Kollektionen können Sie auch an der Klasse ändern, siehe [Klassendetails](custom-classes.md#klassendetails).
 
@@ -99,7 +99,8 @@ Die Felder, die Tabellenspalten und die Kategorien einer Klasse beschreibt [Benu
 
 ### Klasse löschen
 
-Eine Klasse lässt sich nur löschen, wenn kein Objekt sie verwendet.
+Nur benutzerdefinierte Klassen lassen sich löschen; die mitgelieferten Klassen zeigen kein Papierkorbsymbol.
+Eine benutzerdefinierte Klasse lässt sich nur löschen, wenn kein Objekt sie verwendet.
 
 1. Bewegen Sie den Mauszeiger in der Liste über die Klasse und klicken Sie auf das Papierkorbsymbol, oder wählen Sie die Klasse aus und klicken Sie auf **Löschen**.
 2. i-doit up zählt die Objekte der Klasse:
@@ -110,11 +111,9 @@ Eine Klasse lässt sich nur löschen, wenn kein Objekt sie verwendet.
 
 Der Reiter **Statistiken** der Klasse zeigt, in welchen Mandanten die Objekte liegen, siehe [Statistik](custom-classes.md#statistik).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Das Papierkorbsymbol erscheint bei jeder Klasse, auch bei den mitgelieferten (`ClassificationsGroupList.js` übergibt `onDelete` für alle Einträge). Ob das Löschen einer unbenutzten Standardklasse gewollt ist, ist eine Produktfrage (Martin). -->
-
 ### Kategorie aus einer Klasse entfernen
 
-Wählen Sie die Klasse aus, bewegen Sie den Mauszeiger in **Enthält Kategorien** über die Kategorie und klicken Sie auf das runde **×**.
+Wählen Sie die Klasse aus, bewegen Sie den Mauszeiger in **Enthaltene Kategorien** über die Kategorie und klicken Sie auf das runde **×**.
 Die Kategorie wird aus dieser Klasse entfernt, die Kategorie selbst wird nicht gelöscht.
 **Allgemein** lässt sich nicht entfernen.
 Siehe [Kategorien zuordnen oder entfernen](custom-classes.md#kategorien-zuordnen-oder-entfernen).
@@ -139,9 +138,9 @@ Die Details einer Kategorie enthalten:
 
 | Element | Beschreibung |
 |---|---|
-| **Kategorie bearbeiten** | Öffnet den [Kategorie-Builder](category-builder.md). |
+| **Kategorie bearbeiten** | Öffnet eine benutzerdefinierte Kategorie im [Kategorie-Builder](category-builder.md). |
 | **Titel** | Nur bei benutzerdefinierten Kategorien. Benennen Sie die Kategorie hier oder im Kategorie-Builder um. |
-| **Kategorietyp** | **Einzelwert** oder **Mehrwert**, nur lesbar. |
+| **Kategorietyp** | **Einwertig** oder **Mehrwertig**, nur lesbar. |
 | **Konstante** | Der technische Bezeichner der Kategorie, zum Beispiel `cmdb.contract`. Er wird in der API und bei Importen verwendet. |
 | **Attribute (n)** | Die Attribute in der eingestellten Reihenfolge. Sind Attribute ausgeblendet, teilt sich die Liste in **Sichtbare Attribute** und **Verborgene Attribute**. |
 

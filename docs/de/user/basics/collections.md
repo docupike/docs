@@ -9,7 +9,7 @@ Diese Seite erklärt, wie Sie Kollektionen im Finder und in der mobilen Oberflä
 ## Standard-Kollektionen
 
 i-doit up bringt 13 Kollektionen mit:
-_Kontakt_, _Anzeigegeräte_, _Endanwendersystem_, _Hardware_, _Information_, _Infrastruktur_, _Ein-/Ausgabegerät_, _Lokation_, _Netzwerk_, _Netzwerkgerät_, _Schutzsystem_, _Software_ und _Versorgung_.
+_Kontakt_, _Anzeigegerät_, _Endanwendersystem_, _Hardware_, _Information_, _Infrastruktur_, _Ein-/Ausgabegerät_, _Standort_, _Netzwerk_, _Netzwerkgerät_, _Schutzsystem_, _Software_ und _Versorgung_.
 
 Eine Klasse kann zu mehreren Kollektionen gehören, zum Beispiel ein _Router_ zu _Hardware_ und _Netzwerkgerät_.
 Die [Klassenreferenz](class-reference/index.md) listet die Kollektionen jeder Standardklasse.

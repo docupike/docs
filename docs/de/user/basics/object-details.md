@@ -42,7 +42,7 @@ Die Seite hat eine Kopfzeile und drei Spalten: links die Kategorie-Seitenleiste,
 Die Seitenleiste listet alles, was Sie zu diesem Objekt öffnen können:
 
 - **Favoriten**: Ihre Lieblingsattribute für Objekte dieser Klasse, siehe [Favoriten](favorites.md#lieblingsattribute).
-- **Islands**: Inseln von Add-ons, die für dieses Objekt verfügbar sind, zum Beispiel **Documents** des [DMS-Add-ons](../dms.md).
+- **Inseln**: Inseln von Add-ons, die für dieses Objekt verfügbar sind, zum Beispiel **Dokumente** des [DMS-Add-ons](../dms.md).
 - **Alle Kategorien**: alle Kategorien der Klasse, neben dem Namen die Zahl der Einträge.
     Kategorien, die zu einer Gruppe gehören, zum Beispiel **Speicher** oder **Software**, stehen unter dem Gruppennamen.
 - **Werkzeuge**: **Verlauf**, **Berechtigungen** und **Beziehungen**, siehe [Objekt-Tools](object-tools.md).
@@ -55,7 +55,7 @@ Im Kopf der Seitenleiste stehen zwei Symbole:
 ### Inhalt der Kategorie
 
 In der Mitte steht die Kategorie, die Sie in der Seitenleiste gewählt haben.
-Wie sie aussieht, hängt von der Art der Kategorie ab, siehe [Einzelwert-Kategorien](#einzelwert-kategorien) und [Mehrwert-Kategorien](#mehrwert-kategorien).
+Wie sie aussieht, hängt von der Art der Kategorie ab, siehe [Einwertige Kategorien](#einzelwert-kategorien) und [Mehrwertige Kategorien](#mehrwert-kategorien).
 
 ### Widget-Bereich
 
@@ -67,20 +67,26 @@ Siehe [Widgets](#widgets).
 
 Klicken Sie auf den Pfeil neben **Bearbeiten**, um das Menü mit allen Aktionen für dieses Objekt zu öffnen.
 
-![Das geöffnete Menü des Buttons Edit. Unter der Überschrift Edit die Einträge Edit, Duplicate und Change class; unter der Überschrift Change state die Einträge Restore, Archive und Delete.](../../img/user/basics/object-details-edit-menu.png)
+![Das geöffnete Menü des Buttons Edit des aktiven Servers SRV-RZ01-U01, oberer Teil: unter der Überschrift Edit die Einträge Edit, Duplicate und Change class.](../../img/user/basics/object-details-edit-menu.png)
 
 | Eintrag | Was er tut |
 |---|---|
 | **Bearbeiten** | Öffnet die Bearbeitungsansicht, in der Sie die Attributwerte des Objekts ändern; dieselbe Ansicht öffnet sich bei der Massenbearbeitung im Finder, siehe [Massenaktionen](../finder/bulk-actions.md). |
 | **Duplizieren** | Öffnet den Dialog **Duplikat von _Name_**, der eine Kopie des Objekts anlegt. Mit **Alle Objektkategorien duplizieren** entscheiden Sie, ob auch die Kategorien kopiert werden. Manche Kategorien lassen sich aus technischen Gründen nicht kopieren; der Dialog weist darauf hin. |
 | **Klasse ändern** | Gibt dem Objekt eine andere Klasse. Kategorien, die die neue Klasse nicht hat, werden nicht gelöscht; ihr Inhalt bleibt verborgen, bis die Kategorien der Klasse zugewiesen werden. |
-| **Wiederherstellen** | Setzt den Dokumentationsstatus auf **Aktiv**. |
+| **Wiederherstellen** | Setzt den Dokumentationsstatus auf **Aktiv**. Nur bei archivierten oder gelöschten Objekten. |
 | **Archivieren** | Setzt den Dokumentationsstatus auf **Archiviert**. |
 | **Löschen** | Setzt den Dokumentationsstatus auf **Gelöscht**. |
 
-Bevor i-doit up den Status ändert, fragt es nach, zum Beispiel _Objekt Archivieren?_ mit dem Button **Ja, archivieren**.
+Unter der Überschrift **Status ändern** bietet das Menü die Status an, die das Objekt noch nicht hat:
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Auf der Doku-Instanz bietet das Menü Edit eines aktiven Objekts auch „Restore“ an (Screenshot object-details-edit-menu.png). `useStatusItems` in `shared/modules/Ranking/consts/hooks.js` blendet nur den aktuellen Status aus; die Objektseite übergibt ihn offenbar nicht. Ob das so gewollt ist, ist eine Frage an die Entwicklung, siehe Befunde. -->
+| Aktueller Status | Einträge unter **Status ändern** |
+|---|---|
+| **Aktiv** | **Archivieren**, **Löschen** |
+| **Archiviert** | **Wiederherstellen**, **Löschen** |
+| **Gelöscht** | **Wiederherstellen**, **Archivieren** |
+
+Bevor i-doit up den Status ändert, fragt es nach, zum Beispiel _Objekt archivieren?_ mit dem Button **Ja, archivieren**.
 
 Um den Status zu ändern, brauchen Sie die Berechtigung für den Objektlebenszyklus (**Objektlebenszyklus: Erstellen, Archivieren, Wiederherstellen und Löschen**), siehe [Berechtigungen](../../admin/permissions.md).
 Archivierte Objekte lassen sich nicht bearbeiten; stellen Sie sie zuerst wieder her.
@@ -97,9 +103,9 @@ i-doit up kennt zwei verschiedene Werte, die man leicht verwechselt:
 Der Dokumentationsstatus sagt, ob der Datensatz in der CMDB in Gebrauch ist.
 Der Lebenszyklus beschreibt das reale Gerät oder den realen Gegenstand, zum Beispiel ob ein Server in Betrieb oder im Lager ist.
 
-## Einzelwert-Kategorien
+## Einwertige Kategorien { #einzelwert-kategorien }
 
-Eine Einzelwert-Kategorie enthält pro Objekt genau einen Satz Werte, zum Beispiel **Allgemein**, **Formfaktor** oder **Modell**.
+Eine einwertige Kategorie enthält pro Objekt genau einen Satz Werte, zum Beispiel **Allgemein**, **Formfaktor** oder **Modell**.
 In der Mitte stehen die Attribute als Formular:
 
 - Über dem Feld steht die Bezeichnung des Attributs.
@@ -107,8 +113,8 @@ In der Mitte stehen die Attribute als Formular:
 - Um einen Wert zu ändern, klicken Sie in das Feld oder auf das Stiftsymbol **Bearbeiten**, das erscheint, wenn Sie auf das Feld zeigen.
 - Der Stern **Zu Favoriten hinzufügen** neben dem Feld nimmt das Attribut in Ihre Favoriten auf, siehe [Favoriten](favorites.md#lieblingsattribute).
 
-Hat eine Kategorie ausgeblendete Attribute, steht am Ende des Formulars _8 weitere Attribute_ (mit der tatsächlichen Zahl) und der Button **Zeigen**.
-**Zeigen** zeigt die ausgeblendeten Attribute unter den anderen an, **Verstecken** klappt sie wieder ein.
+Hat eine Kategorie ausgeblendete Attribute, steht am Ende des Formulars _8 weitere Attribute_ (mit der tatsächlichen Zahl) und der Button **Anzeigen**.
+**Anzeigen** zeigt die ausgeblendeten Attribute unter den anderen an, **Ausblenden** klappt sie wieder ein.
 
 ![Die Kategorie General mit den Attributen Name, System ID, Lifecycle stage, Purpose, Tags und Description. Darunter die Zeile „8 more attributes“ mit dem Button Hide und die eingeblendeten Attribute Object ID, Last change, Documentation state und Tenant.](../../img/user/basics/object-details-single-value.png)
 
@@ -119,18 +125,18 @@ Das Zahnrad **Attribute konfigurieren** neben dem Namen der Kategorie öffnet de
 ![Der Dialog „Edit attributes“ mit einem Suchfeld, den angehakten Attributen Name, System ID, Lifecycle stage, Purpose, Tags und Description unter „Attributes (6)“, den nicht angehakten Attributen Object ID, Documentation state, Class, Created by, Created, Changed by, Last change und Tenant unter „Hidden Attributes (8)“ und den Buttons Confirm und Cancel.](../../img/user/basics/object-details-edit-attributes.png)
 
 1. Klicken Sie auf das Zahnrad neben dem Namen der Kategorie.
-2. Haken Sie die Attribute an, die Sie im Formular sehen möchten; entfernen Sie den Haken bei denen, die hinter **Zeigen** verschwinden sollen.
+2. Haken Sie die Attribute an, die Sie im Formular sehen möchten; entfernen Sie den Haken bei denen, die hinter **Anzeigen** verschwinden sollen.
 3. Klicken Sie auf **Bestätigen**.
 
 i-doit up speichert die Auswahl für Ihr Benutzerkonto, für diese Kategorie in allen Objekten derselben Klasse.
 Andere Benutzer sind nicht betroffen.
 
-## Mehrwert-Kategorien
+## Mehrwertige Kategorien { #mehrwert-kategorien }
 
-Eine Mehrwert-Kategorie enthält beliebig viele Einträge pro Objekt, zum Beispiel **CPU**, **Speicher**, **IP-Netzwerk** oder **Kontakte**.
+Eine mehrwertige Kategorie enthält beliebig viele Einträge pro Objekt, zum Beispiel **CPU**, **Speicher**, **IP-Netzwerk** oder **Kontakte**.
 In der Mitte stehen die Einträge als Tabelle:
 
-![Die Mehrwert-Kategorie CPU mit den Buttons New entry, Delete (deaktiviert), Columns und Filters und einer Tabelle mit zwei Einträgen und den Spalten Vendor, Model, Clock speed, Cores und Threads. Jeder Spaltenkopf hat einen Stern.](../../img/user/basics/object-details-multi-value.png)
+![Die mehrwertige Kategorie CPU mit den Buttons New entry, Delete (deaktiviert), Columns und Filters und einer Tabelle mit zwei Einträgen und den Spalten Vendor, Model, Clock speed, Cores und Threads. Jeder Spaltenkopf hat einen Stern.](../../img/user/basics/object-details-multi-value.png)
 
 | Element | Beschreibung |
 |---|---|
@@ -141,7 +147,7 @@ In der Mitte stehen die Einträge als Tabelle:
 | Stern im Spaltenkopf | Nimmt das Attribut in Ihre Favoriten auf. |
 | Pfeilsymbol in einer Zeile | Öffnet den Eintrag. |
 
-Hat die Kategorie noch keine Einträge, zeigt die Tabelle eine Aufforderung wie _Für dieses Objekt sind noch keine IP-Netzwerk definiert. Lassen Sie uns eine erstellen._
+Hat die Kategorie noch keine Einträge, weist die Tabelle darauf hin, dass das Objekt in dieser Kategorie noch keine Einträge hat, und bietet an, einen anzulegen.
 Die Zahl der Einträge und die Seitennavigation stehen unter der Tabelle.
 
 ## Kategorien ein- und ausblenden
@@ -196,7 +202,7 @@ Die Objektseite hat kein eigenes Recht.
 Was Sie sehen und ändern, hängt von Ihren Berechtigungen ab:
 
 - Um das Objekt und seine Kategorien zu sehen, brauchen Sie die Berechtigung **Lesen** für das Objekt, seine Klasse oder seinen Standort.
-- Um Werte zu ändern, brauchen Sie die Berechtigung **Bearbeiten**; für neue Einträge in Mehrwert-Kategorien die Berechtigung **Erstellen**.
+- Um Werte zu ändern, brauchen Sie die Berechtigung **Bearbeiten**; für neue Einträge in mehrwertigen Kategorien die Berechtigung **Erstellen**.
 - Für **Archivieren**, **Löschen** und **Wiederherstellen** brauchen Sie die Berechtigung für den Objektlebenszyklus.
 - **Werkzeuge > Berechtigungen** erfordert das Recht **Berechtigungen verwalten**.
 

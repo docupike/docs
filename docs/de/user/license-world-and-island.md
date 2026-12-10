@@ -13,7 +13,7 @@ Die Widgets lesen die folgenden Daten Ihrer Lizenzobjekte.
 ### Klasse und Batches
 
 Eine Lizenz ist ein Objekt der Klasse **Lizenz**.
-Jede Lizenz hat einen oder mehrere Batches in der Kategorie **Lizenz Batches**.
+Jede Lizenz hat einen oder mehrere Batches in der Kategorie **Lizenz-Batches**.
 Ein Batch beschreibt einen Kauf, zum Beispiel 60 Plätze für ein Jahr.
 
 | Feld | Bedeutung |
@@ -50,10 +50,10 @@ Die Widgets **Kosten im Zeitverlauf** und **Kostenentwicklung** zeichnen ihre Ku
 
 ## Lizenz-Welt
 
-Öffnen Sie in der oberen Navigation **Worlds** und klicken Sie in der linken Seitenleiste auf **Lizenzen**.
+Öffnen Sie in der oberen Navigation **Welten** und klicken Sie in der linken Seitenleiste auf **Lizenzen**.
 Die Seite trägt den Titel **Lizenz-Welt**.
 
-Die Lizenz-Welt nutzt alle Objekte aller Klassen, die die Kategorie **Lizenz Batches** haben.
+Die Lizenz-Welt nutzt alle Objekte aller Klassen, die die Kategorie **Lizenz-Batches** haben.
 
 [![Lizenz-Welt in der Ansicht mit den Widgets Lizenzen gesamt, Plätze über alle Lizenzen, Jahreskosten gesamt, Bald ablaufende Lizenzen und weiteren](../img/screenshots/user/worlds-and-islands/world_license_dashboard.png)](../img/screenshots/user/worlds-and-islands/world_license_dashboard.png)
 
@@ -80,7 +80,7 @@ Die Spalte "Englische Oberfläche" nennt den Titel in der englischen Oberfläche
 
 ## Lizenz-Insel
 
-Öffnen Sie ein Objekt der Klasse **Lizenz** und klicken Sie in der linken Seitenleiste in der Gruppe **Islands** auf **Lizenzen**.
+Öffnen Sie ein Objekt der Klasse **Lizenz** und klicken Sie in der linken Seitenleiste in der Gruppe **Inseln** auf **Lizenzen**.
 Der Kopf zeigt Name und Status der Lizenz, ihre Klasse und eine Zusammenfassung, zum Beispiel *Begonnen am Mar 1, 2025 · Abonnement · Pro Benutzer · 70 Plätze · 2 Pakete*.
 
 Die Lizenz-Insel nutzt das geöffnete Lizenzobjekt und seine Batches.
@@ -94,7 +94,7 @@ Das Standardlayout enthält diese 12 Widgets.
 | Platznutzung | Seat usage | Belegte und freie Plätze | klein |
 | Sitzplätze pro Batch | Seat Number per Batch | Belegte und freie Plätze je Batch | mittel |
 | Gesamtplätze | Total seats | Summe der Plätze aller Batches | klein |
-| Freie Plätze | Free seats | Nicht zugewiesene Plätze mit dem Anteil freier Plätze, zum Beispiel *28.6% free* (auch in der deutschen Oberfläche englisch) | klein |
+| Freie Plätze | Free seats | Nicht zugewiesene Plätze mit dem Anteil freier Plätze, zum Beispiel *28,6 % frei* | klein |
 | Jahresgesamtkosten | Total yearly cost | Summe der jährlichen Kosten | klein |
 | Kosten pro Batch | Cost per Batch | Jährliche Kosten je Batch | mittel |
 | Platznutzung pro Team | Seat usage per team | Plätze je Team | mittel |

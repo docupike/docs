@@ -36,7 +36,7 @@ Grenzen:
 ## Duplicate
 
 **Duplizieren** funktioniert immer nur für ein Objekt.
-Sind mehrere Objekte ausgewählt, zeigt i-doit up _Es kann nicht mehr als ein Objekt gleichzeitig dupliziert werden. Bitte wählen Sie nur ein Objekt zum Duplizieren aus._
+Die Aktion steht nur zur Verfügung, wenn genau ein Objekt ausgewählt ist.
 
 ![Der Dialog „Duplicate Abteilung Finanzen“ mit dem Feld „Name“ (Pflichtfeld, vorbelegt mit „Abteilung Finanzen“), dem aktivierten Kontrollkästchen „Duplicate all Object Categories“, dem Schalter „Show Categories“ und den Buttons „Save“ und „Cancel“.](../../img/user/finder/duplicate-object.png)
 
@@ -66,7 +66,7 @@ Objekte, die Sie nicht ändern dürfen, werden ausgelassen (_Eingeschränkte Ber
 
 ## Archivieren, löschen, wiederherstellen
 
-Die Statusänderungen fragen im Dialog _Objekt {Action}?_ nach einer Bestätigung, siehe [Massenaktionen](bulk-actions.md#statusänderung-bestätigen).
+Die Statusänderungen fragen in einem Dialog nach einer Bestätigung, zum Beispiel _Objekt archivieren?_, siehe [Massenaktionen](bulk-actions.md#statusänderung-bestätigen).
 
 ## Weiterführende Informationen
 

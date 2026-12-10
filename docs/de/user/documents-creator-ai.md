@@ -8,6 +8,10 @@ lang: de
 
 <!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar: Das Add-on Documents Creator ist auf der Doku-Instanz nicht installiert (`GET /api/v2/addon` listet nur das DMS-Add-on). Offener Punkt: Der Text nennt das Recht „Use AI features“, der Alternativtext des Rechte-Bildschirmfotos den Eintrag „Use AI“; die genaue Bezeichnung ist auf einer Instanz mit dem Add-on zu prüfen. -->
 
+!!! note "Alt"
+    Der Documents Creator mit seinen KI-Funktionen ist ein Alt-Add-on.
+    Es ist nur sichtbar, wenn die Instanz mit eingeschalteter Variable `DOCU_LEGACY_ADDONS_ENABLED` betrieben wird (Standard: aus).
+
 Der [Documents Creator](documents-creator.md) kann ein KI-Modell nutzen, um aus einer kurzen Beschreibung ein ganzes Dokument zu entwerfen, einem bestehenden Dokument ein Kapitel hinzuzufügen und einen von Ihnen geschriebenen Text zu verbessern.
 Die generierten Kapitel sind gewöhnliche Kapitel mit Markdown-Abschnitten, Sie bearbeiten, sortieren und exportieren sie also wie jeden anderen Inhalt.
 Alles, was die KI geschrieben hat, bleibt als solches gekennzeichnet, in der Dokumentübersicht, im Editor und im PDF.
@@ -28,7 +32,6 @@ Die KI ändert nie CMDB-Daten.
 Die KI-Funktionen erscheinen nur, wenn beide Bedingungen erfüllt sind:
 
 - **KI ist für Ihre Instanz verfügbar.**
-    In der i-doit up Cloud ist KI Teil Ihres Tarifs.
     Auf einer selbst betriebenen Instanz ist der Dienst des Documents Creator mit einem OpenAI-kompatiblen Endpunkt konfiguriert, siehe [KI auf einer selbst betriebenen Instanz konfigurieren](#ki-auf-einer-selbst-betriebenen-instanz-konfigurieren).
 - **Sie besitzen das Recht _Use AI features_** des Documents Creator.
 

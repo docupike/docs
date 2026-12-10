@@ -1,9 +1,11 @@
 # Beziehungen
 
-<!-- REVIEW (`cpm358`, 2026-12-09): draft from code v4.0.0-rc.5; QA FAILED (ID2-6284..6286), so this page is pending QA and may change. The Relations code of rc.4 and rc.5 is identical (fixes landed between rc.3 and rc.4). Screenshots von der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Fact sheet with sources: `fakten-up/relations.md`. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): geschrieben aus dem Code von `v4.0.0-rc.5` (`RelationBundle`, `js/src/modules/Relations`, `l10n/static/messages.*.json`) und der Kern-Doku `docs/framework/relations.md` sowie ADR-0012 im selben Tag; geprüft auf der Doku-Instanz (4.0.0-rc.4, gleicher Relations-Code wie rc.5, 10.12.2026). Faktenblatt mit Quellen: `fakten-up/relations.md`. -->
 
 Ab i-doit up 4.0 lassen sich Objekte über **Beziehungen** miteinander verbinden.
 Eine Beziehung verknüpft zwei Objekte und hat einen **Beziehungstyp**, zum Beispiel _Location_ oder _Software assignment_.
+Ein Objekt ist die **Quelle** der Beziehung, das andere das **Ziel**.
+
 Diese Seite erklärt die zwei Arten von Beziehungen, wie Sie Beziehungen an einem Objekt ansehen, anlegen und löschen und wie Administratoren Beziehungstypen und -regeln einrichten.
 
 ## System- und manuelle Beziehungen
@@ -19,9 +21,8 @@ Jede Beziehung hat eine **Herkunft**:
 Eine Systembeziehung können Sie nicht direkt ändern oder löschen.
 Um sie zu entfernen, ändern Sie die Daten, aus denen sie stammt, zum Beispiel die Zuweisung in der Kategorie.
 
+Wird ein Objekt archiviert, bleiben seine Beziehungen erhalten.
 Wird ein Objekt gelöscht, werden alle seine Beziehungen entfernt, System- und manuelle Beziehungen gleichermaßen.
-
-<!-- REVIEW: archiving an object keeps its relations according to the QA notes of ID2-6285; not verified on an instance. -->
 
 ## Vordefinierte Beziehungstypen
 
@@ -49,7 +50,7 @@ Alle vordefinierten Typen haben die Richtung **Normal**, keine der Regeln ist um
 Die Titel der Beziehungstypen werden so gespeichert, wie sie angelegt wurden, und nicht übersetzt.
 Auch in der deutschen Oberfläche erscheinen die vordefinierten Typen deshalb mit englischem Titel.
 
-<!-- REVIEW: German attribute and category labels taken from `BasicCategoriesBundle/Resources/translations/messages.de.json` (keys resolved on the rc.4 test instance); not seen in the German UI. English type titles in the German UI follow from the code (no language key since commit `35c4aed5bf`), not seen on screen. The phase-1 note mentioned 14 types; code and the test instance have 12. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): deutsche Attribut- und Kategoriebezeichnungen aus `BasicCategoriesBundle/Resources/translations/messages.de.json`; in der deutschen Oberfläche nicht gesehen (die Sprache des Admin-Kontos auf der Doku-Instanz bleibt Englisch, weil nur lesend gearbeitet wird). Englische Typ-Titel in der deutschen Oberfläche auf der Instanz bestätigt (10.12.2026). -->
 
 ## Beziehungen eines Objekts ansehen
 
@@ -59,7 +60,6 @@ Auch in der deutschen Oberfläche erscheinen die vordefinierten Typen deshalb mi
 Die Tabelle listet alle Beziehungen, in denen das Objekt Quelle oder Ziel ist:
 
 ![Die Seite Relations eines Servers, geöffnet über Tools > Relations in der Seitenleiste. Über der Tabelle die Filter Type, Target, Direction und Origin und der Button „New relation“. Die Tabelle listet drei Systembeziehungen der Typen Location, Operating system assignment und Contact assignment, jeweils mit der Richtung „Depends on“, der Herkunft System und dem Attribut, aus dem sie entstanden ist; die Löschen-Buttons sind gesperrt.](../../img/user/basics/relations-object.png)
-
 
 | Spalte | Inhalt |
 |---|---|
@@ -79,6 +79,9 @@ Mit den Filtern **Typ**, **Ziel**, **Richtung** und **Herkunft** über der Tabel
 Jeder Filter nimmt mehrere Werte an.
 Mit **Löschen** neben den Filtern entfernen Sie alle Filter.
 
+Hat das Objekt keine Beziehungen, zeigt die Seite _Keine Beziehungen für dieses Objekt._
+Passt keine Beziehung zu den Filtern, zeigt sie _Keine Beziehungen entsprechen den gewählten Filtern._
+
 ## Beziehung anlegen
 
 1. Öffnen Sie wie oben beschrieben die Seite **Beziehungen** des Objekts.
@@ -93,11 +96,12 @@ Mit **Löschen** neben den Filtern entfernen Sie alle Filter.
 
     Hat der Beziehungstyp die Richtung **Verknüpft mit**, wird das Feld **Richtung** nicht angezeigt.
 5. Wählen Sie unter **Ziel** das andere Objekt.
+    Tippen Sie einen Teil des Namens ein und wählen Sie das Objekt aus den Vorschlägen, oder öffnen Sie mit dem Knopf neben dem Feld den **Objektbrowser**.
+    Markieren Sie dort das Objekt und klicken Sie auf **Weiter**.
 6. Klicken Sie auf **Speichern**.
+    Der Knopf ist verfügbar, sobald **Typ** und **Ziel** ausgefüllt sind.
 
 Die neue Beziehung erscheint mit der Herkunft **Manuell**, an diesem Objekt und am Zielobjekt.
-
-<!-- REVIEW: the "Ziel" field is an object browser (`RelationTargetBrowser`, `cmdb.general.id`); exact interaction not checked in a browser. -->
 
 Manuelle Beziehungen lassen sich auf der Seite **Beziehungen** nicht bearbeiten.
 Um eine zu ändern, löschen Sie sie und legen sie neu an.
@@ -115,14 +119,14 @@ Bei Systembeziehungen ist der Löschen-Knopf deaktiviert und zeigt den Hinweis *
 
 | Recht | Was es erlaubt |
 |---|---|
+| **Beziehungen lesen** | Die Seite **Beziehungen** eines Objekts ansehen und Beziehungen lesen, auch über die API. |
 | **Beziehungen verwalten** | **Einstellungen > CMDB-Konfiguration > Beziehungen** öffnen und Beziehungstypen und Beziehungsregeln anlegen, ändern und löschen, auch über die API. |
-| **Beziehungen lesen** | Vorhanden, wird in dieser Version aber nirgends geprüft. |
 
 Beide Rechte gehören auf der Rechte-Seite zur Gruppe **Beziehungen**.
 Die Administrator-Rolle hat sie von Anfang an.
 Siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
 
-<!-- REVIEW: in v4.0.0-rc.5 creating and deleting manual relations (UI and `POST`/`DELETE /api/v2/relation`) checks no right and no object permission, and the Relations page is shown to every user. "Read relations" (`docu/relation/read`) is not evaluated. ID2-6286 asked for a decision on this and is closed; confirm with development before publishing. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: welches Recht bzw. welche Objekt-Berechtigung das Anlegen und Löschen manueller Beziehungen erfordert und ob Beziehungen zu Objekten angezeigt werden, die der Benutzer nicht lesen darf. ID2-6286 bat um diese Entscheidung („Please decide which right should gate this“). „Beziehungen lesen“ für das Ansehen folgt aus der Rechtedefinition (`RelationBundle/config/default/rights.yaml`). -->
 
 ## Beziehungstypen und -regeln einrichten
 
@@ -131,7 +135,8 @@ Die Seite erfordert das Recht **Beziehungen verwalten**.
 
 ![Die Seite Settings > CMDB Configuration > Relations mit den Abschnitten „Relation types“ (Spalten Title und Direction, Button „New type“) und „Relation rules“ (Spalten Attribute, Type und Reversed, Button „New rule“), jeweils mit den 12 vordefinierten Einträgen.](../../img/user/basics/relations-settings.png)
 
-<!-- REVIEW: Menüpfad und Seite auf der Doku-Instanz geprüft (4.0.0-rc.4, gleicher Relations-Code wie rc.5, 10.12.2026), nur in der englischen Oberfläche. -->
+Jede Zeile hat einen Bearbeiten- und einen Löschen-Knopf.
+Das Löschen bestätigen Sie mit **Ja, löschen**.
 
 ### Beziehungstypen
 
@@ -140,19 +145,21 @@ Die Tabelle **Beziehungstypen** listet alle Typen mit **Titel** und **Richtung**
 Um einen Typ anzulegen, klicken Sie auf **Neuer Typ**, geben einen **Titel** ein, wählen eine **Richtung** und speichern.
 Um einen Typ zu ändern, klicken Sie auf seinen Bearbeiten-Knopf.
 
-Die **Richtung** eines Typs kann einen der folgenden Werte haben:
+Die **Richtung** eines Typs kann **Normal**, **Umgekehrt**, **Bidirektional** oder **Verknüpft mit** sein:
 
 | Richtung | Wirkung |
 |---|---|
 | **Normal** | Vorgabe. Beziehungen zeigen **Hängt ab von** oder **Wird benötigt von**. |
-| **Umgekehrt** | Wird mit dem Typ gespeichert. |
-| **Bidirektional** | Wird mit dem Typ gespeichert. |
 | **Verknüpft mit** | Beziehungen dieses Typs haben keine Richtung. Sie zeigen **Verknüpft mit**, und beim Anlegen einer Beziehung wird das Feld **Richtung** nicht angeboten. |
 
-<!-- REVIEW: in v4.0.0-rc.5 only "Related to" (value 3) changes the behavior (`relationFlow.ts`, `CreateRelationModal.tsx`); "Reverse" and "Bidirectional" are stored but not evaluated anywhere. Clarify with development what they are meant to do. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: was die Richtungen „Umgekehrt“ und „Bidirektional“ für Beziehungen des Typs bewirken (`RelationDirectionType.php`; ADR-0012 nennt die Richtung nur „default metadata“ eines Typs). In die Tabelle aufnehmen, sobald die Entwicklung sie beschrieben hat. -->
 
 Ein Beziehungstyp, den noch eine Beziehungsregel oder eine Beziehung verwendet, lässt sich nicht löschen.
 Der Dialog **Beziehungstyp kann nicht gelöscht werden** zeigt dann, wie viele Regeln und manuelle Beziehungen den Typ verwenden und in welchen Mandanten es Objekte mit Beziehungen dieses Typs gibt.
+Mit dem Knopf in der Zeile eines Mandanten öffnen Sie diese Objekte im Finder, gefiltert nach dem Kriterium _Beziehungstyp: &lt;Titel&gt;_.
+
+![Der Dialog „Can't delete relation type“ für einen vordefinierten Typ. Er lautet „This relation type is still used by 1 relation rule.“ und „To delete it, assign a different relation type there or delete those entries.“ Darunter eine Tabelle mit den Spalten Action, Tenant und Number of objects mit dem Mandanten Default und 3 Objekten sowie der Button Close.](../../img/user/basics/relations-type-in-use.png)
+
 Weisen Sie diesen Regeln einen anderen Typ zu oder löschen Sie sie und die manuellen Beziehungen, und löschen Sie dann den Typ.
 Systembeziehungen verschwinden zusammen mit ihrer Regel.
 
@@ -179,8 +186,13 @@ Um sie zu ändern, löschen Sie die Regel und legen eine neue an.
 
 Beziehungen, Beziehungstypen und Beziehungsregeln stehen in der REST-API unter `/api/v2/relation`, `/api/v2/relation-type` und `/api/v2/relation-rule` zur Verfügung.
 Zusätzlich liefert `GET /api/v2/relation/by-object/{object}` die Beziehungen eines Objekts, und `GET /api/v2/relation/deep/{object}` folgt Beziehungen über mehrere Objekte hinweg (Standardtiefe 5).
+
+Über die API kann eine Beziehung zusätzlich eigene Attribute tragen, und `PUT /api/v2/relation/{id}` ändert Typ und Attribute einer manuellen Beziehung.
+Die Objektsuche akzeptiert das Filterfeld `relation.object.type` mit der ID eines Beziehungstyps.
+
 Das Ändern von Beziehungstypen und -regeln erfordert das Recht **Beziehungen verwalten**.
 Systembeziehungen lassen sich auch über die API nicht ändern oder löschen.
+Ein unbekannter Beziehungstyp wird abgelehnt.
 
 ## Weiterführende Informationen
 

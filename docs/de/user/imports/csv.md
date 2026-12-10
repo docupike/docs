@@ -6,7 +6,7 @@ lang: de
 
 # CSV-Import
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von 4.0.0-rc.5 (`js/src/pages/Import`, `src/Bundles/ImportBundle`, Übersetzungen `src/Bundles/ImportBundle/Resources/translations/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026; der Dialog wurde bis zur Dateiauswahl geöffnet, nichts wurde importiert). Die bisherigen festen Grenzen (128 MB, 250 Zeilen) sind in 4.0 nicht fest: Die Größe ergibt sich aus der Serverkonfiguration, die Anzahl der Zeilen aus der Lizenz. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von 4.0.0-rc.5 (`js/src/pages/Import`, `src/Bundles/ImportBundle`, Übersetzungen `src/Bundles/ImportBundle/Resources/translations/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026; der Dialog wurde bis zur Dateiauswahl geöffnet, nichts wurde importiert). Die bisherigen festen Grenzen (128 MB, 250 Zeilen) sind in 4.0 nicht fest: Die Größe ergibt sich aus der Serverkonfiguration. -->
 
 Der CSV-Import legt Objekte einer Klasse aus einer CSV-Datei („comma-separated values“, durch Kommas getrennte Werte) an oder aktualisiert sie.
 Ein Dialog mit sechs Schritten führt Sie vom Hochladen bis zum Start des Imports.
@@ -15,9 +15,8 @@ Ein Dialog mit sechs Schritten führt Sie vom Hochladen bis zum Start des Import
 
 - **Recht:** Sie benötigen das Recht **Verarbeiten** in den Rechten **Importieren** von i-doit up, siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
     Ohne dieses Recht zeigt i-doit up _Eingeschränkte Rechte: Sie haben nicht die erforderlichen Rechte, um diesen Vorgang auszuführen_.
-- **Lizenz:** Der CSV-Import ist eine Funktion der Lizenz.
-    Enthält die Lizenz ihn nicht, ist der Button **Import aus CSV-Datei** deaktiviert und sein Tooltip erklärt die Grenze, siehe [Lizenzen](../../admin/licenses.md).
-    Begrenzt die Lizenz die Anzahl der Zeilen, ergänzt der Dialog den Hinweis zur Dateigröße um die Grenze (_max. {n} rows_); eine größere Datei wird mit _Hochladen fehlgeschlagen: Die ausgewählte Datei enthält zu viele Zeilen_ abgelehnt.
+- **Anzahl der Zeilen:** Die Zahl der Zeilen je Datei ist begrenzt.
+    Der Dialog zeigt die Grenze hinter dem Hinweis zur Dateigröße an (_max. {n} rows_); eine Datei mit mehr Zeilen wird beim Hochladen mit _Hochladen fehlgeschlagen: Die ausgewählte Datei enthält zu viele Zeilen_ abgelehnt.
 - **Dateigröße:** Die maximale Größe ist die Upload-Grenze des Servers (der kleinere Wert der PHP-Einstellungen `upload_max_filesize` und `post_max_size`).
     Der Dialog zeigt sie an, zum Beispiel _Nur CSV-Datei - max. 128 MB_.
 - **Dateityp:** Nur CSV-Dateien werden angenommen (_Hochladen fehlgeschlagen: Es können nur CSV-Dateien hochgeladen werden_).
@@ -62,7 +61,7 @@ Für eine Datei lässt sich nur eine Klasse auswählen.
 ## Schritt 4: Zuordnung
 
 **Wie stimmen die Spalten in der CSV-Datei mit den Attributen in i-doit up überein?**
-Die Tabelle hat eine Zeile je Spalte der Datei mit der **Kopfzeilenspalte**, der **Erste Datenzeile** und dem **i-doit up Attribut**.
+Die Tabelle hat eine Zeile je Spalte der Datei mit der **Kopfzeilenspalte**, der **Erste Datenzeile** und dem **i-doit-up-Attribut**.
 
 1. Klicken Sie in der Zeile einer Spalte auf **Hinzufügen**.
 2. Wählen Sie im Dialog **Attribut auswählen** links die Kategorie (oder **Alle Attribute**) und rechts das Attribut; das Suchfeld (_Suche in n Attributen_) findet Attribute nach Namen.
@@ -74,7 +73,7 @@ Spalten ohne Attribut werden nicht importiert.
 
 Der Schritt prüft, dass:
 
-- mindestens eine Spalte zugeordnet ist (_Bitte wählen Sie mindestens ein i-doit up Attribut aus, um fortzufahren._),
+- mindestens eine Spalte zugeordnet ist (_Bitte wählen Sie mindestens ein i-doit-up-Attribut aus, um fortzufahren._),
 - eine Spalte dem Objektnamen zugeordnet ist (_Bitte wählen Sie mindestens eine Spalte als Objektnamen aus, um fortzufahren._),
 - kein Attribut doppelt zugeordnet ist (_Das Zuordnen mehrerer Spalten zu demselben Attribut ist nicht zulässig._).
 
@@ -92,7 +91,7 @@ Weitere Optionen dieses Schritts:
 | Frage | Optionen |
 |---|---|
 | **Falls die CSV-Datei leere Zellen enthält:** | **Behalten Sie die vorhandenen Werte in i-doit up bei**, **Löschen Sie die vorhandenen Werte in i-doit up** |
-| **Wie möchten Sie Multi Value Kategorien handhaben?** | **CSV-Daten als neue Einträge in der MV-Kategorie hinzufügen**, **Vorhandene Einträge in MV-Kategorien löschen und dann neue hinzufügen** |
+| **Wie möchten Sie Multi-Value-Kategorien handhaben?** | **CSV-Daten als neue Einträge in der MV-Kategorie hinzufügen**, **Vorhandene Einträge in MV-Kategorien löschen und dann neue hinzufügen** |
 
 Multi-Value-Kategorien (MV) enthalten Attribute, die je Objekt mehrfach dokumentiert werden können, zum Beispiel IP-Adressen.
 

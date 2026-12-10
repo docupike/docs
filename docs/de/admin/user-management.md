@@ -33,10 +33,6 @@ Die Rechte für Benutzer und Benutzergruppen stehen in der Methode **Benutzer**,
 | Benutzergruppe anlegen, ändern oder löschen | **Benutzergruppen hinzufügen**, **Benutzergruppen bearbeiten**, **Benutzergruppen entfernen** |
 | Seite **Rollen** öffnen, Rollen anlegen, ändern oder löschen | **Rollen verwalten** |
 
-Die Seiten **Benutzergruppen** und **Rollen**, der Button **Neuer Benutzer** und das Zuweisen von Rollen, Gruppen und Mandanten an einen Benutzer setzen außerdem die Lizenzmetrik **Rechteverwaltung** voraus.
-Jede Lizenz enthält sie, solange sie sie nicht ausdrücklich ausschließt, siehe [Lizenzen](licenses.md#metriken-von-i-doit-up).
-Die Anzahl der Benutzer begrenzt die Metrik **Benutzer** Ihrer Lizenz.
-
 ## Benutzer
 
 ### Die Benutzerliste
@@ -78,11 +74,10 @@ Gibt es mehrere Mandanten und Sie wählen keinen aus, hat der Benutzer keinen Ma
 i-doit up bestätigt mit _Benutzer {Name} erstellt_.
 Der Benutzer meldet sich mit dem Benutzernamen und dem von Ihnen gesetzten Passwort an.
 
-!!! info "Keine Einladungs-E-Mail"
-    i-doit up versendet keine Einladungs-E-Mail.
+!!! info "Keine Einladungs-E-Mail, kein erzwungener Passwortwechsel"
+    i-doit up versendet keine Einladungs-E-Mail und verlangt vom neuen Benutzer bei der ersten Anmeldung keinen Wechsel des Anfangspassworts.
     Teilen Sie dem neuen Benutzer Benutzernamen und Anfangspasswort selbst mit.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Im Code gibt es keinen Hinweis, dass neue Benutzer das Anfangspasswort bei der ersten Anmeldung ändern müssen (`CqrsIntegrationBundle/Domain/User/Command/Create.php`). Martin: Ist das so gewollt, soll die Seite ein Vorgehen empfehlen? -->
+    Ein eigenes Passwort setzen Benutzer mit **Passwort zurücksetzen** auf der Anmeldeseite, siehe [Passwort zurücksetzen](../user/login.md#passwort-zurucksetzen).
 
 ### Benutzer öffnen und bearbeiten
 
@@ -99,15 +94,12 @@ i-doit up speichert die Änderung sofort und bestätigt mit _Änderungen gespeic
 |---|---|
 | **Konto** | **Name**, **Benutzername**, **E-Mail-Adresse**, **Rollen**, **Benutzergruppen**, **Status** und **Zeitzone**. |
 | **Mandanten** | **Standardmandant** und die Tabelle **Zugewiesene Mandanten**, siehe [Mandanten eines Benutzers](#mandanten-eines-benutzers). |
-| **Rollen** | Die Tabelle **Zugewiesene Rollen** mit **Rolle** und **Anzahl der Benutzer**. Mit **Zuweisen** und **Abmelden** ändern Sie die Rollen. |
+| **Rollen** | Die Tabelle **Zugewiesene Rollen** mit **Rolle** und **Anzahl der Benutzer**. Mit **Zuweisen** und **Zuweisung aufheben** ändern Sie die Rollen. |
 | **Gruppen** | Die Tabelle **Zugewiesene Gruppen** mit **Gruppenname** und **Anzahl der Benutzer**. Mit **Zuweisen** und **Zuweisung aufheben** ändern Sie die Gruppen. |
 | **Sicherheit** | Das **Passwort** des Benutzers und der Abschnitt **Zwei-Faktor-Authentifizierung**, siehe [Passwort setzen oder ändern](#passwort-setzen-oder-andern) und [Zwei-Faktor-Authentifizierung zurücksetzen](#zwei-faktor-authentifizierung-zurucksetzen). |
 | **Apps** | Die App-Tokens des Benutzers mit der Spalte **2FA-Status**, siehe [App-Tokens](app-tokens.md). |
 
-Auf den Seiten **Mandanten** und **Rollen** eines Benutzers heißt der Button zum Entfernen einer Zuweisung in der deutschen Oberfläche **Abmelden** (englisch _Unassign_), an allen anderen Stellen **Zuweisung aufheben**; er meldet niemanden ab, sondern hebt nur die Zuweisung auf.
 Wenn Sie eine Rolle entfernen, fragt i-doit up nach, weil der Benutzer die Rechte und Berechtigungen dieser Rolle verliert.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): „Unassign“ ist in `messages.de.json` mit „Abmelden“ übersetzt (`modules.settings.user.unassign.button-label`, `modules.settings.user.tenants-table.unassign.button-label`, auch „Ja, abmelden“), überall sonst „Zuweisung aufheben“ (`general.unassign`); als Befund für die Entwicklung gemeldet (Vorschlag „Zuweisung aufheben“). Zuweisen = `…assign-modal.button` „Zuweisen“. -->
 
 ### Mandanten eines Benutzers
 
@@ -117,7 +109,7 @@ Wenn Sie eine Rolle entfernen, fragt i-doit up nach, weil der Benutzer die Recht
 - **Zuweisen** öffnet den Dialog **Mandanten zuweisen**; wählen Sie einen oder mehrere Mandanten und speichern Sie.
 - Die Spalte **Als Standard festlegen** zeigt, welcher zugewiesene Mandant der Standardmandant ist (_Ja_).
     Um ihn zu ändern, bearbeiten Sie das Feld **Standardmandant** und wählen einen anderen zugewiesenen Mandanten.
-- Um Mandanten zu entfernen, markieren Sie sie, klicken auf **Abmelden** und bestätigen mit **Ja, abmelden**.
+- Um Mandanten zu entfernen, markieren Sie sie, klicken auf **Zuweisung aufheben** und bestätigen mit **Ja, Zuweisung aufheben**.
 
 Ein Benutzer ohne Mandanten sieht nach der Anmeldung _Ihr Benutzerkonto ist keinem Mandanten zugewiesen, daher können Sie auf keine Objekte zugreifen._
 Siehe [Mandanten](tenants.md).
@@ -151,7 +143,7 @@ i-doit up bestätigt mit _Passwort für Benutzer {Benutzername} wurde geändert_
 Ein Passwort muss mindestens 8 und höchstens 64 Zeichen lang sein, mindestens eine Zahl und eine Mischung aus Groß- und Kleinbuchstaben enthalten.
 Sonderzeichen machen das Passwort stärker.
 
-Ihr eigenes Passwort ändern Benutzer in ihrem [Profil](../user/basics/profile.md).
+Benutzer ohne das Recht **Benutzer bearbeiten** setzen ein neues eigenes Passwort mit **Passwort zurücksetzen** auf der Anmeldeseite, siehe [Passwort zurücksetzen](../user/login.md#passwort-zurucksetzen).
 
 ### Zwei-Faktor-Authentifizierung zurücksetzen
 

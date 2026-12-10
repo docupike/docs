@@ -41,6 +41,9 @@ Das Netzwerk braucht zuerst eine gespeicherte [Netzwerkdefinition](ip-networking
     - **Liste** zeigt die Adressen des Netzwerks mit ihrer **Konfiguration** und den zugeordneten **Objekte**.
     - **Karte** zeigt das Netzwerk als Karte von Segmenten; mit **Vorheriges Segment** und **Nächstes Segment** bewegen Sie sich durch größere Netze.
     - **Auswahl zurücksetzen** entfernt den gewählten Bereich.
+
+    Beide Ansichten umfassen das ganze Netz, numerisch sortiert, von der Netzwerkadresse bis zur Broadcast-Adresse.
+    Diese beiden Adressen sind als solche markiert und können nicht Teil eines Bereichs sein.
 6. Klicken Sie im Dialog **IP-Bereich auswählen** auf **Speichern**.
 7. Wählen Sie den **DHCP-Eintragstyp**.
 8. Klicken Sie auf **Speichern**.

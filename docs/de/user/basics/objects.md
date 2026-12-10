@@ -35,8 +35,6 @@ Den Status eines Objekts ändern Sie im Menü **Bearbeiten** der [Objektdetailse
 i-doit up fragt nach, bevor es den Status ändert.
 Sie brauchen die Berechtigung für den Objektlebenszyklus, siehe [Berechtigungen](../../admin/permissions.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Oberfläche von 4.0 bietet keine Aktion, gelöschte Objekte endgültig zu entfernen („Delete forever“, Status 5 `purge`, ist in `shared/modules/Ranking/consts/index.js` auskommentiert), obwohl es das Recht „Purge“ (`rights.right.cmdb.purge`) gibt. Ob und wie gelöschte Objekte bereinigt werden, ist eine Frage an Martin und die Entwicklung. -->
-
 ## Lebenszyklus
 
 Der Lebenszyklus (_Lebenszyklusphase_) ist ein Pflichtattribut in der Kategorie _Allgemein_.

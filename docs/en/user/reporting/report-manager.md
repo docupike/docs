@@ -14,8 +14,8 @@ The first time you open the page, a quick tour explains the concept in two steps
 You need the right **Manage reports** in the **Reports** rights of i-doit up, see [Rights and permissions](../../admin/rights-and-permissions.md).
 The Report Manager, the pages for creating and editing reports, and the report API all check this right.
 
-The number of reports can be limited by the license (metric for reports).
-When the limit is reached, **Add** is disabled and its tooltip shows the limit, see [Licenses](../../admin/licenses.md).
+The number of reports can be limited.
+When the limit is reached, **Add** is disabled and its tooltip shows the limit.
 
 ## The list of reports
 

@@ -24,7 +24,7 @@ Both live under **Settings > User management** (open **Settings** from the user 
 | **Rights** | Grant rights, sorted by topic and method. |
 | **Permissions** | Grant permissions on objects, see [Permissions](permissions.md). |
 
-The pages **Rights** and **Permissions** need the rights **Manage Rights** and **Manage Permissions** and the license metric **Rights management**, see [Licenses](licenses.md#metrics-of-i-doit-up).
+The pages **Rights** and **Permissions** need the rights **Manage Rights** and **Manage Permissions**.
 
 ## How they combine
 
@@ -75,8 +75,8 @@ The following rights exist in i-doit up 4.0, grouped by topic and method as on t
 |---|---|---|
 | **Automation** | **Manage** | Create, edit, and delete automations. |
 | | **View** | View automations. |
-| **Administration** | **Manage Licenses** | Open the [Licenses](licenses.md) page; see the **Upgrade** button. |
-| | **Shop** | Open the i-doit shop from i-doit up. |
+| **Administration** | **Manage Licenses** | Open the [Licenses](licenses.md) page. |
+| | **Shop** | Access to the shop functions. |
 | | **Manage Permissions** | Open the **Permissions** page and grant or remove permissions. |
 | | **Manage Rights** | Open the **Rights** page and grant or remove rights. |
 | | **Manage Roles** | Open the **Roles** page; create, edit, and delete roles. |
@@ -91,7 +91,7 @@ The following rights exist in i-doit up 4.0, grouped by topic and method as on t
 | | **Add user groups** | Create user groups. |
 | | **Edit user groups** | Change user groups. |
 | | **Remove user groups** | Delete user groups. |
-| **Views and themes** | **Manage** | See the REVIEW note below. |
+| **Views and themes** | **Manage** | Manage views and themes. |
 | **Reports** | **Manage reports** | Create, edit, and delete reports. |
 | **Tenants** | **Manage** | Open the [Tenants](tenants.md) page; create, rename, and delete tenants and assign users. |
 | **Export** | **Export data** | Use [Export data](export-data.md). |
@@ -104,7 +104,7 @@ The following rights exist in i-doit up 4.0, grouped by topic and method as on t
 
 Add-ons add their own rights under **Add-on rights**, for example **DMS Add-on** with the right **Access DMS**, see [Add-on management](addons.md#add-on-rights).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): "Views and themes > Manage" (`docu/views/manage`) is defined (`AdvancedSecurityBundle/config/default/rights.yaml`), but no route, component, or PHP class of 4.0.0-rc.5 checks it (grep for `docu/views`). Reported to development; Martin: describe it as "currently without effect" or leave it out? The short descriptions of Automation, CMDB collections/classes, Reports, Import, and Relations are derived from the route requirements, not checked in the UI one by one. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): expected behavior open (Sollverhalten offen): which functions the right "Views and themes > Manage" (`docu/views/manage`) protects; development to confirm. The short descriptions of Automation, CMDB collections/classes, Reports, Import, and Relations are derived from the route requirements, not checked in the UI one by one. -->
 
 ## Tenant scope
 
@@ -148,7 +148,7 @@ To grant a right:
 
 Granting and removing these rights takes effect when the user reloads the page.
 A new login is not necessary.
-Without **Access all Worlds**, the menu item **Worlds** disappears and a World page shows a message that starts with "You shall not see!".
+Without **Access all Worlds**, the menu item **Worlds** disappears and a World page shows an error page with the code 403: the user has no permission to access this URL.
 Without **Access all Islands**, the group **Islands** disappears from the object sidebar.
 
 ## Further readings

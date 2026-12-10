@@ -6,7 +6,7 @@ lang: de
 
 # Daten exportieren
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`ExportBundle`: `Message/Handler/StartExportMessageHandler.php`, `Archive/ZipHelper.php`, `Domain/Export/Domain.php`; `pages/Settings/Export`) und auf der Doku-Instanz geprüft (4.0.0-rc.4, 10.12.2026, Dialog geöffnet und abgebrochen, kein Export gestartet). Korrigiert: Der Dateiname verwendet Unterstriche (`i-doit_up_export_…`). Nicht geprüft: wie ein fertiger Export auf der Seite aussieht, weil das Starten eines Exports in die Instanz schreibt. Der Button „Confirm“ ist im Code fest auf Englisch (`ConfirmStartExport.js:9`) und erscheint deshalb auch in der deutschen Oberfläche so. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`ExportBundle`: `Message/Handler/StartExportMessageHandler.php`, `Archive/ZipHelper.php`, `Domain/Export/Domain.php`; `pages/Settings/Export`) und auf der Doku-Instanz geprüft (4.0.0-rc.4, 10.12.2026, Dialog geöffnet und abgebrochen, kein Export gestartet). Korrigiert: Der Dateiname verwendet Unterstriche (`i-doit_up_export_…`). Nicht geprüft: wie ein fertiger Export auf der Seite aussieht, weil das Starten eines Exports in die Instanz schreibt. -->
 
 Mit **Daten exportieren** laden Sie alle Daten Ihrer Instanz als eine maschinenlesbare Datei herunter.
 i-doit up speichert jede Änderung als Ereignis; der Export enthält alle Ereignisse vom Anfang bis jetzt.
@@ -25,7 +25,7 @@ Sie benötigen das Recht **Daten exportieren** in der Methode **Exportieren** (T
 
 1. Klicken Sie auf **Exportieren**.
     Der Dialog **Export starten** fragt _Möchten Sie den Export aller Ihrer Daten wirklich starten? Dies kann einige Zeit dauern._
-2. Klicken Sie auf **Confirm**.
+2. Klicken Sie auf **Bestätigen**.
     Wählen Sie vorher **Nicht mehr anzeigen**, wenn die Frage beim nächsten Mal nicht mehr erscheinen soll.
 3. Warten Sie, bis i-doit up meldet _Ihre Daten wurden erfolgreich exportiert. Ihre Exportdatei steht 24 Stunden lang zum Download bereit._
     Solange die Datei vorbereitet wird, zeigt die Seite _Download wird vorbereitet_.
@@ -59,4 +59,3 @@ Um sie früher zu löschen, klicken Sie auf **Datei löschen** und bestätigen S
 ## Weiterführende Informationen
 
 - [Rechte und Berechtigungen](rights-and-permissions.md)
-- [Lizenzen](licenses.md)

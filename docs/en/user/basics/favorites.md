@@ -66,7 +66,7 @@ Click the filled star again to remove the class from your favorites.
 
 ![The Finder with the class Room selected in the class list. Above the table the heading Room with the outlined star, followed by the buttons New object and Edit.](../../img/user/basics/favorites-class-star.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): the empty collection Favorites says "Hover over a class entry in the left sidebar. A star will appear." (`modules.objects-view.favorites.onboarding.body3`). In 4.0.0-rc.4 no star appears when pointing at a class in the class list (checked on the documentation instance); in the code of rc.5 the star (`FavoriteIcon`) is only used in the heading (`SelectedClassificationsHeading.js`) and on the object page. Text or behaviour should be aligned, see findings. -->
+<!-- REVIEW (`cpm358`, 2026-12-10, round 3): target behaviour open: whether a star should also appear when you point at a class in the class list, as the hint of the empty collection Favorites announces. Only the star in the heading is described. The deviation is a finding in R3-G2. -->
 
 ### Use the collection Favorites
 

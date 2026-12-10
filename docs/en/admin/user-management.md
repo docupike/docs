@@ -33,10 +33,6 @@ The rights for users and user groups are in the method **Users**, the right for 
 | Create, change, or delete a user group | **Add user groups**, **Edit user groups**, **Remove user groups** |
 | Open the **Roles** page, create, change, or delete roles | **Manage Roles** |
 
-The pages **User groups** and **Roles**, the button **New user**, and assigning roles, groups, and tenants to a user also need the license metric **Rights management**.
-Every license includes it unless it excludes it explicitly, see [Licenses](licenses.md#metrics-of-i-doit-up).
-The number of users is limited by the metric **Users** of your license.
-
 ## Users
 
 ### The user list
@@ -78,11 +74,10 @@ If there are several tenants and you select none, the user has no tenant and can
 i-doit up confirms with _User {name} created_.
 The user logs in with the username and the password you set.
 
-!!! info "No invitation email"
-    i-doit up does not send an invitation email.
+!!! info "No invitation email, no forced password change"
+    i-doit up does not send an invitation email, and it does not ask the new user to change the initial password at the first login.
     Tell the new user the username and the initial password yourself.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): no hint in the code that new users have to change the initial password at their first login (`CqrsIntegrationBundle/Domain/User/Command/Create.php`). Martin: is that intended, should the page recommend a procedure? -->
+    Users can set a password of their own with **Reset Password** on the login page, see [Reset your password](../user/login.md#reset-your-password).
 
 ### Open and edit a user
 
@@ -148,7 +143,7 @@ i-doit up confirms with _Password changed for user {username}_.
 A password must have at least 8 and at most 64 characters, contain at least one number, and use a mix of upper- and lowercase letters.
 Special characters make the password stronger.
 
-Users change their own password in their [profile](../user/basics/profile.md).
+Users without the right **Edit users** set a new password of their own with **Reset Password** on the login page, see [Reset your password](../user/login.md#reset-your-password).
 
 ### Reset two-factor authentication
 

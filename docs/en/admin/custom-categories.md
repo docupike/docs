@@ -10,7 +10,6 @@ The screen itself is described in [Category Builder](category-builder.md).
 
 - The right **Manage Categories** in the **CMDB** rights, see [Rights and permissions](rights-and-permissions.md).
 - To assign the category to classes on the class page instead of in the Category Builder: the right **Manage Classes**.
-- A license that still allows **Custom categories** and **Custom properties**, see [Licenses](licenses.md#metrics-of-i-doit-up).
 
 ## Plan the category
 
@@ -72,7 +71,7 @@ A custom category can only be deleted when no object uses it.
 Categories that ship with i-doit up show no trash icon.
 See [Manage classes and collections](class-collection-management.md#categories).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): the category delete dialog uses `DeleteClassificationPopup.js` (via `DeleteCategoryPopup.js`); its texts were taken from that component and the translation keys `modules.settings.cmdb-configuration.categories.*`, the dialog was not opened, because the only custom category on the instance is the internal `relation.object`. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): the category delete dialog uses `DeleteClassificationPopup.js` (via `DeleteCategoryPopup.js`); its texts were taken from that component and the translation keys `modules.settings.cmdb-configuration.categories.*`, the dialog was not opened, because the instance has no custom category that could be deleted. -->
 
 ## Further readings
 

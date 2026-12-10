@@ -69,7 +69,7 @@ These features of i-doit up support a naming convention:
 | Classes and collections | The class already says what an object is (for example **Printer**). A prefix such as `PRT-` in the name is therefore optional, but helps outside i-doit up, for example on labels or in DNS. |
 | Location tree | The location is documented in the category **Location**, see [Locations](locations.md). A location code in the name (for example `HQ-EG`) is useful for labels, but the tree remains the reference. |
 | Search and Finder filters | Find objects by any part of the name; the filters in the Finder narrow the result by class or attribute, see [Finder](../finder/finder.md). |
-| [Attribute validation](../../admin/attribute-validation.md) | Administrators can define rules for attribute values, for example a **Regular expression** or **Mark as unique**. Check whether your license includes attribute validation. |
+| [Attribute validation](../../admin/attribute-validation.md) | Administrators can define rules for attribute values, for example a **Regular expression** or **Mark as unique**. |
 
 The sample data of this documentation uses names like `PC-GF-001` (client of the management office), `Drucker VER-01` (printer in the administration office), or `HQ - EG` (ground floor of the headquarters).
 

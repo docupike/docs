@@ -27,7 +27,7 @@ Klicken Sie auf den Pfeil neben **Bearbeiten**, um das Menü zu öffnen:
 | Aktion | Wirkung |
 |---|---|
 | **Bearbeiten (n)** | Öffnet die ausgewählten Objekte auf der Seite zur Mehrfachbearbeitung. Alle Objekte müssen zur selben Klasse gehören. Siehe [Massenaktion-Dialoge](bulk-modals.md#seite-zur-mehrfachbearbeitung-edit-n). |
-| **Duplizieren** | Öffnet den Dialog **Duplikat von {object}** für ein Objekt. Sind mehrere Objekte ausgewählt, zeigt i-doit up _Es kann nicht mehr als ein Objekt gleichzeitig dupliziert werden_. Siehe [Massenaktion-Dialoge](bulk-modals.md#duplicate). |
+| **Duplizieren** | Öffnet den Dialog **Duplikat von {object}** für das ausgewählte Objekt. Die Aktion steht nur zur Verfügung, wenn genau ein Objekt ausgewählt ist. Siehe [Massenaktion-Dialoge](bulk-modals.md#duplicate). |
 | **Klasse ändern (n)** | Öffnet den Dialog **Klasse ändern** für die ausgewählten Objekte. Siehe [Massenaktion-Dialoge](bulk-modals.md#klasse-ändern-change-class-n). |
 
 ### Gruppe Change state
@@ -42,9 +42,7 @@ Die Zahl in Klammern zählt die ausgewählten Objekte, die noch nicht im Zielsta
 Eine Aktion mit der Zahl 0 ist deaktiviert, zum Beispiel **Wiederherstellen (0)**, wenn alle ausgewählten Objekte aktiv sind.
 
 Archivierte und gelöschte Objekte bleiben in der Datenbank.
-Nach einer Statusänderung meldet die Benachrichtigung _Sehen Sie Ihre archiviert Einträge, indem Sie den Filter für das Attribut „Status“ setzen_ (oder _gelöscht_), und **Anzeigen** setzt diesen Filter für Sie.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Der Code kennt einen Status „Delete forever“ (`modules.ranking.actions.purge`, Recht „Purge“ unter CMDB), aber das Finder-Menü bietet ihn in 4.0.0-rc.5 nicht an (`js/src/shared/modules/Ranking/consts/index.js`: purge auskommentiert). Ob und wo Objekte in 4.0 endgültig entfernt werden, ist hier nicht beschrieben; zu klären. -->
+Nach einer Statusänderung meldet die Benachrichtigung sinngemäß, dass Sie Ihre archivierten (oder gelöschten) Einträge sehen, wenn Sie den Filter für das Attribut „Status“ setzen, und **Anzeigen** setzt diesen Filter für Sie.
 
 ## Statusänderung bestätigen
 
@@ -52,7 +50,7 @@ Nach einer Statusänderung meldet die Benachrichtigung _Sehen Sie Ihre archivier
 
 ![Der Dialog „Archive object?“ mit dem Text „You're about to change the state to archive. Are you sure you want to archive 3 objects?“, dem Kontrollkästchen „Don't show again“ und den Buttons „Yes, archive“ und „Cancel“.](../../img/user/finder/archive-confirm.png)
 
-- Der Titel nennt die Aktion, zum Beispiel _Objekt Archivieren?_ oder _Objekt Löschen?_.
+- Der Titel nennt die Aktion, zum Beispiel _Objekt archivieren?_ oder _Objekt löschen?_.
 - Der Text nennt die Anzahl der Objekte, oder den Objektnamen, wenn Sie ein Objekt ausgewählt haben.
 - **Ja, archivieren**, **Ja, löschen** oder **Ja, wiederherstellen** führt die Änderung aus; **Abbrechen** schließt den Dialog.
 - **Nicht mehr anzeigen** überspringt die Bestätigung für Statusänderungen ab sofort.

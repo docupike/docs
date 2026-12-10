@@ -2,7 +2,7 @@
 
 Die Ansicht **Standorte** zeigt Ihre Objekte danach, wo sie sich befinden: in einem Baum aus Ländern, Gebäuden, Etagen, Räumen und Schränken.
 Sie verwendet dieselbe Objekttabelle wie der Finder, doch statt der Klassenliste zeigt die Seitenleiste den Standortbaum.
-Diese Seite erklärt den Aufbau, wie Sie Objekte einem Standort hinzufügen und wie Sie Objekte mit dem Button **Umziehen** oder per Drag & Drop verschieben.
+Diese Seite erklärt den Aufbau, wie Sie Objekte einem Standort hinzufügen und wie Sie Objekte mit dem Button **Verschieben** oder per Drag & Drop verschieben.
 
 <!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`, `modules/MoveObjects`, Route `docu.location` in `src/App/config/routes/spa.yaml`, Übersetzungen `modules.objects-view.sidebar.locations.*`, `move-from-location.*`, `move-to-location.*`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Alle Dialoge wurden geöffnet und mit Cancel geschlossen; nichts wurde verschoben (danach geprüft: keine schreibende Anfrage, Standortbaum unverändert). -->
 
@@ -26,7 +26,7 @@ Neben jedem Standort steht die Zahl der Objekte, die direkt darin liegen.
 
 Standorte, für die Ihnen die Berechtigung fehlt, sind mit _Eingeschränkte Berechtigungen_ gekennzeichnet.
 
-Unter dem Baum listet **Classes in _Standort_** die Klassen der Objekte im gewählten Standort, beginnend mit **Alle Objekte**.
+Unter dem Baum listet **Klassen in _Standort_** die Klassen der Objekte im gewählten Standort, beginnend mit **Alle Objekte**.
 Klicken Sie auf eine Klasse, um nur Objekte dieser Klasse anzuzeigen.
 
 ### Objekttabelle
@@ -39,7 +39,7 @@ Die Tabelle funktioniert wie die Tabelle im Finder, siehe [Finder](../finder/fin
 | Überschrift | Der Name des gewählten Standorts. |
 | **Objekt hinzufügen** | Fügt dem gewählten Standort vorhandene Objekte hinzu, siehe [Objekte zu einem Standort hinzufügen](#objekte-zu-einem-standort-hinzufugen). |
 | **Bearbeiten** | Massenaktionen für die ausgewählten Zeilen, siehe [Massenaktionen](../finder/bulk-actions.md). |
-| **Umziehen** | Verschiebt die ausgewählten Objekte an einen anderen Standort, siehe [Objekte mit dem Button Move verschieben](#objekte-mit-dem-button-move-verschieben). Deaktiviert, solange kein Objekt ausgewählt ist (_Wähle ein Objekt aus, um es zu verschieben_). |
+| **Verschieben** | Verschiebt die ausgewählten Objekte an einen anderen Standort, siehe [Objekte über den Button verschieben](#objekte-mit-dem-button-move-verschieben). Deaktiviert, solange kein Objekt ausgewählt ist (_Wählen Sie ein Objekt aus, um es zu verschieben_). |
 | Symbol **Import aus CSV-Datei** | Öffnet den CSV-Import, wie im Finder. |
 | **Default-Preset** | Spalten-Voreinstellung, siehe [Preset-Konfiguration](../finder/preset-configuration.md). |
 
@@ -54,21 +54,21 @@ Wählen Sie eine Zeile aus, erscheint rechts der Widget-Bereich des ausgewählte
 1. Wählen Sie im Baum den Zielstandort.
 2. Klicken Sie auf **Objekt hinzufügen**.
 3. Suchen Sie die Objekte über die Suche, die Filter oder die Klassenliste und haken Sie sie an.
-4. Klicken Sie auf **Umziehen**.
+4. Klicken Sie auf **Verschieben**.
 
 Eine Benachrichtigung bestätigt das Ergebnis, zum Beispiel _3 Objekte hinzugefügt_.
-Lassen sich einzelne Objekte nicht verschieben, erscheint die Benachrichtigung _Einige Objekte konnten nicht umgezogen werden_.
+Lassen sich einzelne Objekte nicht verschieben, erscheint die Benachrichtigung _Einige Objekte konnten nicht verschoben werden_.
 
 Um ein neues Objekt anzulegen, nutzen Sie **Neues Objekt** in diesem Dialog, siehe [Objekt erstellen](create-object.md).
 Legen Sie hier ein Objekt an, können Sie nur Klassen wählen, die in der Standortansicht angezeigt werden (Hinweis _Es können nur Klassen ausgewählt werden, die in der Standortansicht sichtbar sind._).
 
-## Objekte mit dem Button Move verschieben
+## Objekte über den Button verschieben { #objekte-mit-dem-button-move-verschieben }
 
 1. Haken Sie in der Tabelle die Objekte an, die Sie verschieben möchten.
-2. Klicken Sie auf **Umziehen**.
-    Der Dialog **Objekte verschieben** öffnet sich mit dem Text _Wähle einen Ort aus, um 2 ausgewählte Objekte zu verschieben._ (mit der tatsächlichen Zahl).
+2. Klicken Sie auf **Verschieben**.
+    Der Dialog **Objekte verschieben** öffnet sich mit dem Text _Wählen Sie einen Standort aus, um 2 ausgewählte Objekte zu verschieben._ (mit der tatsächlichen Zahl).
 3. Wählen Sie im Baum des Dialogs den neuen Standort oder suchen Sie ihn mit _In allen Standorten suchen_.
-4. Klicken Sie auf **Bewegen**.
+4. Klicken Sie auf **Verschieben**.
 
 ![Der Dialog „Move objects“ mit dem Text „Select a location to move 1 selected object to.“, dem Feld „Search in all locations“, den Standorten BC-RZS-01, Deutschland, Hamburg-Mitte und RM-RZS-01-U01 mit je einem Optionsfeld und den Buttons Move und Cancel.](../../img/user/basics/locations-move-dialog.png)
 

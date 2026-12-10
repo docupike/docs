@@ -41,6 +41,9 @@ The network needs a saved [network definition](ip-networking.md#network-definiti
     - **List** shows the addresses of the network with their **Configuration** and assigned **Objects**.
     - **Map** shows the network as a map of segments; use **Previous segment** and **Next segment** to move through larger networks.
     - **Clear selection** removes the selected range.
+
+    Both views cover the whole network, sorted numerically, from the network address to the broadcast address.
+    These two addresses are marked as such and cannot be part of a scope.
 6. Click **Save** in the dialog **Select IP range**.
 7. Select the **DHCP entry type**.
 8. Click **Save**.

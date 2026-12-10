@@ -28,7 +28,7 @@ Markieren Sie das Attribut **Seriennummer** an einem Server, zeigt die Seite **F
 1. Öffnen Sie ein Objekt und wählen Sie in der Seitenleiste eine Kategorie.
 2. Zeigen Sie auf das Attribut.
     Neben dem Feld erscheint der Stern **Zu Favoriten hinzufügen**.
-    In Mehrwert-Kategorien steht der Stern im Spaltenkopf.
+    In mehrwertigen Kategorien steht der Stern im Spaltenkopf.
 3. Klicken Sie auf den Stern.
 
 Um das Attribut wieder zu entfernen, klicken Sie auf den gefüllten Stern (**Aus Favoriten entfernen**).
@@ -50,7 +50,7 @@ Um das Attribut wieder zu entfernen, klicken Sie auf den gefüllten Stern (**Aus
 ### Mit der Favoritenseite arbeiten
 
 Die Seite **Favoriten** zeigt die Werte Ihrer Lieblingsattribute für das geöffnete Objekt, nach Kategorien gruppiert und so dargestellt wie die Kategorien selbst.
-Das Menü jedes Kategorie-Blocks bietet zweimal **Nach oben verschieben** (an die erste Stelle bzw. eine Position nach oben) und zweimal **Nach unten verschieben** (eine Position nach unten bzw. an die letzte Stelle), um die Reihenfolge der Blöcke zu ändern.
+Das Menü jedes Kategorie-Blocks bietet **An erste Stelle schieben**, **Nach oben schieben**, **Nach unten schieben** und **An letzte Stelle schieben**, um die Reihenfolge der Blöcke zu ändern.
 Um ein Attribut zu entfernen, klicken Sie auf seinen gefüllten Stern (**Aus Favoriten entfernen**).
 
 ## Lieblingsklassen
@@ -66,9 +66,9 @@ Klicken Sie erneut auf den gefüllten Stern, um die Klasse aus Ihren Favoriten z
 
 ![Der Finder mit der in der Klassenliste gewählten Klasse Room. Über der Tabelle die Überschrift Room mit dem umrandeten Stern, danach die Buttons New object und Edit.](../../img/user/basics/favorites-class-star.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Die leere Kollektion Favorites sagt „Hover over a class entry in the left sidebar. A star will appear.“ (`modules.objects-view.favorites.onboarding.body3`). In 4.0.0-rc.4 erscheint beim Zeigen auf eine Klasse in der Klassenliste kein Stern (auf der Doku-Instanz geprüft); im Code von rc.5 wird der Stern (`FavoriteIcon`) nur in der Überschrift (`SelectedClassificationsHeading.js`) und auf der Objektseite verwendet. Text oder Verhalten sollten angeglichen werden, siehe Befunde. -->
+<!-- REVIEW (`cpm358`, 2026-12-10, Runde 3): Sollverhalten offen: ob beim Zeigen auf eine Klasse in der Klassenliste zusätzlich ein Stern erscheinen soll, wie es der Hinweis der leeren Kollektion Favoriten ankündigt. Beschrieben ist nur der Stern in der Überschrift. Abweichung als Finding in R3-G2. -->
 
-### Kollektion Favorites nutzen
+### Kollektion Favoriten nutzen
 
 Öffnen Sie die Kollektionsauswahl **Alle Klassen** neben **Finder** und wählen Sie **Favoriten**.
 Die Klassenliste zeigt dann nur Ihre Lieblingsklassen und die Tabelle nur deren Objekte.

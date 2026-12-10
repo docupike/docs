@@ -36,9 +36,9 @@ Eine Benachrichtigung hat:
 | Ein Objekt mit **Neues Objekt +** angelegt | *Neues Objekt wurde erstellt.* | *Ein neues Objekt wurde erfolgreich erstellt.* | **Filter**, **Öffnen** |
 | Mehrere Objekte angelegt | *Neue Objekte wurden erstellt.* | *… neue Objekte wurden erfolgreich erstellt.* | **Filter** |
 | Objekt dupliziert | *Ein Objekt wurde dupliziert.* | *Ein neues Objekt "…" wurde erfolgreich erstellt.* | **Öffnen** |
-| Objekte im Finder oder in der Standortansicht archiviert oder wiederhergestellt | zum Beispiel *2 Objekte wurden archiviert*, bei einem einzelnen Objekt dessen Name, zum Beispiel *PC-GF-001 wurde archiviert* | *Sehen Sie Ihre archiviert Einträge, indem Sie den Filter für das Attribut „Status“ setzen oder auf Anzeigen klicken.* | **Anzeigen** |
+| Objekte im Finder oder in der Standortansicht archiviert oder wiederhergestellt | zum Beispiel *2 Objekte wurden archiviert*, bei einem einzelnen Objekt dessen Name, zum Beispiel *PC-GF-001 wurde archiviert* | *Sehen Sie Ihre archivierten Einträge, indem Sie den Filter für das Attribut „Status“ setzen oder auf Anzeigen klicken.* | **Anzeigen** |
 | Objekte im Finder oder in der Standortansicht gelöscht | zum Beispiel *2 Objekte wurden gelöscht* | — | — |
-| Netzwerke auf der Seite Netzwerke archiviert, gelöscht oder wiederhergestellt | zum Beispiel *Clients 10.0.20.0/24 wurde archiviert* (ein Netzwerk) oder *2 Objekte wurden archiviert* | bei Archivieren und Wiederherstellen: *Sehen Sie Ihre archiviert Einträge, indem Sie den Filter für das Attribut „Status“ setzen.* | — |
+| Netzwerke auf der Seite Netzwerke archiviert, gelöscht oder wiederhergestellt | zum Beispiel *Clients 10.0.20.0/24 wurde archiviert* (ein Netzwerk) oder *2 Objekte wurden archiviert* | bei Archivieren und Wiederherstellen: *Sehen Sie Ihre archivierten Einträge, indem Sie den Filter für das Attribut „Status“ setzen.* | — |
 
 **Filter** setzt im Finder einen vorübergehenden Filter *Kürzlich*, der nur die gerade angelegten Objekte zeigt.
 **Öffnen** öffnet die Detailseite des Objekts.

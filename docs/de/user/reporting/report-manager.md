@@ -14,8 +14,8 @@ Wenn Sie die Seite zum ersten Mal öffnen, erklärt eine kurze Tour das Konzept 
 Sie benötigen das Recht **Berichte verwalten** in den Rechten **Berichte** von i-doit up, siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
 Der Report Manager, die Seiten zum Erstellen und Bearbeiten von Berichten und die Berichts-API prüfen alle dieses Recht.
 
-Die Anzahl der Berichte kann durch die Lizenz begrenzt sein (Metrik für Berichte).
-Ist das Limit erreicht, ist **Hinzufügen** deaktiviert und sein Tooltip zeigt das Limit, siehe [Lizenzen](../../admin/licenses.md).
+Die Zahl der Berichte kann begrenzt sein.
+Ist die Grenze erreicht, ist **Hinzufügen** deaktiviert und sein Tooltip zeigt die Grenze.
 
 ## Die Liste der Berichte
 

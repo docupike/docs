@@ -3,7 +3,7 @@
 <!-- REVIEW (`cpm358`, 2026-12-10): rewritten from the code of `4.0.0-rc.5` (`js/src/modules/CmdbConfiguration`, `routes/settings/cmdb.yaml`) and the documentation instance (4.0.0-rc.4, 2026-12-10). Corrected against the previous version: the class list has the groups "In collection" and "Without collection" (not three groups), list items show no collection tags, the texts of the delete dialogs, and the icon of a class can only be changed for custom classes. Dialogs were opened and closed with Cancel or Close; nothing was saved or deleted, so the success notifications are taken from the translation keys. -->
 
 The **CMDB Configuration** section of the settings defines the structure of your CMDB: **Collections** group classes, **Classes** are the object types, and **Categories** hold the attributes.
-This page describes the three list pages and the day-to-day actions on them: create and rename collections, assign classes to collections, delete collections, classes, and custom categories.
+This page describes the three list pages and the day-to-day actions on them: create and rename collections, assign classes to collections, delete collections, custom classes, and custom categories.
 For creating classes and categories, see [Create custom classes](custom-classes.md) and [Creating custom categories](custom-categories.md).
 For the concepts, see [Classes](../user/basics/classes.md) and [Collections](../user/basics/collections.md).
 
@@ -99,7 +99,8 @@ The fields, the table columns, and the categories of a class are described in [C
 
 ### Delete a class
 
-A class can only be deleted when no object uses it.
+Only custom classes can be deleted; the classes that ship with i-doit up show no trash icon.
+A custom class can only be deleted when no object uses it.
 
 1. Hover over the class in the list and click the trash icon, or select the class and click **Delete**.
 2. i-doit up counts the objects of the class:
@@ -109,8 +110,6 @@ A class can only be deleted when no object uses it.
 ![The dialog "Can't delete class" in front of the class Server: "Class can't be deleted because it is used by 1 objects. To delete this class, check the usage in class settings and change class of all related objects or delete them." The only button is Close.](../img/admin/cmdb-class-delete-blocked.png)
 
 The tab **Statistics** of the class shows in which tenants the objects are, see [Statistics](custom-classes.md#statistics).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): the trash icon is shown for every class, also for the classes that ship with i-doit up (`ClassificationsGroupList.js` passes `onDelete` for all items). Whether deleting an unused standard class is intended is a product question (Martin). -->
 
 ### Remove a category from a class
 
@@ -139,7 +138,7 @@ The details of a category contain:
 
 | Element | Description |
 |---|---|
-| **Edit category** | Opens the [Category Builder](category-builder.md). |
+| **Edit category** | Opens a custom category in the [Category Builder](category-builder.md). |
 | **Title** | Only for custom categories. Rename the category here or in the Category Builder. |
 | **Category type** | **Single value** or **Multi value**, read-only. |
 | **Constant** | The technical identifier of the category, for example `cmdb.contract`. It is used in the API and in imports. |

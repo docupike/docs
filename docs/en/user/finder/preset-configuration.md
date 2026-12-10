@@ -8,8 +8,10 @@ The active preset is shown in the dropdown above the table, for example **Class 
 
 ## Rights
 
-No right is required to switch presets or to create, change, rename, and delete your own custom presets.
-The API routes for user presets (`/api/v2/preset/user`, `/api/v2/preset/{id}`) do not check a right.
+Every user switches presets and manages their own custom presets: create, change, rename, and delete.
+The rights area **Views and themes** contains the right **Manage**.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: which actions the right "Views and themes > Manage" (`docu/views/manage`) is meant to allow or restrict (custom presets, class default columns, saved searches). Left neutral until decided; the observed behaviour is listed as a finding. -->
 
 The columns of the **Class default** preset of a class are set by an administrator in the class settings, see [Class default columns](#class-default-columns).
 
@@ -97,8 +99,6 @@ The dialog **Edit table columns** works like the drawer described above and show
 **Reset** returns the columns to the default of the class after the confirmation _Reset table columns to default?_.
 The change applies to all users.
 See [Classes and collections](../../admin/class-collection-management.md).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): the class settings were not opened on the documentation instance (area of another group); labels from `presets.manageAttributes.editPresetModal.*` and `presets.manageAttributes.resetClassPreset.*`. Which right is required to edit the class default columns: the route `PUT /api/v2/class/{id}/columns` has no `_rights` entry; the settings page itself is presumably limited to "Manage Classes". To be checked. -->
 
 ## Further readings
 

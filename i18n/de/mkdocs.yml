@@ -20,6 +20,7 @@ plugins:
       user/finder/inline-editing.md: user/finder/bulk-actions.md
       user/finder/multi-editing.md: user/finder/bulk-actions.md
       admin/users-groups-roles.md: admin/user-management.md
+      admin/subscription.md: admin/licenses.md
 extra:
   dc:
     language: de_DE
@@ -158,6 +159,7 @@ nav:
       - Dokumente (DMS): user/dms.md
       - Documents Creator: user/documents-creator.md
       - Documents Creator mit KI: user/documents-creator-ai.md
+      - CMDB-Explorer: user/cmdb-explorer.md
       - Welten und Inseln:
           - Welten und Inseln: user/worlds-and-islands.md
           - Lizenz-Welt und Lizenz-Insel: user/license-world-and-island.md
@@ -218,6 +220,7 @@ nav:
               - Rechte und Flow-Benutzer: admin/flows/rights.md
               - Flows selbst betreiben: admin/flows/self-hosting.md
           - n8n-Integration: admin/n8n.md
+          - JDisc-Integration: admin/jdisc.md
   - Entwicklerhandbuch:
       - API: dev/api.md
       - Add-ons:

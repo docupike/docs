@@ -14,22 +14,19 @@ Idealerweise stammen diese Regeln aus Ihrem Configuration Management Plan (CMP).
 
 Diese Seite beschreibt, welche Validierungen es gibt, für welche Attributtypen und wie sie sich verhalten.
 
-## Voraussetzungen
+## Benötigtes Recht
 
-- **Lizenz:** Die Metrik **Validierung** muss Teil Ihrer Lizenz sein, siehe [Lizenzen](licenses.md#metriken-von-i-doit-up).
-    Ohne sie zeigt der Kategorie-Builder den Abschnitt **Validierungen** nicht an.
-- **Recht:** **Kategorien verwalten** (_Manage Categories_) in den Rechten **CMDB**, weil Validierungen im [Kategorie-Builder](category-builder.md) eingestellt werden.
+Sie benötigen das Recht **Kategorien verwalten** (_Manage Categories_) in den Rechten **CMDB**, weil Validierungen im [Kategorie-Builder](category-builder.md) eingestellt werden.
 
 ## Validierungen einstellen
 
 1. Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **CMDB-Konfiguration > Kategorien**.
-2. Wählen Sie die Kategorie aus und klicken Sie auf **Kategorie bearbeiten**, oder legen Sie mit **Neue Kategorie +** eine neue Kategorie an.
+2. Wählen Sie die benutzerdefinierte Kategorie aus und klicken Sie auf **Kategorie bearbeiten**, oder legen Sie mit **Neue Kategorie +** eine neue Kategorie an.
 3. Klicken Sie im mittleren Bereich auf das Attribut.
 4. Stellen Sie rechts unter den **Attribut-Einstellungen** im Abschnitt **Validierungen** die Regeln ein.
 5. Klicken Sie auf **Speichern**.
 
-Validierungen lassen sich für benutzerdefinierte Attribute und für die Attribute einstellen, die i-doit up mitbringt.
-Sie wirken bei jedem neuen oder geänderten Wert; Benutzer sehen die Fehlermeldung am Feld und können den Eintrag erst speichern, wenn der Wert alle Regeln erfüllt.
+Validierungen wirken bei jedem neuen oder geänderten Wert; Benutzer sehen die Fehlermeldung am Feld und können den Eintrag erst speichern, wenn der Wert alle Regeln erfüllt.
 
 ![Die Attribute Settings eines Short-text-Attributs mit dem Titel „Contract number“. Unter den Feldern Attribute title, Prefix und Suffix und den Checkboxen Hide attribute und Disable attribute steht der Abschnitt Validations mit dem Text „Validations are additive. Logical conflicts in validations can prevent users from adding values to this attribute.“ Er enthält die General validations „Mark as required“ und „Mark as unique“, die Operator validations Minimum Length und Maximum Length sowie unter Other validations das Feld Regular expression zwischen zwei Schrägstrichen und die Checkbox Case insensitive.](../img/admin/attribute-validation-text.png)
 
@@ -58,17 +55,17 @@ Der Abschnitt **Validierungen** ordnet die Regeln in drei Gruppen.
 | Regel | Für Typen | Wirkung | Meldung für Benutzer |
 |---|---|---|---|
 | **Minimale Länge**, **Maximale Länge** | Kurzer Text | Anzahl der Zeichen. Ein Wert mit genau der minimalen oder maximalen Länge wird akzeptiert. | _Die Mindestlänge beträgt …_ / _Die Maximallänge beträgt …_ |
-| **Größer als**, **Kleiner als** | Nummer, Währung | Der Wert muss größer oder kleiner als die angegebene Zahl sein; die Zahl selbst wird nicht akzeptiert. | _Der Wert muss größer als … sein._ / _Der Wert muss kleiner als … sein._ |
+| **Größer als**, **Kleiner als** | Zahl, Währung | Der Wert muss größer oder kleiner als die angegebene Zahl sein; die Zahl selbst wird nicht akzeptiert. | _Der Wert muss größer als … sein._ / _Der Wert muss kleiner als … sein._ |
 | **Gleich**, **Ungleich** | Währung | Der Wert muss genau dem angegebenen Betrag entsprechen oder darf ihm nicht entsprechen. | _Der Wert muss gleich … sein._ / _Der Wert darf nicht gleich … sein._ |
 | **Später als**, **Früher als** | Datum, Uhrzeit, Datum und Uhrzeit | Der Wert muss nach oder vor dem angegebenen Datum bzw. der angegebenen Uhrzeit liegen. | zum Beispiel _Das Datum muss nach dem … liegen._ / _Das Datum muss vor dem … liegen._ |
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Beim Typ Date akzeptiert der Code ein Datum, das „Later than“ entspricht, lehnt aber eines ab, das „Earlier than“ entspricht (`GreaterLessThanDateType.php`: Fehler bei `greaterThan > value`, aber bei `lessThan <= value`). Die Entwicklung sollte entscheiden, ob „Later than“ ausschließend gemeint ist; in den Befunden gemeldet. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: ob das angegebene Datum bzw. die angegebene Uhrzeit selbst bei „Später als“ und „Früher als“ akzeptiert wird; Entscheidung der Entwicklung (siehe Befunde). -->
 
 ### Other validations
 
 | Regel | Für Typen | Wirkung | Meldung für Benutzer |
 |---|---|---|---|
-| **Regulärer Ausdruck** | Kurzer Text, Langer Text, Maskierter Text, Nummer, Datum, Uhrzeit, Währung, Einzelauswahl | Der Wert muss dem Muster entsprechen. **Groß-/Kleinschreibung ignorieren** ignoriert Groß- und Kleinschreibung. Leere Werte werden nicht geprüft; kombinieren Sie die Regel mit **Als erforderlich markieren**, wenn das Feld gefüllt sein muss. | _Der Wert muss dem regulären Ausdruck … entsprechen._ |
+| **Regulärer Ausdruck** | Kurzer Text, Langer Text, Maskierter Text, Zahl, Datum, Uhrzeit, Währung, Einzelauswahl | Der Wert muss dem Muster entsprechen. **Groß-/Kleinschreibung ignorieren** ignoriert Groß- und Kleinschreibung. Leere Werte werden nicht geprüft; kombinieren Sie die Regel mit **Als erforderlich markieren**, wenn das Feld gefüllt sein muss. | _Der Wert muss dem regulären Ausdruck … entsprechen._ |
 | **Wochentag** | Datum | Das Datum muss auf einen der ausgewählten Wochentage fallen (Montag bis Sonntag). | _Der ausgewählte Tag muss entweder einer der folgenden sein: … oder …_ / _Der ausgewählte Tag muss ein … sein._ |
 
 Bei einer **Einzelauswahl** wird der reguläre Ausdruck gegen die Beschriftung der gewählten Option geprüft.
@@ -85,7 +82,7 @@ Der Kategorie-Builder bietet nur die Regeln des ausgewählten Typs an:
 | Maskierter Text | ja | ja | | ja | |
 | URL | ja | | | | |
 | E-Mail | ja | | | | |
-| Nummer | ja | ja | Größer als, Kleiner als | ja | |
+| Zahl | ja | ja | Größer als, Kleiner als | ja | |
 | Datum | ja | ja | Später als, Früher als | ja | ja |
 | Uhrzeit | ja | ja | Später als, Früher als | ja | |
 | Datum und Uhrzeit | ja | ja | Später als, Früher als | | |
@@ -116,11 +113,8 @@ Beispiele:
 | Vertragsnummer aus zwei Großbuchstaben, einem Bindestrich und sechs Ziffern | `^[A-Z]{2}-[0-9]{6}$` |
 | Wert darf keine Leerzeichen enthalten | `^\S+$` |
 
-<!-- REVIEW (`cpm358`, 2026-12-10): `RegexType::buildRegex()` (Zeile 99) ruft `str_ends_with('/', $regex)` mit vertauschten Argumenten auf, sodass immer ein schließender Schrägstrich angehängt wird. Ein Muster, das mit eigenen Schrägstrichen eingegeben wird, zum Beispiel `/^srv/`, wird zu `/^srv//`, das PHP als ungültig ablehnt; eine solche Regel meldet dann nie einen Fehler. Daher der Hinweis, Muster ohne Begrenzungszeichen einzugeben. In den Befunden gemeldet. -->
-
 ## Siehe auch
 
 - [Kategorie-Builder](category-builder.md)
 - [Benutzerdefinierte Kategorien erstellen](custom-categories.md)
 - [Kategorien und Attribute](../user/basics/categories-and-attributes.md)
-- [Lizenzen](licenses.md)

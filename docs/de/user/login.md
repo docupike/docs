@@ -18,17 +18,15 @@ Ihre i-doit-up-Cloud-Instanz erreichen Sie unter dieser Adresse:
 https://<your_subdomain>.docupike.cloud/
 ~~~
 
-Die Subdomain wird festgelegt, wenn Ihre Organisation i-doit up bestellt, und entspricht meist dem Namen Ihrer Organisation.
+Die Subdomain entspricht meist dem Namen Ihrer Organisation.
 Kennen Sie sie nicht, fragen Sie Ihren Administrator oder den [i-doit-up-Support][helpdesk].
 Bei einer selbst betriebenen Instanz verwenden Sie die Adresse, die Ihnen Ihr Administrator nennt.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Support-Adresse auf dieser Seite ist help@docupike.com, die Mails von i-doit up 4.0 nennen help@i-doit.com und support@i-doit.com (`mails.login-activation.request.questions-text`, `mails.forgot-password.request.ignore-text`). Welche Adresse stimmt, entscheidet Martin. -->
 
 Öffnen Sie die Adresse im Webbrowser, um die Anmeldeseite zu sehen:
 
 [![Die Anmeldeseite von i-doit up mit der Sprachauswahl EN oben rechts über dem Formular, dem i-doit-up-Logo, den Feldern Username („Enter username“) und Password („Enter password“) mit einem Augensymbol, dem Link Reset Password und dem Button Login und unten den Links Imprint, Terms of Service, Data Processing Agreement, Privacy Policy und i-doit up. Rechts das Hintergrundbild mit „Welcome to i-doit up. The easy cloud based documentation“.](../img/screenshots/login.png)](../img/screenshots/login.png)
 
-[helpdesk]: mailto:help@docupike.com
+[helpdesk]: mailto:help@i-doit.com
 
 | Element | Beschreibung |
 |---|---|
@@ -44,17 +42,15 @@ Logo, Hintergrund, Texte und Links kann ein Administrator anpassen, siehe [White
 ## Ihre erste Anmeldung
 
 i-doit up hat keine Standard-Anmeldedaten.
-Beim Einrichten einer Instanz legt i-doit up den ersten Benutzer an und schickt eine E-Mail _Willkommen bei i-doit up_ mit dem Benutzernamen und einem Link, über den Sie das Passwort festlegen.
-Dieser Benutzer hat die Admin-Rolle mit allen Rechten und Berechtigungen.
+Ein Administrator legt Ihren Benutzer an und teilt Ihnen den Benutzernamen und das Anfangspasswort mit, siehe [Benutzerverwaltung](../admin/user-management.md#benutzer-anlegen).
+i-doit up verschickt keine Einladungsmail.
 
-1. Öffnen Sie den Link in der E-Mail.
-2. Geben Sie unter **Legen Sie Ihr Passwort fest.** zweimal Ihr neues Passwort ein.
-3. Melden Sie sich mit Ihrem Benutzernamen und dem neuen Passwort an.
+1. Öffnen Sie die Adresse Ihrer Instanz.
+2. Geben Sie den Benutzernamen und das Anfangspasswort ein.
+3. Klicken Sie auf **Login**.
 
-Melden Sie sich innerhalb von 48 Stunden nach Erhalt der E-Mail an; nicht abgerufene Konten werden danach gelöscht.
-Ist der Link abgelaufen, zeigt i-doit up _Dieser Link ist abgelaufen._; geben Sie Ihre E-Mail-Adresse ein, um einen neuen Link zu erhalten.
-
-Benutzer, die ein Administrator später anlegt, erhalten eine eigene E-Mail, siehe [Benutzerverwaltung](../admin/user-management.md).
+Bei der ersten Anmeldung verlangt i-doit up nicht, dass Sie das Anfangspasswort ändern.
+Ein eigenes Passwort legen Sie über [Passwort zurücksetzen](#passwort-zurucksetzen) fest.
 
 ## Mit Google oder Microsoft anmelden
 

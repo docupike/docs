@@ -1,6 +1,6 @@
 # Mobile UI
 
-<!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, written from the code of `4.0.0-rc.5` (mobile/, `docs/frontend/mobile.md`, `MobileController`, `MobileRedirectSubscriber`). Screenshots from the documentation instance (4.0.0-rc.4 with license mock, 2026-12-09). Checked again and extended on 2026-12-10 (menu Object groups, Filters, multi-value categories, Network, Account; second screenshot with a 390 × 844 phone viewport). The sources of the mobile frontend (`mobile/`) are not part of the rc.5 export used on 2026-12-10; the additions come from the instance. -->
+<!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, written from the code of `4.0.0-rc.5` (mobile/, `docs/frontend/mobile.md`, `MobileController`, `MobileRedirectSubscriber`). Screenshots from the documentation instance (4.0.0-rc.4, 2026-12-09). Checked again and extended on 2026-12-10 (menu Object groups, Filters, multi-value categories, Network, Account; second screenshot with a 390 × 844 phone viewport). The sources of the mobile frontend (`mobile/`) are not part of the rc.5 export used on 2026-12-10; the additions come from the instance. -->
 
 i-doit up has its own user interface for phones and tablets.
 With the mobile UI you search and open objects, browse locations and networks, edit entries, and create objects on the go.
@@ -8,12 +8,8 @@ This page explains how to open the mobile UI, what you can do with it, and where
 
 ## Requirements
 
-- Your license must include the metric **Mobile UI**, see [Licenses](../admin/licenses.md#metrics-of-i-doit-up).
-    Without it, the mobile UI shows _The mobile UI is not part of your license_ and a link **Open the desktop UI**.
 - The mobile UI needs a connection to i-doit up.
     You cannot edit data offline.
-
-<!-- REVIEW (open with Martin): in which products or plans the metric Mobile UI is included. The status sheet says "Cloud: not applicable", the code makes it a licensed feature for every instance. -->
 
 The mobile UI has no rights of its own.
 You see and change exactly what your rights allow in the desktop UI.
@@ -131,7 +127,6 @@ The mobile UI then stays reachable at `/m/`.
 
 ## Further readings
 
-- [Licenses](../admin/licenses.md)
 - [Objects](basics/objects.md)
 - [Locations](basics/locations.md)
 - [Rights and permissions](../admin/rights-and-permissions.md)

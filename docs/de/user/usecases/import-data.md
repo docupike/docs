@@ -16,12 +16,12 @@ Der Import legt neue Objekte einer Klasse an oder aktualisiert vorhandene Objekt
 | Voraussetzung | Details |
 |---|---|
 | Dateiformat | Eine CSV-Datei (`.csv`) mit Semikolon oder Komma als Trennzeichen. |
-| Dateigröße | Höchstens 128 MB; der Dialog zeigt die Grenze Ihrer Installation an (_Nur CSV-Datei - max. …_). |
-| Anzahl der Zeilen | Hängt von Ihrer Lizenz ab. Hat die Datei mehr Zeilen als erlaubt, schlägt der Upload mit _Hochladen fehlgeschlagen: Die ausgewählte Datei enthält zu viele Zeilen_ fehl. |
+| Dateigröße | Begrenzt durch die Upload-Grenze des Servers; der Dialog zeigt die Grenze Ihrer Installation an (_Nur CSV-Datei - max. …_). |
+| Anzahl der Zeilen | Die Zahl der Zeilen je Datei ist begrenzt. Hat die Datei mehr Zeilen als erlaubt, schlägt der Upload mit _Hochladen fehlgeschlagen: Die ausgewählte Datei enthält zu viele Zeilen_ fehl. |
 | Eine Klasse pro Datei | Alle Zeilen einer Datei werden in dieselbe Klasse importiert. Teilen Sie gemischte Daten in eine Datei pro Klasse auf. |
 | Rechte | **Einstellungen > Rechte > Importieren**: **Importieren** (Import öffnen) und **Verarbeiten** (Import ausführen). Außerdem brauchen Sie die Berechtigung, Objekte der Zielklasse anzulegen oder zu bearbeiten, siehe [Rechtezuweisung](rights-assignment.md). |
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Zeilengrenze kommt aus dem Lizenzmerkmal `i-doit:csv` (`app/js/src/pages/Import/pages/File/redux/file.sagas.js`, `checkCanAccess('i-doit:csv', count)`); der bisherige Text nannte feste 250 Zeilen. Bitte die Grenzen je Lizenzedition bestätigen. Die genaue Bedeutung der beiden Rechte Import und Process wurde im Code nicht geprüft. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Die genaue Bedeutung der beiden Rechte Import und Process wurde im Code nicht geprüft. -->
 
 !!! tip "Datei vorbereiten"
     - Ein Objekt pro Zeile, ein Attribut pro Spalte.
@@ -72,7 +72,7 @@ Pro Datei kann nur eine Klasse gewählt werden.
 ## Schritt 4: Spalten zuordnen
 
 _Wie stimmen die Spalten in der CSV-Datei mit den Attributen in i-doit up überein?_
-Die Tabelle listet jede Spalte der Datei mit **Kopfzeilenspalte**, **Erste Datenzeile** und **i-doit up Attribut**.
+Die Tabelle listet jede Spalte der Datei mit **Kopfzeilenspalte**, **Erste Datenzeile** und **i-doit-up-Attribut**.
 
 ![Schritt 4 mit der Zuordnungstabelle (Vorgängerversion).](../../img/screenshots/import-data-via-csv/attribute-mapping.png)
 
@@ -99,7 +99,7 @@ _Möchten Sie Daten von bereits vorhandenen Objekten aktualisieren?_
 |---|---|
 | **Welche Attribute eignen sich zur Identifizierung vorhandener Objekte?** | Wählen Sie mit **Bezeichner hinzufügen** eine oder mehrere zugeordnete Spalten (zum Beispiel Name oder Seriennummer), an denen ein vorhandenes Objekt erkannt wird. |
 | **Falls die CSV-Datei leere Zellen enthält:** | **Behalten Sie die vorhandenen Werte in i-doit up bei** oder **Löschen Sie die vorhandenen Werte in i-doit up**. |
-| **Wie möchten Sie Multi Value Kategorien handhaben?** | **CSV-Daten als neue Einträge in der MV-Kategorie hinzufügen** oder **Vorhandene Einträge in MV-Kategorien löschen und dann neue hinzufügen**. Multi-Value-Kategorien (zum Beispiel **Kontakte** oder **Speicher**) können mehrere Einträge pro Objekt enthalten. |
+| **Wie möchten Sie Multi-Value-Kategorien handhaben?** | **CSV-Daten als neue Einträge in der MV-Kategorie hinzufügen** oder **Vorhandene Einträge in MV-Kategorien löschen und dann neue hinzufügen**. Multi-Value-Kategorien (zum Beispiel **Kontakte** oder **Speicher**) können mehrere Einträge pro Objekt enthalten. |
 
 ![Schritt 5 mit der Frage, ob vorhandene Objekte aktualisiert werden sollen (Vorgängerversion).](../../img/screenshots/import-data-via-csv/update-data.png)
 

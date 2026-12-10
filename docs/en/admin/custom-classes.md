@@ -7,12 +7,10 @@ When the standard model is missing a concept, an administrator can define a **cu
 This page describes how to create a class and which settings a class has.
 Deleting classes and managing collections is described in [Manage classes and collections](class-collection-management.md).
 
-## Requirements
+## Required right
 
-- **Right:** You need the right **Manage Classes** in the **CMDB** rights, see [Rights and permissions](rights-and-permissions.md).
-    The page **Settings > CMDB Configuration > Classes** is only reachable with this right.
-- **License:** New classes are limited by the metric **Custom classes**, see [Licenses](licenses.md#metrics-of-i-doit-up).
-    When the limit is reached, **New class** is disabled.
+You need the right **Manage Classes** in the **CMDB** rights, see [Rights and permissions](rights-and-permissions.md).
+The page **Settings > CMDB Configuration > Classes** is only reachable with this right.
 
 ## Open the class list
 
@@ -43,7 +41,7 @@ The tab **Details** contains the settings of the class, the tab **Statistics** s
 
 ![The class Server in the settings. The list on the left shows the classes with their icon and the number of categories; Server is selected. The details show the button Delete, the tabs Details and Statistics, the fields Location Class ("Disable") and Collections ("Hardware"), the section "Table columns" with the buttons Edit and Reset default and a preview table, and the list "Containing categories (19)" with the button Add category. The preview table is covered by a loading indicator.](../img/admin/cmdb-classes.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): on the documentation instance, the preview of the table columns stays covered by a loading indicator in the headless browser (several attempts, 30 seconds). Check in a normal browser and retake the screenshot if this is an artefact; otherwise it is a bug, see the findings. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): retake the screenshot: its preview table is covered by a loading indicator (see the findings). -->
 
 | Field | Description |
 |---|---|

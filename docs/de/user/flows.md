@@ -76,8 +76,7 @@ Jede Zeile hat diese Aktionen:
     **Aktivieren** steht nur zur Verfügung, wenn der Flow einen Auslöser und eine Aktion hat.
 - Das Menü **Weitere Aktionen** (⋮) mit **Bearbeiten**, **Duplizieren** und je nach Status **In Testmodus wechseln** oder **Deaktivieren**.
 
-**Duplizieren** öffnet das Formular für einen neuen Flow, ausgefüllt mit der Konfiguration des ursprünglichen Flows und dem Namen "*Name des Flows* (Copy)".
-Der Zusatz "(Copy)" ist auch in der deutschen Oberfläche englisch.
+**Duplizieren** öffnet das Formular für einen neuen Flow, ausgefüllt mit der Konfiguration des ursprünglichen Flows und dem Namen des ursprünglichen Flows mit einem Zusatz, der ihn als Kopie kennzeichnet.
 Die Kopie entsteht erst, wenn Sie auf **Speichern** klicken.
 Sie startet als **Inaktiv**.
 Logs und Verlauf des ursprünglichen Flows werden nicht kopiert.

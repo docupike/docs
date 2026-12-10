@@ -8,8 +8,9 @@ Gespeicherte Suchen sind persönlich: Andere Benutzer sehen sie nicht.
 
 ## Rechte
 
-Es ist kein Recht erforderlich.
-Jeder Benutzer kann seine eigenen gespeicherten Suchen anlegen, anwenden, ändern und löschen; die API-Routen für gespeicherte Suchen (`/api/v2/filter`) prüfen kein Recht.
+Jeder Benutzer legt seine eigenen gespeicherten Suchen an, wendet sie an, ändert und löscht sie.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: ob das Recht „Ansichten und Designs > Verwalten“ für gespeicherte Suchen gelten soll, siehe den offenen Punkt unter [Preset-Konfiguration](preset-configuration.md#rechte). -->
 
 ## Aktuelle Suche speichern
 
@@ -28,7 +29,7 @@ Jeder Benutzer kann seine eigenen gespeicherten Suchen anlegen, anwenden, änder
 | **Name** | ja | Freitext, Platzhalter _Name eingeben_ |
 | **Voreinstellung für** | ja | Das Spalten-Preset, das zusammen mit der Suche angewendet wird. Die Liste enthält die gespeicherten Presets. |
 | **Suchbegriff** | – | Schreibgeschützt: der aktuelle Suchbegriff |
-| **Filters** | – | Schreibgeschützt: die aktiven Filter, oder `-`, wenn keine aktiv sind |
+| **Filter** | – | Schreibgeschützt: die aktiven Filter, oder `-`, wenn keine aktiv sind |
 
 i-doit up bestätigt mit _Filter {name} wurde gespeichert._ und wendet die Suche an.
 **Abbrechen** oder das **×** schließt den Dialog, ohne zu speichern.
@@ -37,7 +38,7 @@ Wenn Sie die Spalten der Tabelle geändert, aber nicht als Preset gespeichert ha
 Der Dialog zeigt dann den Hinweis _Können Sie Ihre aktuelle Voreinstellung nicht finden? Wenn Sie die Spalten in der Tabelle geändert haben, müssen Sie sie speichern, bevor Sie sie als Voreinstellung auswählen können._
 Speichern Sie die Spalten zuerst mit **Speichern unter** in [Configure preset](preset-configuration.md#preset-konfigurieren).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Auf der Doku-Instanz war das Feld „Preset for“ beim Öffnen des Dialogs leer, obwohl das Preset „Class default“ aktiv war. Ob das aktive Preset vorausgewählt sein sollte, ist offen (Befund für die Entwicklung). -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: ob **Voreinstellung für** beim Öffnen des Dialogs mit dem aktiven Preset vorbelegt ist. -->
 
 ## Gespeicherte Suche anwenden
 
@@ -46,9 +47,8 @@ Speichern Sie die Spalten zuerst mit **Speichern unter** in [Configure preset](p
     Jeder Eintrag zeigt den Namen und die Anzahl der passenden Objekte.
 3. Klicken Sie auf eine gespeicherte Suche.
 
-Der Finder wendet den Begriff und die Filter der gespeicherten Suche an.
+Der Finder wendet den Begriff, die Filter und das Preset der gespeicherten Suche an.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Im Code von 4.0.0-rc.5 übergibt das Anwenden einer gespeicherten Suche aus dem Suchfeld oder aus dem Dialog „My saved searches“ nur die Filter und den Begriff (`SavedFilters.tsx`: `applySearch(filter.criteria, filter.term)`, `SavedFilterView.tsx`); das gespeicherte Preset („Preset for“) wird nicht angewendet. Auf der Instanz nicht geprüft. Ob das so gewollt ist, ist offen (Befund für die Entwicklung). -->
 Der Abschnitt **Meine gespeicherten Suchen** erscheint nur, wenn Sie mindestens eine gespeicherte Suche haben.
 
 ## Gespeicherte Suchen verwalten

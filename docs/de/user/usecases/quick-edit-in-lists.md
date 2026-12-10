@@ -62,7 +62,7 @@ Welche Einträge erscheinen, hängt vom Attribut und von der Kategorie ab:
 | Eintrag | Wirkung |
 |---|---|
 | **Kopieren** | Kopiert den Wert der Zelle. |
-| **Einfügen** / **Paste to selection** | Erscheint nach **Kopieren**. Fügt den kopierten Wert in die Zelle oder in alle markierten Zellen ein. |
+| **Einfügen** / **In Auswahl einfügen** | Erscheint nach **Kopieren**. Fügt den kopierten Wert in die Zelle oder in alle markierten Zellen ein. |
 | **Attribut bearbeiten** / **_n_ Attribute bearbeiten** | Öffnet das Eingabefeld für die markierte Zelle oder die markierten Zellen. |
 | **Eintrag bearbeiten** | Öffnet den Dialog für den ganzen Kategorieeintrag dieses Objekts. |
 | **Eintrag hinzufügen** | Nur bei Multi-Value-Kategorien, zum Beispiel **Speicher** oder **Kontakte**: fügt einen neuen Eintrag hinzu. |

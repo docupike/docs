@@ -8,7 +8,7 @@ This page explains the **Permissions** page, the scopes, and how to grant and re
 
 ## Required right
 
-You need the right **Manage Permissions** in the method **Administration** and the license metric **Rights management**, see [Licenses](licenses.md#metrics-of-i-doit-up).
+You need the right **Manage Permissions** in the method **Administration**, see [Rights and permissions](rights-and-permissions.md).
 
 ## Open the Permissions page
 
