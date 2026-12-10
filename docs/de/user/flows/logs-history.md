@@ -1,6 +1,6 @@
 # Logs und Verlauf
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): die Ansichten Logs und Verlauf mit Filtern und Spalten stimmen. Ohne Läufe und Änderungen nicht prüfbar: die Detailansicht eines Log-Eintrags, die Details einer Änderung und verzögerte Läufe. Beide Bilder stammen noch aus der Vorgängerversion und brauchen einen angelegten Flow. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit zwei Beispiel-Flows, ihren Ausführungen und Änderungen (10.12.2026): Listen, Filter, Logeintrag und Details einer Änderung stimmen. Nicht geprüft: der Status Übersprungen, ein gelöschter Flow im Logeintrag und verzögerte Ausführungen. -->
 
 Flows hält jede Ausführung eines Flows in den **Logs** fest und jede Änderung an einem Flow im **Verlauf**.
 Diese Seite beschreibt beide Ansichten.
@@ -22,13 +22,14 @@ Die Filterleiste bietet ein Suchfeld und Filter für **Status**, **Aktion**, **A
 Solange kein Flow gelaufen ist, zeigt die Liste „Noch keine Ausführungen. Flows zeichnen ihre Ausführungen hier auf.“
 Die Filter der Logs werden zurückgesetzt, wenn Sie die Ansicht verlassen.
 
-**Öffnen** (→) in einer Zeile öffnet den Log-Eintrag rechts.
-Er zeigt den Flow, den Status, **Ausgeführt als (Flow Operator)** und den Auslöser mit **Ausgelöst am**, **Ausgelöst von**, dem Auslösertyp sowie Titel und Typ des Auslöser-Objekts.
+**Logeintrag öffnen** (→) in einer Zeile öffnet rechts den Bereich **Logeintrag**.
+Er zeigt den Flow mit einem Link, der ihn öffnet, den **Status**, **Ausgeführt als (Flow Operator)** und unter **Auslöser** die Felder **Ausgelöst am**, **Ausgelöst von**, **Typ**, **Objekttitel** und **Objektklasse**.
+Das Symbol neben dem Flow-Namen in der Liste (**Flow öffnen**) öffnet den Flow selbst.
 Wurde ein Flow gelöscht, ist sein Name als **Gelöscht** markiert.
 
 Um die Ausführungen eines einzelnen Flows zu sehen, öffnen Sie den Flow und wählen Sie den Reiter **Logs**.
 
-[![Logs mit geöffnetem Logeintrag](../../img/screenshots/user/flows/flows_log_entry_panel.png)](../../img/screenshots/user/flows/flows_log_entry_panel.png)
+[![Logs aller Flows mit drei Ausführungen, zwei erfolgreichen Testläufen und einem Fehler, und rechts der geöffnete Logeintrag eines Testlaufs](../../img/screenshots/user/flows/flows_log_entry_panel.png)](../../img/screenshots/user/flows/flows_log_entry_panel.png)
 
 ## Verzögerte Ausführungen
 
@@ -46,10 +47,10 @@ Jedes Speichern erzeugt einen eigenen Eintrag.
 
 Jeder Eintrag zeigt Datum und Uhrzeit, die Art der Änderung, den Flow, **Geändert von**, die Flow-Gruppen und den Flow Operator nach der Änderung.
 
-**Öffnen** (→) in einer Zeile öffnet die Details der Änderung:
+**Logeintrag öffnen** (→) in einer Zeile öffnet den Bereich **Flow-Änderung** mit dem Flow, der **Aktion**, **Datum und Uhrzeit**, **Geändert von** und unter **Details** der Änderung:
 
 - bei einem erstellten Flow seine erste Konfiguration,
-- bei einem bearbeiteten Flow die geänderten Felder mit ihren Werten vorher und nachher,
+- bei einem bearbeiteten Flow die geänderten Felder mit ihren Werten unter **Vorher** und **Nachher**,
 - bei einem gelöschten Flow seine letzte Konfiguration.
 
 Der Verlauf bleibt erhalten, wenn ein Flow gelöscht wird.
@@ -58,7 +59,7 @@ Die Filterleiste bietet ein Suchfeld und Filter für **Aktion** (die Art der Än
 
 Um die Änderungen eines einzelnen Flows zu sehen, öffnen Sie den Flow und wählen Sie den Reiter **Verlauf**.
 
-[![Verlauf mit geöffnetem Eintrag](../../img/screenshots/user/flows/flows_history.png)](../../img/screenshots/user/flows/flows_history.png)
+[![Verlauf mit den Änderungen zweier Flows und dem geöffneten Eintrag eines bearbeiteten Flows, der die Bedingung vor und nach der Änderung zeigt](../../img/screenshots/user/flows/flows_history.png)](../../img/screenshots/user/flows/flows_history.png)
 
 ## Weiterführende Informationen
 

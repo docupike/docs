@@ -8,9 +8,9 @@ Gespeicherte Suchen sind persönlich: Andere Benutzer sehen sie nicht.
 
 ## Rechte
 
+Gespeicherte Suchen erfordern kein Recht.
 Jeder Benutzer legt seine eigenen gespeicherten Suchen an, wendet sie an, ändert und löscht sie.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: ob das Recht „Ansichten und Designs > Verwalten“ für gespeicherte Suchen gelten soll, siehe den offenen Punkt unter [Preset-Konfiguration](preset-configuration.md#rechte). -->
+Das Recht **Ansichten und Designs > Verwalten** schränkt diese Aktionen nicht ein.
 
 ## Aktuelle Suche speichern
 
@@ -20,14 +20,14 @@ Jeder Benutzer legt seine eigenen gespeicherten Suchen an, wendet sie an, änder
 3. Klicken Sie auf **Speichern**.
     Der Dialog **Suche speichern** öffnet sich.
 
-    ![Der Dialog „Save search“ mit den Feldern „Name“ (Pflichtfeld, Platzhalter „Type a name“) und „Preset for“ (Pflichtfeld, leeres Dropdown), darunter die schreibgeschützten Werte „Term: Switch“ und „Filters: -“ und die Buttons „Save & apply“ und „Cancel“.](../../img/user/finder/save-search.png)
+    ![Der Dialog „Save search“ mit den Feldern „Name“ (Pflichtfeld, Platzhalter „Type a name“) und „Preset for“ (Pflichtfeld, Dropdown), darunter die schreibgeschützten Werte „Term: Switch“ und „Filters: -“ und die Buttons „Save & apply“ und „Cancel“.](../../img/user/finder/save-search.png)
 
 4. Füllen Sie die Felder aus und klicken Sie auf **Speichern & Anwenden**.
 
 | Feld | Pflicht | Hinweise |
 |---|---|---|
 | **Name** | ja | Freitext, Platzhalter _Name eingeben_ |
-| **Voreinstellung für** | ja | Das Spalten-Preset, das zusammen mit der Suche angewendet wird. Die Liste enthält die gespeicherten Presets. |
+| **Voreinstellung für** | ja | Das Spalten-Preset, das zusammen mit der Suche angewendet wird. Vorbelegt mit **Default-Preset**; die Liste enthält die gespeicherten Presets. |
 | **Suchbegriff** | – | Schreibgeschützt: der aktuelle Suchbegriff |
 | **Filter** | – | Schreibgeschützt: die aktiven Filter, oder `-`, wenn keine aktiv sind |
 
@@ -37,8 +37,6 @@ i-doit up bestätigt mit _Filter {name} wurde gespeichert._ und wendet die Suche
 Wenn Sie die Spalten der Tabelle geändert, aber nicht als Preset gespeichert haben, werden die geänderten Spalten unter **Voreinstellung für** nicht angeboten.
 Der Dialog zeigt dann den Hinweis _Können Sie Ihre aktuelle Voreinstellung nicht finden? Wenn Sie die Spalten in der Tabelle geändert haben, müssen Sie sie speichern, bevor Sie sie als Voreinstellung auswählen können._
 Speichern Sie die Spalten zuerst mit **Speichern unter** in [Configure preset](preset-configuration.md#preset-konfigurieren).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: ob **Voreinstellung für** beim Öffnen des Dialogs mit dem aktiven Preset vorbelegt ist. -->
 
 ## Gespeicherte Suche anwenden
 

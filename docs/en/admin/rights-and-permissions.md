@@ -91,12 +91,12 @@ The following rights exist in i-doit up 4.0, grouped by topic and method as on t
 | | **Add user groups** | Create user groups. |
 | | **Edit user groups** | Change user groups. |
 | | **Remove user groups** | Delete user groups. |
-| **Views and themes** | **Manage** | Manage views and themes. |
+| **Views and themes** | **Manage** | Does not restrict any function. [Presets](../user/finder/preset-configuration.md) and [saved searches](../user/finder/saved-views.md) need no right. |
 | **Reports** | **Manage reports** | Create, edit, and delete reports. |
 | **Tenants** | **Manage** | Open the [Tenants](tenants.md) page; create, rename, and delete tenants and assign users. |
 | **Export** | **Export data** | Use [Export data](export-data.md). |
 | **Import** | **Process** | Run imports. |
-| **Relations** | **Manage relations** | Create, edit, and delete relations. |
+| **Relations** | **Manage relations** | Create, edit, and delete relation types and relation rules, see [Relations](../user/basics/relations.md#rights). |
 | | **Read relations** | View relations. |
 | **Addons** | **Manage** | Open the [Add-on management](addons.md) page. |
 | **Worlds** | **Access all Worlds** | See [Rights for Worlds and Islands](#rights-for-worlds-and-islands). |
@@ -104,7 +104,7 @@ The following rights exist in i-doit up 4.0, grouped by topic and method as on t
 
 Add-ons add their own rights under **Add-on rights**, for example **DMS Add-on** with the right **Access DMS**, see [Add-on management](addons.md#add-on-rights).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): expected behavior open (Sollverhalten offen): which functions the right "Views and themes > Manage" (`docu/views/manage`) protects; development to confirm. The short descriptions of Automation, CMDB collections/classes, Reports, Import, and Relations are derived from the route requirements, not checked in the UI one by one. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): The short descriptions of Automation, CMDB collections/classes, Reports, Import, and Relations are derived from the route requirements, not checked in the UI one by one. -->
 
 ## Tenant scope
 

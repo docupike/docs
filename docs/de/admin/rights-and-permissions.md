@@ -91,12 +91,12 @@ Diese Rechte gibt es in i-doit up 4.0, gruppiert nach Thema und Methode wie auf 
 | | **Benutzergruppen hinzufügen** | Benutzergruppen anlegen. |
 | | **Benutzergruppen bearbeiten** | Benutzergruppen ändern. |
 | | **Benutzergruppen entfernen** | Benutzergruppen löschen. |
-| **Ansichten und Designs** | **Verwalten** | Ansichten und Designs verwalten. |
+| **Ansichten und Designs** | **Verwalten** | Schränkt keine Funktion ein. [Presets](../user/finder/preset-configuration.md) und [gespeicherte Suchen](../user/finder/saved-views.md) erfordern kein Recht. |
 | **Berichte** | **Berichte verwalten** | Berichte anlegen, bearbeiten und löschen. |
 | **Mandanten** | **Verwalten** | Die Seite [Mandanten](tenants.md) öffnen; Mandanten anlegen, umbenennen und löschen und Benutzer zuweisen. |
 | **Exportieren** | **Daten exportieren** | [Daten exportieren](export-data.md) verwenden. |
 | **Importieren** | **Verarbeiten** | Importe ausführen. |
-| **Beziehungen** | **Beziehungen verwalten** | Beziehungen anlegen, bearbeiten und löschen. |
+| **Beziehungen** | **Beziehungen verwalten** | Beziehungstypen und Beziehungsregeln anlegen, bearbeiten und löschen, siehe [Beziehungen](../user/basics/relations.md#rechte). |
 | | **Beziehungen lesen** | Beziehungen ansehen. |
 | **Add-ons** | **Verwalten** | Die Seite [Add-on-Verwaltung](addons.md) öffnen. |
 | **Welten** | **Zugriff auf alle Welten** | Siehe [Rechte für Welten und Inseln](#rechte-fur-welten-und-inseln). |
@@ -104,7 +104,7 @@ Diese Rechte gibt es in i-doit up 4.0, gruppiert nach Thema und Methode wie auf 
 
 Add-ons bringen eigene Rechte unter **Add-on-Rechte** mit, zum Beispiel **DMS Add-on** mit dem Recht **Access DMS**, siehe [Add-on-Verwaltung](addons.md#rechte-von-add-ons).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: welche Funktionen das Recht „Ansichten und Designs > Verwalten“ (`docu/views/manage`) schützt; Entwicklung bitte bestätigen. Die Kurzbeschreibungen von Automatisierung, CMDB-Kollektionen/-Klassen, Berichten, Import und Beziehungen sind aus den Routen-Anforderungen abgeleitet, nicht einzeln in der Oberfläche geprüft. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Die Kurzbeschreibungen von Automatisierung, CMDB-Kollektionen/-Klassen, Berichten, Import und Beziehungen sind aus den Routen-Anforderungen abgeleitet, nicht einzeln in der Oberfläche geprüft. -->
 
 ## Mandanten
 

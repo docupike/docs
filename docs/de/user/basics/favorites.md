@@ -66,7 +66,7 @@ Klicken Sie erneut auf den gefüllten Stern, um die Klasse aus Ihren Favoriten z
 
 ![Der Finder mit der in der Klassenliste gewählten Klasse Room. Über der Tabelle die Überschrift Room mit dem umrandeten Stern, danach die Buttons New object und Edit.](../../img/user/basics/favorites-class-star.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10, Runde 3): Sollverhalten offen: ob beim Zeigen auf eine Klasse in der Klassenliste zusätzlich ein Stern erscheinen soll, wie es der Hinweis der leeren Kollektion Favoriten ankündigt. Beschrieben ist nur der Stern in der Überschrift. Abweichung als Finding in R3-G2. -->
+Sie können eine Klasse auch direkt in der Klassenliste markieren: Zeigen Sie auf die Klasse, und klicken Sie auf den Stern, der daneben erscheint.
 
 ### Kollektion Favoriten nutzen
 

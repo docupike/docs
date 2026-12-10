@@ -123,7 +123,8 @@ Both rights belong to the **Relations** group on the rights page.
 The administrator role holds them from the start.
 See [Rights and permissions](../../admin/rights-and-permissions.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: which right or object permission is needed to create and delete manual relations, and whether relations to objects the user may not read are shown. ID2-6286 asked for this decision ("Please decide which right should gate this"). "Read relations" for viewing follows from the right definition (`RelationBundle/config/default/rights.yaml`). -->
+Creating and deleting manual relations needs no further right.
+Relations to objects that you are not permitted to read are not shown.
 
 ## Configure relation types and rules
 
@@ -147,9 +148,9 @@ The **Direction** of a type can be **Normal**, **Reverse**, **Bidirectional**, o
 | Direction | Effect |
 |---|---|
 | **Normal** | Default. Relations show **Depends on** or **Required by**. |
+| **Reverse** | Relations show **Depends on** or **Required by**, as with **Normal**. |
+| **Bidirectional** | The two objects depend on each other: the dependency applies in both directions. |
 | **Related to** | Relations of this type have no direction. They show **Related to**, and the **Direction** field is not offered when creating a relation. |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: what the directions "Reverse" and "Bidirectional" do for relations of the type (`RelationDirectionType.php`; ADR-0012 only calls the direction "default metadata" of a type). Add them to the table once development has described them. -->
 
 A relation type that is still used by a relation rule or by a relation cannot be deleted.
 In that case the dialog **Can't delete relation type** shows how many rules and manual relations use the type, and in which tenants objects with relations of this type exist.

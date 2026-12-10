@@ -13,11 +13,9 @@ Er liest und schreibt CMDB-Daten über i-doit up, daher sehen und ändern Sie nu
 ## Voraussetzungen
 
 - Das Explorer-Add-on ist auf Ihrer Instanz verfügbar, siehe [Add-on-Verwaltung](../admin/addons.md).
-- Um Objekte und Beziehungen zu sehen, brauchen Sie die Berechtigung **Lesen** für die Objekte, siehe [Berechtigungen](../admin/permissions.md).
+- Um Objekte und Beziehungen zu sehen, brauchen Sie die Berechtigung **Lesen** für die Objekte, siehe [Berechtigungen](../admin/permissions.md), und das Recht **Beziehungen lesen**, siehe [Beziehungen](basics/relations.md#rechte).
 - Um im Explorer Objekte und Beziehungen anzulegen, zu ändern, zu archivieren oder zu löschen, brauchen Sie dieselben Berechtigungen wie in i-doit up.
 - Um die gemeinsamen Arbeitsbereich-Einstellungen und Formen zu ändern, brauchen Sie das Recht **Manage Explorer workspace settings and stencils**, siehe [Rechte](#rechte).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: Der Endpunkt für tiefe Beziehungen (`GET /api/v2/relation/deep/{object}`) braucht laut `deep-relations-handover.md` das Recht, Beziehungen zu lesen (`docu.rights.relation.read`); `user/basics/relations.md` sagt, dass dieses Recht in 4.0.0-rc.5 nicht ausgewertet wird. Klären, ob der Explorer **Beziehungen lesen** braucht, und es dann bei den Voraussetzungen ergänzen. -->
 
 ## Explorer öffnen
 
@@ -73,11 +71,9 @@ Ist der Graph eines Objekts sehr groß, sagt der Dialog _Es wird eine begrenzte 
 
 ### Neu laden und zurückkehren
 
-Laden Sie die Seite neu, zeigt der Explorer den Graphen des Startobjekts so, wie Sie ihn verlassen haben: die geladenen, hinzugefügten und entfernten Objekte und das Layout.
+Laden Sie die Seite neu, zeigt der Explorer den Graphen des Startobjekts so, wie Sie ihn verlassen haben: die geladenen, hinzugefügten und entfernten Objekte, die ausgeblendeten Objekte und Beziehungen und das Layout.
 Der Explorer merkt sich einen Graphen auf einmal, nur in diesem Browser.
 Nach einem Wechsel zu einem anderen Startobjekt fragt die Rückkehr zum vorherigen erneut, was geladen wird.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: Die Add-on-Doku sagt sowohl, dass ein Neuladen „what you had hidden“ behält, als auch, dass ausgeblendete Elemente „until you reload the page“ erhalten bleiben (`docs/user/USER_DOCUMENTATION.md`, Abschnitte „Choosing the starting object“ und „Hiding and removing“). Hier festlegen, ob ausgeblendete Objekte ein Neuladen überstehen. -->
 
 ## Das Explorer-Fenster
 

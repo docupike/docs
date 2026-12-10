@@ -1,7 +1,5 @@
 # Triggers
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): the four trigger forms match. Not verifiable without a flow with a button trigger: the Flows widget with buttons, the confirmation dialog, and button groups. Their screenshots are still from the previous version. -->
-
 The trigger decides when a flow starts.
 Every flow has exactly one trigger.
 This page describes the four trigger types and how buttons appear on objects.
@@ -37,7 +35,7 @@ A user clicks the button to run the flow for this object.
         Select them in **Objects** or with **Browse for objects**.
 - **in**: **Any existing category** shows the button everywhere, **Only selected categories** limits it to the selected categories.
 - **Show a confirmation when the button is clicked**: optional.
-    When it is on, a dialog with **OK** and **Cancel** appears before the flow runs.
+    When it is on, the dialog **Confirm** with **OK** and **Cancel** appears before the flow runs.
     In **Confirmation message (optional)** you can enter your own text.
     Without your own text, the dialog shows "Are you sure you want to execute this flow?".
 
@@ -59,26 +57,29 @@ If the **Flows** widget does not appear at all, ask your administrator, see [Flo
 
 A button can also be disabled or hidden because of a condition of the flow, see [Conditions](conditions.md#conditions-and-buttons).
 
-[![Flows widget in the object view](../../img/screenshots/user/flows/flows_widget_buttons.png)](../../img/screenshots/user/flows/flows_widget_buttons.png)
+[![Flows widget in the widgets panel of a server: the button Wartungshinweis setzen of an active flow at the top, and below the heading Test flows the button Prüfvermerk setzen of a flow in test mode](../../img/screenshots/user/flows/flows_widget_buttons.png)](../../img/screenshots/user/flows/flows_widget_buttons.png)
 
-[![Confirmation dialog for a button](../../img/screenshots/user/flows/flows_button_confirmation.png)](../../img/screenshots/user/flows/flows_button_confirmation.png)
+[![The dialog Confirm with the text "Are you sure you want to execute this flow?" and the buttons OK and Cancel](../../img/screenshots/user/flows/flows_button_confirmation.png)](../../img/screenshots/user/flows/flows_button_confirmation.png)
 
 ### Button groups
 
 A button can belong to one or more button groups.
-Select existing groups or enter a new name and click **Add**.
+Select existing groups in **Button groups**, or type a new name and choose **Create "*name*"** in the list.
 
 When two or more buttons share a group, the **Flows** widget shows them as one button with the group name:
 
 - Clicking the group button runs all flows of the group.
-- Clicking the arrow on the group button shows the single buttons.
+- Clicking the arrow on the group button (**Show grouped flows**) shows the single buttons.
     Clicking one of them runs only this flow.
+    A single button whose condition is not met is disabled, see [Conditions](conditions.md#conditions-and-buttons).
 
 **Group icon** sets the icon of the group button.
 The group icon applies to the whole group: when you change or clear it for one button, it changes for all buttons of the group.
 Without a group icon, the group button shows a play icon.
 
-[![Group button "Review" in the Flows widget](../../img/screenshots/user/flows/flows_widget_button_group.png)](../../img/screenshots/user/flows/flows_widget_button_group.png)
+If a flow in test mode shares a button group with an active flow, its button appears in the group button together with the active one and not under **Test flows**.
+
+[![Flows widget with the group button Wartung: a play icon, the group name, and the arrow that shows the grouped flows](../../img/screenshots/user/flows/flows_widget_button_group.png)](../../img/screenshots/user/flows/flows_widget_button_group.png)
 
 ## Time-based
 

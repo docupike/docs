@@ -42,7 +42,9 @@ More background: [Rights and permissions](../../admin/rights-and-permissions.md)
     Because permissions add up, a user receives every permission of the roles assigned to them directly or through a user group.
     Before you assign a role to a restricted group, check the permissions of the role on **Settings > User management > Permissions** with the filter **User / Role / Group**.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: which permissions the default role user is meant to have after installation. The observed default is listed as a finding. -->
+After installation, the role **user** holds the permission **Read** on **All Objects**.
+A user who has this role, directly or through a user group, can read every object, whatever other permissions restrict.
+For the default permissions of a new instance, see [Permissions](../../admin/permissions.md).
 
 ### Required rights
 

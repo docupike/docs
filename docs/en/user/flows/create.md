@@ -1,7 +1,5 @@
 # Create and edit flows
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): the screen Create flow, the dialogs Add trigger, Add condition, Add action, and Flow Operator match. Not verifiable without a saved flow: the tabs Configuration, Logs, and History, the cards with Edit and Remove, the dialog after saving, activating, deactivating, and test mode. The screenshot of the flow screen is still from the previous version and needs a created flow. -->
-
 This page describes how to create a flow, how the flow screen is built, and how to switch a flow between the states **Active**, **Test mode**, and **Inactive**.
 For the parts of a flow, see [Triggers](triggers.md), [Conditions](conditions.md), and [Actions and placeholders](actions.md).
 
@@ -18,7 +16,7 @@ You can save a flow that is not finished yet.
 It is saved as **Inactive**.
 Required fields are checked when you click **Save**: an empty required field is marked with a red outline and a short message.
 
-When you save an inactive flow that has a trigger and at least one action, a dialog asks what to do next: **Activate now**, **Test**, or leave the flow inactive.
+When you save an inactive flow that has a trigger and at least one action, the dialog **Flow saved — what next?** asks what to do next: **Activate now**, **Test**, or **Leave inactive**.
 
 A new flow runs as the **Default flow user**.
 To change this, see [Flow Operator](#flow-operator).
@@ -37,10 +35,10 @@ For a new flow, the screen is called **Create flow** and has only the **Save** b
     **Logs** and **History** show the runs and changes of this flow only, see [Logs and history](logs-history.md).
 
 Every trigger, condition, and action is shown as a card.
-Click the card header to expand it and see all details.
+Click the card header to expand it and see all details, for example the button name, the button group, and where the button appears.
 Hover over a card to show **Edit** and **Remove**.
 
-[![Flow screen with the Configuration tab](../../img/screenshots/user/flows/flows_editor_configuration.png)](../../img/screenshots/user/flows/flows_editor_configuration.png)
+[![Flow screen of an active flow with the Configuration tab: a button trigger, an object condition, and an Update object action](../../img/screenshots/user/flows/flows_editor_configuration.png)](../../img/screenshots/user/flows/flows_editor_configuration.png)
 
 ## Save changes
 
@@ -78,12 +76,12 @@ Flow users and the rights are described in [Rights and flow users](../../admin/f
 
 A flow only runs when it is **Active**.
 To activate it, click **Activate** in the overview or on the flow screen, or **Activate now** in the dialog after saving.
-i-doit up asks for confirmation (**Activate flow?**), because an active flow runs its actions as soon as its trigger occurs.
+When you click **Activate**, i-doit up asks for confirmation (**Activate flow?**, confirm with **Yes, activate**), because an active flow runs its actions as soon as its trigger occurs.
 
 **Activate** is only available when the flow has a trigger and at least one action.
 Activating on the flow screen also saves pending changes.
 
-To switch a flow off, click **Deactivate** and confirm **Deactivate flow?**.
+To switch a flow off, click **Deactivate** and confirm **Deactivate flow?** with **Yes, deactivate**.
 
 ## Test mode
 
@@ -95,7 +93,7 @@ While a flow is in test mode:
 - its actions are only simulated: nothing is created, updated, ranked, sent, or called,
 - every run is written to the logs with a description of what would have happened, for example "Would create object …".
 
-To switch a flow to test mode, choose **Switch to test mode** in the **More actions** menu of an active or inactive flow, or **Test** in the dialog after saving, and confirm **Switch flow to test mode?**.
+To switch a flow to test mode, choose **Switch to test mode** in the **More actions** menu of an active or inactive flow, or **Test** in the dialog after saving, and confirm **Switch flow to test mode?** with **Yes, switch to test mode**.
 From test mode, you can activate the flow or deactivate it.
 
 ## Further readings

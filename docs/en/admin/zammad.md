@@ -6,6 +6,8 @@ The add-on **Zammad Interface** connects i-doit up with the Zammad help desk.
 With it, you create Zammad tickets directly from an object, see on every object which tickets concern it, and see in Zammad which objects a ticket concerns.
 This page explains the setup for administrators and the daily work with tickets.
 
+The add-on's own screens are in English, also when i-doit up is set to another language.
+
 ## Requirements
 
 - **Zammad with the i-doit up integration:** The add-on needs a Zammad that includes the i-doit up integration.
@@ -22,7 +24,7 @@ This page explains the setup for administrators and the daily work with tickets.
 
 When the add-on is installed, it creates the following in i-doit up:
 
-- the user group **Zammad users**, which receives the users that the add-on creates for Zammad users,
+- the user group **Zammad users**, which receives the users that the add-on creates for Zammad agents,
 - the user **Zammad integration** with the administrator role and an API token for it.
 
 About ten seconds after the installation, the add-on assigns its rights to the administrator role.
@@ -140,9 +142,7 @@ Without a selection, the field shows _All classes (no filter)_ and all classes a
 
 i-doit up confirms the ticket with its number.
 The ticket is created on your behalf.
-If you have no Zammad account yet, the add-on creates one with your e-mail address in the default group.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: in rc.1 the add-on creates the missing account as a Zammad agent with full access to the default group (product question F19 of the QA report: agent seats, visibility of all tickets of the group). Describe the account type once decided. -->
+If you have no Zammad account yet, the add-on creates one with your e-mail address: a Zammad agent with full access to the default group.
 
 ### Tickets of an object
 
@@ -179,9 +179,8 @@ The page **Zammad tickets** lists all tickets that are linked to i-doit up objec
 - The **i-doit up** sidebar of a ticket shows its objects.
     Agents search, link, and unlink objects there, and a click on an object opens it in i-doit up without signing in again.
     The search respects the rights and object permissions of the agent's i-doit up account.
-- On the i-doit up login page, **Login with Zammad** signs you in to i-doit up with your Zammad session.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: which Zammad users may use "Login with Zammad" and whether i-doit up accounts are created for them automatically (QA finding F13 recommends agents only or an allow list). Describe the rule once decided. -->
+- On the i-doit up login page, **Login with Zammad** signs Zammad agents in to i-doit up with their Zammad session.
+    If no i-doit up account with the agent's e-mail address exists yet, the add-on creates one in the user group **Zammad users**.
 
 ## Troubleshooting
 

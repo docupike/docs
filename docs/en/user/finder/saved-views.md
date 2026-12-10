@@ -8,9 +8,9 @@ Saved searches are personal: other users do not see them.
 
 ## Rights
 
+Saved searches need no right.
 Every user creates, applies, changes, and deletes their own saved searches.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: whether the right "Views and themes > Manage" is meant to apply to saved searches, see the open point on [Preset configuration](preset-configuration.md#rights). -->
+The right **Views and themes > Manage** does not restrict these actions.
 
 ## Save the current search
 
@@ -20,14 +20,14 @@ Every user creates, applies, changes, and deletes their own saved searches.
 3. Click **Save**.
     The dialog **Save search** opens.
 
-    ![The dialog "Save search" with the fields "Name" (required, placeholder "Type a name") and "Preset for" (required, empty dropdown), below them the read-only values "Term: Switch" and "Filters: -", and the buttons "Save & apply" and "Cancel".](../../img/user/finder/save-search.png)
+    ![The dialog "Save search" with the fields "Name" (required, placeholder "Type a name") and "Preset for" (required, dropdown), below them the read-only values "Term: Switch" and "Filters: -", and the buttons "Save & apply" and "Cancel".](../../img/user/finder/save-search.png)
 
 4. Fill in the fields and click **Save & apply**.
 
 | Field | Required | Notes |
 |---|---|---|
 | **Name** | yes | Free text, placeholder _Type a name_ |
-| **Preset for** | yes | The column preset that is applied together with the search. The list contains the saved presets. |
+| **Preset for** | yes | The column preset that is applied together with the search. Prefilled with **Class default**; the list contains the saved presets. |
 | **Term** | – | Read-only: the current search term |
 | **Filters** | – | Read-only: the active filters, or `-` if there are none |
 
@@ -37,8 +37,6 @@ i-doit up confirms with _Filter {name} was saved._ and applies the search.
 If you changed the columns of the table without saving them as a preset, the changed columns are not offered under **Preset for**.
 The dialog then shows the hint _Can't find your current preset? If you have modified the columns in the table, you need to save it before you can choose it as a preset._
 Save the columns first with **Save as** in [Configure preset](preset-configuration.md#configure-a-preset).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: whether "Preset for" is prefilled with the active preset when the dialog opens. -->
 
 ## Apply a saved search
 

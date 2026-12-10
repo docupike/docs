@@ -13,11 +13,9 @@ It reads and writes CMDB data through i-doit up, so you only see and change obje
 ## Requirements
 
 - The Explorer add-on is available on your instance, see [Add-on management](../admin/addons.md).
-- To see objects and relations, you need the **Read** permission for the objects, see [Permissions](../admin/permissions.md).
+- To see objects and relations, you need the **Read** permission for the objects, see [Permissions](../admin/permissions.md), and the right **Read relations**, see [Relations](basics/relations.md#rights).
 - To create, change, archive, or delete objects and relations from the Explorer, you need the same permissions as in i-doit up.
 - To change the shared workspace settings and shapes, you need the right **Manage Explorer workspace settings and stencils**, see [Rights](#rights).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: the deep relation endpoint (`GET /api/v2/relation/deep/{object}`) is documented in `deep-relations-handover.md` as requiring the right to read relations (`docu.rights.relation.read`); `user/basics/relations.md` states that this right is not evaluated in 4.0.0-rc.5. Decide whether the Explorer needs **Read relations** and add it to the requirements. -->
 
 ## Open the Explorer
 
@@ -73,11 +71,9 @@ If the graph of an object is very large, the dialog says _Showing a capped subse
 
 ### Reload and return
 
-When you reload the page, the Explorer shows the graph of the starting object as you left it: the loaded, added, and removed objects and the layout.
+When you reload the page, the Explorer shows the graph of the starting object as you left it: the loaded, added, and removed objects, the hidden objects and relations, and the layout.
 The Explorer remembers one graph at a time, in this browser only.
 After you switch to another starting object, returning to the previous one asks again what to load.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: the add-on documentation says both that a reload keeps "what you had hidden" and that hidden items are kept "until you reload the page" (`docs/user/USER_DOCUMENTATION.md`, sections "Choosing the starting object" and "Hiding and removing"). State here whether hidden objects survive a reload. -->
 
 ## The Explorer window
 

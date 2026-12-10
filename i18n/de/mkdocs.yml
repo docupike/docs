@@ -1,7 +1,7 @@
 ---
 INHERIT: ../mkdocs.yml
 site_name: i-doit up docs
-site_url: https://docs.docupike.com/de/
+site_url: https://docs.up.i-doit.com/de/
 site_description: The easy cloud based documentation
 edit_uri: edit/main/docs/de
 docs_dir: ../../docs/de

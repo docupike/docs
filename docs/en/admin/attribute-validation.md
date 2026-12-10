@@ -57,9 +57,7 @@ The section **Validations** groups the rules into three groups.
 | **Minimum Length**, **Maximum Length** | Short text | Number of characters. A value with exactly the minimum or maximum length is accepted. | _Minimum length is …_ / _Maximum length is …_ |
 | **Greater than**, **Smaller than** | Number, Currency | The value must be greater or smaller than the given number; the number itself is not accepted. | _Value should be greater than …_ / _Value should be smaller than …_ |
 | **Equal to**, **Not equal to** | Currency | The value must be, or must not be, exactly the given amount. | _Value must be equal to …_ / _Value can not be equal to …_ |
-| **Later than**, **Earlier than** | Date, Time, Date and time | The value must lie after or before the given date or time. | for example _Date must be later than …_ / _Date must be earlier than …_ |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): expected behavior open (Sollverhalten offen): whether the given date or time itself is accepted for "Later than" and "Earlier than"; development to decide (see the findings). -->
+| **Later than**, **Earlier than** | Date, Time, Date and time | The value must lie after or before the given date or time; the date or time itself is not accepted. | for example _Date must be later than …_ / _Date must be earlier than …_ |
 
 ### Other validations
 

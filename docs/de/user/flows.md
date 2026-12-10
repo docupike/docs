@@ -1,7 +1,5 @@
 # Flows
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): linke Leiste, Werkzeugleiste, Filter, Spalten, Seitengrößen und der leere Zustand stimmen. Ohne Flow nicht prüfbar: die Zeilenaktionen (Öffnen, Aktivieren, Deaktivieren, Weitere Aktionen mit Bearbeiten, Duplizieren, In Testmodus wechseln), die Sammelaktionen nach einer Auswahl, das Bearbeiten der Flow-Gruppen in der Tabelle und die Gruppen-Symbole in der linken Leiste. Ein Bild der Übersicht mit Beispiel-Flows braucht einen angelegten Flow. -->
-
 Das Add-on Flows automatisiert wiederkehrende Aufgaben in i-doit up.
 Ein Flow reagiert auf einen Auslöser, zum Beispiel einen Button an einem Objekt, einen Zeitplan oder eine Änderung in der CMDB, und führt dann eine oder mehrere Aktionen aus, zum Beispiel ein Objekt erstellen oder eine E-Mail senden.
 Diese Seite erklärt die Bausteine eines Flows und wie Sie Ihre Flows finden und verwalten.
@@ -48,7 +46,7 @@ Der linke Bereich von Flows zeigt:
 Die Adresse im Browser zeigt die aktuelle Ansicht.
 Sie können einen Link auf die Übersicht, eine Flow-Gruppe, die Logs oder einen einzelnen Flow als Lesezeichen speichern oder weitergeben.
 
-[![Flows-Übersicht](../img/screenshots/user/flows/flows_overview.png)](../img/screenshots/user/flows/flows_overview.png)
+[![Flows-Übersicht mit der Flow-Gruppe Rechenzentrum in der linken Leiste und zwei Flows, einer im Testmodus und einer aktiv](../img/screenshots/user/flows/flows_overview.png)](../img/screenshots/user/flows/flows_overview.png)
 
 ## Flows-Übersicht
 
@@ -82,9 +80,10 @@ Die Kopie entsteht erst, wenn Sie auf **Speichern** klicken.
 Sie startet als **Inaktiv**.
 Logs und Verlauf des ursprünglichen Flows werden nicht kopiert.
 
-Um mehrere Flows auf einmal zu bearbeiten, markieren Sie sie über die Kontrollkästchen und klicken Sie auf **Löschen**, **Deaktivieren** oder **Exportieren**.
+Um mehrere Flows auf einmal zu bearbeiten, markieren Sie sie über die Kontrollkästchen und klicken Sie auf **Löschen** oder **Exportieren**.
 Das Kontrollkästchen im Tabellenkopf markiert alle Flows der aktuellen Seite.
-Gemeinsam aktivieren lassen sich Flows nicht: Sie aktivieren sie einzeln.
+Aktivieren, Deaktivieren und den Wechsel in den Testmodus erledigen Sie für jeden Flow einzeln.
+
 
 **Flow hinzufügen** legt einen neuen Flow an.
 **Importieren** lädt Flows aus einer Datei, siehe [Export und Import](flows/export-import.md).

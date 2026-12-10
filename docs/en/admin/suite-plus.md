@@ -1,6 +1,6 @@
 # Suite+ bridge
 
-<!-- REVIEW (`cpm358`, 2026-12-10): checked on the documentation instance with the suite plus Add-on (2026-12-10; connected to a Suite+ instance, no object synchronized yet): menu entry, settings page, right, categories, and the widget for an object without counterpart match. Not verifiable there: the jump with Open in Suite+, single sign-on, the sync directions, the locale of embedded data, and the Suite+ side. The screenshots suite-plus-widget.png and suite-plus-widget-pane.png are still from the previous version and need an object with a Suite+ counterpart. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): checked on the documentation instance with the suite plus Add-on (2026-12-10; connected to a Suite+ instance, no object synchronized yet): menu entry, settings page, right, categories, and the widget for an object without counterpart match. Not verifiable there: the jump with Open in Suite+, single sign-on, the sync directions, the locale of embedded data, and the Suite+ side. The screenshots suite-plus-widget.png and suite-plus-widget-pane.png are still from the previous version and need an object with a Suite+ counterpart. Syncing a single sample object was approved but not run (2026-12-10): in the bridge source, every object sync also syncs all Suite+ companies (tenants) and their users (`apps/backend/src/sync/commands/sync-docupike-objects.ts`, `SyncTenantsCommand`), so it would change more than this one object. -->
 
 The **Suite+ bridge** keeps the objects in i-doit up and the assets in **Suite+**, the separate GRC product by i-doit GmbH, in step.
 Once the bridge is connected for your tenant, objects you create in i-doit up appear as assets in Suite+ and assets you create in Suite+ appear as i-doit up objects, so the same items do not need to be maintained in two places.
@@ -118,8 +118,7 @@ The bridge passes the locale (for example `_locale=de` or `_locale=en`) on every
 
 The bridge adds its own categories for data from Suite+.
 They appear in the settings under **CMDB Configuration → Categories** in the group **Suite+**, for example **Components**, **Services**, **Suite Software**, and **Hardware details**.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): expected behavior open (Sollverhalten offen): the titles of the categories for supplier details, job description details, information details, organizational unit details, and AKV details. On the instance, they show translation keys instead of titles (see the findings). -->
+Further categories hold supplier details, job description details, information details, organizational unit details, and AKV details.
 
 ## When the Suite+ entry is hidden
 

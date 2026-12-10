@@ -1,7 +1,5 @@
 # Flows
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): left panel, toolbar, filters, columns, page sizes, and the empty state match. Not verifiable without a flow: the row actions (Open, Activate, Deactivate, More actions with Edit, Duplicate, Switch to test mode), the bulk actions after a selection, editing flow groups in the table, and the group icons in the left panel. A Flows screenshot with sample flows needs a created flow. -->
-
 The Flows add-on automates repetitive tasks in i-doit up.
 A flow reacts to a trigger, for example a button on an object, a schedule, or a change in the CMDB, and then runs one or more actions, for example creating an object or sending an e-mail.
 This page explains the building blocks of a flow and how to find and manage your flows.
@@ -48,7 +46,7 @@ The left panel of Flows shows:
 The address in the browser reflects the current view.
 You can bookmark or share a link to the overview, a flow group, the logs, or a single flow.
 
-[![Flows overview](../img/screenshots/user/flows/flows_overview.png)](../img/screenshots/user/flows/flows_overview.png)
+[![Flows overview with the flow group Rechenzentrum in the left panel and two flows, one in test mode and one active](../img/screenshots/user/flows/flows_overview.png)](../img/screenshots/user/flows/flows_overview.png)
 
 ## Flows overview
 
@@ -82,9 +80,10 @@ The copy is created only when you click **Save**.
 It starts as **Inactive**.
 Logs and history of the original flow are not copied.
 
-To act on several flows at once, select them with the check boxes and click **Delete**, **Deactivate**, or **Export**.
+To act on several flows at once, select them with the check boxes and click **Delete** or **Export**.
 The check box in the table header selects all flows on the current page.
-There is no bulk activation: you activate flows one at a time.
+You activate, deactivate, or switch flows to test mode one at a time.
+
 
 **Add flow** creates a new flow.
 **Import** loads flows from a file, see [Export and import](flows/export-import.md).

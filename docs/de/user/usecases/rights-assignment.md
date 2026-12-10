@@ -42,7 +42,9 @@ Mehr Hintergrund: [Rechte und Berechtigungen](../../admin/rights-and-permissions
     Weil sich Berechtigungen addieren, erhält ein Benutzer alle Berechtigungen der Rollen, die ihm direkt oder über eine Benutzergruppe zugewiesen sind.
     Bevor Sie einer eingeschränkten Gruppe eine Rolle zuweisen, prüfen Sie deren Berechtigungen unter **Einstellungen > Benutzerverwaltung > Berechtigungen** mit dem Filter **Benutzer / Rolle / Gruppe**.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: welche Berechtigungen die Standardrolle user nach der Installation haben soll. Die beobachtete Voreinstellung steht als Finding in der Befundliste. -->
+Nach der Installation hat die Rolle **user** die Berechtigung **Lesen** auf **Alle Objekte**.
+Ein Benutzer, der diese Rolle direkt oder über eine Benutzergruppe hat, kann jedes Objekt lesen, unabhängig davon, was andere Berechtigungen einschränken.
+Die Voreinstellungen einer neuen Instanz stehen unter [Berechtigungen](../../admin/permissions.md).
 
 ### Benötigte Rechte
 

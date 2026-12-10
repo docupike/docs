@@ -8,12 +8,11 @@ The active preset is shown in the dropdown above the table, for example **Class 
 
 ## Rights
 
+Presets need no right.
 Every user switches presets and manages their own custom presets: create, change, rename, and delete.
-The rights area **Views and themes** contains the right **Manage**.
+The right **Views and themes > Manage** does not restrict these actions.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: which actions the right "Views and themes > Manage" (`docu/views/manage`) is meant to allow or restrict (custom presets, class default columns, saved searches). Left neutral until decided; the observed behaviour is listed as a finding. -->
-
-The columns of the **Class default** preset of a class are set by an administrator in the class settings, see [Class default columns](#class-default-columns).
+The columns of the **Class default** preset of a class are set in the class settings, which need the right **Manage Classes**, see [Class default columns](#class-default-columns).
 
 ## Switch the active preset
 

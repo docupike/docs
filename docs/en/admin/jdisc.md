@@ -340,7 +340,6 @@ The icons in a row edit, deactivate or activate, or delete the schedule, or show
 - If another sync runs when a schedule is due, the schedule waits (**After the running sync**) and starts within a minute after that sync.
 - A schedule whose profile was deleted shows **Can’t run**; edit it and choose another profile.
 - Missed times, for example while the add-on was stopped, are not caught up.
-- The e-mails need a mail server set up by the operator of the add-on; without one, the dialog says so.
 
 ## Sync logs
 
@@ -669,7 +668,6 @@ When the add-on cannot read JDisc through the bridge, it says what went wrong an
 - Users that disappear from JDisc stay in i-doit up.
 - The add-on does not merge different spellings of one application; each name JDisc reports is an application of its own.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): JDisc device URLs, bridge download, mail server for schedule e-mails, and the add-on's environment variables are operator settings of the add-on service and not described here. Whether a separate page for operators of a self-hosted add-on is wanted is open. -->
 
 ## Further readings
 

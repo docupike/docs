@@ -16,7 +16,7 @@ Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 ![Die Seite Add-on-Verwaltung in den Einstellungen von i-doit up. Die Tabelle hat die Spalten „Add-on“, „Description“, „Status“ und „Action“. Sie enthält das DMS Add-on und Flows von i-doit sowie das suite plus Add-on von synetics, jeweils mit dem Status „Enabled“ und dem Button „Disable“. Über der Tabelle steht der Button „Refresh“.](../img/admin/addon-management.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Screenshot auf der Doku-Instanz neu aufgenommen (10.12.2026) mit den Add-ons DMS, Flows und suite plus. Er zeigt neben jedem Add-on den Hinweis „Not in subscription“ aus der Lizenzierung der Instanz, den diese Seite nicht beschreibt; auf einer Instanz mit passender Lizenz neu aufnehmen, falls der Hinweis nicht sichtbar sein darf. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Screenshot auf der Doku-Instanz neu aufgenommen (10.12.2026) mit den Add-ons DMS, Flows und suite plus. Er zeigt neben jedem Add-on den Hinweis „Not in subscription“ aus der Lizenzierung der Instanz, den diese Seite nicht beschreibt. Ein Zuschnitt auf lizenzierte Add-ons ist nicht möglich: Am 10.12.2026 zeigen alle drei Add-ons der Instanz den Hinweis. Auf einer Instanz mit passender Lizenz neu aufnehmen. -->
 
 Die Tabelle listet die Add-ons der Instanz:
 

@@ -66,7 +66,7 @@ Click the filled star again to remove the class from your favorites.
 
 ![The Finder with the class Room selected in the class list. Above the table the heading Room with the outlined star, followed by the buttons New object and Edit.](../../img/user/basics/favorites-class-star.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10, round 3): target behaviour open: whether a star should also appear when you point at a class in the class list, as the hint of the empty collection Favorites announces. Only the star in the heading is described. The deviation is a finding in R3-G2. -->
+You can also mark a class directly in the class list: point at the class, and click the star that appears next to it.
 
 ### Use the collection Favorites
 

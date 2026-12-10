@@ -341,7 +341,6 @@ Die Symbole einer Zeile bearbeiten, deaktivieren oder aktivieren oder löschen d
 - Läuft beim Fälligwerden eine andere Synchronisierung, wartet der Zeitplan (**Nach der laufenden Synchronisierung**) und startet innerhalb einer Minute nach deren Ende.
 - Ein Zeitplan, dessen Profil gelöscht wurde, zeigt **Nicht ausführbar**; bearbeiten Sie ihn und wählen Sie ein anderes Profil.
 - Verpasste Zeitpunkte, zum Beispiel während das Add-on gestoppt war, werden nicht nachgeholt.
-- Die E-Mails brauchen einen Mailserver, den der Betreiber des Add-ons eingerichtet hat; ohne ihn sagt der Dialog das.
 
 ## Sync-Protokolle ansehen
 
@@ -670,7 +669,6 @@ Kann das Add-on JDisc nicht über die Bridge lesen, sagt es, was schiefgegangen 
 - Benutzer, die aus JDisc verschwinden, bleiben in i-doit up.
 - Das Add-on führt verschiedene Schreibweisen einer Anwendung nicht zusammen; jeder Name, den JDisc meldet, ist eine eigene Anwendung.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Geräte-URLs von JDisc, Bridge-Download, Mailserver für die Zeitplan-E-Mails und die Umgebungsvariablen des Add-ons sind Betreibereinstellungen des Add-on-Dienstes und hier nicht beschrieben. Offen, ob eine eigene Seite für Betreiber eines selbst betriebenen Add-ons gewünscht ist. -->
 
 ## Weiterführende Informationen
 

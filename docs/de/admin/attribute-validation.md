@@ -57,9 +57,7 @@ Der Abschnitt **Validierungen** ordnet die Regeln in drei Gruppen.
 | **Minimale Länge**, **Maximale Länge** | Kurzer Text | Anzahl der Zeichen. Ein Wert mit genau der minimalen oder maximalen Länge wird akzeptiert. | _Die Mindestlänge beträgt …_ / _Die Maximallänge beträgt …_ |
 | **Größer als**, **Kleiner als** | Zahl, Währung | Der Wert muss größer oder kleiner als die angegebene Zahl sein; die Zahl selbst wird nicht akzeptiert. | _Der Wert muss größer als … sein._ / _Der Wert muss kleiner als … sein._ |
 | **Gleich**, **Ungleich** | Währung | Der Wert muss genau dem angegebenen Betrag entsprechen oder darf ihm nicht entsprechen. | _Der Wert muss gleich … sein._ / _Der Wert darf nicht gleich … sein._ |
-| **Später als**, **Früher als** | Datum, Uhrzeit, Datum und Uhrzeit | Der Wert muss nach oder vor dem angegebenen Datum bzw. der angegebenen Uhrzeit liegen. | zum Beispiel _Das Datum muss nach dem … liegen._ / _Das Datum muss vor dem … liegen._ |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: ob das angegebene Datum bzw. die angegebene Uhrzeit selbst bei „Später als“ und „Früher als“ akzeptiert wird; Entscheidung der Entwicklung (siehe Befunde). -->
+| **Später als**, **Früher als** | Datum, Uhrzeit, Datum und Uhrzeit | Der Wert muss nach oder vor dem angegebenen Datum bzw. der angegebenen Uhrzeit liegen; das Datum bzw. die Uhrzeit selbst wird nicht akzeptiert. | zum Beispiel _Das Datum muss nach dem … liegen._ / _Das Datum muss vor dem … liegen._ |
 
 ### Other validations
 

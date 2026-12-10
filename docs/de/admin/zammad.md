@@ -2,11 +2,11 @@
 
 <!-- REVIEW (`cpm358`, 2026-12-10): geschrieben aus dem Add-on-Repository `i-doit-up-zammad`, Tag `v1.0.0-rc.1` (Commit `3ba09f2`, Manifest meldet `1.0.0`), seinem Benutzerhandbuch und einem Blick (nur lesend) auf die QA-Instanz (i-doit up 4.0.0-rc.3, 09.12.2026). Faktenblatt mit Quellen: `fakten-up/zammad.md`. -->
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: deutsche Oberflächentexte des Add-ons. Das Add-on hat in `v1.0.0-rc.1` keine Übersetzung, deshalb nennt diese Seite seine Beschriftungen englisch, die der Kernoberfläche deutsch. Beschriftungen angleichen, sobald das Add-on übersetzt ist. -->
-
 Das Add-on **Zammad Interface** verbindet i-doit up mit dem Helpdesk Zammad.
 Damit legen Sie Zammad-Tickets direkt an einem Objekt an, sehen an jedem Objekt, welche Tickets es betreffen, und sehen in Zammad, welche Objekte ein Ticket betrifft.
 Diese Seite erklärt die Einrichtung für Administratoren und die tägliche Arbeit mit Tickets.
+
+Die Oberfläche des Add-ons ist englisch, auch wenn i-doit up auf Deutsch eingestellt ist. Diese Seite nennt ihre Beschriftungen deshalb englisch, die der übrigen Oberfläche deutsch.
 
 ## Voraussetzungen
 
@@ -24,7 +24,7 @@ Diese Seite erklärt die Einrichtung für Administratoren und die tägliche Arbe
 
 Bei der Installation legt das Add-on in i-doit up Folgendes an:
 
-- die Benutzergruppe **Zammad users**, in die die Benutzer kommen, die das Add-on für Zammad-Benutzer anlegt,
+- die Benutzergruppe **Zammad users**, in die die Benutzer kommen, die das Add-on für Zammad-Agenten anlegt,
 - den Benutzer **Zammad integration** mit der Administratorrolle und einem API-Token dafür.
 
 Etwa zehn Sekunden nach der Installation vergibt das Add-on seine Rechte an die Administratorrolle.
@@ -142,9 +142,7 @@ Ohne Auswahl zeigt das Feld _All classes (no filter)_, und alle Klassen sind ein
 
 i-doit up bestätigt das Ticket mit seiner Nummer.
 Das Ticket wird in Ihrem Namen angelegt.
-Haben Sie noch kein Zammad-Konto, legt das Add-on eines mit Ihrer E-Mail-Adresse in der Standardgruppe an.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: In rc.1 legt das Add-on das fehlende Konto als Zammad-Agent mit Vollzugriff auf die Standardgruppe an (Produktfrage F19 des QA-Berichts: Agentenplätze, Einblick in alle Tickets der Gruppe). Kontoart beschreiben, sobald entschieden. -->
+Haben Sie noch kein Zammad-Konto, legt das Add-on eines mit Ihrer E-Mail-Adresse an: einen Zammad-Agenten mit Vollzugriff auf die Standardgruppe.
 
 ### Tickets eines Objekts
 
@@ -181,9 +179,8 @@ Die Seite **Zammad tickets** listet alle Tickets, die mit Objekten von i-doit up
 - Die Seitenleiste **i-doit up** eines Tickets zeigt seine Objekte.
     Agenten suchen, verknüpfen und entfernen dort Objekte, und ein Klick auf ein Objekt öffnet es in i-doit up, ohne erneute Anmeldung.
     Die Suche beachtet die Rechte und Objektberechtigungen des Kontos, das der Agent in i-doit up hat.
-- Auf der Anmeldeseite von i-doit up meldet **Anmelden mit Zammad** Sie mit Ihrer Zammad-Sitzung bei i-doit up an.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: welche Zammad-Benutzer „Anmelden mit Zammad“ verwenden dürfen und ob für sie automatisch Konten in i-doit up angelegt werden (QA-Befund F13 empfiehlt nur Agenten oder eine Freigabeliste). Regel beschreiben, sobald entschieden. -->
+- Auf der Anmeldeseite von i-doit up meldet **Anmelden mit Zammad** Zammad-Agenten mit ihrer Zammad-Sitzung bei i-doit up an.
+    Gibt es noch kein i-doit-up-Konto mit der E-Mail-Adresse des Agenten, legt das Add-on eines in der Benutzergruppe **Zammad users** an.
 
 ## Fehlerbehebung
 

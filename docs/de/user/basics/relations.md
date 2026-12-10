@@ -126,7 +126,8 @@ Beide Rechte gehören auf der Rechte-Seite zur Gruppe **Beziehungen**.
 Die Administrator-Rolle hat sie von Anfang an.
 Siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: welches Recht bzw. welche Objekt-Berechtigung das Anlegen und Löschen manueller Beziehungen erfordert und ob Beziehungen zu Objekten angezeigt werden, die der Benutzer nicht lesen darf. ID2-6286 bat um diese Entscheidung („Please decide which right should gate this“). „Beziehungen lesen“ für das Ansehen folgt aus der Rechtedefinition (`RelationBundle/config/default/rights.yaml`). -->
+Für das Anlegen und Löschen manueller Beziehungen ist kein weiteres Recht nötig.
+Beziehungen zu Objekten, die Sie nicht lesen dürfen, werden nicht angezeigt.
 
 ## Beziehungstypen und -regeln einrichten
 
@@ -150,9 +151,9 @@ Die **Richtung** eines Typs kann **Normal**, **Umgekehrt**, **Bidirektional** od
 | Richtung | Wirkung |
 |---|---|
 | **Normal** | Vorgabe. Beziehungen zeigen **Hängt ab von** oder **Wird benötigt von**. |
+| **Umgekehrt** | Beziehungen zeigen **Hängt ab von** oder **Wird benötigt von**, wie bei **Normal**. |
+| **Bidirektional** | Die beiden Objekte hängen voneinander ab: Die Abhängigkeit gilt in beide Richtungen. |
 | **Verknüpft mit** | Beziehungen dieses Typs haben keine Richtung. Sie zeigen **Verknüpft mit**, und beim Anlegen einer Beziehung wird das Feld **Richtung** nicht angeboten. |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: was die Richtungen „Umgekehrt“ und „Bidirektional“ für Beziehungen des Typs bewirken (`RelationDirectionType.php`; ADR-0012 nennt die Richtung nur „default metadata“ eines Typs). In die Tabelle aufnehmen, sobald die Entwicklung sie beschrieben hat. -->
 
 Ein Beziehungstyp, den noch eine Beziehungsregel oder eine Beziehung verwendet, lässt sich nicht löschen.
 Der Dialog **Beziehungstyp kann nicht gelöscht werden** zeigt dann, wie viele Regeln und manuelle Beziehungen den Typ verwenden und in welchen Mandanten es Objekte mit Beziehungen dieses Typs gibt.

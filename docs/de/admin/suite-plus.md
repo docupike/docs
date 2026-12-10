@@ -1,6 +1,6 @@
 # Suite+ Bridge
 
-<!-- REVIEW (`cpm358`, 2026-12-10): geprüft auf der Doku-Instanz mit dem suite plus Add-on (10.12.2026; mit einer Suite+-Instanz verbunden, noch kein Objekt synchronisiert): Menüeintrag, Einstellungsseite, Recht, Kategorien und das Widget für ein Objekt ohne Gegenstück stimmen. Dort nicht prüfbar: der Sprung mit In Suite+ öffnen, Single Sign-on, die Sync-Richtungen, die Sprache eingebetteter Daten und die Suite+-Seite. Die Bilder suite-plus-widget.png und suite-plus-widget-pane.png stammen noch aus der Vorgängerversion und brauchen ein Objekt mit Suite+-Gegenstück. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): geprüft auf der Doku-Instanz mit dem suite plus Add-on (10.12.2026; mit einer Suite+-Instanz verbunden, noch kein Objekt synchronisiert): Menüeintrag, Einstellungsseite, Recht, Kategorien und das Widget für ein Objekt ohne Gegenstück stimmen. Dort nicht prüfbar: der Sprung mit In Suite+ öffnen, Single Sign-on, die Sync-Richtungen, die Sprache eingebetteter Daten und die Suite+-Seite. Die Bilder suite-plus-widget.png und suite-plus-widget-pane.png stammen noch aus der Vorgängerversion und brauchen ein Objekt mit Suite+-Gegenstück. Die freigegebene Synchronisierung eines einzelnen Musterobjekts wurde nicht ausgeführt (10.12.2026): Laut Quelltext der Bridge synchronisiert jede Objekt-Synchronisierung zusätzlich alle Suite+-Unternehmen (Mandanten) und ihre Benutzer (`apps/backend/src/sync/commands/sync-docupike-objects.ts`, `SyncTenantsCommand`), sie würde also mehr als dieses eine Objekt ändern. -->
 
 Die **Suite+ Bridge** hält Objekte in i-doit up und Assets in **Suite+** (dem separaten GRC-Produkt von i-doit GmbH) synchron.
 Sobald die Bridge für Ihren Mandanten eingerichtet ist, erscheinen Objekte, die Sie in i-doit up anlegen, als Assets in Suite+, und Assets, die Sie in Suite+ anlegen, erscheinen als i-doit-up-Objekte.
@@ -120,8 +120,7 @@ Die Bridge übergibt bei jedem Datenabruf das Locale (zum Beispiel `_locale=de` 
 
 Die Bridge bringt eigene Kategorien für Daten aus Suite+ mit.
 Sie stehen in den Einstellungen unter **CMDB-Konfiguration → Kategorien** in der Gruppe **Suite+**, zum Beispiel **Komponenten**, **Dienstleistungen**, **Suite-Software** und **Hardwaredetails**.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: die Titel der Kategorien für Lieferantendetails, Stellenbeschreibungsdetails, Informationsdetails, Details zur Organisationseinheit und AKV-Details. Auf der Instanz zeigen sie Übersetzungsschlüssel statt Titeln (siehe Befunde). -->
+Weitere Kategorien enthalten Lieferantendetails, Details zu Stellenbeschreibungen, Informationsdetails, Details zu Organisationseinheiten und AKV-Details.
 
 ## Wenn der Suite+-Eintrag fehlt
 

@@ -8,10 +8,9 @@ Das aktive Preset steht im Dropdown über der Tabelle, zum Beispiel **Default-Pr
 
 ## Rechte
 
+Presets erfordern kein Recht.
 Jeder Benutzer wechselt Presets und verwaltet seine eigenen benutzerdefinierten Presets: anlegen, ändern, umbenennen und löschen.
-Der Rechtebereich **Ansichten und Designs** enthält das Recht **Verwalten**.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: Welche Aktionen das Recht „Ansichten und Designs > Verwalten“ (`docu/views/manage`) erlauben oder einschränken soll (benutzerdefinierte Presets, Spalten des Default-Presets, gespeicherte Suchen). Bis zur Entscheidung neutral beschrieben; das beobachtete Verhalten steht als Finding in der Befundliste. -->
+Das Recht **Ansichten und Designs > Verwalten** schränkt diese Aktionen nicht ein.
 
 Die Spalten des Presets **Default-Preset** einer Klasse legt ein Administrator in den Einstellungen der Klasse fest, siehe [Spalten des Default-Presets](#spalten-des-class-default).
 

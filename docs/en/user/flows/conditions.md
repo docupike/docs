@@ -1,6 +1,6 @@
 # Conditions
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): the three condition forms match. Not verifiable without a flow with a button trigger: the effect of conditions on the button (hidden, disabled, tooltip text). -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with a sample flow (2026-12-10): a time-based condition that is not met disables the button, and the tooltip reads "Time based condition is not met to run this flow.". Not checked: hiding the button for User / user group and the object-based case. -->
 
 Conditions limit when a flow runs.
 They are optional.

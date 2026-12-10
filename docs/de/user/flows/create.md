@@ -1,7 +1,5 @@
 # Flows erstellen und bearbeiten
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): die Ansicht Flow erstellen und die Dialoge Auslöser hinzufügen, Bedingung hinzufügen, Aktion hinzufügen und Flow Operator stimmen. Ohne gespeicherten Flow nicht prüfbar: die Reiter Konfiguration, Logs und Verlauf, die Karten mit Bearbeiten und Entfernen, der Dialog nach dem Speichern, Aktivieren, Deaktivieren und Testmodus. Das Bild der Flow-Ansicht stammt noch aus der Vorgängerversion und braucht einen angelegten Flow. -->
-
 Diese Seite beschreibt, wie Sie einen Flow erstellen, wie die Flow-Ansicht aufgebaut ist und wie Sie einen Flow zwischen den Zuständen **Aktiv**, **Testmodus** und **Inaktiv** wechseln.
 Die Teile eines Flows beschreiben [Auslöser](triggers.md), [Bedingungen](conditions.md) und [Aktionen und Platzhalter](actions.md).
 
@@ -18,7 +16,7 @@ Sie können auch einen Flow speichern, der noch nicht fertig ist.
 Er wird als **Inaktiv** gespeichert.
 Pflichtfelder werden beim Klick auf **Speichern** geprüft: Ein leeres Pflichtfeld wird rot umrandet und mit einem kurzen Hinweis markiert.
 
-Wenn Sie einen inaktiven Flow mit Auslöser und mindestens einer Aktion speichern, fragt ein Dialog, wie es weitergeht: **Jetzt aktivieren**, **Testen** oder den Flow inaktiv lassen.
+Wenn Sie einen inaktiven Flow mit Auslöser und mindestens einer Aktion speichern, fragt der Dialog **Flow gespeichert — wie möchten Sie fortfahren?**, wie es weitergeht: **Jetzt aktivieren**, **Testen** oder **Inaktiv belassen**.
 
 Ein neuer Flow läuft als **Standard-Flow-Benutzer**.
 Wie Sie das ändern, steht unter [Flow Operator](#flow-operator).
@@ -37,10 +35,10 @@ Für einen neuen Flow heißt die Ansicht **Flow erstellen** und hat oben nur den
     **Logs** und **Verlauf** zeigen nur die Ausführungen und Änderungen dieses Flows, siehe [Logs und Verlauf](logs-history.md).
 
 Jeder Auslöser, jede Bedingung und jede Aktion erscheint als Karte.
-Ein Klick auf den Kopf der Karte klappt sie auf und zeigt alle Details.
+Ein Klick auf den Kopf der Karte klappt sie auf und zeigt alle Details, zum Beispiel den Namen und die Gruppe eines Buttons und wo er erscheint.
 Wenn Sie mit der Maus über eine Karte fahren, erscheinen **Bearbeiten** und **Entfernen**.
 
-[![Flow-Ansicht mit dem Reiter Konfiguration](../../img/screenshots/user/flows/flows_editor_configuration.png)](../../img/screenshots/user/flows/flows_editor_configuration.png)
+[![Flow-Ansicht eines aktiven Flows mit dem Reiter Konfiguration: ein Button-Auslöser, eine Objektbedingung und die Aktion Objekt aktualisieren](../../img/screenshots/user/flows/flows_editor_configuration.png)](../../img/screenshots/user/flows/flows_editor_configuration.png)
 
 ## Änderungen speichern
 
@@ -78,12 +76,12 @@ Flow-Benutzer und Rechte beschreibt [Rechte und Flow-Benutzer](../../admin/flows
 
 Ein Flow läuft nur, wenn er **Aktiv** ist.
 Um ihn zu aktivieren, klicken Sie in der Übersicht oder in der Flow-Ansicht auf **Aktivieren** oder nach dem Speichern im Dialog auf **Jetzt aktivieren**.
-i-doit up fragt nach (**Flow aktivieren?**), weil ein aktiver Flow seine Aktionen ausführt, sobald sein Auslöser auslöst.
+Wenn Sie auf **Aktivieren** klicken, fragt i-doit up nach (**Flow aktivieren?**, bestätigen mit **Ja, aktivieren**), weil ein aktiver Flow seine Aktionen ausführt, sobald sein Auslöser auslöst.
 
 **Aktivieren** steht nur zur Verfügung, wenn der Flow einen Auslöser und mindestens eine Aktion hat.
 Beim Aktivieren in der Flow-Ansicht werden offene Änderungen mitgespeichert.
 
-Um einen Flow abzuschalten, klicken Sie auf **Deaktivieren** und bestätigen Sie **Flow deaktivieren?**.
+Um einen Flow abzuschalten, klicken Sie auf **Deaktivieren** und bestätigen Sie **Flow deaktivieren?** mit **Ja, deaktivieren**.
 
 ## Testmodus
 
@@ -95,7 +93,7 @@ Solange ein Flow im Testmodus ist:
 - werden seine Aktionen nur simuliert: Nichts wird erstellt, aktualisiert, eingestuft, gesendet oder aufgerufen,
 - wird jede Ausführung mit einer Beschreibung dessen, was passiert wäre, in die Logs geschrieben, zum Beispiel, dass ein Objekt erstellt worden wäre.
 
-Um einen Flow in den Testmodus zu versetzen, wählen Sie bei einem aktiven oder inaktiven Flow im Menü **Weitere Aktionen** den Eintrag **In Testmodus wechseln** oder nach dem Speichern im Dialog **Testen** und bestätigen Sie **Flow in Testmodus versetzen?**.
+Um einen Flow in den Testmodus zu versetzen, wählen Sie bei einem aktiven oder inaktiven Flow im Menü **Weitere Aktionen** den Eintrag **In Testmodus wechseln** oder nach dem Speichern im Dialog **Testen** und bestätigen Sie **Flow in den Testmodus versetzen?** mit **Ja, in den Testmodus wechseln**.
 Aus dem Testmodus heraus können Sie den Flow aktivieren oder deaktivieren.
 
 ## Weiterführende Informationen
