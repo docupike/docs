@@ -46,18 +46,19 @@ The left panel of Flows shows:
 The address in the browser reflects the current view.
 You can bookmark or share a link to the overview, a flow group, the logs, or a single flow.
 
-[![Flows overview](../img/screenshots/user/flows/flows_overview.png)](../img/screenshots/user/flows/flows_overview.png)
+[![Flows overview with the flow group Rechenzentrum in the left panel and two flows, one in test mode and one active](../img/screenshots/user/flows/flows_overview.png)](../img/screenshots/user/flows/flows_overview.png)
 
 ## Flows overview
 
-The overview lists your flows with these columns: **Name**, **Description**, **Status**, **Created on**, **Created by**, **Last execution**, **Trigger**, and **Flow groups**.
+The overview lists your flows with these columns: **Name**, **Description**, **Status**, **Created on**, **Created by**, **Last execution**, **Trigger type**, **Trigger details**, and **Flow groups**.
+As long as there are no flows, the table shows "No flows yet. Click Add flow to create your first automation.".
 
 - **Status** is green for **Active**, amber for **Test mode**, and red for **Inactive**.
 - **Last execution** shows when the flow last ran.
     An icon next to the time opens the matching log entry.
 - **Flow groups** can be edited directly in the table: click the cell, select or create groups, and confirm with the check mark.
 
-Above the table, a filter bar offers a **Search** field and the filters **Status**, **Trigger type**, and **Created by**.
+Above the table, a filter bar offers a **Search** field and the filters **Status** (**Active**, **Test mode**, **Inactive**), **Trigger type**, and **Created by**.
 All filters must match.
 **Clear filters** resets them.
 The overview keeps your filters and sorting while you move between views in the same session.
@@ -79,9 +80,10 @@ The copy is created only when you click **Save**.
 It starts as **Inactive**.
 Logs and history of the original flow are not copied.
 
-To act on several flows at once, select them with the check boxes and click **Delete**, **Deactivate**, or **Export**.
+To act on several flows at once, select them with the check boxes and click **Delete** or **Export**.
 The check box in the table header selects all flows on the current page.
-There is no bulk activation: you activate flows one at a time.
+You activate, deactivate, or switch flows to test mode one at a time.
+
 
 **Add flow** creates a new flow.
 **Import** loads flows from a file, see [Export and import](flows/export-import.md).

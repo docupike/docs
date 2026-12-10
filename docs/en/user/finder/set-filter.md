@@ -1,54 +1,72 @@
 # Filter the Finder
 
-The **Filters** button above the Finder table opens a *Set filter* dialog that lets you narrow the result set by any attribute on any category.
-Filters can be saved together with the column preset and the search term using [Save search](saved-views.md).
+<!-- REVIEW (`cpm358`, 2026-12-10): corrected for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/Filtering`, `js/src/filters/*.js`, `modules.filter.*` in `l10n/static/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). -->
+
+The button **Filters** at the top right of the Finder opens the dialog **Set filter**.
+With it you narrow the table down by the value of any attribute, for example all objects of a vendor or all objects in a lifecycle stage.
+Filters can be saved together with a search term and a column preset, see [Save search](saved-views.md).
 
 ## Open the dialog
 
-Click **Filters** at the top right of the Finder, above the table.
-The **Set filter** dialog opens centered on the page.
+Click **Filters** to the right of the search field.
+The dialog **Set filter** opens.
+
+![The dialog "Set filter" with three columns. Left the list of categories, for example "Installed software", "IP addresses", "License batches", "Location", "Memory", and the selected category "Model". In the middle the attributes of Model: Vendor (selected), Model, Product ID, Serial number, Service tag, Firmware, Portable, and Keyboard layout. On the right the label "Vendor is in list" with the field "Select values...". Top right a search field and the close icon, bottom right the buttons "Show results" (disabled) and "Cancel".](../../img/user/finder/set-filter.png)
 
 ## Layout
 
-The dialog has three columns side-by-side.
+| Area | Content |
+|---|---|
+| **Header** | Title **Set filter**, search field **Search**, close icon |
+| **Left column** | All categories of the instance, alphabetically. Click a category to show its attributes. |
+| **Middle column** | The attributes of the selected category. Click an attribute to set its value. |
+| **Right column** | The label _{Attribute} {operator}_, for example _Vendor is in list_, and the input for the value |
+| **Footer** | **Show results** and **Cancel** |
 
-### Column 1, Categories
+The search field in the header filters the categories and attributes by name, so you can find an attribute without scrolling.
 
-A scrolling list of every attribute category in the instance (Access, Accounting, Address and contact, Category of data, Contacts, Contracts, Controllers, CPU, …).
-Selecting a category drives column 2.
+## Operators and values
 
-### Column 2, Attributes
+The dialog does not let you choose the operator.
+Each attribute type has a fixed operator:
 
-The attributes of the currently selected category (for example *Access* lists *Title*, *URL*, *Username*, *Password*, …).
-Selecting an attribute drives column 3.
+| Attribute type | Label in the dialog | Input |
+|---|---|---|
+| Text, text area | _is like_ | Free text, placeholder _Type value_. The value matches as part of the text. |
+| Dialog lists, yes/no fields, object links | _is in list_ | Multiple selection, placeholder _Select values..._ |
+| Numbers, dates, times | _is in range_ | Two fields **From** and **To**. Both are required. |
+| Check boxes | _is_ | Checked or not checked |
 
-### Column 3, Filter value
+For other operators, for example _is not_, _not like_, or _earlier than_, use a [report](../reporting/report-manager.md).
 
-A label of the form **{Attribute} is like** with a single text input below it (placeholder *Type value*).
-Type the value you want to filter on.
-For attributes with limited choices the input becomes a dropdown of valid values.
+## Set a filter
 
-## Search
+1. Click **Filters**.
+2. In the left column, click the category, for example **Model**.
+3. In the middle column, click the attribute, for example **Vendor**.
+4. Enter or select the value in the right column.
+5. Repeat steps 2 to 4 for further attributes.
+6. Click **Show results**.
 
-A **Search** box at the top right of the dialog filters columns 1 and 2 by name so you can jump straight to an attribute without scrolling.
+**Show results** stays disabled until at least one filter has a value and every range has both values.
+The dialog closes and the table and the class list show only the matching objects.
+The filters become part of the address of the page, so you can bookmark the result.
 
-## Buttons
+## Combine filters
 
-- **Show results**: applies all the filters you have set and closes the dialog.
-    The button is disabled until at least one filter has a value.
-- **Cancel**: closes the dialog without changing the table.
-
-## Combining filters
-
-Each row you fill in adds a filter; the table shows objects that match **every** filter (logical AND).
-To remove a filter, open the dialog again and clear its value, then *Show results*.
+Each attribute you fill in adds a filter.
+The table shows the objects that match **every** filter and the search term (logical AND).
+To change or remove a filter, open the dialog again, change or clear the value, and click **Show results**.
+**Cancel** closes the dialog without changing the table.
 
 ## Save filters together with the search
 
-Once a filter is active, the **Save** affordance appears next to the Finder search box.
-Use it to store the filter combination together with the active column preset and any search term as a [saved search](saved-views.md).
+When a search term or a filter is active, the search field shows the button **Save**.
+Use it to store the filters together with the search term and a column preset as a [saved search](saved-views.md).
 
 ## Further readings
 
+- [Search, filters, and reports](search-filters-and-reports.md)
 - [Save search](saved-views.md)
+- [Report Manager](../reporting/report-manager.md)
 - [Preset configuration](preset-configuration.md)

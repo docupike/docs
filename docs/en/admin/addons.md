@@ -1,62 +1,68 @@
-# Add-ons
+# Add-on management
 
 Add-ons extend i-doit up with additional functionality.
-They can add new menu entries, widgets, CMDB categories, rights, and API endpoints to the base product.
+They can add menu entries, widgets, islands, CMDB categories, rights, and API endpoints.
+This page explains how administrators switch add-ons on and off on the **Add-on management** page.
 
-Available add-ons are listed under **Add-ons** in the user menu (top right).
-You can also reach the same list from **Settings > Administration > Add-ons**.
+## Required right
 
-## Rights
+To open the **Add-on management** page you need the right **Manage** in the rights section **Addons** of i-doit up.
+The administrator role holds this right.
+See [Rights and permissions](rights-and-permissions.md).
 
-To manage add-ons you need the **Rights > Administration > Manage Add-ons** right.
+## Open the Add-on management page
 
-Each add-on can also define its own rights.
-These appear under **Rights > Add-ons** after the add-on is installed.
+Open **Settings** from the user menu (top right) and go to **Administration > Add-on management**.
 
-Open **Settings** from the user menu and go to **User management > Rights** to configure rights.
 
-## Install an add-on
+<!-- REVIEW (`cpm358`, 2026-12-10): screenshot of the Add-on management page follows with a license that includes the add-ons (Martin, 2026-12-10); the documentation instance shows "Not in subscription" for every add-on. -->
 
-!!! info
-    In the SaaS version of i-doit up, add-on installation is handled by i-doit GmbH.
-    Contact support to request an add-on.
+The table lists the add-ons of the instance:
 
-After installation, the add-on is automatically registered and its menu entries, widgets, and CMDB structures become available immediately.
+| Column | Content |
+|---|---|
+| **Add-on** | Name and vendor. The hint _Retired_ marks an add-on that is no longer offered. |
+| **Description** | Short description of the add-on. |
+| **Status** | _Enabled_ or _Disabled_. |
+| **Action** | **Enable** or **Disable**. |
 
-## Manage installed add-ons
+Click **Refresh** to read the list again.
 
-Open **Add-ons** in the user menu (top right) to see all installed add-ons and their current status.
+## Enable or disable an add-on
 
-### Install or uninstall an add-on
+1. Open **Administration > Add-on management**.
+2. Click **Enable** or **Disable** in the row of the add-on.
+3. When you disable an add-on, confirm the dialog **Disable add-on?** with **Disable**.
 
-Select an add-on and click **Install** or **Uninstall**.
-Uninstalling asks for confirmation and then deletes all data of the add-on.
-For the Flows add-on, this includes all flows, flow groups, logs, and history.
+![The dialog "Disable add-on?" on the Add-on management page. It reads "DMS Add-on is switched off. Its pages and menu entries disappear until you enable it again." and offers the buttons "Disable" and "Cancel".](../img/admin/addon-management-disable-dialog.png)
 
-!!! warning "Uninstalling deletes data"
-    Uninstalled data cannot be restored.
-    Export what you want to keep before you uninstall an add-on, for flows see [Export and import flows](../user/flows/export-import.md).
+i-doit up confirms the change with _Add-on enabled_ or _Add-on disabled_.
+If the add-on itself reports an error while it is switched, i-doit up shows _Add-on reported an error_; the change is still saved, check the add-on.
+
+A disabled add-on keeps its data.
+Its pages and menu entries disappear until you enable it again.
+The change is visible without reloading the page.
 
 ## Add-on rights
 
-Add-ons restrict access to their features using the standard rights system.
-After installation, add-on-specific rights appear in the **Rights > Add-ons** section.
-
-Assign add-on rights to users, groups, or roles the same way as standard rights.
-See [Rights and permissions](rights-and-permissions.md) for details.
+Add-ons control access to their features with the standard rights system.
+After installation, the rights of an add-on appear on the **Rights** page in the group **Add-on rights**, with one entry per add-on, for example **DMS Add-on** with the right **Access DMS**, **Flows** with **Manage Flows** and **Select Flow Operator**, or **suite plus Add-on** with **Manage settings**.
+Assign them to users, groups, or roles the same way as other rights.
+See [Rights and permissions](rights-and-permissions.md).
 
 ## Available add-ons
 
 ### Data protection (GDPR)
 
 The **Data protection** add-on helps you document processing activities, external data processors, and data protection measures in compliance with GDPR requirements.
+See [Data protection](../user/gdpr.md).
 
 After installation, a **Data protection** entry appears in the Inventory menu.
-A 30-day trial is available directly from the Add-ons overview.
 
 ### Documents Creator
 
 The **Documents Creator** add-on generates documents from your CMDB data using configurable templates.
+See [Documents Creator](../user/documents-creator.md).
 
 ### DMS
 
@@ -71,5 +77,6 @@ See [JDisc add-on](jdisc.md).
 ## Further readings
 
 - [Rights and permissions](rights-and-permissions.md)
-- [Permissions](permissions.md)
+- [Flows add-on](flows.md)
+- [Model Context Protocol (MCP)](mcp.md)
 - [Suite+ bridge](suite-plus.md)

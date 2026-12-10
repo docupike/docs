@@ -1,88 +1,102 @@
 # Obere Leiste
 
-Die feste Leiste am oberen Rand jeder Seite enthält Navigation, Statusanzeigen und Aktionen für das Benutzerkonto.
-Diese Seite listet jedes Element von links nach rechts auf.
+Die dunkle Leiste am oberen Rand jeder Seite enthält die Hauptnavigation, den Mandantenwechsler und die Menüs für Verlauf, Hilfe, Sprache, Darstellungsdichte und Ihr Benutzerkonto.
+Diese Seite beschreibt jedes Element von links nach rechts.
 
-![Die obere Leiste von i-doit up, von links nach rechts: i-doit-up-Logo, Mandantenwechsler, Inventar- und Berichte-Tab, Uhren-Symbol für History, Fragezeichen für Hilfe, Sprachauswahl EN, Hamburger-Menü "View Mode Menu" und Benutzer-Avatar.](../../img/user/basics/top-bar.png)
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`js/src/containers/NavigationTop.js` und die dort verwendeten Komponenten, Routen in `src/App/config/routes/spa.yaml`, `AddonBundle`, `WorldsAndIslandsBundle`, `ReportBundle`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). -->
+
+![Die obere Leiste von i-doit up von links nach rechts: das i-doit-up-Logo, der Mandantenwechsler mit „Default“ und „Tenant“, die Menüs Inventory, Reporting, Worlds und Add-ons, rechts History mit Uhr-Symbol, das Hilfe-Symbol (Fragezeichen), die Sprachauswahl EN, das Symbol des View Mode Menu und der runde Avatar mit dem Buchstaben A.](../../img/user/basics/top-bar.png)
+
+Die Beschriftungen auf dieser Seite folgen der deutschen Oberfläche; das Bild zeigt die englische Oberfläche.
 
 ## Logo
 
-Das **i-doit up**-Logo ganz links bringt Sie immer zurück zum Finder.
+Das Logo ganz links öffnet den [Finder](../finder/finder.md).
+Mit dem [Whitelabeling](../../admin/whitelabeling.md) kann ein Administrator es durch das Firmenlogo ersetzen.
 
 ## Mandantenwechsler
 
-Rechts neben dem Logo sitzt der [Mandantenwechsler](tenant-switcher.md).
-Er zeigt den Namen des aktiven Mandanten (zum Beispiel **CareBears Inc.**) mit dem Label *Tenant*.
-Klicken Sie darauf, um den Mandanten zu wechseln, falls Sie Zugriff auf mehrere haben.
+Neben dem Logo zeigt der [Mandantenwechsler](tenant-switcher.md) den Namen des aktiven Mandanten, darunter die Beschriftung *Mandant*.
+Klicken Sie darauf, um einen anderen Mandanten zu suchen und zu ihm zu wechseln.
 
-## Inventar
+## Inventory
 
-Top-Level-Dropdown mit vier Einträgen:
-
-| Eintrag | Beschreibung |
-|---|---|
-| **Finder** | Der Standard-Browser für Objekte und Klassen; siehe [Finder](../finder/finder.md). |
-| **Standorte** | Derselbe Finder, jedoch auf einen Standort-Baum begrenzt; siehe [Standorte](locations.md). |
-| **Netzwerke** | Die IPAM-Übersicht; siehe [IP-Adressverwaltung](ipam.md). |
-| **Datenschutz** | Add-on zur DSGVO-Dokumentation. Sichtbar bei aktivem Add-on *Datenschutz*. |
-
-## Berichte
-
-Top-Level-Dropdown mit zwei Einträgen:
+**Inventar** öffnet ein Menü mit den Ansichten auf Ihre Dokumentation:
 
 | Eintrag | Beschreibung |
 |---|---|
-| **Berichtsmanager** | Gespeicherte Berichte; siehe [Berichtsmanager](../reporting/report-manager.md). |
-| **Documents Creator** | Add-on, das PDF- und Word-Dokumente aus CMDB-Daten erzeugt. Sichtbar bei aktivem Add-on *Documents Creator*. |
+| **Finder** | Objekte nach Klasse und Kollektion, siehe [Finder](../finder/finder.md). |
+| **Standorte** | Objekte im Standortbaum, siehe [Standorte](locations.md). |
+| **Netzwerke** | Netzwerke und IP-Adressen, siehe [IP-Adressverwaltung](ipam.md). |
 
-## Upgrade
+![Das geöffnete Menü Inventory mit den Einträgen Finder, Locations und Networks.](../../img/user/basics/top-bar-inventory.png)
 
-Der violette Button **Upgrade** führt zu **Einstellungen ▸ Abonnement**, wo Sie Ihr Abonnement einsehen oder ändern können; siehe [Abonnement](../../admin/subscription.md).
-Der Button ist für alle Benutzer sichtbar; was Sie auf der Seite ändern dürfen, hängt von Ihren Rechten ab.
+Ist das Add-on Data protection installiert, enthält das Menü zusätzlich **Data protection**, siehe [Data Protection](../gdpr.md).
 
-## History
+## Reporting
 
-Das Uhren-Symbol **History** öffnet ein Popup mit den letzten Änderungen, die Sie oder andere Mitglieder des Mandanten gemacht haben.
+**Berichte** öffnet ein Menü mit dem **Berichtsmanager**, siehe [Report Manager](../reporting/report-manager.md).
+Ist das Add-on Documents Creator installiert, enthält das Menü zusätzlich **Documents Creator**, siehe [Documents Creator](../documents-creator.md).
 
-Jeder Eintrag zeigt die Aktion (*Daten gesetzt*, *Angelegt*, *Gelöscht*), den Namen des betroffenen Objekts, den Benutzer und den Zeitstempel.
-Der Link **Vollständigen Verlauf anzeigen** am Ende des Popups führt zur tenantweiten Verlaufsansicht.
+## Welten
 
-Dasselbe Widget gibt es auch pro Objekt auf der [Objektdetailseite](object-details.md); siehe [Object Tools](object-tools.md).
+**Welten** öffnet die erste Welt, auf die Sie Zugriff haben, zum Beispiel die [Lizenz-Welt](../license-world-and-island.md).
+Siehe [Welten und Inseln](../worlds-and-islands.md).
+Der Eintrag erscheint nur, wenn Ihnen mindestens eine Welt zur Verfügung steht; das Öffnen von Welten setzt das Recht **Zugriff auf alle Welten** voraus.
+
+## Add-ons
+
+**Add-ons** öffnet ein Menü mit den installierten Add-ons, die eigene Seiten haben, zum Beispiel **DMS**, siehe [Dokumente (DMS)](../dms.md).
+Wie Sie Add-ons installieren und konfigurieren, beschreibt die [Add-on-Verwaltung](../../admin/addons.md).
+
+## Verlauf { #history }
+
+**Verlauf** öffnet ein Popup mit der Überschrift **Zuletzt geändert**.
+Es listet die drei letzten Änderungen im aktiven Mandanten, jeweils mit Art der Änderung (zum Beispiel *Daten gesetzt:*), Objekt, Benutzer und Zeitpunkt.
+**Vollständigen Verlauf anzeigen** öffnet die Verlaufsseite des Mandanten, auf der Sie nach **Änderungstyp**, **Geändert von** und **Betroffene Kategorien** filtern können.
+
+![Das geöffnete Popup History mit der Überschrift „Last changed“, drei Einträgen „Set data:“ für die Objekte „Büro MKT 01“ und „HQ - EG“, jeweils von admin mit Datum und Uhrzeit, und dem Link „Show complete History“.](../../img/user/basics/top-bar-history.png)
+
+Den Verlauf eines einzelnen Objekts zeigt das Widget **Verlauf** auf der [Objektdetailseite](object-details.md), siehe [Objekt-Tools](object-tools.md).
 
 ## Hilfe
 
-Das **?**-Symbol öffnet ein Popup mit zwei Einträgen:
+Das Fragezeichen-Symbol öffnet ein Menü mit zwei Einträgen:
 
-- **Discover Guide**: startet die zur aktuellen Seite passende Quick Tour erneut (Finder-Tour, Object-Detail-Tour, Report-Manager-Tour).
-- **Documentation**: öffnet das öffentliche Doku-Portal in einem neuen Tab.
+- **Anleitung erkunden** öffnet ein Seitenfenster mit allen [Schnelltouren](quick-tours.md) zum Nachlesen.
+- **Dokumentation** öffnet die Dokumentation von i-doit up in einem neuen Browser-Tab.
+
+![Das geöffnete Hilfe-Menü mit den Einträgen Explore guide und Documentation.](../../img/user/basics/top-bar-help.png)
 
 ## Sprache
 
-Das Dropdown **EN** wechselt die UI-Sprache.
-Die aktuelle Version bietet:
+Die Sprachauswahl zeigt die aktive Sprache (**EN** oder **DE**).
+Das Menü bietet **English - EN** und **Deutsch - DE**.
 
-- **English, EN**
-- **Deutsch, DE**
+Ihre Wahl wird als Einstellung **Sprache** Ihres Benutzerkontos gespeichert und gilt auf jedem Gerät, an dem Sie sich anmelden.
+Es ist dieselbe Einstellung wie in Ihrem [Profil](profile.md); dort gibt es zusätzlich **Browserstandard**.
 
-Die Auswahl gilt für die aktuelle Sitzung; der dauerhafte Default wird in Ihrem [Profil](profile.md) festgelegt.
+![Das geöffnete Sprachmenü mit den Einträgen „English - EN“ (ausgewählt) und „Deutsch - DE“.](../../img/user/basics/top-bar-language.png)
 
 ## View Mode Menu
 
-Das Hamburger-Symbol (≡) heißt **View Mode Menu**.
-Es schaltet die Zeilendichte aller Objekttabellen für die gesamte Anwendung um:
+Das Symbol mit den waagerechten Linien (Beschriftung **View Mode Menu**) stellt die Zeilendichte von Tabellen ein:
 
-- **Compact**: dichtere Darstellung, mehr Zeilen pro Bildschirm.
-- ✓ **Comfortable**: Default, mehr Platz pro Zeile.
+- **Kompakt**: kleinere Zeilen, mehr Einträge auf dem Bildschirm.
+- **Komfortabel**: größere Zeilen. Das ist die Vorgabe.
 
-Ein Häkchen (✓) markiert den aktiven Modus.
+Ein Häkchen zeigt den aktiven Modus, und das Symbol ändert sich mit.
+Die Wahl wird in Ihrem Browser gespeichert, nicht in Ihrem Benutzerkonto: In einem anderen Browser oder an einem anderen Rechner beginnen Sie wieder mit **Komfortabel**.
 
-## Benutzermenü (Avatar)
+![Das geöffnete View Mode Menu mit den Einträgen Compact und Comfortable; Comfortable trägt ein Häkchen.](../../img/user/basics/top-bar-view-mode.png)
 
-Der Avatar-Kreis (Ihr Initial auf farbigem Hintergrund) öffnet das **Benutzermenü**; siehe [Benutzermenü](user-menu.md).
+## Benutzermenü
 
-## Siehe auch
+Der runde Avatar ganz rechts zeigt den ersten Buchstaben Ihres Namens und öffnet das [Benutzermenü](user-menu.md) mit **Feedback geben**, **Einstellungen** und **Abmelden**.
 
-- [Mandant wechseln](tenant-switcher.md)
+## Weiterführende Informationen
+
+- [Mandantenwechsler](tenant-switcher.md)
 - [Benutzermenü](user-menu.md)
-- [Benachrichtigungen](notifications.md)
-- [Abonnement](../../admin/subscription.md)
+- [Schnelltouren](quick-tours.md)
+- [Ihr Profil](profile.md)

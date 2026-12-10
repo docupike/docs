@@ -1,5 +1,7 @@
 # Welten und Inseln
 
+<!-- REVIEW (`cpm358`, 2026-12-10): geprüft gegen i-doit up 4.0.0-rc.5 (`src/Bundles/WorldsAndIslandsBundle`, Rechte in `src/Bundles/AdvancedSecurityBundle/Resources/translations/messages.en.json`) und die Doku-Instanz (4.0.0-rc.4 mit DMS-Add-on 2.0.0-rc.2, 10.12.2026): Die Welt „Licenses“ und die Inseln „Licenses“ und „Documents“ sind vorhanden, das Dashboard verhält sich wie beschrieben. Die Bildschirmfotos aus 3.3.0 entsprechen noch dem Aufbau; in Runde 3 wurde die Kopfleiste aus ihnen herausgeschnitten. -->
+
 Welten und Inseln (Worlds and Islands) sind Dashboards mit Widgets, die Ihre Dokumentation zusammenfassen.
 
 - Eine **Welt** sammelt Daten über alle Objekte eines Themas, zum Beispiel über alle Lizenzen Ihres Mandanten.
@@ -7,18 +9,16 @@ Welten und Inseln (Worlds and Islands) sind Dashboards mit Widgets, die Ihre Dok
 - Eine **Insel** ist ein Dashboard innerhalb eines einzelnen Objekts.
     Sie gehört zu einer oder mehreren Klassen und zeigt Daten des geöffneten Objekts.
 
-In der deutschen Oberfläche heißen der Menüpunkt und die Gruppe derzeit noch englisch: **Worlds** und **Islands**.
-
-i-doit up 3.3.0 bringt eine Welt und eine Insel mit, beide zum Thema Lizenzen.
+i-doit up bringt eine Welt und eine Insel mit, beide zum Thema Lizenzen (seit i-doit up 3.3.0).
 Ihre Widgets und die Daten, die sie brauchen, beschreibt [Lizenz-Welt und Lizenz-Insel](license-world-and-island.md).
-Add-ons können weitere Inseln hinzufügen, zum Beispiel die Insel **Documents** des DMS-Add-ons.
+Add-ons können weitere Inseln hinzufügen, zum Beispiel die Insel **Dokumente** des DMS-Add-ons, siehe [Dokumente (DMS)](dms.md).
 
 ## Voraussetzungen
 
 Welten und Inseln sind durch zwei Rechte geschützt: **Zugriff auf alle Welten** und **Zugriff auf alle Inseln**.
 Seit i-doit up 3.3.0 erhält die Admin-Rolle beide Rechte automatisch, bei neuen Installationen und bei Updates.
 Allen anderen Rollen, Gruppen und Benutzern müssen Sie die Rechte ausdrücklich vergeben.
-Ohne die Rechte erscheinen der Menüpunkt **Worlds** und die Gruppe **Islands** überhaupt nicht.
+Ohne die Rechte erscheinen der Menüpunkt **Welten** und die Gruppe **Inseln** überhaupt nicht.
 
 Bitten Sie Ihren Administrator, Ihnen die Rechte zu geben, oder vergeben Sie sie selbst, wenn Sie Rechte verwalten.
 Siehe [Rechte für Welten und Inseln](../admin/rights-and-permissions.md#rechte-fur-welten-und-inseln).
@@ -26,23 +26,23 @@ Die Änderung wirkt, sobald Sie die Seite neu laden.
 
 ## Eine Welt öffnen
 
-1. Klicken Sie in der oberen Navigation auf **Worlds**.
+1. Klicken Sie in der oberen Navigation auf **Welten**.
     i-doit up öffnet die erste Welt, auf die Sie Zugriff haben.
 2. Wählen Sie in der linken Seitenleiste eine Welt, zum Beispiel **Lizenzen**.
 
 [![Obere Navigation mit dem Menüpunkt Worlds und der Lizenz-Welt mit dem Eintrag Lizenzen in der Seitenleiste](../img/screenshots/user/worlds-and-islands/world_navigation.png)](../img/screenshots/user/worlds-and-islands/world_navigation.png)
 
-Die Adresse einer Welt hat die Form `/worlds/<welt>/<ansicht>`, für die Lizenz-Welt `/worlds/license-world/license`.
+Die Adresse einer Welt beginnt mit `/worlds/<welt>`, für die Lizenz-Welt `/worlds/license-world`.
 
 ## Eine Insel öffnen
 
 1. Öffnen Sie ein Objekt, zum Beispiel ein Objekt der Klasse **Lizenz**.
-2. Öffnen Sie in der linken Seitenleiste des Objekts die Gruppe **Islands**.
+2. Öffnen Sie in der linken Seitenleiste des Objekts die Gruppe **Inseln**.
 3. Klicken Sie auf die Insel, zum Beispiel **Lizenzen**.
 
 [![Seitenleiste eines Objekts mit der Gruppe Islands und den Einträgen Lizenzen und Documents](../img/screenshots/user/worlds-and-islands/island_sidebar.png)](../img/screenshots/user/worlds-and-islands/island_sidebar.png)
 
-Die Gruppe **Islands** zeigt nur die Inseln, die zur Klasse des Objekts gehören.
+Die Gruppe **Inseln** zeigt nur die Inseln, die zur Klasse des Objekts gehören.
 Die Lizenz-Insel erscheint nur bei Objekten der Klasse **Lizenz**.
 
 ## Mit dem Dashboard arbeiten
@@ -65,7 +65,7 @@ Im Bearbeitungsmodus können Sie:
 **Abbrechen** verwirft sie.
 Nach dem Speichern meldet i-doit up "Dashboard wurde erfolgreich gespeichert".
 
-Wenn Sie die Seite mit ungespeicherten Änderungen verlassen wollen, fragt Ihr Browser "Changes are unsaved. Do you want to leave?" (auch in der deutschen Oberfläche englisch).
+Wenn Sie die Seite mit ungespeicherten Änderungen verlassen wollen, fragt Ihr Browser nach, ob Sie die Seite trotz ungespeicherter Änderungen verlassen möchten.
 Klicken Sie auf **Cancel** (oder **Abbrechen**, je nach Browser), um auf der Seite zu bleiben, und speichern Sie dann.
 
 [![Browser-Dialog Changes are unsaved. Do you want to leave? mit den Knöpfen Cancel und OK](../img/screenshots/user/worlds-and-islands/world_leave_prompt.png)](../img/screenshots/user/worlds-and-islands/world_leave_prompt.png)
@@ -74,11 +74,10 @@ Klicken Sie auf **Cancel** (oder **Abbrechen**, je nach Browser), um auf der Sei
 
 1. Klicken Sie auf **Bearbeiten**.
 2. Klicken Sie auf **Widgets hinzufügen**.
-3. Im Fenster **Add widget** finden Sie die Widgets links nach Themen sortiert, oder Sie suchen nach einem Widget.
-    Mit **All chart types** zeigen Sie nur eine Diagrammart an.
-4. Wählen Sie ein Widget und klicken Sie auf **Add widget**.
+3. Im Fenster **Widget hinzufügen** finden Sie die Widgets links nach Themen sortiert, oder Sie suchen nach einem Widget.
+    Mit dem Filter für die Diagrammart zeigen Sie nur Widgets einer Diagrammart an.
+4. Wählen Sie ein Widget und klicken Sie auf **Widget hinzufügen**.
 
-Das Fenster ist in der deutschen Oberfläche teilweise noch englisch beschriftet.
 Jedes Widget zeigt eine Größenangabe (zum Beispiel **KLEIN** oder **MITTEL**).
 Fahren Sie mit der Maus darüber, erscheint der Hinweis "Empfohlene Größe. Jederzeit anpassbar.".
 
@@ -87,8 +86,7 @@ Fahren Sie mit der Maus darüber, erscheint der Hinweis "Empfohlene Größe. Jed
 ### Die Größe eines Widgets ändern
 
 Widgets gibt es in vier festen Größen: klein, mittel, groß und volle Breite.
-Öffnen Sie im Bearbeitungsmodus das Menü eines Widgets (drei Punkte) und wählen Sie eine der angebotenen Größen, zum Beispiel **Groß** oder **Voll**.
-Der Eintrag für die kleine Größe heißt auch in der deutschen Oberfläche **Resize to Small**.
+Öffnen Sie im Bearbeitungsmodus das Menü eines Widgets (drei Punkte) und wählen Sie eine der angebotenen Größen, zum Beispiel **Klein**, **Groß** oder **Voll**.
 Sie können auch den Griff zur Größenänderung des Widgets ziehen.
 Ein Doppelklick auf den Griff lässt das Widget den freien Platz daneben füllen.
 

@@ -1,58 +1,85 @@
 # DHCP-Bereiche
 
-Die Kategorie **DHCP-Bereiche** erfasst die Adressbereiche, die ein DHCP-Dienst innerhalb eines Netzwerks vergibt.
-Sobald Bereiche eingetragen sind, gruppiert die IP-Adresstabelle dynamische Bereiche optisch, und die Aufschlüsselung *In DHCP-Bereichen / Nicht in DHCP-Bereichen* im Nutzungsbereich der [Netzwerk-Detailseite](ipam.md) wird gespeist.
+Die Kategorie **DHCP-Bereiche** erfasst die Adressbereiche eines Netzwerks, die per DHCP verwaltet werden: Bereiche, die ein DHCP-Server vergibt, reserviert oder nicht verwenden darf.
+i-doit up nutzt die Bereiche an drei Stellen: in der Spalte **Konfiguration** der IP-Adresstabelle, bei der Wahl der nächsten freien Adresse und bei den Werten *In DHCP-Bereichen / Nicht in DHCP-Bereichen* der Auslastungsstatistik.
 
-## Wo Sie es finden
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`Entity/Category/Network/DhcpConfiguration.php`, `DhcpStatusEnumType.php`, `Repository/IpNetworkingRepository.php`, Übersetzungen `network.dhcp-range.*`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Musterdaten enthalten keinen DHCP-Bereich; ein Bild einer gefüllten Tabelle und der gruppierten Bereichszeilen in der IP-Adresstabelle setzt einen angelegten Bereich voraus und fehlt noch. -->
+
+## Wo Sie die Kategorie finden
 
 DHCP-Bereiche sind eine Kategorie der Klasse **Netzwerk**.
-Sie erscheinen an zwei Stellen:
+Sie erreichen sie auf zwei Wegen; beide zeigen dieselben Daten und bieten dieselben Aktionen:
 
-- als Eintrag **DHCP scopes** in der Sidebar *All categories* eines Netzwerk-Objekts; siehe [Objektdetailseite](object-details.md).
-- als Tab **DHCP scopes** auf der [Netzwerk-Detailseite](ipam.md), die Sie über *Inventar ▸ Networks* aufrufen.
+- Auf der [Objektdetailseite](object-details.md): Kategorie **DHCP-Bereiche** unter **Alle Kategorien**.
+- Auf der [Seite Netzwerke](ipam.md): Tab **DHCP-Bereiche** der Detailseite des Netzwerks (**Inventar > Netzwerke**, dann das Netzwerk wählen).
 
-Beide Oberflächen zeigen dieselben Daten und bieten dieselben Aktionen.
+![Die Kategorie DHCP scopes des Netzwerks „Clients Arbeitsplätze (10.0.16.0/22)“: die Kategorien-Seitenleiste mit ausgewähltem Eintrag DHCP scopes, in der Mitte die leere Tabelle mit den Spalten Title, IP range und DHCP entry type, die Buttons New entry, Delete, Columns und Filters und der Hinweis „Define DHCP scopes – There are no DHCP scopes for this object defined yet. Let’s create one.“ mit dem Button New entry.](../../img/user/basics/dhcp-scopes.png)
 
-## Attribute eines DHCP-Bereichs
+## Rechte
 
-![Kategorie "DHCP scopes" in einem Netzwerk-Objekt: links die Sidebar mit "All categories" (DHCP scopes selektiert), in der Mitte eine Tabelle mit den Spalten "Title", "IP range" und "DHCP entry type" plus den Controls "New entry", "Delete", "Columns", "Filters" darüber, rechts der Widgets-Bereich mit dem suite-plus-Widget, "Information" und "History".](../../img/user/basics/dhcp-scopes.png)
+Zum Anlegen, Ändern und Löschen von DHCP-Bereichen brauchen Sie die Schreibberechtigung für die Kategorie **DHCP-Bereiche** des Netzwerk-Objekts.
+Siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
 
-Jeder Bereich hat folgende Attribute:
+## Attribute
 
-| Attribut | Anmerkungen |
+| Attribut | Beschreibung |
 |---|---|
-| **Title** | Freitextname des Bereichs (zum Beispiel *Clients* oder *Phones*). Zwei Bereiche mit demselben Range-Typ aber unterschiedlichem Titel bleiben in der IP-Tabelle getrennte Gruppen. |
-| **IP range** | Start- und Endadresse des Bereichs (zum Beispiel `10.0.0.1` bis `10.0.0.20`). |
-| **DHCP entry type** | Die Rolle des Bereichs, etwa *Reserved*, *Excluded* oder *Dynamic*. |
+| **Titel** | Pflichtfeld. Name des Bereichs, zum Beispiel *Clients* oder *VoIP-Telefone*. |
+| **IP-Bereich** | Pflichtfeld. Erste und letzte Adresse des Bereichs (**IP-Bereich von**, **IP-Bereich bis**). Beide müssen im Netzwerk liegen. |
+| **DHCP-Eintragstyp** | Pflichtfeld. Die Rolle des Bereichs: **DHCP reserviert**, **DHCP-Bereich** oder **DHCP ausgeschlossen**. |
 
-## Einen DHCP-Bereich hinzufügen
+## DHCP-Bereich anlegen
 
-1. Öffnen Sie ein Netzwerk-Objekt.
-2. Wechseln Sie zur Kategorie **DHCP scopes** (Sidebar) oder zum Tab **DHCP scopes** auf der Netzwerk-Detailseite.
-3. Klicken Sie oberhalb der Tabelle auf **Add +**.
-4. Füllen Sie **Title**, **IP range** und **DHCP entry type**.
-5. Speichern.
+Das Netzwerk braucht zuerst eine gespeicherte [Netzwerkdefinition](ip-networking.md#netzwerkdefinition).
 
-Der neue Bereich erscheint in der Tabelle, und die IP-Adresstabelle fasst alle Adressen innerhalb des Bereichs unter dem Bereichstitel zusammen.
+1. Öffnen Sie das Netzwerk und gehen Sie zu **DHCP-Bereiche**.
+2. Klicken Sie auf **Neuer Eintrag**.
+3. Geben Sie einen **Titel** ein.
+4. Klicken Sie auf den Button neben **IP-Bereich**.
+    Der Dialog **IP-Bereich auswählen** öffnet sich (*IP-Bereich eingeben oder auswählen.*).
+5. Geben Sie die Adressen in **IP-Bereich von** und **IP-Bereich bis** ein oder wählen Sie sie in der Adressliste:
+    - **Liste** zeigt die Adressen des Netzwerks mit ihrer **Konfiguration** und den zugeordneten **Objekte**.
+    - **Karte** zeigt das Netzwerk als Karte von Segmenten; mit **Vorheriges Segment** und **Nächstes Segment** bewegen Sie sich durch größere Netze.
+    - **Auswahl zurücksetzen** entfernt den gewählten Bereich.
+
+    Beide Ansichten umfassen das ganze Netz, numerisch sortiert, von der Netzwerkadresse bis zur Broadcast-Adresse.
+    Diese beiden Adressen sind als solche markiert und können nicht Teil eines Bereichs sein.
+6. Klicken Sie im Dialog **IP-Bereich auswählen** auf **Speichern**.
+7. Wählen Sie den **DHCP-Eintragstyp**.
+8. Klicken Sie auf **Speichern**.
+
+![Der Dialog „New entry“ für einen DHCP-Bereich mit dem Feld Title, der geöffneten Liste „DHCP entry type“ mit den Einträgen DHCP reserved, DHCP scope und DHCP excluded und den Buttons Save und Cancel.](../../img/user/basics/dhcp-scopes-new-entry.png)
+
+![Der Dialog „Select IP range“ mit den Tabs List und Map, den Feldern „IP range from“ und „IP range to“, dem Button „Clear selection“ und einer Liste der Adressen des Netzwerks mit den Spalten IP address, Configuration und Objects; die Adressen 10.0.16.10 und 10.0.16.11 sind PC-GF-001 und NB-MOBIL-001 statisch zugeordnet. Unter der Liste „Nothing is selected“, unten Save und Cancel.](../../img/user/basics/dhcp-scopes-range.png)
+
+### Prüfungen
+
+i-doit up prüft den Bereich beim Speichern und markiert das Feld:
+
+| Meldung | Ursache |
+|---|---|
+| *Startadresse sollte vor der Endadresse liegen* | **IP-Bereich von** ist größer als **IP-Bereich bis**. |
+| *IP-Adresse liegt nicht im Netzwerk …* | Eine Adresse liegt außerhalb des Netzwerks. |
+| *Netzwerkadresse kann nicht ausgewählt werden.* / *Broadcast-Adresse kann nicht ausgewählt werden.* | Der Bereich beginnt oder endet auf der Netzwerk- oder Broadcast-Adresse. |
+| *Es gibt Kollisionen des DHCP-Bereichs mit anderen DHCP-Bereichen dieses Netzwerks* | Der Bereich überschneidet sich mit einem anderen Bereich desselben Netzwerks. |
+
+Schlägt das Speichern fehl, zeigt der Dialog *Eintrag konnte nicht gespeichert werden. Bitte überprüfen Sie die hervorgehobenen Felder.*
 
 ## Bereich bearbeiten oder löschen
 
-- Bearbeiten: Mauszeiger über die Zeile, dann den Stift in der Spalte *Actions* klicken.
-- Löschen: Zeile anhaken, oberhalb der Tabelle **Delete** klicken, dann bestätigen.
+- **Bearbeiten:** Öffnen Sie den Eintrag aus der Tabelle und ändern Sie seine Attribute.
+- **Löschen:** Markieren Sie die Zeilen über ihre Kontrollkästchen, klicken Sie auf **Löschen** und bestätigen Sie.
 
-## Auswirkung auf die IP-Nutzung
+## Auswirkungen auf das Netzwerk
 
-Der Bereich **Usage details** auf der Netzwerk-Detailseite teilt IPv4 (und IPv6) auf in:
+- **IP-Adresstabelle:** Adressen innerhalb eines Bereichs zeigen in der Spalte **Konfiguration** den DHCP-Eintragstyp des Bereichs, siehe [IP-Adressverwaltung](ipam.md#die-tabelle-ip-addresses).
+- **IP-Netzwerk:** Das nur lesbare Attribut **Konfiguration** einer Adresse an einem Gerät zeigt denselben DHCP-Eintragstyp, siehe [IP-Vernetzung](ip-networking.md#attribute).
+- **Nächste freie Adresse:** **Nächste freie IP-Adresse auswählen** überspringt jede Adresse, die in einem DHCP-Bereich des Netzwerks liegt.
+- **Auslastungsstatistik:** Die Bereiche **Nutzungsdetails** und **Details zur IP-Adressnutzung** teilen die Adressen in **Gesamt**, **In DHCP-Bereichen** und **Nicht in DHCP-Bereichen** auf.
 
-- **Total**: die Größe des Netzwerks.
-- **In DHCP scopes**: alle Adressen, die in einen der hier angelegten Bereiche fallen.
-- **Not in DHCP scopes**: der Rest.
-
-Jede Änderung an den Bereichen aktualisiert die Aufschlüsselung und das Donut-Chart sofort.
-
-## Siehe auch
+## Weiterführende Informationen
 
 - [IP-Adressverwaltung](ipam.md)
-- [IP-Netzwerke](ip-networking.md)
+- [IP-Vernetzung](ip-networking.md)
 - [Objektdetailseite](object-details.md)
 - [Kategorien und Attribute](categories-and-attributes.md)

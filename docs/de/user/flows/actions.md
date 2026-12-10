@@ -4,6 +4,8 @@ render_macros: false
 
 # Aktionen und Platzhalter
 
+<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): die fünf Formulare der Aktionen, der Attribut-Picker und Variable einfügen stimmen. Nicht geprüft: wie ein Lauf einwertige und mehrwertige Kategorien schreibt, Platzhalter in Textwerten von Objekt aktualisieren sowie Datei- und Bildfelder. -->
+
 Aktionen sind das, was ein Flow tut.
 Ein Flow braucht mindestens eine Aktion.
 Diese Seite beschreibt die fünf Aktionstypen und die Platzhalter, die Sie in ihren Feldern nutzen können.
@@ -81,6 +83,7 @@ Im Flow gibt es keine Mail-Einstellungen.
 **Attribute hinzufügen** öffnet die Attributauswahl:
 
 - Die Seitenleiste zeigt **Ausgewählte Attribute**, **Alle Attribute** und alle Kategorien mit der Zahl ihrer Attribute.
+- Das Feld **Attribute durchsuchen** findet Attribute über den Namen.
 - Der Typfilter oben beschränkt die Kategorien auf einen Objekttyp.
     Bei **Objekt erstellen** steht er zu Beginn auf dem Objekttyp der Aktion.
     Der Filter ändert nur die Anzeige, nicht die Aktion.
@@ -123,7 +126,7 @@ Platzhalter funktionieren in diesen Feldern:
 - **Betreff** und **Inhalt** von **E-Mail senden**
 - **Inhalt** von **API aufrufen**
 
-Unter jedem dieser Felder listet **Variable einfügen** die Platzhalter.
+Unter jedem dieser Felder listet **Variable einfügen** die Platzhalter als **Objektname**, **Objekt-ID**, **Objekt-Link**, **Name des Benutzers**, **E-Mail des Benutzers**, **Zähler**, **Datum**, **Uhrzeit** und **Datum & Uhrzeit**.
 Ein Klick auf einen Platzhalter fügt ihn an der Cursorposition ein.
 **Was bedeutet das?** erklärt jeden Platzhalter mit einem Beispiel.
 

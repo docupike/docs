@@ -6,6 +6,8 @@ lang: de
 
 # servereye Integration
 
+<!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar. Das servereye-Add-on ist auf der Doku-Instanz nicht installiert (`GET /api/v2/addon` listet nur das DMS-Add-on), und sein Quelltext liegt nicht vor. Inhalt unverändert; zu prüfen auf einer Instanz mit dem Add-on, insbesondere der Klassenname **servereye import**, die Liste der synchronisierten Kategorien, der Menüeintrag **Add-ons > servereye settings** und die Anmeldung über servereye. Außerdem: Die DE-Seite nennt in der Übersicht „Manuelles Auslösen der Synchronisierung ist möglich“, die EN-Seite nicht; mit dem Add-on klären. -->
+
 Das Servereye-Add-on dient zur Synchronisierung aller Daten aus Servereye mit i-doit up. Die Konfiguration des Add-ons erfolgt automatisch während des Registrierungsvorgangs.
 
 ## Übersicht
@@ -35,7 +37,7 @@ Sie können sich entweder über servereye oder mit Ihrem Benutzernamen und Passw
 
 <!--TODO[![Anmeldebildschirm](../img/screenshots/admin/servereye/login.png)](../img/screenshots/admin/servereye/login.png){:target="_blank"}-->
 
-[helpdesk]: mailto:help@docupike.com
+[helpdesk]: mailto:help@i-doit.com
 
 !!! info "Keine Standardanmeldung"
     i-doit up hat keine Standardanmeldung. Stattdessen wird während der Installation automatisch der erste einzelne Benutzer:in erstellt. Dieser Benutzer:in hat die Administratorrolle mit allen Rechten und Berechtigungen.

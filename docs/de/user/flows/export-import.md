@@ -1,5 +1,7 @@
 # Export und Import
 
+<!-- REVIEW (`cpm358`, 2026-12-10): Export geprüft auf der Doku-Instanz mit einem Beispiel-Flow (10.12.2026): Heruntergeladen wird die Datei flows.json mit den markierten Flows. Nicht geprüft, weil dabei weitere Flows entstünden: der Import und seine Ergebnismeldung. -->
+
 Sie können Flows in eine JSON-Datei exportieren und wieder importieren, zum Beispiel um Flows in eine andere i-doit-up-Instanz zu übertragen oder als Sicherung.
 Diese Seite beschreibt beide Schritte.
 
@@ -8,7 +10,7 @@ Diese Seite beschreibt beide Schritte.
 1. Markieren Sie in der Übersicht die Flows über die Kontrollkästchen.
 2. Klicken Sie auf **Exportieren**.
 
-i-doit up lädt die markierten Flows als JSON-Datei herunter.
+i-doit up lädt die markierten Flows als JSON-Datei `flows.json` herunter.
 
 ## Flows importieren
 

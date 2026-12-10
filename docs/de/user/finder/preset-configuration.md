@@ -1,89 +1,106 @@
-# Voreinstellungen konfigurieren
+# Preset-Konfiguration
 
-Eine **Voreinstellung** legt fest, welche Attribute im Finder als Tabellenspalten angezeigt werden, in welcher Reihenfolge und für welche Klassen die Voreinstellung gilt.
-Die aktive Voreinstellung wird in der Dropdown-Liste über der Finder-Tabelle angezeigt, die mit ihrem Namen (z. B. **Standardklasse**) beschriftet ist.
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von 4.0.0-rc.5 (`js/src/modules/ObjectsView/containers/Presets`, `js/src/modules/CmdbConfiguration/components/Classifications/Presets`, `src/Bundles/PresetBundle/config/routes/v2.yaml`, `presets.*` und `modules.presets.*` in `l10n/static/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die früher beschriebene Einstellungsseite „Views and Theming > View presets“ gibt es in 4.0 nicht mehr. -->
+
+Ein **Preset** (Spaltenvoreinstellung) legt fest, welche Attribute die Finder-Tabelle als Spalten zeigt und in welcher Reihenfolge.
+Jede Klasse hat ein Preset **Default-Preset**; zusätzlich können Sie eigene **Benutzerdefinierte Presets** speichern.
+Das aktive Preset steht im Dropdown über der Tabelle, zum Beispiel **Default-Preset**.
+
 ## Rechte
 
-Zum Wechseln zwischen Voreinstellungen oder zum Bearbeiten der Spaltenauswahl Ihrer persönlichen Voreinstellung sind keine Administratorrechte erforderlich.
-Das Speichern einer Spaltenauswahl zusammen mit einem Suchbegriff und Filtern unter einem Namen erfolgt über den Dialog [Suche speichern](saved-views.md) und steht ebenfalls allen Benutzern zur Verfügung.
+Presets erfordern kein Recht.
+Jeder Benutzer wechselt Presets und verwaltet seine eigenen benutzerdefinierten Presets: anlegen, ändern, umbenennen und löschen.
+Das Recht **Ansichten und Designs > Verwalten** schränkt diese Aktionen nicht ein.
+
+Die Spalten des Presets **Default-Preset** einer Klasse legt ein Administrator in den Einstellungen der Klasse fest, siehe [Spalten des Default-Presets](#spalten-des-class-default).
 
 ## Aktives Preset wechseln
 
-Öffnen Sie das Dropdown-Menü mit dem Namen der aktuellen Voreinstellung (z. B. **Standard für Klasse**).
-Wählen Sie die gewünschte Voreinstellung aus.
-Die Tabelle wird sofort mit den neuen Spalten neu geladen.
+1. Öffnen Sie das Dropdown mit dem Namen des aktiven Presets, zum Beispiel **Default-Preset**.
 
-## Eine Voreinstellung konfigurieren
+    ![Das geöffnete Preset-Dropdown des Finders mit „Add preset“, dem Suchfeld „Search for preset“, dem Eintrag „Class default“ mit Häkchen und der Gruppe „Custom presets“ mit dem Text „No custom presets yet“.](../../img/user/finder/preset-dropdown.png)
 
-1. Klicken Sie auf die Schaltfläche **Bearbeiten** (Symbol mit einem Bleistift auf einer Liste) rechts neben dem Dropdown-Menü für die Voreinstellungen.
-2. Der Bereich **Voreinstellung konfigurieren** wird auf der rechten Seite der Seite angezeigt.
+2. Wählen Sie ein Preset.
+    **Preset suchen** filtert die Liste nach Namen.
 
-In der Schublade sind zwei nebeneinander angeordnete Listen zu sehen.
+Die Tabelle wird mit den Spalten des Presets neu aufgebaut.
 
-### Überschrift der Schublade
+Das Dropdown enthält:
 
-- Der Titel der Schublade lautet **Voreinstellung konfigurieren**, ganz rechts befindet sich eine Schaltfläche **Schließen** (×).
-- Unterhalb des Titels wird der Name der aktiven Voreinstellung angezeigt (zum Beispiel **Standard der Klasse**), gefolgt von:
-    - **Voreinstellung umbenennen**: Bleistift-Symbol.
-    - **Löschen**: Papierkorb-Symbol (nur für benutzerdefinierte Voreinstellungen aktiviert, nicht für integrierte).
-- Ein Kombinationsfeld für den Klassenkontext (z. B. **Alle Attribute ⌄**) und ein Eingabefeld **Nach Attributen suchen** filtern die in den Listen angezeigten Elemente.
+| Eintrag | Bedeutung |
+|---|---|
+| **Preset hinzufügen** | Speichert die aktuellen Spalten als neues benutzerdefiniertes Preset unter einem Namen (Dialog **Preset hinzufügen**, Feld **Preset-Name**). |
+| **Default-Preset** | Die Standardspalten der Klasse. |
+| **Benutzerdefinierte Presets** | Ihre eigenen Presets, oder _Noch keine benutzerdefinierten Presets_. |
 
-### Linke Liste, verfügbare Attribute (n)
+Ein Preset mit noch nicht gespeicherten Änderungen trägt die Markierung **Ungespeichert** oder **Geändert**.
 
-Ein nach Kategorien geordneter Baum aller Attribute, die der Voreinstellung hinzugefügt werden *könnten*.
+## Preset konfigurieren
 
-- In jeder Kategoriezeile befindet sich am rechten Rand die Schaltfläche **+ 1 Kategorie hinzufügen**, mit der alle Attribute dieser Kategorie zur Voreinstellung hinzugefügt werden.
-- In jeder Attributzeile befindet sich die Schaltfläche **+ 1 Attribut hinzufügen**, mit der nur dieses Attribut hinzugefügt wird.
-- Zwei Symbolschaltflächen oberhalb der Liste, **Alle erweitern** und **Alle reduzieren**: Zum Ein- und Ausblenden der Kategoriebaumstruktur.
+Klicken Sie auf das Spalten-Symbol rechts neben dem Preset-Dropdown.
+Der Seitenbereich **Preset konfigurieren** öffnet sich am rechten Rand der Seite.
 
-### Rechte Liste, Spalten in der Tabelle (n)
+![Der Seitenbereich „Configure preset“ für das Preset „Class default“. Oben die Symbole Stift und Papierkorb, das Dropdown „All attributes“ und das Feld „Search for attributes“. Links die Liste „Available attributes (309)“ mit den Kategorien General, Access und Accounting und ihren Attributen, zum Beispiel „Changed by“, „Created“ und „Object ID“. In der Mitte zwei Pfeil-Buttons. Rechts die Liste „Columns in table (7)“ mit Name, Documentation state, Description, Last change, Class, Purpose und Lifecycle stage. Unten die Buttons „Save as“, „Update“ (deaktiviert) und „Close“.](../../img/user/finder/configure-preset.png)
 
-Die derzeit in der Voreinstellung enthaltenen Attribute, in der Reihenfolge ihrer Anzeige.
+### Kopfbereich
 
-- In jeder Zeile befindet sich eine kleine **× (Schließen)**-Schaltfläche, mit der das Attribut aus der Voreinstellung entfernt wird.
-- Oben rechts in der Liste befinden sich drei Schaltflächen zum Anordnen:
-    - **↕**: Die ausgewählte Zeile nach oben oder unten verschieben.
-    - **↑-Leiste**: Die ausgewählte Zeile an den Anfang verschieben.
-    - **↓-Leiste**: Die ausgewählte Zeile an das Ende verschieben.
-- Die Reihen können auch per **Drag & Drop** neu angeordnet werden: Jede Reihe ist`draggable`  und kann direkt angefasst werden.
+| Element | Bedeutung |
+|---|---|
+| Name und Typ des Presets | Der Name des Presets und darunter **Default-Preset** oder **Benutzerdefiniertes Preset** |
+| Stift-Symbol (**Preset umbenennen**) | Benennt ein benutzerdefiniertes Preset um. Beim Default-Preset ist es deaktiviert: _Das Default-Preset kann nicht umbenannt werden._ |
+| Papierkorb-Symbol (**Löschen**) | Löscht ein benutzerdefiniertes Preset nach der Rückfrage _Preset löschen?_ (_Das Preset wird permanent gelöscht. Diese Aktion kann nicht rückgängig gemacht werden._, Button **Ja, löschen**). Beim Default-Preset ist es deaktiviert: _Das Entfernen des Default-Presets einer Klasse ist nicht erlaubt._ |
+| **Alle Attribute** | Schränkt die Listen auf die Attribute einer Klasse ein. |
+| **Nach Attributen suchen** | Filtert beide Listen nach Namen. |
 
-### Ganz unten in der Schublade
+### Verfügbare Attribute
 
-- **+ Speichern unter**: Speichert die aktuelle Konfiguration als neue persönliche Voreinstellung.
-- **Aktualisieren**: Übernimmt die Änderungen in die aktive Voreinstellung.
-- **Schließen**: Schließt die Schublade, ohne zu speichern.
+Die linke Liste **Verfügbare Attribute (n)** zeigt alle Attribute, die Sie hinzufügen können, nach Kategorien gruppiert und mit der Anzahl der Attribute je Kategorie.
 
-## Die Spaltenauswahl als wiederverwendbare Suche speichern
+- Wählen Sie eine Kategorie oder ein Attribut aus und klicken Sie auf **1 Kategorie hinzufügen** oder **1 Attribut hinzufügen**.
+- Oder wählen Sie mehrere Attribute aus und klicken Sie auf den Rechtspfeil-Button zwischen den Listen (**n Attribute hinzufügen**).
+- Oder ziehen Sie Attribute in die rechte Liste (_Hier einfügen, um eine Spalte hinzuzufügen_).
+- **Alle aufklappen** und **Alle einklappen** klappen alle Kategorien auf oder zu.
 
-Im Bereich **Voreinstellung konfigurieren** wird die Spaltenauswahl der aktiven Voreinstellung gespeichert.
-Um die Spaltenauswahl zusammen mit dem aktuellen Suchbegriff und den Filtern unter einem Namen zu speichern, den Sie später wieder anwenden können, verwenden Sie stattdessen den Dialog [Suche speichern](saved-views.md).
+### Spalten in der Tabelle
 
-## Gemeinsame Voreinstellungen verwalten (Admin)
+Die rechte Liste **Spalten in der Tabelle (n)** zeigt die Spalten der Tabelle in ihrer Reihenfolge.
 
-Administratoren verwalten Voreinstellungen, die allen Benutzern auf einer separaten Seite zur Verfügung stehen.
+- **1 Attribut entfernen**, der Linkspfeil-Button oder das Zurückziehen (_Hier ablegen, um Spalte zu entfernen_) entfernt Spalten.
+- Der Button **Reihenfolge ändern** bietet **An erste Stelle schieben**, **Nach oben schieben**, **Nach unten schieben** und **An letzte Stelle schieben** für die ausgewählten Spalten.
+    Wählen Sie mehrere Spalten aus, um sie als Gruppe zu verschieben.
+- **Alle aufklappen** und **Alle einklappen** klappen die Kategorien auf oder zu.
 
-1. Öffnen Sie **Einstellungen** im Benutzermenü (oben rechts).
-2. Gehen Sie zu **Ansichten und Design > Ansichtsvoreinstellungen**.
-3. Klicken Sie auf **Neue Voreinstellung +**, um eine neue freigegebene Voreinstellung zu erstellen, oder klicken Sie in der Liste auf eine vorhandene Voreinstellung, um diese zu bearbeiten.
+### Speichern
 
-### Neue Voreinstellung erstellen
+| Button | Wirkung |
+|---|---|
+| **Speichern unter** | Speichert die Spalten als neues benutzerdefiniertes Preset unter einem Namen. |
+| **Aktualisieren** | Speichert die Änderungen im aktiven benutzerdefinierten Preset. Beim Default-Preset ist er deaktiviert (_Das Default-Preset kann nicht geändert werden._). |
+| **Schließen** | Schließt den Seitenbereich. Nicht gespeicherte Änderungen werden mit _Nicht gespeicherte Änderungen_ markiert. |
 
-Wenn Sie auf **Neue Voreinstellung +** klicken, öffnet sich ein Modalfenster mit dem Titel **Neue Voreinstellung erstellen**, das drei Felder enthält:
+Wenn Sie die Spalten des Default-Presets ändern, zeigt der Seitenbereich den Hinweis _Sie können Änderungen am Default als eigenes Preset speichern._: Speichern Sie sie mit **Speichern unter**.
 
-- **Name** (erforderlich), Freitextfeld, Platzhalter `Type a name`.
-- **Voreinstellung für**: Kombinationsfeld mit Klassen; unterstützt Mehrfachauswahl, Platzhalter `Select values…`.
-- **Als Standard festlegen** (erforderlich),`Yes`  oder `No`.
+## Typischer Ablauf: eigene Spalten für eine Klasse
 
-Die Schaltfläche **Speichern** ist deaktiviert, bis die Pflichtfelder ausgefüllt sind.
-Die Spaltenauswahl wird **nachdem** die Voreinstellung gespeichert wurde konfiguriert, indem man sie aus der Liste öffnet (wobei derselbe oben beschriebene Bereich **Voreinstellung konfigurieren** verwendet wird).
+1. Klicken Sie im Finder in der Klassenliste auf die Klasse, zum Beispiel **Switch**.
+2. Klicken Sie auf das Spalten-Symbol.
+3. Fügen Sie die benötigten Attribute hinzu, zum Beispiel **Modell > Hersteller** und **Modell > Seriennummer**, und entfernen Sie die Spalten, die Sie nicht brauchen.
+4. Sortieren Sie die Spalten mit **Reihenfolge ändern** oder per Drag & Drop.
+5. Klicken Sie auf **Speichern unter** und geben Sie einen Namen ein.
 
-### Listenansicht
+Das neue Preset erscheint im Preset-Dropdown unter **Benutzerdefinierte Presets** und lässt sich in [Suche speichern](saved-views.md) unter **Voreinstellung für** wählen.
 
-Die Liste gruppiert Voreinstellungen nach Klassenbereich, wobei **Alle Klassen** als Standardgruppe festgelegt ist.
-Jeder Eintrag zeigt den Namen der Voreinstellung und die Anzahl der ausgewählten Attribute an.
-Über das Symbol zum Kopieren/Duplizieren neben jedem Eintrag lässt sich eine eigenständige Kopie erstellen.
+## Spalten des Default-Presets { #spalten-des-class-default }
+
+Die Spalten von **Default-Preset** für eine Klasse legen Sie in den Einstellungen der Klasse fest:
+**Einstellungen > CMDB-Konfiguration > Klassen**, öffnen Sie die Klasse und klicken Sie neben ihren Tabellenspalten auf **Bearbeiten**.
+Der Dialog **Tabellenspalten bearbeiten** funktioniert wie der oben beschriebene Seitenbereich und zeigt eine **Vorschau der Tabellenspalten**.
+**Zurücksetzen** setzt die Spalten nach der Rückfrage _Tabellenspalten auf den Standard zurücksetzen?_ auf den Standard der Klasse zurück.
+Die Änderung gilt für alle Benutzer.
+Siehe [Klassen und Kollektionen verwalten](../../admin/class-collection-management.md).
 
 ## Siehe auch
 
-- [Suche speichern](saved-views.md), Speichern Sie einen Suchbegriff sowie Filter und eine Voreinstellung unter einem Namen.
+- [Suche speichern](saved-views.md): einen Suchbegriff, Filter und ein Preset unter einem Namen speichern.
 - [Suche, Filter und Berichte](search-filters-and-reports.md)
+- [Finder](finder.md)

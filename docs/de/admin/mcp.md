@@ -1,5 +1,7 @@
 # Model Context Protocol (MCP)
 
+<!-- REVIEW (`cpm358`, 2026-12-10): geprüft gegen den Quelltext des MCP-Add-ons 1.0.1 (`public/addon.json`, `src/mcp/tools`, `src/config/config.service.ts`); das Add-on ist auf der Doku-Instanz nicht installiert, daher wurden die Screenshots nicht neu aufgenommen. Korrigiert: Zu den Schreibwerkzeugen gehört das Anlegen von Reports, ein Werkzeug zum Duplizieren gibt es nicht. -->
+
 Das **MCP-Add-on** ermöglicht einem KI-Client wie Claude, Ihre i-doit-up-CMDB über das [Model Context Protocol](https://modelcontextprotocol.io) zu lesen und zu bearbeiten, den offenen Standard für die Anbindung von KI-Clients an externe Daten.
 Sobald die Verbindung besteht, kann der Client Objekte suchen, Kategorien und Klassen einsehen und, sofern der Schreibzugriff aktiviert ist, CMDB-Inhalte in Ihrem Namen anlegen und aktualisieren.
 Das Add-on läuft als eigener Dienst neben i-doit up und wird über Ihre i-doit-up-URL und ein App-Token angesprochen, sodass jeder Aufruf als echter i-doit-up-Benutzer authentifiziert ist.
@@ -12,7 +14,7 @@ MCP ist ein offener Standard, über den KI-Clients einheitlich mit externen Werk
 Das i-doit-up-MCP-Add-on implementiert die Serverseite dieses Standards für Ihre CMDB, sodass ein MCP-fähiger Client folgendes kann:
 
 - **Suchen und Lesen** von Objekten, Objektkategorien, Klassen, Dialog-Werten und Berichten.
-- **Anlegen und Aktualisieren** von Objekten, Kategorieeinträgen, Klassen und Dialog-Werten, sofern der Schreibzugriff für den Mandanten aktiviert ist.
+- **Anlegen und Ändern** von Objekten, Kategorieeinträgen, Klassen, Dialog-Werten und Reports, sofern der Schreibzugriff für den Mandanten aktiviert ist.
 
 Der Client hält nie eine Datenbankverbindung.
 Jede Anfrage läuft über die i-doit-up-API mit dem App-Token, das Sie hinterlegen, sodass der Client genau die Daten sieht und genau die Rechte des Benutzers beachtet, dem das Token gehört.
@@ -32,18 +34,11 @@ Der Eintrag **Logs** wird nur Benutzern angezeigt, die das Recht *MCP Logs acces
 
 Der Client authentifiziert sich mit einem i-doit-up-**App-Token**.
 Ein Token gehört zu einem Benutzer und trägt dessen Rechte, legen Sie es also auf dem Konto an, als das der KI-Client handeln soll.
+Verwenden Sie besser einen dedizierten Benutzer mit nur den nötigen Rechten statt eines Administratorkontos.
 
-1. Gehen Sie zu **Einstellungen → Benutzer** und öffnen Sie den Benutzer, als der der Client handeln soll.
-2. Wechseln Sie auf den Reiter **Apps** und klicken Sie auf **Add app**.
-3. Vergeben Sie einen Namen (zum Beispiel *Claude MCP*) und speichern Sie.
-4. Kopieren Sie das Token aus dem Dialog.
-
-Das Token wird **nur einmal** angezeigt.
-Wenn Sie es verlieren, löschen Sie die App und legen Sie eine neue an, um ein frisches Token zu erhalten.
-
-Das Token läuft nicht von selbst ab.
-Um einen verbundenen Client später zu widerrufen, löschen Sie seine App im Reiter **Apps** und bestätigen Sie *Delete Application*, das Token wird dann innerhalb weniger Minuten ungültig.
-Da das Token die Rechte des Benutzers trägt, verwenden Sie besser einen dedizierten Benutzer mit nur den nötigen Rechten statt eines Administratorkontos.
+[Erstellen Sie ein App-Token](app-tokens.md#app-token-erstellen) für diesen Benutzer, zum Beispiel mit dem Namen *Claude MCP*, und [kopieren Sie das Token](app-tokens.md#token-kopieren).
+Das Token wird nur einmal angezeigt.
+Um einen verbundenen Client später zu widerrufen, [löschen Sie seine App](app-tokens.md#app-loschen-und-token-widerrufen).
 
 ## KI-Client verbinden
 
@@ -106,7 +101,7 @@ Der Aufruf erscheint dann innerhalb weniger Sekunden im [Zugriffsprotokoll](#das
 Standardmäßig kann der Client Ihre CMDB lesen und, sofern der Schreibzugriff aktiviert ist, verändern.
 
 - **Lese**-Aktionen suchen und sichten Objekte, Objektkategorien, Klassen, Dialog-Werte und Berichte.
-- **Schreib**-Aktionen legen CMDB-Inhalte wie Objekte, Kategorieeinträge, Klassen und Dialog-Werte an, aktualisieren, duplizieren und löschen sie.
+- **Schreib**-Aktionen legen CMDB-Inhalte an, aktualisieren und löschen sie: Sie legen Objekte, Kategorieeinträge und Klassen an und aktualisieren sie, löschen Objekte und Kategorieeinträge und legen Dialog-Werte und Reports an.
 
 Der Schreibzugriff ist eine Einstellung pro Mandant und in der aktuellen Version standardmäßig aktiviert.
 Diese Einstellung ist in der aktuellen Version noch nicht in der Oberfläche verfügbar; damit ein Client nur liest, geben Sie seinem Token einen Benutzer, dessen Rechte keine Änderungen erlauben.
@@ -136,7 +131,7 @@ Das Protokoll bezieht sich auf den aktiven Mandanten, jede i-doit-up-URL hat als
 **Clear Log** entfernt alle Einträge des Mandanten.
 
 Der Reiter **Logs** ist durch ein Add-on-Recht geschützt, das nicht automatisch vergeben wird, auch nicht an Administratoren, der Eintrag bleibt also verborgen, bis Sie das Recht vergeben.
-Öffnen Sie dazu **Einstellungen → Rechte**, wählen Sie *Add-on rights → MCP* und klicken Sie auf **Neues Recht**.
+Öffnen Sie dazu **Einstellungen → Rechte**, wählen Sie *Add-on-Rechte → MCP* und klicken Sie auf **Neues Recht**.
 Wählen Sie den Benutzer, die Rolle oder die Gruppe, aktivieren Sie **MCP Logs access** (ergänzen Sie **Clear MCP Logs**, um auch das Leeren zu erlauben) und speichern Sie.
 Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
@@ -145,5 +140,5 @@ Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 - [Add-ons](addons.md): Der MCP-Server wird als Add-on ausgeliefert und mit Ihrer i-doit-up-Instanz registriert.
 - [Rechte und Berechtigungen](rights-and-permissions.md): regeln, wer das Zugriffsprotokoll öffnen und leeren darf.
 - [Mandanten](tenants.md): jede i-doit-up-URL ist ein eigener MCP-Mandant mit eigenem Zugriffsprotokoll.
-- [Benutzerverwaltung](user-management.md): hier wird das App-Token auf einem Benutzerkonto erstellt.
+- [App-Tokens](app-tokens.md): App-Tokens erstellen, kopieren und löschen.
 - [Model Context Protocol](https://modelcontextprotocol.io): der offene Standard, den das Add-on implementiert.

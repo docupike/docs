@@ -4,6 +4,8 @@ render_macros: false
 
 # Actions and placeholders
 
+<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): the five action forms, the attribute picker, and Insert variable match. Not verified: how a run writes single-value and multi-value categories, the placeholders in text values of Update object, and file and image fields. -->
+
 Actions are what a flow does.
 A flow needs at least one action.
 This page describes the five action types and the placeholders you can use in their fields.
@@ -81,11 +83,13 @@ There are no mail settings in the flow.
 **Add attributes** opens the attribute picker:
 
 - The sidebar shows **Selected attributes**, **All attributes**, and all categories with the number of their attributes.
+- **Search attributes** finds attributes by name.
 - The class filter at the top limits the categories to one object class.
     For **Create object**, it starts with the object class of the action.
     The filter only changes what you see, not the action.
 - Select attributes with the check boxes.
     **Select all** selects all attributes of a category.
+    **Reset** clears the selection.
 
 Only attributes a flow can write are listed.
 
@@ -123,7 +127,7 @@ Placeholders work in these fields:
 - **Subject** and **Body** of **Send e-mail**
 - **Body** of **Call API**
 
-Below each of these fields, **Insert variable** lists the placeholders.
+Below each of these fields, **Insert variable** lists the placeholders as **Object name**, **Object ID**, **Object link**, **User's name**, **User's e-mail**, **Counter**, **Date**, **Time**, and **Date & time**.
 Click a placeholder to insert it at the cursor position.
 **What do these mean?** explains each placeholder with an example.
 

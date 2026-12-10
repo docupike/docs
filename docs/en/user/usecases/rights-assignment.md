@@ -1,110 +1,231 @@
 ---
 title: Rights assignment
-description: How to assign rights to users and groups
+description: How to assign rights and permissions to user groups
 lang: en
 ---
 
-In this use case, we show you how to configure permissions for different user groups. Access to information usually needs to be controlled precisely. With i-doit up, you can configure access to information for users, groups and even roles.
+# Rights assignment
 
-In this use case, we will show you how to configure access to 3 different groups.
+In this use case, we show you how to configure access for different user groups.
+Access to information usually needs to be controlled precisely.
+With i-doit up, you control access for users, user groups and roles.
 
-**Case 1:**
+We configure three user groups:
 
-Our **accounting department** should have access to all assets, but only be able to see accounting data and the location of the devices. Editing by the accounting department should also only be possible in this category.
+**Case 1:** The **accounting department** should see all objects, but only the categories **General**, **Accounting** and **Location**.
+It may create and edit entries only in **Accounting**.
 
-**Case 2:**
+**Case 2:** **External service providers** should only see the objects of one location, including its sublocations.
+Objects in other locations stay hidden.
 
-In the second group, **external service providers** are to be given access to the information of a specific location. Access is not allowed to the data in other locations.
+**Case 3:** The **application admins** should only see and edit objects of the class **Server**.
+All other objects should be neither readable nor editable.
 
-**Case 3:**
+## Rights and permissions
 
-In group 3, the **application**  **admins** should only be able to edit objects of the class "Server". All other objects should neither be readable nor editable.
+i-doit up distinguishes two kinds of access control.
+Both are managed in **Settings** (user menu, avatar at the top right) in the section **User management**:
 
-## Case 1: Determine access to data
+| Menu item | Controls | Example |
+|---|---|---|
+| **Rights** | Which **functions** a user, group or role can use. | Open the Report Manager, manage classes, import CSV files. |
+| **Permissions** | Which **documentation data** a user, group or role can read, create, edit or delete. | Read all objects, edit the category **Accounting**. |
 
-Permissions can be assigned for individual users, for defined roles and groups. Combinations of roles and groups are also possible. Both roles and groups are containers to which users can be added and for which **different permissions** can be assigned.
+Rights and permissions are **additive**.
+Everything granted directly to a user, to one of the user's groups or to one of the user's roles adds up.
+There is no rule that takes access away again.
+More background: [Rights and permissions](../../admin/rights-and-permissions.md) and [Permissions](../../admin/permissions.md).
 
-We will now create a new group and person who will have read access to all objects, but will only see and be able to edit entries in the Accounting category.
+!!! tip "Check the permissions of roles"
 
-We switch to the Settings and create a new group named **"Accounting"** under User management -\> User groups. Here we will later add all users who work in accounting.
+    Roles carry permissions, too.
+    Because permissions add up, a user receives every permission of the roles assigned to them directly or through a user group.
+    Before you assign a role to a restricted group, check the permissions of the role on **Settings > User management > Permissions** with the filter **User / Role / Group**.
 
-[![Create a Group](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)
+After installation, the role **user** holds the permission **Read** on **All Objects**.
+A user who has this role, directly or through a user group, can read every object, whatever other permissions restrict.
+For the default permissions of a new instance, see [Permissions](../../admin/permissions.md).
 
-Now we create a **new user** under User management -\> Users.
+### Required rights
 
-[![Create a User](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user.png)
+To follow this use case, you need these rights (**Settings > User management > Rights > Administration** and **Users**):
 
-Now we configure the permissions under User management -\> Permissions
+| Task | Right |
+|---|---|
+| Create user groups | **Add user groups** |
+| Create users | **Add users** |
+| Create permissions | **Manage Permissions** |
+| Create rights | **Manage Rights** |
 
-Our group **"Accounting"** should be able to read, create and modify accounting data. Additionally, it should be able to determine the location of assets. All other information should not be visible for this group.
+The administrator account of a new installation has **All rights**.
 
-The first step is to define the basic access to assets. For this purpose, we create a new permission. Grant read access to all objects in the "General" category. This is necessary so that basic asset information such as the name is visible.
+## Case 1: Accounting sees selected categories
 
-[![Create general permissions](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting.png)
+### Create the user group
 
-We create a new permission that applies to "Category and attribute entries". We select "Accounting" as the user group and specify "All Objects" as the scope. Now grant for the category accounting on all attributes permissions for create, read and edit. Existing data should not be deleted.
+1. Open **Settings > User management > User groups**.
+2. Click **New user group**.
+3. Enter **Accounting** as **Name**.
+    **Role**, **Users** and **Description** are optional.
+    Leave **Role** empty, so that the group receives only the permissions of this use case, see the tip above.
+4. Click **Save**.
 
-[![Create accounting permissions](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting-2.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting-2.png)
+[![Dialog Create new user group with the name Accounting](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)
 
-Finally, we would also like to grant read permission for the location of devices. This is not insignificant, as accounting staff also need to check where devices are located.
+### Create a user
 
-[![Create location permissions](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)
+1. Open **Settings > User management > Users**.
+2. Click **New user**.
+3. Fill in the required fields **Name**, **Username**, **Email address**, **Password**, **Repeat password** and **Status** (**Enabled**).
+4. In **User groups**, select **Accounting**.
+    Leave **Roles** empty.
+5. Click **Save**.
 
-With this we are done with the configuration for the user group "Accounting" and can now test the permissions. The easiest way to test the permissions is to create a new user, add it to the respective user group and log in with it. We log in with our created user "Alex Accounty".
+[![Dialog Create new user with name, username and email address filled in](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user.png)
 
-[![Login via new user](../../img/screenshots/user/usecases/rights-assignment/c1-test-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-test-permissions.png)
+The user only sees objects of the tenants the user is assigned to.
+Check the tenant assignment as described in [Tenants](../../admin/tenants.md#assign-users-to-a-tenant).
 
-| **Test**                                                                                                                                                                                                                           | **Result**                                                                                                                                                                                   |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Attempting to create or delete a new object in any class displays the message that you do not have sufficient permissions for this action.                                                                                         | [![limited](../../img/screenshots/user/usecases/rights-assignment/c1-table-limited-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-table-limited-permissions.png) |
-| When calling an object, only the categories General, Accounting and Location should now display information. When trying to edit the category Location, it should be displayed that the user does not have sufficient permissions. | [![no permissions](../../img/screenshots/user/usecases/rights-assignment/c1-table-no-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-table-no-permissions.png)    |
+<!-- REVIEW (`cpm358`, 2026-12-10): Not checked whether a user created via New user is assigned to the default tenant automatically. The dialog has no tenant field (instance, Settings > Users > New user); a user without tenant sees "No tenant assigned" (translation modules.settings.permissions.no-tenants-page.title). Checking would require creating a user. -->
 
-!!! info
+### Create the permissions
 
-    **Difference between Rights and Permissions:** i-doit up distinguishes between functional _rights_ and _permissions_ to access specific information in the documentation.
+Permissions are created on **Settings > User management > Permissions** with **New permission**.
+The dialog **Create new permission** offers two kinds of permission at the top:
 
-    **Rights:** A right allows a user to use a certain function or to define administrative settings.
+| Option | Covers |
+|---|---|
+| **Category and attribute entries** | Reading, creating, editing and deleting category entries, optionally limited to one category and to single attributes. |
+| **Object lifecycle: create, archive, restore and delete** | Creating objects and archiving, deleting and restoring them, optionally limited to one class. |
 
-    **Permission:** A permission grants a user access to a specific set of documented information. |
+Below, you select **User / Role / Group**, the **Scope** and, for some scopes, the **Tenant**.
+Under **1. Permission** you select **Category**, **Attribute** and the **Permission** values.
+**Add** (**Add additional permission**) adds a second permission block for the same subject and scope.
 
-When accessing categories for which no permissions have been configured, only the "No permission" message is displayed instead of the information.
+| Scope | Selects | Tenant |
+|---|---|---|
+| **All Objects** | Every object. | Selectable, default **All tenants**. |
+| **Objects in class** | The objects of one class (field **Class**, required). | Selectable, default **All tenants**. |
+| **Specific Object** | One object (field **Object**, required). | Fixed to the current tenant. |
+| **Objects in location (and Sublocations)** | The objects in one location (field **Location**, required); with **Include sublocations**, also the objects below it. | Fixed to the current tenant. |
+| **Own created objects** | The objects the user has created. | Selectable, default **All tenants**. |
 
-[![No permission](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)
+The **Permission** values are **Read**, **Create**, **Edit** and **Delete** for category entries.
+For **Object lifecycle**, the values are **Create** and **Archive / Delete / Restore**.
+For a single attribute, only **Read** and **Edit** are offered.
 
-## Addition: Configure report rights
+For the accounting group, create three permissions of the kind **Category and attribute entries**, each with **User / Role / Group** = **Accounting** and **Scope** = **All Objects**:
 
-As you have probably already noticed, the new user has no access to reports. This is due to the fact that we have not yet granted authorization for this. We switch back to the settings and go to the menu item **"Rights"** in the user management. Here we go to the item "Reports" and create a new right.
+| Category | Attribute | Permission | Why |
+|---|---|---|---|
+| **General** | **All attributes** | **Read** | Name and basic data of every object must be visible. |
+| **Accounting** | **All attributes** | **Create**, **Read**, **Edit** | Accounting data may be entered and changed, but not deleted. |
+| **Location** | **All attributes** | **Read** | Accounting staff need to see where a device is. |
 
-Again we select our group "Accounting" and activate all rights. Now the function Reports of the User group Accounting is available and you can use existing reports or create your own.
+For each row:
 
-[![Report rights](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)
+1. Click **New permission**.
+2. Keep **Category and attribute entries** selected.
+3. Select **Accounting** in **User / Role / Group** and **All Objects** in **Scope**.
+    **Tenant** is set to **All tenants**; select a tenant if the permission should only apply there.
+4. Select the **Category**, the **Attribute** and the **Permission** values from the table.
+5. Click **Save**.
 
-## Case-2: Share access to information with external parties
+You can also create all three in one dialog: click **Add** after the first block and fill in the next block.
 
-In some cases you may want to give external service providers or other companies access to information. To do this, you can simply create a separate group in i-doit up and configure special permissions for it.
+[![Dialog Create new permission: scope All Objects, tenant All tenants, category General, all attributes, permission Read; the field User / Role / Group is blurred](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting.png)
 
-We create a new group for "External" in User groups.
+[![Dialog Create new permission: scope All Objects, tenant All tenants, category Accounting, all attributes, permissions Create, Read and Edit (shown as "2 more" and Edit); the field User / Role / Group is blurred](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting-2.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting-2.png)
 
-[![Create new user group](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-user-group.png)](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-user-group.png)
+[![Dialog Create new permission: scope All Objects, tenant All tenants, category Location, all attributes, permission Read; the field User / Role / Group is blurred](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)
 
-Now we will configure the permission for this new user group. To do this, we change to the menu item Permission.
+<!-- REVIEW (`cpm358`, 2026-12-10): All permission and dialog screenshots were taken on the read-only documentation instance (4.0.0-rc.4) without saving (closed with Cancel, no write request). The groups Accounting, External, and Application admin do not exist there, and the fields Scope, Category, and Permission stay disabled until a subject is chosen; therefore the existing role "user" was selected as a stand-in and the field User / Role / Group is blurred in the permission screenshots. -->
 
-Here we **create a new permission** for the group External via the button "New Permission".
+The new permissions take effect with the next request of the affected users.
+A new login is not necessary.
 
-You can select a specific location and then configure whether all sub-locations should also be included (e.g. branch office + all associated rooms).
+### Test the permissions
 
-[![Create new user group](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-permission-group.png)](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-permission-group.png)
+The easiest way to test is to log in with the new user in a second browser or a private window.
 
-## Case 3: Access to specific classes
+[![Login with the new user](../../img/screenshots/user/usecases/rights-assignment/c1-test-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-test-permissions.png)
 
-In some cases, you may want people or groups to have access only to certain classes. In this case, you can proceed as follows.
+| Test | Result |
+|---|---|
+| Create an object in any class, or archive or delete one. | The user has no **Object lifecycle** permission. i-doit up shows that the permissions are not sufficient. [![Message about limited permissions](../../img/screenshots/user/usecases/rights-assignment/c1-table-limited-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-table-limited-permissions.png) |
+| Open an object. | Only **General**, **Accounting** and **Location** show data. Editing **Location** is refused. [![Message about missing permissions](../../img/screenshots/user/usecases/rights-assignment/c1-table-no-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-table-no-permissions.png) |
 
-Create a new user group, in our case we will call it Application admin.
+Categories without a permission show **No permission** instead of their content.
 
-[![Create user group](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-user-group.png)](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-user-group.png)
+[![Object view with categories showing No permission](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)
 
-Now we will configure the permission for this new user group. To do this, we change to the menu item Permission.
+<!-- REVIEW (`cpm358`, 2026-12-10): The four test screenshots (c1-test-permissions, c1-table-limited-permissions, c1-table-no-permissions, c1-display-with-no-permission) show an older version (before 4.0). Retaking them needs a restricted user on a writable instance. The texts match 4.0: "No permission" (modules.settings.permissions.denied), "Limited permissions" / "Permissions denied" (modules.object-creation.errors.object-no-permissions, modules.notifications.permission-denied). -->
 
-Here we **create a new permission** for the group "Application admin" via the button "New Permission".
+## Addition: Allow reports
 
-[![Create new permissions](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-permission-application-admin.png)](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-permission-application-admin.png)
+The new user cannot open the Report Manager yet.
+The Report Manager needs the right **Manage reports** (rights topic **Reports**), which is a right, not a permission.
+
+1. Open **Settings > User management > Rights**.
+2. In the list of rights topics, click **Reports**.
+3. Click **New right**.
+4. Select **Accounting** in **User / Role / Group**.
+5. Select **Manage reports**.
+    **All available Rights (Including future updates)** would grant every right of this topic, including rights added by later updates.
+6. Click **Save**.
+
+[![Settings > Rights with the rights topic Reports selected and the dialog Create new right: the field User / Role / Group, the option All available Rights (Including future updates) and the check box Manage reports](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)
+
+With **Manage reports**, the group can open **Reporting > Report Manager**, run reports and create its own.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Not verified whether report results are filtered by the permissions of the reading user. The result endpoint GET /api/v2/report/{id}/result has no _rights requirement (ReportBundle/config/routes/v2.yaml); testing needs a restricted user. -->
+
+
+## Case 2: External service providers see one location
+
+1. Create the user group **External** as in case 1.
+2. On **Settings > User management > Permissions**, click **New permission**.
+3. Keep **Category and attribute entries** selected.
+4. Select **External** in **User / Role / Group**.
+5. In **Scope**, select **Objects in location** (shown as _Objects in location (and Sublocations)_ in the permission table).
+6. In **Location**, select the location, for example the building **Hauptverwaltung Hamburg**.
+7. Turn on **Include sublocations** to include the floors, rooms, racks and devices below it.
+    Without it, only the objects placed directly in the selected location are covered.
+8. Select **All categories**, **All attributes** and the permission **Read**.
+9. Click **Save**.
+
+**Tenant** cannot be changed for this scope; the permission always applies to the current tenant.
+
+[![Dialog Create new permission with the scope Objects in location, the tenant Default (fixed), the location Hauptverwaltung Hamburg, Include sublocations ticked, All categories, All attributes and the permission Read; the field User / Role / Group is blurred](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-permission-group.png)](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-permission-group.png)
+
+[![Dialog Create new user group with the name External](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-user-group.png)](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-user-group.png)
+
+## Case 3: Application admins work only with servers
+
+1. Create the user group **Application admin** as in case 1.
+2. Click **New permission** and keep **Category and attribute entries** selected.
+3. Select **Application admin** in **User / Role / Group** and **Objects in class** in **Scope**.
+4. In **Class**, select **Server**.
+5. Select **All categories**, **All attributes** and the permissions **Create**, **Read**, **Edit** and **Delete**. If all four are selected, the field shows **All permissions**.
+6. Click **Save**.
+
+[![Dialog Create new permission with the scope Objects in class, the tenant All tenants, the class Server, All categories, All attributes and All permissions; the field User / Role / Group is blurred](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-permission-application-admin.png)](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-permission-application-admin.png)
+
+[![Dialog Create new user group with the name Application admin](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-user-group.png)](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-user-group.png)
+
+This permission covers the category entries of existing servers.
+If the group should also create new servers or archive and delete them, add a second permission of the kind **Object lifecycle: create, archive, restore and delete** with the class **Server** and the permissions **Create** and **Archive / Delete / Restore**.
+
+## Pitfalls
+
+- **Additive model:** a single broader permission, for example from a role, overrides every restriction in practice. Check all permissions of a user's groups and roles with the filter **User / Role / Group** on the **Permissions** page.
+- **Rights are separate:** permissions do not open functions. Report Manager, CSV import (**Import > Process**) or settings pages need the matching right.
+- **Tenants:** permissions with the scope **Specific Object** or **Objects in location** always belong to the current tenant. For several tenants, create one permission per tenant.
+- **No edit:** an existing permission cannot be changed. Delete it with the trash icon and create a new one.
+
+## Further readings
+
+- [Rights and permissions](../../admin/rights-and-permissions.md)
+- [Permissions](../../admin/permissions.md)
+- [User management](../../admin/user-management.md)
+- [Tenants](../../admin/tenants.md)

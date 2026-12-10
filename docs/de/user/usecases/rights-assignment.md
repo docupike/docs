@@ -1,108 +1,230 @@
 ---
 title: Rechtezuweisung
-description: Wie man Rechte verschiedenen Benutzern und Gruppen zuweist
+description: Wie Sie Benutzergruppen Rechte und Berechtigungen zuweisen
 lang: de
 ---
 
-In diesem Anwendungsfall zeigen wir Ihnen, wie Sie Berechtigungen für verschiedene Benutzergruppen konfigurieren können. Der Zugriff auf Informationen muss in der Regel genau kontrolliert werden. Mit i-doit up können Sie den Zugriff auf Informationen für Benutzer, Gruppen und sogar Rollen konfigurieren.
+# Rechtezuweisung
 
-In diesem Anwendungsfall zeigen wir Ihnen, wie Sie den Zugriff für drei verschiedene Gruppen konfigurieren können.
+In diesem Anwendungsfall zeigen wir Ihnen, wie Sie den Zugriff für verschiedene Benutzergruppen einrichten.
+Der Zugriff auf Informationen muss in der Regel genau gesteuert werden.
+Mit i-doit up steuern Sie den Zugriff für Benutzer, Benutzergruppen und Rollen.
 
-**Fall 1:**
+Wir richten drei Benutzergruppen ein:
 
-Unsere **Buchhaltungsabteilung** sollte Zugriff auf alle Vermögenswerte haben, aber nur Buchhaltungsdaten und den Standort der Geräte einsehen können. Auch Bearbeitungen durch die Buchhaltungsabteilung sollten nur in dieser Kategorie möglich sein.
+**Fall 1:** Die **Buchhaltung** soll alle Objekte sehen, aber nur die Kategorien **Allgemein**, **Buchhaltung** und **Standort**.
+Einträge anlegen und bearbeiten darf sie nur in **Buchhaltung**.
 
-**Fall 2:**
+**Fall 2:** **Externe Dienstleister** sollen nur die Objekte eines Standorts sehen, einschließlich seiner Unterstandorte.
+Objekte an anderen Standorten bleiben verborgen.
 
-In der zweiten Gruppe sollen **externe Dienstleister** Zugriff auf die Informationen eines bestimmten Standorts erhalten. Der Zugriff auf Daten an anderen Standorten ist nicht gestattet.
+**Fall 3:** Die **Applikationsadministratoren** sollen nur Objekte der Klasse **Server** sehen und bearbeiten.
+Alle anderen Objekte sollen weder lesbar noch bearbeitbar sein.
 
-**Fall 3:**
+## Rechte und Berechtigungen
 
-In Gruppe 3 sollten die **Anwendungsadministratoren** nur Objekte der Klasse "Server" bearbeiten können. Alle anderen Objekte sollten weder lesbar noch bearbeitbar sein.
+i-doit up unterscheidet zwei Arten der Zugriffssteuerung.
+Beide verwalten Sie unter **Einstellungen** (Benutzermenü, Avatar oben rechts) im Abschnitt **Benutzerverwaltung**:
 
-## Fall 1: Zugriff auf Daten festlegen
+| Menüpunkt | Steuert | Beispiel |
+|---|---|---|
+| **Rechte** | Welche **Funktionen** ein Benutzer, eine Gruppe oder eine Rolle nutzen darf. | Report Manager öffnen, Klassen verwalten, CSV-Dateien importieren. |
+| **Berechtigungen** | Welche **Dokumentationsdaten** ein Benutzer, eine Gruppe oder eine Rolle lesen, anlegen, bearbeiten oder löschen darf. | Alle Objekte lesen, die Kategorie **Buchhaltung** bearbeiten. |
 
-Berechtigungen können für einzelne Benutzer, für definierte Rollen und Gruppen vergeben werden. Auch Kombinationen von Rollen und Gruppen sind möglich. Sowohl Rollen als auch Gruppen sind Container, denen Benutzer hinzugefügt werden können und für die **unterschiedliche Berechtigungen** vergeben werden können.
+Rechte und Berechtigungen sind **additiv**.
+Alles, was einem Benutzer direkt, einer seiner Gruppen oder einer seiner Rollen gewährt wird, addiert sich.
+Es gibt keine Regel, die Zugriff wieder entzieht.
+Mehr Hintergrund: [Rechte und Berechtigungen](../../admin/rights-and-permissions.md) und [Berechtigungen](../../admin/permissions.md).
 
-Wir erstellen nun eine neue Gruppe und eine Person, die Lesezugriff auf alle Objekte hat, aber nur Einträge in der Kategorie "Buchhaltung" sehen und bearbeiten kann.
+!!! tip "Berechtigungen von Rollen prüfen"
 
-Wir wechseln zu den Einstellungen und erstellen unter Benutzerverwaltung -> Benutzergruppen eine neue Gruppe mit dem Namen **"Accounting"**. Hier werden wir später alle Benutzer hinzufügen, die in der Buchhaltung arbeiten.
+    Auch Rollen tragen Berechtigungen.
+    Weil sich Berechtigungen addieren, erhält ein Benutzer alle Berechtigungen der Rollen, die ihm direkt oder über eine Benutzergruppe zugewiesen sind.
+    Bevor Sie einer eingeschränkten Gruppe eine Rolle zuweisen, prüfen Sie deren Berechtigungen unter **Einstellungen > Benutzerverwaltung > Berechtigungen** mit dem Filter **Benutzer / Rolle / Gruppe**.
 
-[![Create a Group](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)
+Nach der Installation hat die Rolle **user** die Berechtigung **Lesen** auf **Alle Objekte**.
+Ein Benutzer, der diese Rolle direkt oder über eine Benutzergruppe hat, kann jedes Objekt lesen, unabhängig davon, was andere Berechtigungen einschränken.
+Die Voreinstellungen einer neuen Instanz stehen unter [Berechtigungen](../../admin/permissions.md).
 
-Nun erstellen wir unter Benutzerverwaltung -> Benutzer einen **neuen Benutzer**.
+### Benötigte Rechte
 
-[![Create a User](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user.png)
+Für diesen Anwendungsfall brauchen Sie diese Rechte (**Einstellungen > Benutzerverwaltung > Rechte > Administration** und **Benutzer**):
 
-Nun konfigurieren wir die Berechtigungen unter Benutzerverwaltung -> Berechtigungen. für die Benutzergruppe **"Accounting"**. Diese sollte Buchhaltungsdaten lesen, erstellen und ändern können. Außerdem sollte sie den Standort von Anlagen ermitteln können. Alle anderen Informationen sollten für diese Gruppe nicht sichtbar sein.
+| Aufgabe | Recht |
+|---|---|
+| Benutzergruppen anlegen | **Benutzergruppen hinzufügen** |
+| Benutzer anlegen | **Benutzer hinzufügen** |
+| Berechtigungen anlegen | **Berechtigungen verwalten** |
+| Rechte anlegen | **Rechte verwalten** |
 
-Der erste Schritt besteht darin, den grundlegenden Zugriff auf Anlagen zu definieren. Zu diesem Zweck erstellen wir eine neue Berechtigung. Hier gewähren wir Lesezugriff auf alle Objekte in der Kategorie "Allgemein". Dies ist erforderlich, damit grundlegende Anlageninformationen wie der Name sichtbar sind.
+Das Administratorkonto einer neuen Installation hat alle Rechte.
 
-[![Create general permissions](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting.png)
+## Fall 1: Die Buchhaltung sieht ausgewählte Kategorien
 
-Wir erstellen eine neue Berechtigung, die für "Kategorie- und Attributseinträge" gilt. Als Benutzergruppe wählen wir "Accounting" und als Geltungsbereich "Alle Objekte".
-Jetzt erteilen wir für die Kategorie "Buchhaltung" für alle Attribute die Berechtigungen zum Erstellen, Lesen und Bearbeiten. Vorhandene Daten dürfen nicht gelöscht werden.
+### Benutzergruppe anlegen
 
-[![Create accounting permissions](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting-2.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting-2.png)
+1. Öffnen Sie **Einstellungen > Benutzerverwaltung > Benutzergruppen**.
+2. Klicken Sie auf **Neue Benutzergruppe**.
+3. Geben Sie als **Name** `Accounting` ein.
+    **Rolle**, **Benutzer** und **Beschreibung** sind optional.
+    Lassen Sie **Rolle** leer, damit die Gruppe nur die Berechtigungen dieses Anwendungsfalls erhält, siehe Tipp oben.
+4. Klicken Sie auf **Speichern**.
 
-Zuletzt möchten wir noch die Leseberechtigung für den Standort der Geräte vergeben. Dies ist nicht unerheblich, da die Mitarbeiter der Buchhaltung auch überprüfen müssen, wo sich die Geräte befinden.
+[![Dialog Create new user group mit dem Namen Accounting, den leeren Feldern Role, Users und Description und den Buttons Save und Cancel](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user-group-accounting.png)
 
-[![Create location permissions](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)
+### Benutzer anlegen
 
-Damit ist die Konfiguration für die Benutzergruppe "Accounting" abgeschlossen und wir können nun die Berechtigungen testen. Am einfachsten können Sie die Berechtigungen testen, indem Sie einen neuen Benutzer anlegen, ihn der entsprechenden Benutzergruppe hinzufügen und sich mit ihm anmelden. Wir melden uns mit unserem angelegten Benutzer "Alex Accounty" an.
+1. Öffnen Sie **Einstellungen > Benutzerverwaltung > Benutzer**.
+2. Klicken Sie auf **Neuer Benutzer**.
+3. Füllen Sie die Pflichtfelder **Name**, **Benutzername**, **E-Mail-Adresse**, **Passwort**, **Passwort wiederholen** und **Status** (**Aktiviert**) aus.
+4. Wählen Sie unter **Benutzergruppen** die Gruppe **Accounting**.
+    Lassen Sie **Rollen** leer.
+5. Klicken Sie auf **Speichern**.
 
-[![Login via new user](../../img/screenshots/user/usecases/rights-assignment/c1-test-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-test-permissions.png)
+[![Dialog Create new user mit ausgefülltem Name, Username und Email address, leeren Passwortfeldern, Status Enabled sowie den Feldern Roles und User groups](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-user.png)
 
-| **Test**                                                                                                                                                                                                                                                                         | **Ergebnis**                                                                                                                                                                                 |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Beim Versuch, ein neues Objekt in einer beliebigen Klasse zu erstellen oder zu löschen, wird die Meldung angezeigt, dass Sie nicht über ausreichende Berechtigungen für diese Aktion verfügen.                                                                                   | [![limited](../../img/screenshots/user/usecases/rights-assignment/c1-table-limited-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-table-limited-permissions.png) |
-| Beim Aufruf eines Objekts sollten nun nur noch die Kategorien "Allgemein", "Buchhaltung" und "Standort" Informationen anzeigen. Beim Versuch, die Kategorie "Standort" zu bearbeiten, sollte angezeigt werden, dass der Benutzer nicht über ausreichende Berechtigungen verfügt. | [![no permissions](../../img/screenshots/user/usecases/rights-assignment/c1-table-no-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-table-no-permissions.png)    |
+Der Benutzer sieht nur Objekte der Mandanten, denen er zugewiesen ist.
+Prüfen Sie die Mandantenzuweisung wie unter [Mandanten](../../admin/tenants.md#mandanten-einem-benutzer-zuweisen) beschrieben.
 
-!!! info
+<!-- REVIEW (`cpm358`, 2026-12-10): Nicht geprüft, ob ein über New user angelegter Benutzer automatisch dem Standardmandanten zugewiesen wird. Der Dialog hat kein Mandantenfeld (Instanz, Settings > Users > New user); ein Benutzer ohne Mandant sieht „No tenant assigned“ (Übersetzung modules.settings.permissions.no-tenants-page.title). Die Prüfung würde das Anlegen eines Benutzers erfordern. -->
 
-    **Unterschied zwischen Rechten und Berechtigungen:** i-doit up unterscheidet zwischen funktionalen _Rechten_ und _Berechtigungen_ für den Zugriff auf bestimmte Informationen in der Dokumentation.
+### Berechtigungen anlegen
 
-    **Rechte:** Ein Recht ermöglicht es einem Benutzer, eine bestimmte Funktion zu nutzen oder administrative Einstellungen vorzunehmen.
+Berechtigungen legen Sie unter **Einstellungen > Benutzerverwaltung > Berechtigungen** mit **Neue Berechtigung** an.
+Der Dialog **Neue Berechtigung erstellen** bietet oben zwei Arten von Berechtigungen:
 
-    **Berechtigung:** Eine Berechtigung gewährt einem Benutzer Zugriff auf einen bestimmten Satz dokumentierter Informationen.
+| Option | Umfasst |
+|---|---|
+| **Kategorie- und Attributeinträge** | Lesen, Anlegen, Bearbeiten und Löschen von Kategorieeinträgen, optional beschränkt auf eine Kategorie und einzelne Attribute. |
+| **Objektlebenszyklus: Erstellen, Archivieren, Wiederherstellen und Löschen** | Objekte anlegen sowie archivieren, löschen und wiederherstellen, optional beschränkt auf eine Klasse. |
 
-Beim Zugriff auf Kategorien, für die keine Berechtigungen konfiguriert wurden, wird anstelle der Informationen nur die Meldung "Keine Berechtigung" angezeigt.
+Darunter wählen Sie **Benutzer / Rolle / Gruppe**, den **Bereich** und bei manchen Scopes das Feld **Mandant**.
+Unter **1. Berechtigung** wählen Sie **Kategorie**, **Attribut** und die Werte für **Berechtigung**.
+**Hinzufügen** (**Zusätzliche Berechtigung hinzufügen**) fügt einen zweiten Berechtigungsblock für dasselbe Subjekt und denselben Scope hinzu.
 
-[![No permission](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)
+| Scope | Wählt aus | Tenant |
+|---|---|---|
+| **Alle Objekte** | Jedes Objekt. | Wählbar, Vorgabe **Alle Mandanten**. |
+| **Objekte in Klasse** | Die Objekte einer Klasse (Feld **Klasse**, Pflicht). | Wählbar, Vorgabe **Alle Mandanten**. |
+| **Bestimmtes Objekt** | Ein Objekt (Feld **Objekt**, Pflicht). | Fest auf den aktuellen Mandanten. |
+| **Objekte am Standort (und Unterstandorte)** | Die Objekte an einem Standort (Feld **Standort**, Pflicht); mit **Unterstandorte einbeziehen** auch die Objekte darunter. | Fest auf den aktuellen Mandanten. |
+| **Eigene erstellte Objekte** | Die Objekte, die der Benutzer selbst angelegt hat. | Wählbar, Vorgabe **Alle Mandanten**. |
 
+Die Werte für **Berechtigung** sind bei Kategorieeinträgen **Lesen**, **Erstellen**, **Bearbeiten** und **Löschen**.
+Bei **Objektlebenszyklus** lauten sie **Erstellen** und **Archivieren / Löschen / Wiederherstellen**.
+Für ein einzelnes Attribut werden nur **Lesen** und **Bearbeiten** angeboten.
 
-### Zusatz: Berichtsrechte konfigurieren
+Legen Sie für die Buchhaltung drei Berechtigungen der Art **Kategorie- und Attributeinträge** an, jeweils mit **Benutzer / Rolle / Gruppe** = **Accounting** und **Bereich** = **Alle Objekte**:
 
-Wie Sie wahrscheinlich bereits bemerkt haben, hat der neue Benutzer keinen Zugriff auf Berichte. Das liegt daran, dass wir dafür noch keine Berechtigung erteilt haben. Wir wechseln zurück zu den Einstellungen und gehen in der Benutzerverwaltung zum Menüpunkt **"Rechte"**. Hier gehen wir zum Punkt "Berichte" und erstellen ein neues Recht.
+| Category | Attribute | Permission | Warum |
+|---|---|---|---|
+| **Allgemein** | **Alle Attribute** | **Lesen** | Name und Grunddaten jedes Objekts müssen sichtbar sein. |
+| **Buchhaltung** | **Alle Attribute** | **Erstellen**, **Lesen**, **Bearbeiten** | Buchhaltungsdaten dürfen erfasst und geändert, aber nicht gelöscht werden. |
+| **Standort** | **Alle Attribute** | **Lesen** | Die Buchhaltung muss sehen, wo ein Gerät steht. |
 
-Wieder wählen wir unsere Gruppe "Accounting" aus und aktivieren alle Rechte. Nun ist die Funktion "Berichte" für die Benutzergruppe "Accounting" verfügbar und Sie können vorhandene Berichte verwenden oder eigene erstellen.
+Für jede Zeile:
 
-[![Report rights](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)
+1. Klicken Sie auf **Neue Berechtigung**.
+2. Lassen Sie **Kategorie- und Attributeinträge** ausgewählt.
+3. Wählen Sie unter **Benutzer / Rolle / Gruppe** die Gruppe **Accounting** und unter **Bereich** den Wert **Alle Objekte**.
+    **Mandant** steht auf **Alle Mandanten**; wählen Sie einen Mandanten, wenn die Berechtigung nur dort gelten soll.
+4. Wählen Sie **Kategorie**, **Attribut** und die Werte für **Berechtigung** aus der Tabelle.
+5. Klicken Sie auf **Speichern**.
 
-## Fall 2: Zugriff auf Informationen für externe Parteien freigeben
+Sie können auch alle drei in einem Dialog anlegen: Klicken Sie nach dem ersten Block auf **Hinzufügen** und füllen Sie den nächsten Block aus.
 
-In einigen Fällen möchten Sie möglicherweise externen Dienstleistern oder anderen Unternehmen Zugriff auf Informationen gewähren. Dazu können Sie einfach eine separate Gruppe in i-doit up erstellen und spezielle Berechtigungen dafür konfigurieren.
+[![Dialog Create new permission: Scope All Objects, Tenant All tenants, Category General, alle Attribute, Permission Read; das Feld User / Role / Group ist unscharf](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting.png)
 
-Wir erstellen eine neue Gruppe für "Extern" in Benutzergruppen.
+[![Dialog Create new permission: Scope All Objects, Tenant All tenants, Category Accounting, alle Attribute, Permissions Create, Read und Edit (angezeigt als „2 more“ und Edit); das Feld User / Role / Group ist unscharf](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting-2.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-accounting-2.png)
 
-[![Create new user group](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-user-group.png)](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-user-group.png)
+[![Dialog Create new permission: Scope All Objects, Tenant All tenants, Category Location, alle Attribute, Permission Read; das Feld User / Role / Group ist unscharf](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)
 
-Nun konfigurieren wir die Berechtigung für diese neue Benutzergruppe. Dazu wechseln wir zum Menüpunkt Berechtigungen. Hier **erstellen wir eine neue Berechtigung** für die Gruppe Extern über die Schaltfläche "Neue Berechtigung".
+<!-- REVIEW (`cpm358`, 2026-12-10): Alle Screenshots von Berechtigungen und Dialogen entstanden auf der nur lesend genutzten Doku-Instanz (4.0.0-rc.4) ohne Speichern (mit Cancel geschlossen, keine schreibende Anfrage). Die Gruppen Accounting, External und Application admin gibt es dort nicht, und die Felder Scope, Category und Permission bleiben gesperrt, bis ein Subjekt gewählt ist; deshalb wurde die vorhandene Rolle „user“ als Platzhalter gewählt und das Feld User / Role / Group in den Berechtigungs-Screenshots unscharf gemacht. -->
 
-Sie können einen bestimmten Standort auswählen und dann konfigurieren, ob auch alle untergeordneten Standorte einbezogen werden sollen (z. B. Zweigstelle + alle zugehörigen Räume).
+Die neuen Berechtigungen wirken ab der nächsten Anfrage der betroffenen Benutzer.
+Eine neue Anmeldung ist nicht nötig.
 
-[![Create new user group](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-permission-group.png)](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-permission-group.png)
+### Berechtigungen testen
 
-## Fall 3: Zugriff auf bestimmte Klassen
+Am einfachsten testen Sie, indem Sie sich in einem zweiten Browser oder einem privaten Fenster mit dem neuen Benutzer anmelden.
 
-In einigen Fällen möchten Sie möglicherweise, dass Personen oder Gruppen nur Zugriff auf bestimmte Klassen haben. In diesem Fall können Sie wie folgt vorgehen.
+[![Anmeldung mit dem neuen Benutzer](../../img/screenshots/user/usecases/rights-assignment/c1-test-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-test-permissions.png)
 
-Erstellen Sie eine neue Benutzergruppe, in unserem Fall nennen wir sie "Anwendungsadministrator".
+| Test | Ergebnis |
+|---|---|
+| In einer beliebigen Klasse ein Objekt anlegen, archivieren oder löschen. | Der Benutzer hat keine Berechtigung **Objektlebenszyklus**. i-doit up meldet, dass die Berechtigungen nicht ausreichen. [![Meldung über eingeschränkte Berechtigungen](../../img/screenshots/user/usecases/rights-assignment/c1-table-limited-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-table-limited-permissions.png) |
+| Ein Objekt öffnen. | Nur **Allgemein**, **Accounting** und **Standort** zeigen Daten. Das Bearbeiten von **Standort** wird abgelehnt. [![Meldung über fehlende Berechtigungen](../../img/screenshots/user/usecases/rights-assignment/c1-table-no-permissions.png)](../../img/screenshots/user/usecases/rights-assignment/c1-table-no-permissions.png) |
 
-[![Create user group](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-user-group.png)](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-user-group.png)
+Kategorien ohne Berechtigung zeigen statt ihres Inhalts **Keine Berechtigung**.
 
-Nun konfigurieren wir die Berechtigung für diese neue Benutzergruppe. Dazu wechseln wir zum Menüpunkt Berechtigung.
+[![Objektansicht mit Kategorien, die No permission anzeigen](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)
 
-Hier **erstellen wir eine neue Berechtigung** für die Gruppe "Anwendungsadministrator" über die Schaltfläche "Neue Berechtigung".
+<!-- REVIEW (`cpm358`, 2026-12-10): Die vier Test-Screenshots (c1-test-permissions, c1-table-limited-permissions, c1-table-no-permissions, c1-display-with-no-permission) zeigen eine ältere Version (vor 4.0). Zum Neuaufnehmen braucht es einen eingeschränkten Benutzer auf einer beschreibbaren Instanz. Die Texte stimmen mit 4.0 überein: „No permission“ (modules.settings.permissions.denied), „Limited permissions“ / „Permissions denied“ (modules.object-creation.errors.object-no-permissions, modules.notifications.permission-denied). -->
 
-[![Create new permissions](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-permission-application-admin.png)](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-permission-application-admin.png)
+## Ergänzung: Reports erlauben
+
+Der neue Benutzer kann den Report Manager noch nicht öffnen.
+Der Report Manager braucht das Recht **Berichte verwalten** (Rechtethema **Berichte**) – ein Recht, keine Berechtigung.
+
+1. Öffnen Sie **Einstellungen > Benutzerverwaltung > Rechte**.
+2. Klicken Sie in der Liste der Rechtethemen auf **Berichte**.
+3. Klicken Sie auf **Neues Recht**.
+4. Wählen Sie unter **Benutzer / Rolle / Gruppe** die Gruppe **Accounting**.
+5. Wählen Sie **Berichte verwalten**.
+    **Alle verfügbaren Rechte (einschließlich zukünftiger Updates)** würde alle Rechte dieses Themas gewähren, auch solche, die spätere Updates hinzufügen.
+6. Klicken Sie auf **Speichern**.
+
+[![Settings > Rights mit dem gewählten Rechtethema Reports und dem Dialog Create new right: das Feld User / Role / Group, die Option All available Rights (Including future updates) und das Kontrollkästchen Manage reports](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)
+
+Mit **Berichte verwalten** kann die Gruppe **Berichte > Berichtsmanager** öffnen, Reports ausführen und eigene anlegen.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Nicht geprüft, ob Report-Ergebnisse nach den Berechtigungen des lesenden Benutzers gefiltert werden. Der Ergebnis-Endpunkt GET /api/v2/report/{id}/result hat keine _rights-Anforderung (ReportBundle/config/routes/v2.yaml); ein Test braucht einen eingeschränkten Benutzer. -->
+
+## Fall 2: Externe Dienstleister sehen einen Standort
+
+1. Legen Sie die Benutzergruppe **External** wie in Fall 1 an.
+2. Klicken Sie unter **Einstellungen > Benutzerverwaltung > Berechtigungen** auf **Neue Berechtigung**.
+3. Lassen Sie **Kategorie- und Attributeinträge** ausgewählt.
+4. Wählen Sie unter **Benutzer / Rolle / Gruppe** die Gruppe **External**.
+5. Wählen Sie unter **Bereich** den Wert **Objekte am Standort** (in der Berechtigungstabelle angezeigt als _Objekte am Standort (und Unterstandorte)_).
+6. Wählen Sie unter **Standort** den Standort, zum Beispiel das Gebäude **Hauptverwaltung Hamburg**.
+7. Schalten Sie **Unterstandorte einbeziehen** ein, um die Etagen, Räume, Schränke und Geräte darunter einzubeziehen.
+    Ohne diese Option gilt die Berechtigung nur für Objekte, die direkt im gewählten Standort liegen.
+8. Wählen Sie **Alle Kategorien**, **Alle Attribute** und die Berechtigung **Lesen**.
+9. Klicken Sie auf **Speichern**.
+
+**Mandant** lässt sich bei diesem Scope nicht ändern; die Berechtigung gilt immer für den aktuellen Mandanten.
+
+[![Dialog Create new permission mit dem Scope Objects in location, dem festen Tenant Default, dem Standort Hauptverwaltung Hamburg, angehaktem Include sublocations, All categories, All attributes und der Permission Read; das Feld User / Role / Group ist unscharf](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-permission-group.png)](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-permission-group.png)
+
+[![Dialog Create new user group mit dem Namen External](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-user-group.png)](../../img/screenshots/user/usecases/rights-assignment/c2-create-new-user-group.png)
+
+## Fall 3: Applikationsadministratoren arbeiten nur mit Servern
+
+1. Legen Sie die Benutzergruppe **Application admin** wie in Fall 1 an.
+2. Klicken Sie auf **Neue Berechtigung** und lassen Sie **Kategorie- und Attributeinträge** ausgewählt.
+3. Wählen Sie unter **Benutzer / Rolle / Gruppe** die Gruppe **Application admin** und unter **Bereich** den Wert **Objekte in Klasse**.
+4. Wählen Sie unter **Klasse** die Klasse **Server**.
+5. Wählen Sie **Alle Kategorien**, **Alle Attribute** und die Berechtigungen **Erstellen**, **Lesen**, **Bearbeiten** und **Löschen**. Sind alle vier gewählt, zeigt das Feld **Alle Berechtigungen**.
+6. Klicken Sie auf **Speichern**.
+
+[![Dialog Create new permission mit dem Scope Objects in class, dem Tenant All tenants, der Klasse Server, All categories, All attributes und All permissions; das Feld User / Role / Group ist unscharf](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-permission-application-admin.png)](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-permission-application-admin.png)
+
+[![Dialog Create new user group mit dem Namen Application admin](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-user-group.png)](../../img/screenshots/user/usecases/rights-assignment/c3-create-new-user-group.png)
+
+Diese Berechtigung umfasst die Kategorieeinträge vorhandener Server.
+Soll die Gruppe auch neue Server anlegen oder Server archivieren und löschen, fügen Sie eine zweite Berechtigung der Art **Objektlebenszyklus: Erstellen, Archivieren, Wiederherstellen und Löschen** mit der Klasse **Server** und den Berechtigungen **Erstellen** und **Archivieren / Löschen / Wiederherstellen** hinzu.
+
+## Stolperfallen
+
+- **Additives Modell:** Eine einzige weiter gefasste Berechtigung, etwa aus einer Rolle, hebt in der Praxis jede Einschränkung auf. Prüfen Sie alle Berechtigungen der Gruppen und Rollen eines Benutzers mit dem Filter **Benutzer / Rolle / Gruppe** auf der Seite **Berechtigungen**.
+- **Rechte sind getrennt:** Berechtigungen schalten keine Funktionen frei. Report Manager, CSV-Import (**Importieren > Verarbeiten**) oder Einstellungsseiten brauchen das passende Recht.
+- **Mandanten:** Berechtigungen mit dem Scope **Bestimmtes Objekt** oder **Objekte am Standort** gehören immer zum aktuellen Mandanten. Für mehrere Mandanten legen Sie je Mandant eine Berechtigung an.
+- **Kein Bearbeiten:** Eine vorhandene Berechtigung lässt sich nicht ändern. Löschen Sie sie mit dem Papierkorbsymbol und legen Sie eine neue an.
+
+## Weiterführende Informationen
+
+- [Rechte und Berechtigungen](../../admin/rights-and-permissions.md)
+- [Berechtigungen](../../admin/permissions.md)
+- [Benutzerverwaltung](../../admin/user-management.md)
+- [Mandanten](../../admin/tenants.md)

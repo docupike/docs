@@ -7,6 +7,8 @@ render_macros: false
 
 # Triggers, conditions, and actions
 
+<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): triggers, conditions, actions, and placeholders match. The server-side SMTP and proxy settings cannot be checked on the instance. -->
+
 The tables below list every available trigger, condition, and action with a short description. Detailed use
 cases with screenshots follow in [Trigger use cases](use-cases/triggers.md), [Condition use cases](use-cases/conditions.md), and
 [Action use cases](use-cases/actions.md).
@@ -19,7 +21,7 @@ A flow has exactly one trigger; it determines _when_ the flow starts.
 | --- | --- |
 | **Button** | Adds a button to object detail views; the flow starts on click. Visibility can be limited to all objects, selected object classes, or selected objects (and to category views). |
 | **Time-based** | Starts at a set date and time, once or repeating (every N days, weeks, months, or years; a weekday picker appears for weeks). |
-| **Object event** | Starts on object events: created, updated, deleted, archived, or restored. Can be limited to object classes or selected objects. |
+| **Object event** | Starts on object events: created, updated, deleted, archived, or restored. Can be limited to object classes or selected objects. Changes by imports or through the API do not start it. |
 | **Category event** | Starts when a category entry is created, updated, or deleted. Can be limited to selected categories and attributes. |
 
 ## Conditions
@@ -28,7 +30,7 @@ Conditions are optional. Several can be combined, and they must _all_ be met, ot
 
 | Condition | Description |
 | --- | --- |
-| **Object-based** | Runs only when the trigger object matches the visual filter (several filters joined with _And_). |
+| **Object-based** | Runs only when the trigger object matches the visual filter: attribute, operator, and value (several filters joined with _And_). |
 | **Time-based** | Runs only inside the defined time windows (weekdays plus a from/to range; several windows possible). |
 | **User / user group** | Runs only when triggered by selected users or members of selected user groups. |
 

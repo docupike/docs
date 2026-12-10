@@ -1,43 +1,75 @@
 # Suche speichern
 
-Im Dialogfeld „**Suche speichern**“ werden ein Suchbegriff, die aktiven Filter und die aktive [Spaltenvoreinstellung](preset-configuration.md) unter einem Namen gespeichert, sodass Sie die gesamte Kombination später im Finder erneut anwenden können.
-Gespeicherte Suchen sind persönlich und für andere Benutzer nicht sichtbar.
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 vervollständigt aus dem Code von 4.0.0-rc.5 (`js/src/modules/Views`, `js/src/modules/ObjectsView/containers/SearchSuggestions/components/SavedFilters`, `src/Bundles/PresetBundle/config/routes/v2.yaml`, `modules.views.*` und `searchBar.savedFilters.*` in `l10n/static/messages.en.json`). Der Dialog „Save search“ wurde auf der Doku-Instanz geprüft (4.0.0-rc.4, 10.12.2026). Die Instanz enthält keine gespeicherte Suche, und es darf keine angelegt werden; die Abschnitte „Gespeicherte Suche anwenden“ und „Gespeicherte Suchen verwalten“ sind deshalb nur aus dem Code geschrieben. -->
+
+Eine **gespeicherte Suche** hält einen Suchbegriff, die aktiven Filter und ein Spalten-[Preset](preset-configuration.md) unter einem Namen fest.
+Später wenden Sie die ganze Kombination über das Suchfeld des Finders erneut an.
+Gespeicherte Suchen sind persönlich: Andere Benutzer sehen sie nicht.
 
 ## Rechte
 
-Es sind keine Administratorrechte erforderlich.
-Jeder Benutzer kann eigene gespeicherte Suchanfragen erstellen, anwenden und löschen.
+Gespeicherte Suchen erfordern kein Recht.
+Jeder Benutzer legt seine eigenen gespeicherten Suchen an, wendet sie an, ändert und löscht sie.
+Das Recht **Ansichten und Designs > Verwalten** schränkt diese Aktionen nicht ein.
 
 ## Aktuelle Suche speichern
 
-1. Öffnen Sie den Finder.
-2. Geben Sie einen Begriff in das Suchfeld (`What are you looking for?`) ein und drücken Sie die **Eingabetaste**, oder wenden Sie Filter aus dem Dialogfeld **Filter** an, oder beides.
-3. Sobald die Suche aktiv ist, erscheint neben dem Suchfeld eine Schaltfläche **Speichern**.
-4. Klicken Sie auf **Speichern**.
+1. Öffnen Sie den [Finder](finder.md).
+2. Geben Sie einen Begriff in das Suchfeld _Was suchen Sie?_ ein und drücken Sie **Enter**, oder legen Sie mit **Filter** Filter fest, oder beides.
+    Sobald ein Begriff oder ein Filter aktiv ist, zeigt das Suchfeld den Button **Speichern**.
+3. Klicken Sie auf **Speichern**.
+    Der Dialog **Suche speichern** öffnet sich.
 
-Es öffnet sich das Dialogfeld **Suche speichern** mit den folgenden Feldern:
+    ![Der Dialog „Save search“ mit den Feldern „Name“ (Pflichtfeld, Platzhalter „Type a name“) und „Preset for“ (Pflichtfeld, Dropdown), darunter die schreibgeschützten Werte „Term: Switch“ und „Filters: -“ und die Buttons „Save & apply“ und „Cancel“.](../../img/user/finder/save-search.png)
 
-| Feld | Erforderlich | Anmerkungen |
+4. Füllen Sie die Felder aus und klicken Sie auf **Speichern & Anwenden**.
+
+| Feld | Pflicht | Hinweise |
 |---|---|---|
-| **Name** | ja | Freitext. Der Platzhalter im Dialogfeld lautet `Type a name`. |
-| **Voreinstellung für** | ja | Kombinationsfeld, das die Spaltenvoreinstellung anzeigt, die bei dieser Suche gespeichert wird. Standardmäßig ist die aktuell aktive Voreinstellung ausgewählt (zum Beispiel `default`). |
-| **Begriff** |, | Schreibgeschützt. Zeigt den aktuellen Suchbegriff an. |
-| **Filter** |, | Schreibgeschützt. Zeigt eine Übersicht der aktiven Filter an oder`-`  , falls keine vorhanden sind. |
+| **Name** | ja | Freitext, Platzhalter _Name eingeben_ |
+| **Voreinstellung für** | ja | Das Spalten-Preset, das zusammen mit der Suche angewendet wird. Vorbelegt mit **Default-Preset**; die Liste enthält die gespeicherten Presets. |
+| **Suchbegriff** | – | Schreibgeschützt: der aktuelle Suchbegriff |
+| **Filter** | – | Schreibgeschützt: die aktiven Filter, oder `-`, wenn keine aktiv sind |
 
-Klicken Sie auf **Speichern & anwenden**, um die Suche zu speichern und sofort anzuwenden.
-Klicken Sie auf **Abbrechen** oder auf das`×`Symbol oben rechts, um den Vorgang ohne Speichern zu beenden.
+i-doit up bestätigt mit _Filter {name} wurde gespeichert._ und wendet die Suche an.
+**Abbrechen** oder das **×** schließt den Dialog, ohne zu speichern.
 
-## Eine gespeicherte Suche anwenden
+Wenn Sie die Spalten der Tabelle geändert, aber nicht als Preset gespeichert haben, werden die geänderten Spalten unter **Voreinstellung für** nicht angeboten.
+Der Dialog zeigt dann den Hinweis _Können Sie Ihre aktuelle Voreinstellung nicht finden? Wenn Sie die Spalten in der Tabelle geändert haben, müssen Sie sie speichern, bevor Sie sie als Voreinstellung auswählen können._
+Speichern Sie die Spalten zuerst mit **Speichern unter** in [Configure preset](preset-configuration.md#preset-konfigurieren).
 
-Wie man eine gespeicherte Suche wieder aufruft und wie die Benutzeroberfläche zur Anzeige gespeicherter Suchen genau aussieht, wurde im Hinblick auf den neu gestalteten Finder noch nicht erneut überprüft.
-Dieser Abschnitt wird nach der nächsten Überprüfungsrunde ergänzt.
+## Gespeicherte Suche anwenden
 
-## Gespeicherte Suchanfragen verwalten
+1. Klicken Sie in das Suchfeld des Finders.
+2. Das Dropdown zeigt den Abschnitt **Meine gespeicherten Suchen** mit bis zu drei gespeicherten Suchen.
+    Jeder Eintrag zeigt den Namen und die Anzahl der passenden Objekte.
+3. Klicken Sie auf eine gespeicherte Suche.
 
-Das Umbenennen, Ändern der verknüpften Voreinstellung und Löschen gespeicherter Suchanfragen wurde im überarbeiteten Finder noch nicht erneut überprüft.
-Dieser Abschnitt wird nach der nächsten Überprüfungsrunde ergänzt.
+Der Finder wendet den Begriff, die Filter und das Preset der gespeicherten Suche an.
+
+Der Abschnitt **Meine gespeicherten Suchen** erscheint nur, wenn Sie mindestens eine gespeicherte Suche haben.
+
+## Gespeicherte Suchen verwalten
+
+1. Klicken Sie in das Suchfeld des Finders.
+2. Klicken Sie im Abschnitt **Meine gespeicherten Suchen** auf das Zahnrad-Symbol.
+    Der Dialog **Meine gespeicherten Suchen** öffnet sich, links mit einer Liste aller Ihrer gespeicherten Suchen.
+3. Klicken Sie in der Liste auf eine gespeicherte Suche.
+    Rechts sehen Sie **Name**, **Voreinstellung**, den Begriff und die Filter.
+
+| Aufgabe | So geht's |
+|---|---|
+| Umbenennen | Ändern Sie **Name** und bestätigen Sie das Feld. i-doit up bestätigt mit _Ansicht {name} wurde gespeichert._ |
+| Preset ändern | Wählen Sie unter **Voreinstellung** ein anderes Preset und bestätigen Sie das Feld. |
+| Anwenden | Klicken Sie auf **Speichern & Anwenden**. |
+| Löschen | Klicken Sie neben dem Eintrag in der Liste auf das Papierkorb-Symbol und bestätigen Sie mit dem Häkchen-Symbol (das Kreuz-Symbol bricht ab). i-doit up bestätigt mit _Filter {name} wurde gelöscht._ |
+
+**Schließen** schließt den Dialog.
+Begriff und Filter einer gespeicherten Suche lassen sich in diesem Dialog nicht ändern.
+Wenden Sie die Suche dazu an, ändern Sie sie und speichern Sie sie unter einem neuen Namen.
 
 ## Siehe auch
 
-- [Spaltenvoreinstellungen](preset-configuration.md)
+- [Preset-Konfiguration](preset-configuration.md)
 - [Suche, Filter und Berichte](search-filters-and-reports.md)
+- [Finder filtern](set-filter.md)

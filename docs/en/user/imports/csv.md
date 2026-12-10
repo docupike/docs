@@ -6,39 +6,108 @@ lang: en
 
 # CSV import
 
-The CSV import allows you to upload and import any CSV files into i-doit up. CSV stands for "comma separated value".
+<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/pages/Import`, `src/Bundles/ImportBundle`, translations `src/Bundles/ImportBundle/Resources/translations/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; the dialog was opened up to the file selection, nothing was imported). The former fixed limits (128 MB, 250 rows) are not fixed in 4.0: the size comes from the server configuration. -->
+
+The CSV import creates or updates objects of one class from a CSV file ("comma-separated values").
+A dialog with six steps guides you from the upload to the start of the import.
 
 ## Requirements
 
-- A CSV file must not be greater than 128MB in size.
-- A CSV file should contain less than 250 rows.
-- One object Class per CSV File.
-- The right to Import.
+- **Right:** you need the right **Process** in the **Import** rights of i-doit up, see [Rights and permissions](../../admin/rights-and-permissions.md).
+    Without it, i-doit up shows _Limited Rights: You do not have the necessary rights to perform this operation_.
+- **Number of rows:** the number of rows per file is limited.
+    The dialog shows the limit after the file size hint (_max. {n} rows_); a file with more rows is rejected at upload with a message that it contains too many rows.
+- **File size:** the maximum size is the upload limit of the server (the smaller of the PHP settings `upload_max_filesize` and `post_max_size`).
+    The dialog shows it, for example _CSV file only - max. 128 MB_.
+- **File type:** only CSV files are accepted (_Upload failed: only CSV files can be uploaded_).
+- **One class per file:** all rows of a file are imported into the same object class.
 
-## Step #1
+## Start the import
 
-In the toolbar you will find the `Import from CSV file` icon which opens the CSV import dialog. This dialog guides you through the import process via six steps. Here you are able to select and upload a valid CSV file. After a successful upload you can continue to step #2.
+In the toolbar of the [Finder](../finder/finder.md), click the icon **Import from CSV file**.
 
-[![Import button](../../img/screenshots/user/imports/csv.png)](../../img/screenshots/user/imports/csv.png){:target="_blank"}
+[![The toolbar of the Finder with the buttons "New object" and "Edit" and the highlighted icon "Import from CSV file".](../../img/screenshots/user/imports/csv.png)](../../img/screenshots/user/imports/csv.png){:target="_blank"}
 
-## Step #2
+The dialog **Import from CSV file** opens.
+The footer shows the step (_Step 1 / 6_) and the buttons **Back**, **Next**, and **Cancel**.
 
-The second step allows you to define if a `column header` exists in your CSV file. Furthermore, you can specify if your CSV file uses `Semicolon` [;] or `Comma` [,] as separator. A small preview allows you to review your settings.
+## Step 1: Upload the file
 
-## Step #3
+**Which file should be uploaded?**
+Drag the file into the area or click **Choose file**.
 
-At the third step you declare the `object class`. Only one class can be selected for each import.
+![The dialog "Import from CSV file" in step 1 with the question "Which file should be uploaded?", the upload area "Drag & drop file to upload or" with the button "Choose file" and the hint "CSV file only - max. 128 MB", and in the footer "Step 1 / 6", "Next", and "Cancel".](../../img/screenshots/user/imports/csv-upload.png)
 
-## Step #4
+After the upload the dialog shows _Your file was uploaded successfully._
+**Delete** removes the uploaded file again (dialog **Delete CSV file**), so you can choose another one.
 
-During step 4 `each column gets its own row in the mapping`. Thus, each row of the CSV file can be linked to an attribute. After clicking on the `Add` button, the appropriate attribute can be selected from the extended dialog menu or its name can be entered directly into the search bar to have suitable attributes suggested.
+## Step 2: Format
 
-Now you pick the corresponding attribute via the `radio button` and click save to confirm the selection. This way, each column is assigned until all assignments are complete. Assignments can be solved later. Columns without assignment will be ignored during the import.
+**What's the format of this CSV file?**
 
-## Step #5
+| Question | Options |
+|---|---|
+| Whether the file has a header row (first question of the step) | **Yes**, **No** |
+| **What column separator has this CSV file?** | **Semicolon [ ; ]**, **Comma [ , ]** |
 
-Here you can optionally choose if you want to `update` already existing objects or only `create new objects`. When you want to update objects you should add one or more `identifiers` for matching existing objects by a qualified assigned attribute. Now you have to choose if you want to `keep` or `delete` existing values in i-doit up. At last you define if multi-value category entries are `added` or completely `replace` the existing content.
+The **CSV File Preview** shows the first 20 lines with the chosen settings.
 
-## Step #6
+## Step 3: Class
 
-The last step displays a `preview` of the import mapping. If everything is in order you can `start the import`. Otherwise you can go back and change the necessary settings.
+**Which object class should new objects be imported to?**
+Select one class from the list; the search field (_Search in n classes_) filters it.
+Only one class can be selected for a file.
+
+## Step 4: Mapping
+
+**How do columns in CSV file match to attributes in i-doit up?**
+The table has one row per column of the file with the **Header column**, the **First data row**, and the **i-doit up attribute**.
+
+1. In the row of a column, click **Add**.
+2. In the dialog **Select attribute**, pick the category on the left (or **All attributes**) and the attribute on the right; the search field (_Search in n attributes_) finds attributes by name.
+3. Click **Save**.
+4. Repeat for every column you want to import.
+
+Columns without an attribute are not imported.
+**Remove** deletes a mapping.
+
+The step checks that:
+
+- at least one column is mapped (_Please select at least one i-doit up attribute to proceed._),
+- one column is mapped to the object name (_Please select at least one column as the object name to proceed._),
+- no attribute is mapped twice (_Mapping multiple columns to the same attribute is not allowed._).
+
+## Step 5: Existing objects
+
+**Do you want to update data of already existing objects?**
+
+- **No**: every row creates a new object.
+- **Yes**: rows that match an existing object update it.
+    Under **Which attributes are qualified to identify existing objects?**, click **Add identifier** and select one or more of your mappings in the dialog **Add object identifier**.
+    At least one identifier is required (_Please select at least one identifier to proceed._).
+
+Further options of this step:
+
+| Question | Options |
+|---|---|
+| **In case there are empty cells in the CSV file:** | **Keep the existing values in i-doit up**, **Delete the existing values in i-doit up** |
+| **How do you want to handle multi-value categories?** | **Add CSV data as new entries in the MV category**, **Delete existing entries in MV categories, then add new ones** |
+
+Multi-value (MV) categories contain attributes that can be documented several times per object, for example IP addresses.
+
+## Step 6: Preview and import
+
+**Preview: {file name}** shows the objects as they will be imported; **Previous page** and **Next page** page through them.
+If something is wrong, go **Back** and change the settings.
+
+1. Click **Start import**.
+2. Confirm the dialog **Start import** (_Are you sure you want to import the data of the CSV file into i-doit up?_).
+
+The dialog shows the progress (_Importing objects from CSV file (n/m)_) and then the result, for example _n objects imported successfully_.
+If some rows fail, it shows _Some imports failed._ with the number of failed and imported objects and a **Log file** with the details.
+
+## Further readings
+
+- [Finder](../finder/finder.md)
+- [Use case: import your first CSV file](../usecases/import-data.md)
+- [Rights and permissions](../../admin/rights-and-permissions.md)

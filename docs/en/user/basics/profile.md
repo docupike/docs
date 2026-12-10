@@ -1,25 +1,40 @@
 # Your profile
 
 The **Profile** page holds your personal display settings: time zone, language, and the formats for dates, times, and numbers.
-It is the first sub-page in the **Settings** sidebar (under the *Settings* group).
+If two-factor authentication is switched on, you also set up your second factor here.
+The settings apply to your user account in every tenant and on every device.
 
-Open it from the user menu (avatar at the top-right) → **Settings** → **Profile**.
+<!-- REVIEW (`cpm358`, 2026-12-10): section "Language and region" extended for i-doit up 4.0 from the code of `4.0.0-rc.5` (`pages/Settings/Profile/components/UserProfilePage.tsx`, `modules/SettingsPage/definitions/Setting.js`, `SettingsBundle/config/default/definitions.yaml`, `DateFormatSelectDefinition.php`, `TimeFormatSelectDefinition.php`) and the documentation instance (4.0.0-rc.4, 10.12.2026; nothing saved). -->
+
+## Open the page
+
+Open the [user menu](user-menu.md) (avatar at the top right), choose **Settings**, and then **Profile** in the group **Settings** of the sidebar.
+Every user can open the page and change their own settings; it needs no right.
 
 ## Language and region
 
-The page shows the card **Language and region** with these settings.
+The card **Language and region** shows these settings:
 
-| Setting | Notes |
-| --- | --- |
-| **Time zone** | The time zone in which i-doit up shows dates and times. |
-| **Language** | The language of the user interface: **Browser default**, **English**, or **Deutsch**. |
-| **Date format** | How dates are shown. |
-| **Time format** | How times are shown. |
-| **Number format** | How numbers are shown. |
+| Setting | Options | Default |
+| --- | --- | --- |
+| **Time zone** | All time zones, for example *Europe/Berlin*. Dates and times are shown in this time zone. | The time zone of the server, set with `DOCU_DEFAULT_TIMEZONE` (default *UTC*). |
+| **Language** | **Browser default**, **English**, **Deutsch**. With **Browser default**, i-doit up uses the language of your browser. | The default language of the installation. |
+| **Date format** | `dd.MM.yy`, `dd/MM/yyyy`, `d/M/yyyy`, `M/d/yyyy`, `dd.MM.yyyy`, `dd-MM-yyyy`, `yyyy/M/d`, `yyyy.MM.dd`, `yyyy-MM-dd`. Each option shows today's date as an example, for example *2026-12-10 - yyyy-MM-dd*. | `yyyy-MM-dd` |
+| **Time format** | `HH:mm` (24 hours) or `hh:mm a` (12 hours with am/pm). | `HH:mm` |
+| **Number format** | *100.000,00*, *100,000.00*, *100 000.00*, *100 000,00* (thousands separator and decimal separator). | *100.000,00* |
 
-To change a setting, click **Edit** next to it.
+![The Profile page in the i-doit up settings: the settings sidebar on the left with Profile selected; on the right the card "Language and region" with Time zone UTC, Language English, Date format "2026-12-10 - yyyy-MM-dd", Time format "09:36 - HH:mm" and Number format "100.000,00".](../../img/user/basics/profile-page.png)
 
-![The Profile page in the i-doit up settings with the card "Language and region" showing the fields "Time zone", "Language", "Date format", "Time format" and "Number format".](../../img/user/basics/profile-page.png)
+### Change a setting
+
+1. Point at the setting; an **Edit** button (pencil) appears next to it.
+2. Click **Edit**.
+3. Select the new value in the list.
+4. Click the check mark to save, or the **×** to discard the change.
+
+![The setting "Date format" in edit mode: the opened list with the date formats, each with today's date as an example, the current value "2026-12-10 - yyyy-MM-dd" highlighted, and next to the field the buttons check mark (save) and × (discard).](../../img/user/basics/profile-edit.png)
+
+The language can also be changed with the language selection in the [top bar](top-bar.md#language); both change the same setting.
 
 ## Name, e-mail address, and password
 

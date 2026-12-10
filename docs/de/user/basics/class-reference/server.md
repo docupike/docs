@@ -45,6 +45,7 @@ Die folgenden Kategorien sind der Klasse standardmäßig zugewiesen:
 -   Installiertes Betriebssystem
 -   Installierte Software
 -   Hostname
+-   Zugewiesene Lizenzen
 
 ## Siehe auch
 

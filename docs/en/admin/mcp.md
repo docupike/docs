@@ -1,5 +1,7 @@
 # Model Context Protocol (MCP)
 
+<!-- REVIEW (`cpm358`, 2026-12-10): checked against the source of the MCP add-on 1.0.1 (`public/addon.json`, `src/mcp/tools`, `src/config/config.service.ts`); the add-on is not installed on the documentation instance, so the screenshots were not retaken. Corrected: the write tools include creating reports, and there is no duplicate tool. -->
+
 The **MCP add-on** lets an AI client such as Claude read and work with your i-doit up CMDB over the [Model Context Protocol](https://modelcontextprotocol.io), the open standard for connecting AI clients to external data.
 Once it is connected, the client can search objects, inspect categories and classes, and, when write access is enabled, create and update CMDB content on your behalf.
 The add-on runs as a separate service alongside i-doit up and is reached through your own i-doit up URL and an app token, so every call is authenticated as a real i-doit up user.
@@ -12,7 +14,7 @@ MCP is an open standard that lets AI clients talk to external tools and data sou
 The i-doit up MCP add-on implements the server side of that standard for your CMDB, so an MCP-capable client can:
 
 - **Search and read** objects, object categories, classes, dialog values, and reports.
-- **Create and update** objects, category entries, classes, and dialog values, when write access is enabled for the tenant.
+- **Create and change** objects, category entries, classes, dialog values, and reports, when write access is enabled for the tenant.
 
 The client never holds a database connection.
 Every request goes through the i-doit up API with the app token you provide, so the client sees exactly the data and respects exactly the rights of the user that owns the token.
@@ -32,18 +34,11 @@ The **Logs** entry is shown only to users who hold the *MCP Logs access* right, 
 
 The client authenticates with an i-doit up **app token**.
 A token belongs to one user and carries that user's rights, so create it on the account the AI client should act as.
+Prefer a dedicated user with only the rights the client needs over an administrator account.
 
-1. Go to **Settings → Users** and open the user you want the client to act as.
-2. Switch to the **Apps** tab and click **Add app**.
-3. Give the app a name (for example *Claude MCP*) and save.
-4. Copy the token from the dialog.
-
-The token is shown **only once**.
-If you lose it, delete the app and create a new one to get a fresh token.
-
-The token does not expire on its own.
-To revoke a connected client later, delete its app on the **Apps** tab and confirm *Delete Application*, the token then stops working within a few minutes.
-Because the token carries the user's rights, prefer a dedicated user with only the rights the client needs over an administrator account.
+[Create an app token](app-tokens.md#create-an-app-token) for that user, for example with the name *Claude MCP*, and [copy the token](app-tokens.md#copy-the-token).
+The token is shown only once.
+To revoke a connected client later, [delete its app](app-tokens.md#delete-an-app-and-revoke-its-token).
 
 ## Connect your AI client
 
@@ -106,7 +101,7 @@ The call then appears in [the access log](#the-access-log) within a few seconds.
 By default the client can read your CMDB and, when write access is enabled, change it.
 
 - **Read** actions search and inspect objects, object categories, classes, dialog values, and reports.
-- **Write** actions create, update, duplicate, and delete CMDB content such as objects, category entries, classes, and dialog values.
+- **Write** actions create, update, and delete CMDB content: they create and update objects, category entries, and classes, delete objects and category entries, and create dialog values and reports.
 
 Write access is a per-tenant setting and is enabled by default in the current release.
 This setting is not yet exposed in the user interface, so to keep a client read-only, give its token a user whose rights do not permit changes.
@@ -145,5 +140,5 @@ See [Rights and permissions](rights-and-permissions.md).
 - [Add-ons](addons.md), the MCP server is an add-on registered with your i-doit up instance.
 - [Rights and permissions](rights-and-permissions.md), control who can open the access log and clear it.
 - [Tenants](tenants.md), each i-doit up URL is a separate MCP tenant with its own access log.
-- [User management](user-management.md), where the app token is created on a user account.
+- [App tokens](app-tokens.md), how to create, copy, and delete app tokens.
 - [Model Context Protocol](https://modelcontextprotocol.io), the open standard the add-on implements.

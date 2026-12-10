@@ -1,62 +1,68 @@
-# Add-ons
+# Add-on-Verwaltung
 
-Add-ons erweitern i-doit um zusätzliche Funktionen.
-Sie können dem Basisprodukt neue Menüeinträge, Widgets, CMDB-Kategorien, Berechtigungen und API-Endpunkte hinzufügen.
+Add-ons erweitern i-doit up um zusätzliche Funktionen.
+Sie können Menüeinträge, Widgets, Inseln, CMDB-Kategorien, Rechte und API-Endpunkte hinzufügen.
+Diese Seite erklärt, wie Administratoren Add-ons auf der Seite **Add-on-Verwaltung** ein- und ausschalten.
 
-Die verfügbaren Add-ons sind im Benutzermenü (oben rechts) unter **Add-ons** aufgeführt.
-Sie können dieselbe Liste auch über **Einstellungen > Verwaltung > Add-ons** aufrufen.
+## Benötigtes Recht
 
-## Rechte
+Für die Seite **Add-on-Verwaltung** benötigen Sie das Recht **Verwalten** im Rechtebereich **Add-ons** von i-doit up.
+Die Administratorrolle hat dieses Recht.
+Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
-Um Add-ons zu verwalten, benötigen Sie die Berechtigung **Rechte > Verwaltung > Add-ons verwalten**.
+## Seite Add-on-Verwaltung öffnen
 
-Jedes Add-on kann zudem eigene Berechtigungen festlegen.
-Diese werden nach der Installation des Add-ons unter **Berechtigungen > Add-ons** angezeigt.
+Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Administration > Add-on-Verwaltung**.
 
-Öffnen Sie im Benutzermenü die **Einstellungen** und navigieren Sie zu **Benutzerverwaltung > Rechte**, um die Rechte zu konfigurieren.
 
-## Ein Add-on installieren
+<!-- REVIEW (`cpm358`, 2026-12-10): Bild der Seite Add-on-Verwaltung folgt mit einer Lizenz, die die Add-ons enthält (Martin, 10.12.2026); die Doku-Instanz zeigt bei jedem Add-on „Not in subscription“. -->
 
-!!! Info
-    In der SaaS-Version von i-doit up wird die Installation von Add-ons von i-doit GmbH übernommen.
-    Wenden Sie sich an den Support, um ein Add-on anzufordern.
+Die Tabelle listet die Add-ons der Instanz:
 
-Nach der Installation wird das Add-on automatisch registriert, und seine Menüeinträge, Widgets und CMDB-Strukturen stehen sofort zur Verfügung.
+| Spalte | Inhalt |
+|---|---|
+| **Add-on** | Name und Hersteller. Der Hinweis _Eingestellt_ kennzeichnet ein Add-on, das nicht mehr angeboten wird. |
+| **Beschreibung** | Kurzbeschreibung des Add-ons. |
+| **Status** | _Aktiviert_ oder _Deaktiviert_. |
+| **Aktion** | **Aktivieren** oder **Deaktivieren**. |
 
-## Installierte Add-ons verwalten
+Klicken Sie auf **Aktualisieren**, um die Liste neu zu lesen.
 
-Öffnen Sie im Benutzermenü (oben rechts) den Punkt **Add-ons**, um alle installierten Add-ons und ihren aktuellen Status anzuzeigen.
+## Add-on aktivieren oder deaktivieren
 
-### Ein Add-on installieren oder deinstallieren
+1. Öffnen Sie **Administration > Add-on-Verwaltung**.
+2. Klicken Sie in der Zeile des Add-ons auf **Aktivieren** oder **Deaktivieren**.
+3. Beim Deaktivieren bestätigen Sie den Dialog **Add-on deaktivieren?** mit **Deaktivieren**.
 
-Wählen Sie ein Add-on aus und klicken Sie auf **Install** oder **Uninstall**.
-Beim Deinstallieren fragt i-doit up nach einer Bestätigung und löscht dann alle Daten des Add-ons.
-Beim Add-on Flows sind das alle Flows, Flow-Gruppen, Logs und der Verlauf.
+![Der Dialog „Disable add-on?“ auf der Seite Add-on management. Er lautet „DMS Add-on is switched off. Its pages and menu entries disappear until you enable it again.“ und bietet die Buttons „Disable“ und „Cancel“.](../img/admin/addon-management-disable-dialog.png)
 
-!!! warning "Deinstallieren löscht Daten"
-    Gelöschte Daten lassen sich nicht wiederherstellen.
-    Exportieren Sie vor dem Deinstallieren, was Sie behalten möchten, für Flows siehe [Flows exportieren und importieren](../user/flows/export-import.md).
+i-doit up bestätigt die Änderung mit _Add-on aktiviert_ oder _Add-on deaktiviert_.
+Meldet das Add-on selbst beim Umschalten einen Fehler, zeigt i-doit up _Add-on hat einen Fehler gemeldet_; die Änderung ist trotzdem gespeichert, prüfen Sie das Add-on.
 
-## Rechte an Add-ons
+Ein deaktiviertes Add-on behält seine Daten.
+Seine Seiten und Menüeinträge verschwinden, bis Sie es wieder aktivieren.
+Die Änderung ist ohne Neuladen der Seite sichtbar.
 
-Add-ons beschränken den Zugriff auf ihre Funktionen mithilfe des Standardberechtigungssystems.
-Nach der Installation werden die Add-on-spezifischen Berechtigungen im Abschnitt **Berechtigungen > Add-ons** angezeigt.
+## Rechte von Add-ons
 
-Weisen Sie Benutzern, Gruppen oder Rollen Add-on-Rechte auf dieselbe Weise zu wie Standardrechte.
-Weitere Informationen finden Sie unter [Rechte und Berechtigungen](rights-and-permissions.md).
+Add-ons steuern den Zugriff auf ihre Funktionen mit dem normalen Rechtesystem.
+Nach der Installation erscheinen die Rechte eines Add-ons auf der Seite **Rechte** in der Gruppe **Add-on-Rechte**, mit einem Eintrag je Add-on, zum Beispiel **DMS Add-on** mit dem Recht **Access DMS**, **Flows** mit **Manage Flows** und **Select Flow Operator** oder **suite plus Add-on** mit **Manage settings**.
+Vergeben Sie sie an Benutzer, Gruppen oder Rollen wie andere Rechte.
+Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 ## Verfügbare Add-ons
 
 ### Datenschutz (DSGVO)
 
 Das Add-on **Datenschutz** hilft Ihnen dabei, Verarbeitungsvorgänge, externe Auftragsverarbeiter und Datenschutzmaßnahmen gemäß den Anforderungen der DSGVO zu dokumentieren.
+Siehe [Datenschutz](../user/gdpr.md).
 
-Nach der Installation erscheint im Menü „Bestand“ der Eintrag **Datenschutz**.
-Eine 30-tägige Testversion ist direkt über die Add-ons-Übersicht verfügbar.
+Nach der Installation erscheint im Menü **Inventar** der Eintrag **Data protection**.
 
-### Dokumenten-Ersteller
+### Documents Creator
 
 Das Add-on **Documents Creator** erstellt anhand konfigurierbarer Vorlagen Dokumente aus Ihren CMDB-Daten.
+Siehe [Documents Creator](../user/documents-creator.md).
 
 ### DMS
 
@@ -68,8 +74,9 @@ Siehe [DMS-Add-on](dms.md).
 Das Add-on **JDisc** übernimmt die Geräte, die JDisc Discovery erkannt hat, als Objekte in Ihre CMDB.
 Siehe [JDisc-Add-on](jdisc.md).
 
-## Siehe auch
+## Weiterführende Informationen
 
 - [Rechte und Berechtigungen](rights-and-permissions.md)
-- [Berechtigungen](permissions.md)
-- [Suite+ Bridge](suite-plus.md)
+- [Flows-Add-on](flows.md)
+- [Model Context Protocol (MCP)](mcp.md)
+- [Suite+-Bridge](suite-plus.md)

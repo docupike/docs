@@ -239,3 +239,6 @@ von
 webhook
 wochentagsauswahl
 BCM
+konsolenbefehl
+zammad
+behaviour

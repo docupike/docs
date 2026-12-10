@@ -6,28 +6,73 @@ lang: en
 
 # First login
 
-This gives you an oversight how-to login for the first time. You can access your i-doit up instance with the following URL schema:
+This page explains how you log in to i-doit up for the first time, how you reset a forgotten password, and how the login with a second factor works.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/User/containers/LoginForm.js`, `SsoLogin.js`, `providers.ts`, `pages/Login/ForgotPassword`, `pages/Login/Activation`, translations `modules.settings.forgot-password.*`, `mails.login-activation.*`, `mails.forgot-password.*`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; screenshot of the login page without login, no login with Google or Microsoft configured). -->
+
+## Open i-doit up
+
+You reach your i-doit up cloud instance with this address:
 
 ~~~
 https://<your_subdomain>.docupike.cloud/
 ~~~
 
-Your subdomain is initially requested by your administrator when ordering a i-doit up instance and usually matches your organization's name. If you don't know your organization's subdomain contact your administrator or the [i-doit up support][helpdesk].
+Your subdomain usually matches your organization's name.
+If you do not know it, ask your administrator or the [i-doit up support][helpdesk].
+For a self-hosted instance, use the address your administrator gives you.
 
-Point your Web browser to the Web UI of i-doit up to see the login screen:
+Open the address in your web browser to see the login page:
 
-[![Login screen](../img/screenshots/login.png)](../img/screenshots/login.png)
+[![The login page of i-doit up with the language selector EN at the top right of the form, the i-doit up logo, the fields Username ("Enter username") and Password ("Enter password") with an eye icon, the link Reset Password and the button Login, and at the bottom the links Imprint, Terms of Service, Data Processing Agreement, Privacy Policy, and i-doit up. On the right the background image with "Welcome to i-doit up. The easy cloud based documentation".](../img/screenshots/login.png)](../img/screenshots/login.png)
 
-[helpdesk]: mailto:help@docupike.com
+[helpdesk]: mailto:help@i-doit.com
 
-!!! info "Login with"
-    Login with Google or Microsoft is available when your E-Mail address is linked to a user
+| Element | Description |
+|---|---|
+| **EN** / **DE** | Language of the login page. |
+| **Username** | Your user name. |
+| **Password** | Your password. The eye icon shows or hides what you type. |
+| **Reset Password** | Starts the password reset, see [Reset your password](#reset-your-password). |
+| **Login** | Logs you in. |
+| **Login with Google**, **Login with Microsoft** | Shown below the form under **Or**, only if your instance is set up for it. |
 
-!!! info "No default login"
-    i-doit up has no default login data. Instead, during the installation the first individual user will be created automatically. You will receive a E-Mail with a link to create a password. This user has the admin role with all rights and permissions.
+The logo, the background, the texts, and the links can be changed by an administrator, see [Whitelabeling](../admin/whitelabeling.md).
 
-!!! info "Reset password"
-    If you forgot your password or simply need to change it, you can use the `Reset Password` button on the login screen.
+## Your first login
+
+i-doit up has no default login data.
+An administrator creates your user and tells you the username and the initial password, see [User management](../admin/user-management.md#create-a-user).
+i-doit up does not send an invitation email.
+
+1. Open the address of your instance.
+2. Enter the username and the initial password.
+3. Click **Login**.
+
+At the first login, i-doit up does not ask you to change the initial password.
+To set a password of your own, use [Reset your password](#reset-your-password).
+
+## Log in with Google or Microsoft
+
+If your instance is set up for it, the login page shows **Login with Google** or **Login with Microsoft**.
+This works only if your email address is linked to a user in i-doit up.
+Click the button; i-doit up shows _Redirecting to Google..._ and returns to i-doit up after the login.
+
+## Reset your password
+
+1. On the login page, click **Reset Password**.
+2. Enter your email address under **E-mail** and confirm.
+    i-doit up shows _Check your e-mails._
+3. Open the link in the email _Reset your password for i-doit up cloud_.
+    The link is valid for two hours.
+4. Under **Set your new password.**, enter the new password in **New password** and **Repeat password**.
+5. Log in with the new password.
+
+The password must have 8 to 64 characters; use at least one number and a mix of upper- and lowercase letters.
+Special characters make it stronger.
+After the change, i-doit up sends you an email _Password changed for your i-doit up cloud account_.
+
+If you enter a wrong user name or password, i-doit up shows _Your username or password is invalid. Forgot your password?_
 
 ## Log in with two-factor authentication
 
@@ -46,3 +91,14 @@ If you have no recovery code, contact your administrator, who can reset 2FA for 
 After five wrong recovery codes, i-doit up blocks further attempts for 15 minutes and shows when you can try again.
 
 If you have not set up 2FA yet, see [Your profile](basics/profile.md#two-factor-authentication).
+
+## Use i-doit up on a phone
+
+When you open i-doit up on a phone, you see the mobile UI, see [Mobile UI](mobile.md).
+
+## Further readings
+
+- [Your profile](basics/profile.md)
+- [Two-factor authentication](../admin/two-factor-authentication.md)
+- [User management](../admin/user-management.md)
+- [Whitelabeling](../admin/whitelabeling.md)
