@@ -78,7 +78,7 @@ Siehe [Dokumente teilen](sharing.md#zugriffsrollen).
 
 Metadaten, Versionsverlauf und Zugriffsberechtigungen bleiben erhalten.
 Die vorherige Datei bleibt im Versionsverlauf verfügbar.
-War das Dokument im Status **Freigabe**, wechselt der Status zurück auf **Entwurf**.
+War das Dokument im Status **Freigegeben**, wechselt der Status zurück auf **Entwurf**.
 
 Zum Ersetzen einer Datei brauchen Sie die Rolle **Bearbeiten**.
 

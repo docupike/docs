@@ -36,7 +36,7 @@ Unter **Meine Vorlagen** legen Sie außerdem Ordner für Ihre Vorlagen an.
 1.  **Parameter definieren**
     -   Geben Sie den **Vorlagenname** ein und wählen Sie die **Dokumentsprache**.
     -   Wählen Sie den **Zugriff**: **Privat** oder **Öffentlich**.
-    -   Wählen Sie den **Funktionsbereich**: **ISMS**, **BCM**, **GDPR** oder **Allgemein**.
+    -   Wählen Sie den **Funktionsbereich**: **ISMS**, **BCM**, **DSGVO** oder **Allgemein**.
     -   Wählen Sie den **Vorlagenstil**: **Richtlinie**, **Verfahren**, **Konzept**, **Leitlinie** oder **Bericht**.
     -   Beschreiben Sie optional Ihre Situation unter **Kontextparameter**: **Branche oder Sektor**, **Unternehmensgröße**, **Zuständige Abteilung** und **Spezifische Anforderungen**.
     -   Ergänzen Sie optional eigene Anweisungen unter **KI-Prompt-Anweisungen**.

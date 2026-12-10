@@ -17,9 +17,16 @@ The DMS add-on adds four things to i-doit up:
 -   The Island **Documents**, where you assign documents to an object.
 -   The button **Manage in DMS**, which opens the full DMS in a new browser tab.
 
-The labels of the add-on are always English, also on a German user interface.
-This applies to the group **Islands**, the Island **Documents**, the widget **Documents**, and the button **Manage in DMS**.
 The embedded DMS view follows the language of your DMS account, see [Who sees what](#who-sees-what).
+
+## Requirements
+
+-   i-doit up 4.0 works with version 2.0 of the DMS add-on.
+-   You need the right **Access DMS**.
+    Without it, i-doit up hides the menu item **DMS**, the widget **Documents**, and the Island **Documents**.
+    If you open a DMS page through a direct link without this right, it shows **You have no access to DMS. Ask an administrator for the "Access DMS" right.**
+-   For the Island **Documents**, you also need the right **Access all Islands**, see [Worlds and Islands](worlds-and-islands.md).
+-   Your i-doit up user account needs an e-mail address, see [Who sees what](#who-sees-what).
 
 ## Open DMS from the menu
 
@@ -30,12 +37,19 @@ The page shows DMS embedded in i-doit up, with your files and folders.
 
 ![The page "DMS" in i-doit up with the embedded list of files and folders.](../img/user/dms/up-dms-page.png)
 
+The toolbar offers **Upload** to upload one or more files, **Link** to save a link to a web page or an online document, and **Folder** to create a folder.
+Inside i-doit up, DMS runs without its own navigation and header.
+For templates, approvals, and the other functions of DMS, use [Manage in DMS](#open-the-full-dms).
+
 When you reload the page, DMS opens the folder you were in before.
 
 ## The widget Documents on objects
 
 The widget **Documents** is available on objects of all classes.
 It lists the documents assigned to the object, up to 25 documents.
+Archived documents are not listed.
+
+![The widget "Documents" in the widget area of an object with two PDF files, their sizes, and the button "Manage in DMS".](../img/user/dms/up-widget-documents.png)
 
 -   Click the title of a document to open the file in a new browser tab.
 -   Next to each document, the widget shows its file size.
@@ -44,6 +58,8 @@ It lists the documents assigned to the object, up to 25 documents.
 -   Without assigned documents, the widget shows **No documents assigned to this object.**
 
 At the bottom of the widget, the button **Manage in DMS** opens the full DMS.
+
+To show or hide the widget, see [Object details](basics/object-details.md).
 
 ## Assign documents to an object
 
@@ -57,6 +73,7 @@ The Island **Documents** is available for objects of all classes.
     ![The left sidebar of the object "Server" with the expanded group "Islands" and its entry "Documents".](../img/user/dms/up-object-islands-group.png)
 
 The page **Documents** shows the documents of the object in a table with the columns **Name**, **AI**, **Modified**, **Type**, **Size**, **Authors**, **Access**, and **Actions**.
+Archived documents are not shown.
 In the column **Actions**, **View details** shows the details of a document and **Manage in DMS** opens it in the full DMS.
 The toolbar above the table offers **Upload**, **Link**, **Folder**, and **Assign documents**.
 
@@ -71,7 +88,7 @@ The toolbar above the table offers **Upload**, **Link**, **Folder**, and **Assig
 
     Assigning a document only needs view access to it.
 -   To add a new document, click **Upload**.
-    A document that you upload here is assigned to the object automatically.
+    Files, links, and folders that you create here with **Upload**, **Link**, or **Folder** are assigned to the object automatically.
 
 If some documents cannot be assigned, a message shows how many were saved and how many were skipped.
 You may not have access to the skipped documents.
@@ -102,6 +119,14 @@ The full DMS offers all functions, for example sharing, approvals, version histo
 
 If DMS does not open or shows an error, contact your administrator, see [DMS add-on](../admin/dms.md#troubleshooting).
 
+## Documents shared with Suite+
+
+If your organization also uses Suite+ and both products work with the same DMS, both sides see the same documents:
+
+-   A document that you assign to an object in i-doit up also appears at the matching asset in Suite+, and the other way round.
+    The object and the asset are matched by the reference that the [Suite+ bridge](../admin/suite-plus.md) stores.
+-   Who may see or change a document is decided in DMS, not by the rights in i-doit up or Suite+.
+
 ## Further readings
 
 -   [DMS basics](dms/basics.md)
@@ -112,3 +137,5 @@ If DMS does not open or shows an error, contact your administrator, see [DMS add
 -   [AI functions](dms/ai.md)
 -   [DMS add-on](../admin/dms.md)
 -   [Worlds and Islands](worlds-and-islands.md)
+-   [Object details](basics/object-details.md)
+-   [Suite+ bridge](../admin/suite-plus.md)

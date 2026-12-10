@@ -8,10 +8,10 @@ Wie Sie DMS aus i-doit up öffnen, ist unter [Dokumente (DMS)](../dms.md) beschr
 
 Sie arbeiten an zwei Stellen mit DMS:
 
--   **Eingebettet in i-doit up**: Die Seite **DMS** unter **Add-ons** und die Insel **Documents** eines Objekts zeigen DMS innerhalb von i-doit up.
+-   **Eingebettet in i-doit up**: Die Seite **DMS** unter **Add-ons** und die Insel **Dokumente** eines Objekts zeigen DMS innerhalb von i-doit up.
     Hier durchsuchen Sie Ordner, öffnen eine Vorschau eines Dokuments, laden Dateien hoch, fügen Links hinzu und legen Ordner an.
     Die eingebettete Ansicht hat kein Aktionsmenü an den Zeilen, keine Auswahl, keine Favoriten und keine Statusspalte.
--   **Vollständiges DMS**: Die Schaltfläche **Manage in DMS** öffnet DMS in einem neuen Browser-Tab.
+-   **Vollständiges DMS**: Die Schaltfläche **In DMS verwalten** öffnet DMS in einem neuen Browser-Tab.
     Das vollständige DMS bietet alle in diesem Abschnitt beschriebenen Funktionen, zum Beispiel Teilen, Freigaben, Versionsverlauf und den Editor.
 
 Die Überschrift des vollständigen DMS lautet **Dokumentenmanagementsystem**.
@@ -39,7 +39,7 @@ Unten zeigt **Speicher**, wie viel Speicherplatz belegt ist.
 **Seitenleiste einklappen** blendet die Seitenleiste aus, **Seitenleiste öffnen** blendet sie wieder ein.
 
 Ihr Avatar oben rechts öffnet ein Menü mit **Einstellungen**.
-Unter **Einstellungen** ändern Sie Ihr **Profil**, die **Sprache** von DMS (**English** oder **Deutsch**) und Ihre Einstellungen unter **Password & Security** (Passwort und Sicherheit).
+Unter **Einstellungen** ändern Sie Ihr **Profil**, die **Sprache** von DMS (**English** oder **Deutsch**) und Ihre Einstellungen unter **Passwort & Sicherheit**.
 
 ![Die DMS-Seite "Settings" (Einstellungen) mit den Reitern "Profile" (Profil), "Language" (Sprache) und "Password & Security" (Passwort und Sicherheit) und dem geöffneten Reiter "Profile" mit "Full Name" (vollständiger Name), "Email Address" (E-Mail-Adresse) und "Role" (Rolle).](../../img/user/dms/dms-settings-profile.png)
 
@@ -89,7 +89,7 @@ Ein Dokument kann einen dieser Status zeigen:
 | ------ | --------- |
 | (keiner) | Ein neues Dokument, das noch nicht zur Freigabe gesendet wurde. |
 | **In Bearbeitung** | Eine Freigabe läuft. Das Dokument ist gesperrt, siehe [Freigaben](approvals.md#gesperrte-dokumente). |
-| **Freigabe** | Alle Freigeber haben das Dokument freigegeben. |
+| **Freigegeben** | Alle Freigeber haben das Dokument freigegeben. |
 | **Abgelehnt** | Ein Freigeber hat das Dokument abgelehnt. |
 | **Entwurf** | Eine Freigabe wurde abgebrochen, oder die Datei eines freigegebenen Dokuments wurde nachträglich geändert. |
 
