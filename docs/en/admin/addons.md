@@ -14,9 +14,8 @@ See [Rights and permissions](rights-and-permissions.md).
 
 Open **Settings** from the user menu (top right) and go to **Administration > Add-on management**.
 
-![The Add-on management page in the settings of i-doit up. The table has the columns "Add-on", "Description", "Status", and "Action". It lists the DMS Add-on and Flows by i-doit and the suite plus Add-on by synetics, each with the status "Enabled" and the button "Disable". Above the table is the button "Refresh".](../img/admin/addon-management.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): screenshot retaken on the documentation instance (2026-12-10) with the add-ons DMS, Flows, and suite plus. Next to each add-on it shows the hint "Not in subscription" from the licensing of the instance, which this page does not describe. Cropping to licensed add-ons only is not possible: on 2026-12-10 all three add-ons of the instance show the hint. Retake it on an instance with a matching license. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): screenshot of the Add-on management page follows with a license that includes the add-ons (Martin, 2026-12-10); the documentation instance shows "Not in subscription" for every add-on. -->
 
 The table lists the add-ons of the instance:
 

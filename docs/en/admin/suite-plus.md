@@ -1,6 +1,6 @@
 # Suite+ bridge
 
-<!-- REVIEW (`cpm358`, 2026-12-10): checked on the documentation instance with the suite plus Add-on (2026-12-10; connected to a Suite+ instance, no object synchronized yet): menu entry, settings page, right, categories, and the widget for an object without counterpart match. Not verifiable there: the jump with Open in Suite+, single sign-on, the sync directions, the locale of embedded data, and the Suite+ side. The screenshots suite-plus-widget.png and suite-plus-widget-pane.png are still from the previous version and need an object with a Suite+ counterpart. Syncing a single sample object was approved but not run (2026-12-10): in the bridge source, every object sync also syncs all Suite+ companies (tenants) and their users (`apps/backend/src/sync/commands/sync-docupike-objects.ts`, `SyncTenantsCommand`), so it would change more than this one object. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): checked on the documentation instance with the suite plus Add-on, connected to a Suite+ instance: menu entry, settings page, right, categories, the widget with and without Suite+ counterpart, and the transfer of one object from i-doit up to Suite+ (2026-12-10, a new asset with the object's name). Still not verifiable there: the jump with Open in Suite+, single sign-on, the Suite+ → i-doit up direction, deletion, the locale of embedded data, and the Suite+ side. -->
 
 The **Suite+ bridge** keeps the objects in i-doit up and the assets in **Suite+**, the separate GRC product by i-doit GmbH, in step.
 Once the bridge is connected for your tenant, objects you create in i-doit up appear as assets in Suite+ and assets you create in Suite+ appear as i-doit up objects, so the same items do not need to be maintained in two places.
@@ -61,6 +61,10 @@ Day-to-day sync runs entirely on webhooks:
 The **Sync** button in the row of a company links a company that is not linked yet (red bar) with i-doit up.
 For a linked company (green bar), the button is disabled.
 
+An object is transferred only if its class has a matching Suite+ asset type, for example servers, clients, switches, rooms, or air-conditioning systems.
+In Suite+, the object becomes an asset with the same name; the asset records i-doit up as its origin.
+Objects that already existed before the bridge was connected are not transferred by the connection itself; the widget shows them as not available in Suite+ (see below).
+
 So once the bridge is connected, you should not need a manual sync.
 If your tenant ever drifts out of step, contact the i-doit support at [help@i-doit.com](mailto:help@i-doit.com).
 
@@ -70,7 +74,7 @@ On every [object detail page](../user/basics/object-details.md), a widget on the
 
 When the object has a matching Suite+ asset, the widget shows an **Open in Suite+** action that opens the asset in a new tab.
 
-![Suite plus widget on an object detail page, with the heading "suite plus" and a primary "Open in Suite+" button.](../img/admin/suite-plus-widget.png)
+![The suite plus widget on the detail page of an object that has a Suite+ counterpart: the heading "suite plus" with the Suite+ logo, and below it the primary button "Open in Suite+".](../img/admin/suite-plus-widget.png)
 
 When no Suite+ asset is mapped yet (for example because the object was created before the bridge was connected, so its create webhook never fired), the widget shows the placeholder *Object is not available in Suite+* instead.
 
@@ -79,7 +83,7 @@ When no Suite+ asset is mapped yet (for example because the object was created b
 The widget appears in the right *Widgets* pane of the object detail page, together with the other widgets such as *Information* and *History*.
 You can move it like any other widget, see [Object details page](../user/basics/object-details.md):
 
-![Right-side Widgets pane on an object that has a Suite+ counterpart: the "Widgets (3)" header is followed by the suite plus widget with its Open in Suite+ button, the Information widget with Name and Class, and the History widget with the most recent change.](../img/admin/suite-plus-widget-pane.png)
+![Right-side Widgets pane on an air-conditioning system that has a Suite+ counterpart: below the heading "Widgets (5)" follow the widgets Flows, Documents with "No documents assigned to this object." and "Manage in DMS", suite plus with the button "Open in Suite+", History with the most recent change, and Information with Name and Class.](../img/admin/suite-plus-widget-pane.png)
 
 The reverse direction (jumping from a Suite+ asset to the i-doit up object) is offered on the Suite+ side as an *Edit in i-doit up* button, see the [Suite+ documentation for the i-doit up bridge](https://suiteplus-wikijs.i-doit.com/de/integration/i-doit-up-bridge).
 
