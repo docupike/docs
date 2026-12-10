@@ -1,6 +1,6 @@
 # Auslöser
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): die vier Formulare der Auslöser stimmen. Ohne Flow mit Button-Auslöser nicht prüfbar: das Widget Flows mit Buttons, der Bestätigungsdialog und Button-Gruppen. Deren Bilder stammen noch aus der Vorgängerversion. -->
 
 Der Auslöser entscheidet, wann ein Flow startet.
 Jeder Flow hat genau einen Auslöser.
@@ -86,15 +86,16 @@ Ohne Gruppen-Icon zeigt der Gruppen-Button ein Play-Icon.
 
 Ein zeitbasierter Auslöser startet den Flow nach Zeitplan.
 
-- **Datum der ersten Ausführung** und **Uhrzeit der Ausführung**: wann der Flow zum ersten Mal läuft.
+- **Datum der ersten Ausführung** und **Uhrzeit der Ausführung** unter **Ausführung starten**: wann der Flow zum ersten Mal läuft.
 - **Nicht wiederholen**: Der Flow läuft einmal.
-- **Wiederholt sich alle**: Der Flow wiederholt sich alle *n* Tage, Wochen, Monate oder Jahre.
-    Bei Wochen wählen Sie unter **Wiederholen an** die Wochentage.
+- **Wiederholt sich alle**: Der Flow wiederholt sich alle *n* Tage, Wochen, Monate oder Jahre (**Tag**, **Woche**, **Monat**, **Jahr**).
+    Bei Wochen wählen Sie unter **Wiederholen an** die Wochentage; mindestens ein Wochentag ist Pflicht.
 
 ## Objektereignis
 
-Ein Objektereignis-Auslöser startet den Flow, wenn sich irgendwo in i-doit up ein Objekt ändert.
-Wählen Sie das Ereignis: **Erstellt**, **Aktualisiert**, **Gelöscht**, **Archiviert** oder **Wiederhergestellt**.
+Ein Objektereignis-Auslöser startet den Flow, wenn sich ein Objekt in der Oberfläche von i-doit up ändert.
+Änderungen durch Importe oder über die API starten den Flow nicht.
+Wählen Sie unter **Objektereignis** das Ereignis: **Erstellt**, **Aktualisiert**, **Gelöscht**, **Archiviert** oder **Wiederhergestellt**.
 Das Objekt des Ereignisses ist das Objekt, mit dem der Flow arbeitet.
 
 Unter **Ereignis hinzufügen zu** wählen Sie, auf welche Objekte der Auslöser reagiert:

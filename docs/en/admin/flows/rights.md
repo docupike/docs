@@ -1,7 +1,5 @@
 # Rights and flow users
 
-<!-- REVIEW (`cpm358`, 2026-12-10): not verifiable in round 2: the Flows add-on is not installed on the documentation instance, and its source is not available on this host. Content unchanged. -->
-
 Two add-on rights control who can use Flows and who can choose the user a flow runs as.
 Flow users are the i-doit up users whose permissions the actions of a flow use.
 This page describes both.
@@ -60,13 +58,15 @@ Users who cannot manage permissions do not see the dialog.
 
 Open **Flow users** in the settings, group **Flows**.
 The page needs the right **Select Flow Operator**.
+It lists the flow users in a table with the columns **Flow user** and **Used by default**.
 
 - **Used by default** marks the current default flow user.
     **Set as default** makes another flow user the default.
 - **New flow user** adds an existing i-doit up user.
+    Select the user in the dialog **New flow user** and click **Add**.
     The add-on creates an API token for this user and stores it encrypted.
     To add users, you need the right to manage users and create API tokens.
-- **Remove** takes a user off the list and revokes the token the add-on created.
+- The trash icon (**Remove this flow user**) takes a user off the list and revokes the token the add-on created.
     The i-doit up user is not deleted.
     You cannot remove the default flow user.
     Flows that used a removed user run as the default flow user.

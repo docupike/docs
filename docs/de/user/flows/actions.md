@@ -4,7 +4,7 @@ render_macros: false
 
 # Aktionen und Platzhalter
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): die fünf Formulare der Aktionen, der Attribut-Picker und Variable einfügen stimmen. Nicht geprüft: wie ein Lauf einwertige und mehrwertige Kategorien schreibt, Platzhalter in Textwerten von Objekt aktualisieren sowie Datei- und Bildfelder. -->
 
 Aktionen sind das, was ein Flow tut.
 Ein Flow braucht mindestens eine Aktion.
@@ -83,6 +83,7 @@ Im Flow gibt es keine Mail-Einstellungen.
 **Attribute hinzufügen** öffnet die Attributauswahl:
 
 - Die Seitenleiste zeigt **Ausgewählte Attribute**, **Alle Attribute** und alle Kategorien mit der Zahl ihrer Attribute.
+- Das Feld **Attribute durchsuchen** findet Attribute über den Namen.
 - Der Typfilter oben beschränkt die Kategorien auf einen Objekttyp.
     Bei **Objekt erstellen** steht er zu Beginn auf dem Objekttyp der Aktion.
     Der Filter ändert nur die Anzeige, nicht die Aktion.
@@ -125,7 +126,7 @@ Platzhalter funktionieren in diesen Feldern:
 - **Betreff** und **Inhalt** von **E-Mail senden**
 - **Inhalt** von **API aufrufen**
 
-Unter jedem dieser Felder listet **Variable einfügen** die Platzhalter.
+Unter jedem dieser Felder listet **Variable einfügen** die Platzhalter als **Objektname**, **Objekt-ID**, **Objekt-Link**, **Name des Benutzers**, **E-Mail des Benutzers**, **Zähler**, **Datum**, **Uhrzeit** und **Datum & Uhrzeit**.
 Ein Klick auf einen Platzhalter fügt ihn an der Cursorposition ein.
 **Was bedeutet das?** erklärt jeden Platzhalter mit einem Beispiel.
 

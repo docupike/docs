@@ -1,6 +1,6 @@
 # Bedingungen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): die drei Formulare der Bedingungen stimmen. Ohne Flow mit Button-Auslöser nicht prüfbar: die Wirkung der Bedingungen auf den Button (ausgeblendet, deaktiviert, Text des Tooltips). -->
 
 Bedingungen schränken ein, wann ein Flow läuft.
 Sie sind optional.
@@ -20,8 +20,16 @@ Um eine Bedingung hinzuzufügen, öffnen Sie den Flow und klicken Sie auf **Bedi
 
 **Objektbasiert**
 
-Der Flow läuft nur, wenn das Objekt des Auslösers den Regeln entspricht, die Sie unter **Einschränken auf Objekte, die übereinstimmen mit:** anlegen, zum Beispiel einem bestimmten CMDB-Status.
+Der Flow läuft nur, wenn das Objekt des Auslösers den Regeln entspricht, die Sie unter **Einschränken auf Objekte, die übereinstimmen mit:** anlegen, zum Beispiel einer bestimmten Lebenszyklusphase.
 i-doit up prüft die Regeln am Objekt des Auslösers.
+
+1. Klicken Sie auf **Filter hinzufügen**.
+2. Wählen Sie das Attribut, zum Beispiel **Allgemein → Lebenszyklusphase**.
+    Die Liste zeigt die Kategorien mit der Zahl ihrer Attribute; das Feld **Nach Attributen suchen** findet Attribute über den Namen.
+3. Wählen Sie den **Operator**: **is**, **like**, **is not**, **in list** oder **not in list**.
+4. Wählen oder geben Sie den **Wert** ein, zum Beispiel **In Betrieb**.
+
+Mehrere Filter werden mit **Und** verknüpft.
 
 **Zeitbasiert**
 

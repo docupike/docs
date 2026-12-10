@@ -44,7 +44,7 @@ Die Begrüßungsseite erscheint nur einmal je Benutzer.
 | **Documents Creator** | Seiten des Add-ons Documents Creator | *Benutzerfreundliche Dokumente erstellen*, *Gestalten Sie Ihre Dokumente*, *Dokumente an andere senden* |
 | **Data Protection** | Seiten des Add-ons Data Protection | *DSGVO-konformes Datenschutzmanagement* |
 
-Die Touren **Documents Creator** und **Data Protection** gehören zu Alt-Add-ons; sie öffnen sich nur, wenn die Instanz mit der Variablen `DOCU_LEGACY_ADDONS_ENABLED` läuft.
+Die Touren **Documents Creator** und **Data Protection** öffnen sich auf den Seiten dieser Add-ons; sie erscheinen also nur, wenn das Add-on installiert ist.
 Die Standortansicht, die Seite Netzwerke und die Welten haben keine Tour.
 
 ## Eine Tour nachlesen: Anleitung erkunden

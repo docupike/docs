@@ -4,7 +4,7 @@ render_macros: false
 
 # Flows selbst betreiben
 
-<!-- REVIEW (`cpm358`, 2026-12-10): die Seite des Add-ons (Docker-Stack, Umgebungsvariablen) ist nicht prüfbar, weil der Quelltext des Add-ons auf diesem Host nicht vorliegt. Korrigiert gegen `4.0.0-rc.5` (`AddonBundle/Command/UnregisterAddonCommand.php`): `docu:addons:unregister` verlangt die ID des Add-ons. Die ID `i-doit.flows` ist aus Hersteller und Kennung abgeleitet wie in `GET /api/v2/addon` (`i-doit.dms`); prüfen mit `bin/console docu:addons:list`. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): die Seite des Add-ons (Docker-Stack, Umgebungsvariablen, `docker/.env`) ist weiter nicht prüfbar, weil der aktuelle Quelltext des Add-ons auf diesem Host nicht vorliegt. Geprüft auf der Doku-Instanz (Flows-Add-on registriert, 10.12.2026): `GET /api/v2/addon` listet das Add-on mit der ID `i-doit.flows`, die `docu:addons:unregister` erwartet (`AddonBundle/Command/UnregisterAddonCommand.php`); der Dienst des Add-ons lauscht auf Port 3000. -->
 
 Diese Seite beschreibt, wie Sie das Add-on Flows als Docker-Container-Stack betreiben und bei i-doit up registrieren.
 Sie listet außerdem die Einstellungen des Add-on-Dienstes.

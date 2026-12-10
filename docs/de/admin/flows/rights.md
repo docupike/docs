@@ -1,7 +1,5 @@
 # Rechte und Flow-Benutzer
 
-<!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar: Das Flows-Add-on ist auf der Doku-Instanz nicht installiert, und sein Quelltext liegt auf diesem Host nicht vor. Inhalt unverändert. -->
-
 Zwei Add-on-Rechte steuern, wer Flows nutzen darf und wer den Benutzer wählen darf, als der ein Flow läuft.
 Flow-Benutzer sind die i-doit-up-Benutzer, deren Berechtigungen die Aktionen eines Flows nutzen.
 Diese Seite beschreibt beides.
@@ -13,9 +11,7 @@ Flows bringt zwei Add-on-Rechte mit:
 | Recht | Wirkung |
 | --- | --- |
 | **Manage Flows** | Zugriff auf das Add-on. Benutzer ohne dieses Recht sehen **Flows** unter **Add-ons** nicht. |
-| **Select Flow Operator** | Erlaubt, für einen Flow einen **Bestimmten Flow-Benutzer** oder einen **Benutzerdefinierten API-Schlüssel** zu wählen und die Seite **Flow users** zu öffnen. |
-
-Die Namen der Rechte sind englisch, auch in der deutschen Oberfläche.
+| **Select Flow Operator** | Erlaubt, für einen Flow einen **Bestimmten Flow-Benutzer** oder einen **Benutzerdefinierten API-Schlüssel** zu wählen und die Seite **Flow-Benutzer** zu öffnen. |
 
 Um ein Recht zu vergeben, öffnen Sie **Einstellungen → Benutzerverwaltung → Rechte**, wählen Sie *Add-on-Rechte → Flows* und klicken Sie auf **Neues Recht**.
 Wer alle Rechte des Add-ons erhält, hat beide Rechte.
@@ -48,7 +44,7 @@ Das Add-on gibt diesem Benutzer keinen Zugriff auf Objekte.
 Wenn ein Administrator mit dem Recht **Select Flow Operator** Flows zum ersten Mal öffnet, erscheint der Dialog **Berechtigungen für Ihren Standard-Flow-Benutzer einrichten**:
 
 - **Vollständigen Zugriff gewähren**: gibt dem Standard-Flow-Benutzer Zugriff auf alle Objekte, Objekttypen und Kategorien.
-- **Manuell konfigurieren**: öffnet die Seite **Flow users**.
+- **Manuell konfigurieren**: öffnet die Seite **Flow-Benutzer**.
 - **Nicht jetzt**: Der Dialog erscheint beim nächsten Mal wieder.
 - **Nicht mehr fragen**: Der Dialog erscheint nicht wieder.
     Flows, die Zugriff brauchen, funktionieren nicht, bis Sie ihn einrichten.
@@ -60,15 +56,17 @@ Benutzer, die keine Berechtigungen verwalten dürfen, sehen den Dialog nicht.
 
 ### Flow-Benutzer verwalten
 
-Öffnen Sie in den Einstellungen in der Gruppe **Flows** den Eintrag **Flow users**.
-Die Seite trägt in der deutschen Oberfläche die Überschrift **Flow-Benutzer** und braucht das Recht **Select Flow Operator**.
+Öffnen Sie in den Einstellungen in der Gruppe **Flows** den Eintrag **Flow-Benutzer**.
+Die Seite braucht das Recht **Select Flow Operator**.
+Sie listet die Flow-Benutzer in einer Tabelle mit den Spalten **Flow-Benutzer** und **Standardmäßig verwendet**.
 
 - **Standardmäßig verwendet** kennzeichnet den aktuellen Standard-Flow-Benutzer.
     **Als Standard festlegen** macht einen anderen Flow-Benutzer zum Standard.
 - **Neuer Flow-Benutzer** fügt einen vorhandenen i-doit-up-Benutzer hinzu.
+    Wählen Sie den Benutzer im Dialog **Neuer Flow-Benutzer** und klicken Sie auf **Hinzufügen**.
     Das Add-on erstellt für diesen Benutzer ein API-Token und speichert es verschlüsselt.
     Um Benutzer hinzuzufügen, brauchen Sie das Recht, Benutzer zu verwalten und API-Token zu erstellen.
-- **Entfernen** nimmt einen Benutzer von der Liste und widerruft das Token, das das Add-on erstellt hat.
+- Das Papierkorb-Symbol (**Diesen Flow-Benutzer entfernen**) nimmt einen Benutzer von der Liste und widerruft das Token, das das Add-on erstellt hat.
     Der i-doit-up-Benutzer wird nicht gelöscht.
     Den Standard-Flow-Benutzer können Sie nicht entfernen.
     Flows, die einen entfernten Benutzer genutzt haben, laufen als Standard-Flow-Benutzer.

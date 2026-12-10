@@ -1,6 +1,6 @@
 # Logs and history
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): the views Logs and History with their filters and columns match. Not verifiable without flow runs and changes: the log entry panel, the details of a change, and delayed runs. Both screenshots are still from the previous version and need a created flow. -->
 
 Flows records every run of a flow in the **Logs** and every change to a flow in the **History**.
 This page describes both views.
@@ -18,7 +18,8 @@ The status of a run is one of:
 
 Runs in test mode describe what would have happened, for example "Would create object …".
 
-The filter bar offers a search field and filters for **Status**, **Action**, **Triggered at** (today, this week, this month, or a date range), **Flow**, **Triggered by**, **Trigger**, and **Details**.
+The filter bar offers a search field and filters for **Status**, **Action**, **Triggered at** (**All time**, **Today**, **This week**, **This month**, or **Custom range**), **Flow**, **Triggered by**, **Trigger**, and **Details**.
+As long as no flow has run, the list shows "No executions yet. Flows will record their runs here.".
 Filters in the logs are reset when you leave the view.
 
 **Open** (→) in a row opens the log entry on the right.
@@ -53,7 +54,7 @@ Each entry shows the date and time, the kind of change, the flow, **Changed by**
 
 The history is kept after a flow is deleted.
 
-The filter bar offers a search field and filters for the kind of change, **Date**, **Flow**, **Changed by**, flow group, and Flow Operator.
+The filter bar offers a search field and filters for **Action** (the kind of change), **Date**, **Flow**, **Changed by**, **Flow group**, and **Flow Operator**.
 
 To see the changes of a single flow, open the flow and select the **History** tab.
 

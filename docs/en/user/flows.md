@@ -1,6 +1,6 @@
 # Flows
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): left panel, toolbar, filters, columns, page sizes, and the empty state match. Not verifiable without a flow: the row actions (Open, Activate, Deactivate, More actions with Edit, Duplicate, Switch to test mode), the bulk actions after a selection, editing flow groups in the table, and the group icons in the left panel. A Flows screenshot with sample flows needs a created flow. -->
 
 The Flows add-on automates repetitive tasks in i-doit up.
 A flow reacts to a trigger, for example a button on an object, a schedule, or a change in the CMDB, and then runs one or more actions, for example creating an object or sending an e-mail.
@@ -52,14 +52,15 @@ You can bookmark or share a link to the overview, a flow group, the logs, or a s
 
 ## Flows overview
 
-The overview lists your flows with these columns: **Name**, **Description**, **Status**, **Created on**, **Created by**, **Last execution**, **Trigger**, and **Flow groups**.
+The overview lists your flows with these columns: **Name**, **Description**, **Status**, **Created on**, **Created by**, **Last execution**, **Trigger type**, **Trigger details**, and **Flow groups**.
+As long as there are no flows, the table shows "No flows yet. Click Add flow to create your first automation.".
 
 - **Status** is green for **Active**, amber for **Test mode**, and red for **Inactive**.
 - **Last execution** shows when the flow last ran.
     An icon next to the time opens the matching log entry.
 - **Flow groups** can be edited directly in the table: click the cell, select or create groups, and confirm with the check mark.
 
-Above the table, a filter bar offers a **Search** field and the filters **Status**, **Trigger type**, and **Created by**.
+Above the table, a filter bar offers a **Search** field and the filters **Status** (**Active**, **Test mode**, **Inactive**), **Trigger type**, and **Created by**.
 All filters must match.
 **Clear filters** resets them.
 The overview keeps your filters and sorting while you move between views in the same session.

@@ -1,7 +1,5 @@
 # Flows-Add-on
 
-<!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar. Das Flows-Add-on ist auf der Doku-Instanz nicht installiert (`GET /api/v2/addon` listet nur das DMS-Add-on), und der aktuelle Quelltext des Add-ons liegt auf diesem Host nicht vor. Gegen `4.0.0-rc.5` geprüft: Die Rechteseite hat ein Thema **Add-ons** für Add-on-Rechte (`rights.topic.addons`), `docu:addons:register` hat die Option `--force`. Alles Übrige ist unverändert. -->
-
 Das Add-on Flows automatisiert wiederkehrende Aufgaben in i-doit up mit Auslösern, Bedingungen und Aktionen.
 Diese Seite beschreibt, wie das Add-on arbeitet, wo es in i-doit up erscheint und was Sie prüfen, wenn etwas nicht funktioniert.
 Die Sicht der Benutzer beschreibt [Flows](../user/flows.md).
@@ -26,12 +24,11 @@ Wie Sie das Add-on selbst betreiben und registrieren, beschreibt [Flows selbst b
 Nachdem das Add-on registriert ist:
 
 - erscheint **Flows** in der Navigation unter **Add-ons**,
-- erscheint **Flow users** in den Einstellungen in der Gruppe **Flows**,
+- erscheint **Flow-Benutzer** in den Einstellungen in der Gruppe **Flows**,
 - erscheinen die Rechte **Manage Flows** und **Select Flow Operator** in den Add-on-Rechten,
 - erscheint das Widget **Flows** an Objekten für Flows mit Button-Auslöser.
 
-Die Namen der Menüeinträge und Rechte sind englisch, auch in der deutschen Oberfläche.
-Das Add-on selbst folgt der Sprache von i-doit up.
+Das Add-on folgt der Sprache von i-doit up.
 
 ## Bevor Benutzer loslegen
 

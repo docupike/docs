@@ -6,8 +6,6 @@ lang: en
 
 # Trigger use cases
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
-
 A flow can be started by a **Button**, a **Time-based** schedule, an **Object event**, or a
 **Category event**. Each example below shows a realistic scenario and the matching configuration. See
 [Triggers, conditions, and actions](../reference.md) for the full reference.
@@ -40,6 +38,7 @@ single click.
 **Scenario:** whenever an object is created anywhere, an external compliance system should be notified.
 
 - Choose the **Object event** trigger and select the **Created** event (others: updated, deleted, archived, restored).
+  Objects created by an import or through the API do not start the flow.
 - Under **Add event to**, set the scope: all objects, selected object classes, or selected objects (the last option is not offered for **Created**).
 
 [![The Object event trigger with event type and object scope](../../../img/screenshots/flows/trigger-object.png)](../../../img/screenshots/flows/trigger-object.png)
@@ -47,7 +46,7 @@ single click.
 
 ## Category event: react to changes in a specific category
 
-**Scenario:** when an entry in the network category is created or updated, a follow-up step should run.
+**Scenario:** when an entry in the category **IP networking** is created or updated, a follow-up step should run.
 
 - Choose the **Category event** trigger and select the events (created, updated, deleted) under **Run when a category entry is…**.
 - Limit **Categories** (empty means any category); then add individual **Attributes** as a condition (for created and updated events).

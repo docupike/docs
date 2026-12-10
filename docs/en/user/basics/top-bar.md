@@ -29,12 +29,12 @@ Click it to search for and switch to another tenant.
 
 ![The opened Inventory menu with the entries Finder, Locations and Networks.](../../img/user/basics/top-bar-inventory.png)
 
-If the instance runs with the variable `DOCU_LEGACY_ADDONS_ENABLED`, the menu also contains **Data Protection**, a legacy add-on, see [Data protection](../gdpr.md).
+If the Data protection add-on is installed, the menu also contains **Data protection**, see [Data protection](../gdpr.md).
 
 ## Reporting
 
 **Reporting** opens a menu with **Report Manager**, see [Report Manager](../reporting/report-manager.md).
-If the instance runs with the variable `DOCU_LEGACY_ADDONS_ENABLED`, the menu also contains **Documents Creator**, a legacy add-on, see [Documents Creator](../documents-creator.md).
+If the Documents Creator add-on is installed, the menu also contains **Documents Creator**, see [Documents Creator](../documents-creator.md).
 
 ## Worlds
 

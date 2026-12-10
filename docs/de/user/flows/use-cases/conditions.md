@@ -6,19 +6,17 @@ lang: de
 
 # Anwendungsfälle für Bedingungen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
-
 Bedingungen sind optional und müssen _alle_ erfüllt sein. Ist eine nicht erfüllt, wird der Lauf als
 _Übersprungen_ mit Begründung im Log festgehalten. Die vollständige Referenz finden Sie unter
 [Auslöser, Bedingungen und Aktionen](../reference.md).
 
 ## Objektbasiert: nur für Objekte in Betrieb
 
-**Szenario:** Ein Flow soll nur laufen, wenn das Auslöser-Objekt einen bestimmten CMDB-Status oder
-Attributwert hat.
+**Szenario:** Ein Flow soll nur laufen, wenn das Auslöser-Objekt eine bestimmte Lebenszyklusphase oder
+einen bestimmten Attributwert hat.
 
 - Wählen Sie die Bedingung **Objektbasiert**.
-- Bauen Sie eine Regel im Filterbauer mit **Filter hinzufügen** und **Operation wählen** (zum Beispiel „CMDB-Status ist in Betrieb“); mehrere Filter werden mit _Und_ verknüpft.
+- Klicken Sie auf **Filter hinzufügen** und wählen Sie das Attribut (zum Beispiel **Allgemein → Lebenszyklusphase**), den **Operator** (zum Beispiel **is**) und den **Wert** (zum Beispiel **In Betrieb**); mehrere Filter werden mit _Und_ verknüpft.
 
 [![Die objektbasierte Bedingung mit visuellem Filterbauer](../../../img/screenshots/flows/condition-object.png)](../../../img/screenshots/flows/condition-object.png)
 **Objektbasierte Bedingung:** ein visueller Filterbauer mit _Und_-Verknüpfung und Operationen.
@@ -36,10 +34,10 @@ Attributwert hat.
 
 ## Benutzer / Benutzergruppe: nur bestimmte Personen zulassen
 
-**Szenario:** Der Flow soll nur laufen, wenn ein Mitglied der Gruppe „IT-Team“ ihn auslöst.
+**Szenario:** Der Flow soll nur laufen, wenn bestimmte Personen ihn auslösen, zum Beispiel zwei Administratoren der IT-Abteilung.
 
 - Wählen Sie die Bedingung **Benutzer / Benutzergruppe**.
-- Wählen Sie Benutzer und Benutzergruppen aus der Liste (die Gruppenmitgliedschaft wird automatisch aufgelöst).
+- Wählen Sie unter **Benutzer / Benutzergruppen** Benutzer und Benutzergruppen aus (die Gruppenmitgliedschaft wird automatisch aufgelöst).
 
 [![Die Benutzer- und Benutzergruppen-Bedingung](../../../img/screenshots/flows/condition-user.png)](../../../img/screenshots/flows/condition-user.png)
 **Benutzer- / Benutzergruppen-Bedingung:** grenzt ein, wer den Flow auslösen darf.

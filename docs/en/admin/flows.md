@@ -1,7 +1,5 @@
 # Flows add-on
 
-<!-- REVIEW (`cpm358`, 2026-12-10): not verifiable in round 2. The Flows add-on is not installed on the documentation instance (`GET /api/v2/addon` lists only the DMS add-on), and the current source of the add-on is not available on this host. Checked against `4.0.0-rc.5`: the Rights page has a topic **Add-ons** for add-on rights (`rights.topic.addons`), `docu:addons:register` has the option `--force`. Everything else is unchanged. -->
-
 The Flows add-on automates repetitive tasks in i-doit up with triggers, conditions, and actions.
 This page describes how the add-on works, where it appears in i-doit up, and what to check when something does not work.
 For the user view, see [Flows](../user/flows.md).
@@ -30,8 +28,7 @@ After the add-on is registered:
 - The rights **Manage Flows** and **Select Flow Operator** appear in the add-on rights.
 - The **Flows** widget appears on objects for flows with a button trigger.
 
-The names of the menu entries and rights are English, also on a German user interface.
-The add-on itself follows the i-doit up language.
+The add-on follows the i-doit up language.
 
 ## Before users start
 

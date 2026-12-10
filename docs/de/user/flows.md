@@ -1,6 +1,6 @@
 # Flows
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): linke Leiste, Werkzeugleiste, Filter, Spalten, Seitengrößen und der leere Zustand stimmen. Ohne Flow nicht prüfbar: die Zeilenaktionen (Öffnen, Aktivieren, Deaktivieren, Weitere Aktionen mit Bearbeiten, Duplizieren, In Testmodus wechseln), die Sammelaktionen nach einer Auswahl, das Bearbeiten der Flow-Gruppen in der Tabelle und die Gruppen-Symbole in der linken Leiste. Ein Bild der Übersicht mit Beispiel-Flows braucht einen angelegten Flow. -->
 
 Das Add-on Flows automatisiert wiederkehrende Aufgaben in i-doit up.
 Ein Flow reagiert auf einen Auslöser, zum Beispiel einen Button an einem Objekt, einen Zeitplan oder eine Änderung in der CMDB, und führt dann eine oder mehrere Aktionen aus, zum Beispiel ein Objekt erstellen oder eine E-Mail senden.
@@ -52,14 +52,15 @@ Sie können einen Link auf die Übersicht, eine Flow-Gruppe, die Logs oder einen
 
 ## Flows-Übersicht
 
-Die Übersicht listet Ihre Flows mit diesen Spalten: **Name**, **Beschreibung**, **Status**, **Erstellt am**, **Erstellt von**, **Letzte Ausführung**, **Auslöser** und **Flow-Gruppen**.
+Die Übersicht listet Ihre Flows mit diesen Spalten: **Name**, **Beschreibung**, **Status**, **Erstellt am**, **Erstellt von**, **Letzte Ausführung**, **Auslösertyp**, **Auslöserdetails** und **Flow-Gruppen**.
+Solange es keine Flows gibt, zeigt die Tabelle „Noch keine Flows vorhanden. Klicken Sie auf Flow hinzufügen, um Ihre erste Automatisierung zu erstellen.“
 
 - **Status** ist grün für **Aktiv**, gelb für **Testmodus** und rot für **Inaktiv**.
 - **Letzte Ausführung** zeigt, wann der Flow zuletzt lief.
     Ein Symbol neben der Zeit öffnet den passenden Log-Eintrag.
 - **Flow-Gruppen** bearbeiten Sie direkt in der Tabelle: Klicken Sie in die Zelle, wählen oder erstellen Sie Gruppen und bestätigen Sie mit dem Häkchen.
 
-Über der Tabelle bietet eine Filterleiste ein Suchfeld und die Filter **Status**, **Auslösertyp** und **Erstellt von**.
+Über der Tabelle bietet eine Filterleiste ein Suchfeld und die Filter **Status** (**Aktiv**, **Testmodus**, **Inaktiv**), **Auslösertyp** und **Erstellt von**.
 Alle Filter müssen zutreffen.
 **Filter zurücksetzen** setzt sie zurück.
 Die Übersicht behält Filter und Sortierung, solange Sie in derselben Sitzung zwischen den Ansichten wechseln.

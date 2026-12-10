@@ -7,7 +7,7 @@ render_macros: false
 
 # End-to-end example
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10): the steps up to the dialogs match. Not verifiable without a created and activated flow: steps 4 and 5 and both screenshots, which are still from the previous version. -->
 
 This chapter walks through a complete flow, from creation to a logged execution.
 

@@ -7,7 +7,7 @@ render_macros: false
 
 # Durchgängiges Beispiel
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026): die Schritte bis zu den Dialogen stimmen. Ohne angelegten und aktivierten Flow nicht prüfbar: Schritt 4 und 5 und beide Bilder, die noch aus der Vorgängerversion stammen. -->
 
 Dieses Kapitel führt einen vollständigen Flow von der Anlage bis zur protokollierten Ausführung durch.
 
@@ -60,7 +60,7 @@ Jeder Lauf wird unter **Logs** mit Zeitpunkt, Status (Erfolg, übersprungen oder
 festgehalten.
 
 !!! note
-    Aktionen, die die CMDB verändern (Objekt anlegen, aktualisieren oder einstufen), laufen als _Flow-User_.
+    Aktionen, die die CMDB verändern (Objekt erstellen, aktualisieren oder einstufen), laufen als _Flow-User_.
     Damit sie greifen, benötigt dieser einmalig die nötigen Objektrechte (Opt-in unter **Flow-Users**).
     Webhook- und E-Mail-Aktionen wie oben benötigen keine CMDB-Schreibrechte.
 

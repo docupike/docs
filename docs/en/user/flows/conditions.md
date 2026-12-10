@@ -1,6 +1,6 @@
 # Conditions
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): the three condition forms match. Not verifiable without a flow with a button trigger: the effect of conditions on the button (hidden, disabled, tooltip text). -->
 
 Conditions limit when a flow runs.
 They are optional.
@@ -20,8 +20,16 @@ To add a condition, open the flow and click **Add condition**.
 
 **Object-based**
 
-The flow only runs when the trigger object matches the rules you build under **Restrict to objects matching:**, for example a certain CMDB status.
+The flow only runs when the trigger object matches the rules you build under **Restrict to objects matching:**, for example a certain lifecycle stage.
 i-doit up checks the rules against the trigger object.
+
+1. Click **Add filter**.
+2. Select the attribute, for example **General → Lifecycle stage**.
+    The list shows the categories with the number of their attributes; the search field finds attributes by name.
+3. Choose the **Operator**: **is**, **like**, **is not**, **in list**, or **not in list**.
+4. Choose or enter the **Value**, for example **In operation**.
+
+Several filters are combined with **And**.
 
 **Time-based**
 

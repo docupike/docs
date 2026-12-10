@@ -31,12 +31,12 @@ Klicken Sie darauf, um einen anderen Mandanten zu suchen und zu ihm zu wechseln.
 
 ![Das geöffnete Menü Inventory mit den Einträgen Finder, Locations und Networks.](../../img/user/basics/top-bar-inventory.png)
 
-Läuft die Instanz mit der Variablen `DOCU_LEGACY_ADDONS_ENABLED`, enthält das Menü zusätzlich **Data Protection**, ein Alt-Add-on, siehe [Data Protection](../gdpr.md).
+Ist das Add-on Data protection installiert, enthält das Menü zusätzlich **Data protection**, siehe [Data Protection](../gdpr.md).
 
 ## Reporting
 
 **Berichte** öffnet ein Menü mit dem **Berichtsmanager**, siehe [Report Manager](../reporting/report-manager.md).
-Läuft die Instanz mit der Variablen `DOCU_LEGACY_ADDONS_ENABLED`, enthält das Menü zusätzlich **Documents Creator**, ein Alt-Add-on, siehe [Documents Creator](../documents-creator.md).
+Ist das Add-on Documents Creator installiert, enthält das Menü zusätzlich **Documents Creator**, siehe [Documents Creator](../documents-creator.md).
 
 ## Welten
 

@@ -1,6 +1,6 @@
 # Create and edit flows
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): the screen Create flow, the dialogs Add trigger, Add condition, Add action, and Flow Operator match. Not verifiable without a saved flow: the tabs Configuration, Logs, and History, the cards with Edit and Remove, the dialog after saving, activating, deactivating, and test mode. The screenshot of the flow screen is still from the previous version and needs a created flow. -->
 
 This page describes how to create a flow, how the flow screen is built, and how to switch a flow between the states **Active**, **Test mode**, and **Inactive**.
 For the parts of a flow, see [Triggers](triggers.md), [Conditions](conditions.md), and [Actions and placeholders](actions.md).
@@ -27,10 +27,12 @@ To change this, see [Flow Operator](#flow-operator).
 
 **Open** in the overview and **Edit** in the **More actions** menu both open the same screen.
 There is no separate edit page.
+For a new flow, the screen is called **Create flow** and has only the **Save** button at the top.
 
 - On the left, the flow settings: **Name**, **Flow groups**, **Description**, **Flow Operator**, and **Created by**.
 - At the top, the status of the flow and the buttons to change it.
 - On the right, the tabs **Configuration**, **Logs**, and **History**.
+    A new flow shows only the configuration until it is saved.
     **Configuration** shows the flow as **Trigger → Conditions → Action → End**.
     **Logs** and **History** show the runs and changes of this flow only, see [Logs and history](logs-history.md).
 
@@ -56,7 +58,7 @@ A message tells you about this.
 
 The Flow Operator is the user a flow runs as.
 The actions of the flow use the permissions of this user.
-To change it, click the edit button next to **Flow Operator** and choose one of these options:
+To change it, click the edit button next to **Flow Operator** (**Edit Flow Operator**) and choose one of these options:
 
 - **Default flow user**: the service user "Flows" that the add-on creates automatically.
     This is the default for new flows.

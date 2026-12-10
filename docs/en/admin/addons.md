@@ -14,9 +14,9 @@ See [Rights and permissions](rights-and-permissions.md).
 
 Open **Settings** from the user menu (top right) and go to **Administration > Add-on management**.
 
-![The Add-on management page in the settings of i-doit up. The table has the columns "Add-on", "Description", "Status", and "Action". It lists the DMS Add-on by i-doit with the hint "Not in subscription", the status "Enabled", and the button "Disable". Above the table is the button "Refresh".](../img/admin/addon-management.png)
+![The Add-on management page in the settings of i-doit up. The table has the columns "Add-on", "Description", "Status", and "Action". It lists the DMS Add-on and Flows by i-doit and the suite plus Add-on by synetics, each with the status "Enabled" and the button "Disable". Above the table is the button "Refresh".](../img/admin/addon-management.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): screenshot from the documentation instance (2026-12-09). It shows the hint "Not in subscription" next to the DMS add-on, which this page no longer describes. Take it again once the add-ons Suite+, servereye, and Flows are installed on the instance. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): screenshot retaken on the documentation instance (2026-12-10) with the add-ons DMS, Flows, and suite plus. Next to each add-on it shows the hint "Not in subscription" from the licensing of the instance, which this page does not describe; retake it on an instance with a matching license if the hint must not be visible. -->
 
 The table lists the add-ons of the instance:
 
@@ -47,7 +47,7 @@ The change is visible without reloading the page.
 ## Add-on rights
 
 Add-ons control access to their features with the standard rights system.
-After installation, the rights of an add-on appear on the **Rights** page in the group **Add-on rights**, with one entry per add-on, for example **DMS Add-on** with the right **Access DMS**.
+After installation, the rights of an add-on appear on the **Rights** page in the group **Add-on rights**, with one entry per add-on, for example **DMS Add-on** with the right **Access DMS**, **Flows** with **Manage Flows** and **Select Flow Operator**, or **suite plus Add-on** with **Manage settings**.
 Assign them to users, groups, or roles the same way as other rights.
 See [Rights and permissions](rights-and-permissions.md).
 

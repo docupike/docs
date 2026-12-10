@@ -1,6 +1,6 @@
 # Suite+ bridge
 
-<!-- REVIEW (`cpm358`, 2026-12-10): not verifiable in round 2. The Suite+ bridge add-on is not installed on the documentation instance (`GET /api/v2/addon` lists only the DMS add-on), and its source is not part of `4.0.0-rc.5`. The core only contains the translation keys `suite-plus.category.*` (categories Services, Components, Hardware details, Suite Software), which this page does not mention. Statements below are unchanged from the previous version and need a check on an instance with the bridge. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): checked on the documentation instance with the suite plus Add-on (2026-12-10; connected to a Suite+ instance, no object synchronized yet): menu entry, settings page, right, categories, and the widget for an object without counterpart match. Not verifiable there: the jump with Open in Suite+, single sign-on, the sync directions, the locale of embedded data, and the Suite+ side. The screenshots suite-plus-widget.png and suite-plus-widget-pane.png are still from the previous version and need an object with a Suite+ counterpart. -->
 
 The **Suite+ bridge** keeps the objects in i-doit up and the assets in **Suite+**, the separate GRC product by i-doit GmbH, in step.
 Once the bridge is connected for your tenant, objects you create in i-doit up appear as assets in Suite+ and assets you create in Suite+ appear as i-doit up objects, so the same items do not need to be maintained in two places.
@@ -32,28 +32,34 @@ At the bottom of the left sidebar, below *Administration*: sits the **Suite+** g
 
 Like every other settings surface, the page is scoped to the active tenant, see [Switch between tenants](../user/basics/tenant-switcher.md).
 
+## Required right
+
+To open the page you need the right **Manage settings** of the add-on.
+On the **Rights** page, it is in the group **Add-on rights** under **suite plus Add-on**, the name of the bridge in i-doit up.
+The same name appears on the [Add-on management](addons.md) page.
+See [Rights and permissions](rights-and-permissions.md).
+
 ## Settings page layout
 
-![Suite+ settings page with the heading "Settings of i-doit up to Suite+" and a one-row table: the Actions cell holds a small Sync icon button, the Company cell shows the tenant name "CareBears Inc." next to a green vertical status bar.](../img/admin/suite-plus-settings.png)
+![Suite+ settings page with the heading "Settings of i-doit up ↔ Suite+" and a one-row table: the Actions cell holds a disabled Sync icon button, the Company cell shows the company name "Stadtwerke Musterstadt GmbH" next to a green vertical status bar.](../img/admin/suite-plus-settings.png)
 
-The page is a single table.
+The page is a single table with one row per company of the connected Suite+ instance.
 
 | Column | Notes |
 |---|---|
-| **Actions** | A **Sync** icon button per row, see *Sync* below. |
-| **Company** | The tenant the row represents. A vertical color bar on the left shows the latest bridge state: **green** means *connected and the last sync succeeded*. |
-
-A third, intentionally empty column is reserved for additional indicators.
+| **Actions** | The **Sync** icon button of the row, see *Sync* below. |
+| **Company** | The name of the company. A vertical color bar on the left shows whether the company is linked with an i-doit up tenant: **green** means linked, **red** means not linked yet. |
 
 ## Sync
-
-<!-- REVIEW (`cpm358`, 2026-12-10): expected behavior open (Sollverhalten offen): whether the Sync button starts a manual sync. In the version described before, it was always disabled (see the findings). -->
 
 Day-to-day sync runs entirely on webhooks:
 
 - every object **create**, **title change**, and **delete** in i-doit up is forwarded to Suite+,
 - every asset created or deleted in Suite+ is forwarded to i-doit up,
 - user and tenant create / update / delete events flow both ways (registered when the bridge add-on is installed).
+
+The **Sync** button in the row of a company links a company that is not linked yet (red bar) with i-doit up.
+For a linked company (green bar), the button is disabled.
 
 So once the bridge is connected, you should not need a manual sync.
 If your tenant ever drifts out of step, contact the i-doit support at [help@i-doit.com](mailto:help@i-doit.com).
@@ -70,7 +76,8 @@ When no Suite+ asset is mapped yet (for example because the object was created b
 
 ![Suite plus widget on an object that has no Suite+ counterpart, with the heading "suite plus" and the placeholder line "Object is not available in Suite+".](../img/admin/suite-plus-widget-unmapped.png)
 
-The widget sits at the top of the right *Widgets* pane on the object detail page, ahead of the default *Information* and *History* widgets:
+The widget appears in the right *Widgets* pane of the object detail page, together with the other widgets such as *Information* and *History*.
+You can move it like any other widget, see [Object details page](../user/basics/object-details.md):
 
 ![Right-side Widgets pane on an object that has a Suite+ counterpart: the "Widgets (3)" header is followed by the suite plus widget with its Open in Suite+ button, the Information widget with Name and Class, and the History widget with the most recent change.](../img/admin/suite-plus-widget-pane.png)
 
@@ -107,10 +114,17 @@ The user-create webhook (registered when the bridge is installed) keeps Suite+ i
 When a Suite+ user views embedded i-doit up data on a Suite+ asset detail page, the i-doit up content is rendered in the user's Suite+ language.
 The bridge passes the locale (for example `_locale=de` or `_locale=en`) on every data fetch, see [Profile](../user/basics/profile.md) for where the i-doit up language preference lives.
 
+## Categories of the bridge
+
+The bridge adds its own categories for data from Suite+.
+They appear in the settings under **CMDB Configuration → Categories** in the group **Suite+**, for example **Components**, **Services**, **Suite Software**, and **Hardware details**.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): expected behavior open (Sollverhalten offen): the titles of the categories for supplier details, job description details, information details, organizational unit details, and AKV details. On the instance, they show translation keys instead of titles (see the findings). -->
+
 ## When the Suite+ entry is hidden
 
-The *Suite+* sidebar group is contributed by the bridge add-on and is only visible on tenants for which the bridge is set up.
-If your tenant does not show the group, the URL above returns a *Page not found*: see [Empty states](../user/basics/empty-states.md).
+The *Suite+* sidebar group is contributed by the bridge add-on.
+It is visible when the add-on is enabled on the [Add-on management](addons.md) page and you have the right **Manage settings**.
 The underlying connection (endpoint URL, credentials) is *not* configured from this page.
 
 ## Further readings

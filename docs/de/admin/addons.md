@@ -14,9 +14,9 @@ Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Administration > Add-on-Verwaltung**.
 
-![Die Seite Add-on-Verwaltung in den Einstellungen von i-doit up. Die Tabelle hat die Spalten „Add-on“, „Description“, „Status“ und „Action“. Sie enthält das DMS Add-on von i-doit mit dem Hinweis „Not in subscription“, dem Status „Enabled“ und dem Button „Disable“. Über der Tabelle steht der Button „Refresh“.](../img/admin/addon-management.png)
+![Die Seite Add-on-Verwaltung in den Einstellungen von i-doit up. Die Tabelle hat die Spalten „Add-on“, „Description“, „Status“ und „Action“. Sie enthält das DMS Add-on und Flows von i-doit sowie das suite plus Add-on von synetics, jeweils mit dem Status „Enabled“ und dem Button „Disable“. Über der Tabelle steht der Button „Refresh“.](../img/admin/addon-management.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Screenshot von der Doku-Instanz (09.12.2026). Er zeigt neben dem DMS-Add-on den Hinweis „Not in subscription“, den diese Seite nicht mehr beschreibt. Neu aufnehmen, sobald die Add-ons Suite+, servereye und Flows auf der Instanz installiert sind. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Screenshot auf der Doku-Instanz neu aufgenommen (10.12.2026) mit den Add-ons DMS, Flows und suite plus. Er zeigt neben jedem Add-on den Hinweis „Not in subscription“ aus der Lizenzierung der Instanz, den diese Seite nicht beschreibt; auf einer Instanz mit passender Lizenz neu aufnehmen, falls der Hinweis nicht sichtbar sein darf. -->
 
 Die Tabelle listet die Add-ons der Instanz:
 
@@ -47,7 +47,7 @@ Die Änderung ist ohne Neuladen der Seite sichtbar.
 ## Rechte von Add-ons
 
 Add-ons steuern den Zugriff auf ihre Funktionen mit dem normalen Rechtesystem.
-Nach der Installation erscheinen die Rechte eines Add-ons auf der Seite **Rechte** in der Gruppe **Add-on-Rechte**, mit einem Eintrag je Add-on, zum Beispiel **DMS Add-on** mit dem Recht **Access DMS**.
+Nach der Installation erscheinen die Rechte eines Add-ons auf der Seite **Rechte** in der Gruppe **Add-on-Rechte**, mit einem Eintrag je Add-on, zum Beispiel **DMS Add-on** mit dem Recht **Access DMS**, **Flows** mit **Manage Flows** und **Select Flow Operator** oder **suite plus Add-on** mit **Manage settings**.
 Vergeben Sie sie an Benutzer, Gruppen oder Rollen wie andere Rechte.
 Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 

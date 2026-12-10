@@ -1,6 +1,6 @@
 # Logs und Verlauf
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): die Ansichten Logs und Verlauf mit Filtern und Spalten stimmen. Ohne Läufe und Änderungen nicht prüfbar: die Detailansicht eines Log-Eintrags, die Details einer Änderung und verzögerte Läufe. Beide Bilder stammen noch aus der Vorgängerversion und brauchen einen angelegten Flow. -->
 
 Flows hält jede Ausführung eines Flows in den **Logs** fest und jede Änderung an einem Flow im **Verlauf**.
 Diese Seite beschreibt beide Ansichten.
@@ -18,7 +18,8 @@ Der Status einer Ausführung ist einer dieser Werte:
 
 Ausführungen im Testmodus beschreiben, was passiert wäre, zum Beispiel, dass ein Objekt erstellt worden wäre.
 
-Die Filterleiste bietet ein Suchfeld und Filter für **Status**, **Aktion**, **Ausgelöst am** (heute, diese Woche, dieser Monat oder ein Zeitraum), **Flow**, **Ausgelöst von**, **Auslöser** und **Details**.
+Die Filterleiste bietet ein Suchfeld und Filter für **Status**, **Aktion**, **Ausgelöst am** (**Gesamter Zeitraum**, **Heute**, **Diese Woche**, **Dieser Monat** oder **Benutzerdefinierter Zeitraum**), **Flow**, **Ausgelöst von**, **Auslöser** und **Details**.
+Solange kein Flow gelaufen ist, zeigt die Liste „Noch keine Ausführungen. Flows zeichnen ihre Ausführungen hier auf.“
 Die Filter der Logs werden zurückgesetzt, wenn Sie die Ansicht verlassen.
 
 **Öffnen** (→) in einer Zeile öffnet den Log-Eintrag rechts.
@@ -53,7 +54,7 @@ Jeder Eintrag zeigt Datum und Uhrzeit, die Art der Änderung, den Flow, **Geänd
 
 Der Verlauf bleibt erhalten, wenn ein Flow gelöscht wird.
 
-Die Filterleiste bietet ein Suchfeld und Filter für die Art der Änderung, **Datum**, **Flow**, **Geändert von**, Flow-Gruppe und Flow Operator.
+Die Filterleiste bietet ein Suchfeld und Filter für **Aktion** (die Art der Änderung), **Datum**, **Flow**, **Geändert von**, **Flow-Gruppe** und **Flow Operator**.
 
 Um die Änderungen eines einzelnen Flows zu sehen, öffnen Sie den Flow und wählen Sie den Reiter **Verlauf**.
 

@@ -1,6 +1,6 @@
 # Suite+ Bridge
 
-<!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar. Das Add-on Suite+ Bridge ist auf der Doku-Instanz nicht installiert (`GET /api/v2/addon` listet nur das DMS-Add-on), und sein Quelltext ist nicht Teil von `4.0.0-rc.5`. Der Kern enthält nur die Übersetzungsschlüssel `suite-plus.category.*` (Kategorien Services, Components, Hardware details, Suite Software), die diese Seite nicht erwähnt. Die Aussagen unten sind gegenüber der vorigen Fassung unverändert und müssen auf einer Instanz mit Bridge geprüft werden. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): geprüft auf der Doku-Instanz mit dem suite plus Add-on (10.12.2026; mit einer Suite+-Instanz verbunden, noch kein Objekt synchronisiert): Menüeintrag, Einstellungsseite, Recht, Kategorien und das Widget für ein Objekt ohne Gegenstück stimmen. Dort nicht prüfbar: der Sprung mit In Suite+ öffnen, Single Sign-on, die Sync-Richtungen, die Sprache eingebetteter Daten und die Suite+-Seite. Die Bilder suite-plus-widget.png und suite-plus-widget-pane.png stammen noch aus der Vorgängerversion und brauchen ein Objekt mit Suite+-Gegenstück. -->
 
 Die **Suite+ Bridge** hält Objekte in i-doit up und Assets in **Suite+** (dem separaten GRC-Produkt von i-doit GmbH) synchron.
 Sobald die Bridge für Ihren Mandanten eingerichtet ist, erscheinen Objekte, die Sie in i-doit up anlegen, als Assets in Suite+, und Assets, die Sie in Suite+ anlegen, erscheinen als i-doit-up-Objekte.
@@ -30,32 +30,38 @@ Die Liste oben beschreibt den für den Benutzer sichtbaren Vertrag.
 ## Wo Sie die Seite finden
 
 Öffnen Sie das [Benutzermenü](../user/basics/user-menu.md) (Avatar oben rechts) → **Einstellungen**.
-Am unteren Ende der linken Seitenleiste, unterhalb von *Verwaltung*, finden Sie die Gruppe **Suite+** mit dem einzigen Eintrag **Einstellungen**.
+Am unteren Ende der linken Seitenleiste, unterhalb von *Administration*, finden Sie die Gruppe **Suite+** mit dem einzigen Eintrag **Einstellungen**.
 
 Wie jede andere Einstellungsoberfläche bezieht sich auch diese Seite auf den aktiven Mandanten; siehe [Mandant wechseln](../user/basics/tenant-switcher.md).
 
+## Erforderliches Recht
+
+Um die Seite zu öffnen, brauchen Sie das Recht **Manage settings** des Add-ons.
+Auf der Seite **Rechte** steht es in der Gruppe **Add-on-Rechte** unter **suite plus Add-on**, dem Namen der Bridge in i-doit up.
+Denselben Namen zeigt die Seite [Add-on-Verwaltung](addons.md).
+Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
+
 ## Layout der Einstellungsseite
 
-![Suite+-Einstellungsseite mit der Überschrift "Einstellungen von i-doit up <-> Suite+" und einer einzeiligen Tabelle: in der Spalte "Aktionen" steht ein kleiner Sync-Button, in der Spalte "Unternehmen" der Mandantenname "CareBears Inc." neben einem grünen vertikalen Statusbalken.](../img/admin/suite-plus-settings.png)
+![Suite+-Einstellungsseite mit der Überschrift "Settings of i-doit up ↔ Suite+" und einer einzeiligen Tabelle: in der Spalte "Actions" steht ein deaktivierter Sync-Button, in der Spalte "Company" der Unternehmensname "Stadtwerke Musterstadt GmbH" neben einem grünen vertikalen Statusbalken.](../img/admin/suite-plus-settings.png)
 
-Die Seite besteht aus einer einzigen Tabelle.
+Die Seite besteht aus einer einzigen Tabelle mit einer Zeile je Unternehmen der verbundenen Suite+-Instanz.
 
 | Spalte | Anmerkungen |
 |---|---|
-| **Aktionen** | Pro Zeile ein **Sync**-Symbol, siehe *Sync* weiter unten. |
-| **Unternehmen** | Der Mandant, den die Zeile repräsentiert. Ein vertikaler Farbbalken links zeigt den Bridge-Status an: **grün** bedeutet *verbunden und letzter Sync erfolgreich*. |
-
-Eine dritte, bewusst leere Spalte ist für zukünftige Indikatoren reserviert.
+| **Aktionen** | Der **Sync**-Button der Zeile, siehe *Sync* weiter unten. |
+| **Unternehmen** | Der Name des Unternehmens. Ein vertikaler Farbbalken links zeigt, ob das Unternehmen mit einem Mandanten in i-doit up verknüpft ist: **grün** bedeutet verknüpft, **rot** noch nicht verknüpft. |
 
 ## Sync
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: ob der Button Sync einen manuellen Sync startet. In der bisher beschriebenen Version war er immer deaktiviert (siehe Befunde). -->
 
 Der Sync läuft im Tagesbetrieb komplett über Webhooks:
 
 - jede **Anlage**, **Titeländerung** und **Löschung** eines Objekts in i-doit up wird an Suite+ weitergereicht,
 - jedes in Suite+ angelegte oder gelöschte Asset wird an i-doit up weitergereicht,
 - Anlage, Änderung und Löschung von Benutzern und Mandanten fließen in beide Richtungen (die zugehörigen Webhooks werden bei der Installation des Bridge-Add-ons registriert).
+
+Der Button **Sync** in der Zeile eines Unternehmens verknüpft ein noch nicht verknüpftes Unternehmen (roter Balken) mit i-doit up.
+Bei einem verknüpften Unternehmen (grüner Balken) ist der Button deaktiviert.
 
 Solange die Bridge verbunden ist, sollten Sie nie manuell synchronisieren müssen.
 Sollte Ihr Mandant trotzdem aus dem Tritt geraten, wenden Sie sich an den i-doit-Support unter [help@i-doit.com](mailto:help@i-doit.com).
@@ -68,11 +74,12 @@ Existiert in Suite+ ein passendes Asset, zeigt das Widget den Button **In Suite+
 
 ![Suite+-Widget auf einer Objektdetailseite, mit der Überschrift "suite plus" und einem primären Button "In Suite+ öffnen".](../img/admin/suite-plus-widget.png)
 
-Ist noch kein Suite+-Asset zugeordnet (zum Beispiel weil das Objekt vor dem Verbinden der Bridge entstand und sein Create-Webhook nie gefeuert hat), zeigt das Widget stattdessen den Hinweis *Object is not available in Suite+*.
+Ist noch kein Suite+-Asset zugeordnet (zum Beispiel weil das Objekt vor dem Verbinden der Bridge entstand und sein Create-Webhook nie gefeuert hat), zeigt das Widget stattdessen den Hinweis, dass das Objekt in Suite+ nicht verfügbar ist.
 
 ![Suite+-Widget auf einem Objekt ohne Suite+-Pendant, mit der Überschrift "suite plus" und der Platzhalter-Zeile "Object is not available in Suite+".](../img/admin/suite-plus-widget-unmapped.png)
 
-Das Widget sitzt im rechten *Widgets*-Bereich der Objektdetailseite ganz oben, vor den Standard-Widgets *Information* und *History*:
+Das Widget erscheint im rechten *Widgets*-Bereich der Objektdetailseite zusammen mit den anderen Widgets wie *Information* und *Verlauf*.
+Sie können es wie jedes andere Widget verschieben, siehe [Objektdetailseite](../user/basics/object-details.md):
 
 ![Rechter Widgets-Bereich auf einem Objekt mit Suite+-Pendant: unter der Überschrift "Widgets (3)" folgen das Suite+-Widget mit dem Button "In Suite+ öffnen", das Information-Widget mit Name und Klasse und das History-Widget mit der letzten Änderung.](../img/admin/suite-plus-widget-pane.png)
 
@@ -109,10 +116,17 @@ Der user-create-Webhook (registriert bei Installation der Bridge) hält Suite+ f
 Wenn ein Suite+-Benutzer eingebettete i-doit-up-Daten auf einer Suite+-Asset-Detailseite ansieht, wird der i-doit-up-Inhalt in der Suite+-Sprache des Benutzers gerendert.
 Die Bridge übergibt bei jedem Datenabruf das Locale (zum Beispiel `_locale=de` oder `_locale=en`); unter [Profil](../user/basics/profile.md) finden Sie, wo die i-doit-up-Spracheinstellung lebt.
 
+## Kategorien der Bridge
+
+Die Bridge bringt eigene Kategorien für Daten aus Suite+ mit.
+Sie stehen in den Einstellungen unter **CMDB-Konfiguration → Kategorien** in der Gruppe **Suite+**, zum Beispiel **Komponenten**, **Dienstleistungen**, **Suite-Software** und **Hardwaredetails**.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Sollverhalten offen: die Titel der Kategorien für Lieferantendetails, Stellenbeschreibungsdetails, Informationsdetails, Details zur Organisationseinheit und AKV-Details. Auf der Instanz zeigen sie Übersetzungsschlüssel statt Titeln (siehe Befunde). -->
+
 ## Wenn der Suite+-Eintrag fehlt
 
-Die Sidebar-Gruppe *Suite+* wird vom Bridge-Add-on beigesteuert und ist nur auf Mandanten sichtbar, für die die Bridge eingerichtet ist.
-Zeigt Ihr Mandant die Gruppe nicht, liefert die URL oben *Page not found*; siehe [Leere Zustände](../user/basics/empty-states.md).
+Die Gruppe *Suite+* in der Seitenleiste kommt vom Bridge-Add-on.
+Sie ist sichtbar, wenn das Add-on auf der Seite [Add-on-Verwaltung](addons.md) aktiviert ist und Sie das Recht **Manage settings** haben.
 Die zugrunde liegende Verbindung (Endpunkt-URL, Credentials) wird *nicht* von dieser Seite aus konfiguriert.
 
 ## Siehe auch

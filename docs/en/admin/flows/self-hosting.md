@@ -4,7 +4,7 @@ render_macros: false
 
 # Run Flows yourself
 
-<!-- REVIEW (`cpm358`, 2026-12-10): the add-on side (Docker stack, environment variables) is not verifiable, because the source of the add-on is not available on this host. Corrected against `4.0.0-rc.5` (`AddonBundle/Command/UnregisterAddonCommand.php`): `docu:addons:unregister` requires the ID of the add-on. The ID `i-doit.flows` is derived from vendor and identifier as in `GET /api/v2/addon` (`i-doit.dms`); check it with `bin/console docu:addons:list`. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): the add-on side (Docker stack, environment variables, `docker/.env`) is still not verifiable, because the current source of the add-on is not available on this host. Checked on the documentation instance (Flows add-on registered, 2026-12-10): `GET /api/v2/addon` lists the add-on with the ID `i-doit.flows`, which `docu:addons:unregister` expects (`AddonBundle/Command/UnregisterAddonCommand.php`); the add-on service listens on port 3000. -->
 
 This page describes how to run the Flows add-on as a Docker container stack and register it with i-doit up.
 It also lists the settings of the add-on service.

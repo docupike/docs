@@ -1,6 +1,6 @@
 # Triggers
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): the four trigger forms match. Not verifiable without a flow with a button trigger: the Flows widget with buttons, the confirmation dialog, and button groups. Their screenshots are still from the previous version. -->
 
 The trigger decides when a flow starts.
 Every flow has exactly one trigger.
@@ -84,15 +84,16 @@ Without a group icon, the group button shows a play icon.
 
 A time-based trigger starts the flow on a schedule.
 
-- **Date of first execution** and **Time of execution**: when the flow runs first.
+- **Date of first execution** and **Time of execution** under **Start execution**: when the flow runs first.
 - **Don't repeat**: the flow runs once.
-- **Repeats every**: the flow repeats every *n* days, weeks, months, or years.
-    For weeks, **Repeat on** selects the weekdays.
+- **Repeats every**: the flow repeats every *n* days, weeks, months, or years (**Day**, **Week**, **Month**, **Year**).
+    For weeks, **Repeat on** selects the weekdays; at least one weekday is required.
 
 ## Object event
 
-An object event trigger starts the flow when an object changes anywhere in i-doit up.
-Choose the event: **Created**, **Updated**, **Deleted**, **Archived**, or **Restored**.
+An object event trigger starts the flow when an object changes in the user interface of i-doit up.
+Changes made by imports or through the API do not start the flow.
+Choose the event under **Object event**: **Created**, **Updated**, **Deleted**, **Archived**, or **Restored**.
 The object of the event is the object the flow acts on.
 
 Under **Add event to**, choose which objects the trigger listens to:

@@ -4,7 +4,7 @@ render_macros: false
 
 # Actions and placeholders
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): the five action forms, the attribute picker, and Insert variable match. Not verified: how a run writes single-value and multi-value categories, the placeholders in text values of Update object, and file and image fields. -->
 
 Actions are what a flow does.
 A flow needs at least one action.
@@ -83,11 +83,13 @@ There are no mail settings in the flow.
 **Add attributes** opens the attribute picker:
 
 - The sidebar shows **Selected attributes**, **All attributes**, and all categories with the number of their attributes.
+- **Search attributes** finds attributes by name.
 - The class filter at the top limits the categories to one object class.
     For **Create object**, it starts with the object class of the action.
     The filter only changes what you see, not the action.
 - Select attributes with the check boxes.
     **Select all** selects all attributes of a category.
+    **Reset** clears the selection.
 
 Only attributes a flow can write are listed.
 
@@ -125,7 +127,7 @@ Placeholders work in these fields:
 - **Subject** and **Body** of **Send e-mail**
 - **Body** of **Call API**
 
-Below each of these fields, **Insert variable** lists the placeholders.
+Below each of these fields, **Insert variable** lists the placeholders as **Object name**, **Object ID**, **Object link**, **User's name**, **User's e-mail**, **Counter**, **Date**, **Time**, and **Date & time**.
 Click a placeholder to insert it at the cursor position.
 **What do these mean?** explains each placeholder with an example.
 

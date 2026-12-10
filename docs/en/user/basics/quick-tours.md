@@ -42,7 +42,7 @@ The welcome page is shown only once per user.
 | **Documents Creator** | Pages of the add-on Documents Creator | *Create user-friendly documents*, *Design your documents*, *Send documents to audience* |
 | **Data Protection** | Pages of the add-on Data Protection | *GDPR compliant data privacy management* |
 
-The tours **Documents Creator** and **Data Protection** belong to legacy add-ons; they open only if the instance runs with the variable `DOCU_LEGACY_ADDONS_ENABLED`.
+The tours **Documents Creator** and **Data Protection** open on the pages of these add-ons, so they appear only if the add-on is installed.
 The Locations view, the Networks page and the worlds have no tour.
 
 ## Read a tour again: Explore guide

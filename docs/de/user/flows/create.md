@@ -1,6 +1,6 @@
 # Flows erstellen und bearbeiten
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): die Ansicht Flow erstellen und die Dialoge Auslöser hinzufügen, Bedingung hinzufügen, Aktion hinzufügen und Flow Operator stimmen. Ohne gespeicherten Flow nicht prüfbar: die Reiter Konfiguration, Logs und Verlauf, die Karten mit Bearbeiten und Entfernen, der Dialog nach dem Speichern, Aktivieren, Deaktivieren und Testmodus. Das Bild der Flow-Ansicht stammt noch aus der Vorgängerversion und braucht einen angelegten Flow. -->
 
 Diese Seite beschreibt, wie Sie einen Flow erstellen, wie die Flow-Ansicht aufgebaut ist und wie Sie einen Flow zwischen den Zuständen **Aktiv**, **Testmodus** und **Inaktiv** wechseln.
 Die Teile eines Flows beschreiben [Auslöser](triggers.md), [Bedingungen](conditions.md) und [Aktionen und Platzhalter](actions.md).
@@ -27,10 +27,12 @@ Wie Sie das ändern, steht unter [Flow Operator](#flow-operator).
 
 **Öffnen** in der Übersicht und **Bearbeiten** im Menü **Weitere Aktionen** öffnen dieselbe Ansicht.
 Eine eigene Bearbeitungsseite gibt es nicht.
+Für einen neuen Flow heißt die Ansicht **Flow erstellen** und hat oben nur den Button **Speichern**.
 
 - Links stehen die Einstellungen des Flows: **Name**, **Flow-Gruppen**, **Beschreibung**, **Flow Operator** und **Erstellt von**.
 - Oben stehen der Status des Flows und die Buttons, um ihn zu ändern.
 - Rechts stehen die Reiter **Konfiguration**, **Logs** und **Verlauf**.
+    Ein neuer Flow zeigt bis zum Speichern nur die Konfiguration.
     **Konfiguration** zeigt den Flow als **Auslöser → Bedingungen → Aktion → Ende**.
     **Logs** und **Verlauf** zeigen nur die Ausführungen und Änderungen dieses Flows, siehe [Logs und Verlauf](logs-history.md).
 
@@ -56,7 +58,7 @@ Ein Hinweis informiert Sie darüber.
 
 Der Flow Operator ist der Benutzer, als der ein Flow läuft.
 Die Aktionen des Flows nutzen die Berechtigungen dieses Benutzers.
-Um ihn zu ändern, klicken Sie auf den Bearbeiten-Button neben **Flow Operator** und wählen Sie eine dieser Optionen:
+Um ihn zu ändern, klicken Sie auf den Bearbeiten-Button neben **Flow Operator** (**Flow Operator bearbeiten**) und wählen Sie eine dieser Optionen:
 
 - **Standard-Flow-Benutzer**: der Servicebenutzer "Flows", den das Add-on automatisch anlegt.
     Neue Flows nutzen diese Option.

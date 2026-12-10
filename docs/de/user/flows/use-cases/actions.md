@@ -7,23 +7,21 @@ render_macros: false
 
 # Anwendungsfälle für Aktionen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
-
-Eine Aktion kann ein Objekt anlegen, aktualisieren oder einstufen, eine E-Mail senden oder eine externe API
+Eine Aktion kann ein Objekt erstellen, aktualisieren oder einstufen, eine E-Mail senden oder eine externe API
 aufrufen. Mehrere Aktionen laufen der Reihe nach. Die vollständige Referenz finden Sie unter
 [Auslöser, Bedingungen und Aktionen](../reference.md).
 
-## Objekt anlegen: ein Notebook mit sprechendem Namen
+## Objekt erstellen: ein Notebook mit sprechendem Namen
 
-**Szenario:** Der Button-Flow legt ein Notebook an, dessen Titel einen Zähler und das Auslöser-Objekt
+**Szenario:** Der Button-Flow erstellt ein Notebook des Objekttyps **Client**, dessen Titel einen Zähler und das Auslöser-Objekt
 enthält.
 
-- Wählen Sie die Aktion **Objekt anlegen** und die **Objektklasse** aus der durchsuchbaren Liste (jede Option zeigt ihr Typ-Icon).
+- Wählen Sie die Aktion **Objekt erstellen** und den **Objekttyp** aus der durchsuchbaren Liste, hier **Client**.
 - Setzen Sie den **Objekttitel** mit Platzhaltern, zum Beispiel `Notebook {{counter}} für {{object-name}}`.
 - Setzen Sie Felder über **Attribute hinzufügen** (der Attribut-Picker gruppiert sie nach Kategorie).
 
-[![Die Aktion Objekt anlegen mit Klasse, Titel und Attributen](../../../img/screenshots/flows/action-create.png)](../../../img/screenshots/flows/action-create.png)
-**Objekt anlegen:** Objektklasse, ein Titel mit Platzhaltern und die Attributauswahl.
+[![Die Aktion Objekt erstellen mit Objekttyp, Titel und Attributen](../../../img/screenshots/flows/action-create.png)](../../../img/screenshots/flows/action-create.png)
+**Objekt erstellen:** Objekttyp, ein Titel mit Platzhaltern und die Attributauswahl.
 
 ## Objekt aktualisieren: ein Prüfdatum stempeln
 
@@ -37,20 +35,20 @@ enthält.
 
 ## Objekt einstufen: ein ausgemustertes Gerät archivieren
 
-**Szenario:** Ein Button setzt ein ausgemustertes Gerät auf den Lifecycle-Zustand „archiviert“.
+**Szenario:** Ein Button setzt ein ausgemustertes Gerät auf den Lebenszyklus-Status „Archiviert“.
 
 - Wählen Sie die Aktion **Objekt einstufen** und das Ziel (Auslöser-Objekt oder ausgewählte Objekte).
-- Setzen Sie **Zustand setzen auf**, normal, archiviert oder gelöscht.
+- Setzen Sie **Status setzen auf**: **Normal**, **Archiviert** oder **Gelöscht**.
 
-[![Die Aktion Objekt einstufen mit dem Lifecycle-Zustand](../../../img/screenshots/flows/action-rank.png)](../../../img/screenshots/flows/action-rank.png)
-**Objekt einstufen:** der Lifecycle-Zustand (normal, archiviert oder gelöscht).
+[![Die Aktion Objekt einstufen mit dem Lebenszyklus-Status](../../../img/screenshots/flows/action-rank.png)](../../../img/screenshots/flows/action-rank.png)
+**Objekt einstufen:** der Lebenszyklus-Status (Normal, Archiviert oder Gelöscht).
 
 ## E-Mail senden: den Service-Desk benachrichtigen
 
 **Szenario:** Ein zeitbasierter Flow sendet eine formatierte Erinnerung.
 
-- Wählen Sie die Aktion **E-Mail senden** und setzen Sie **Empfänger** (kommagetrennt) und einen **Betreff** (beides Pflicht).
-- Schreiben Sie den **Text** im Markdown-Editor, links die Eingabe, rechts die Live-Vorschau. Betreff und Text akzeptieren Platzhalter.
+- Wählen Sie die Aktion **E-Mail senden** und setzen Sie **Empfänger (kommagetrennt)** und einen **Betreff** (beides Pflichtfelder).
+- Schreiben Sie den **Inhalt** im Markdown-Editor, links die Eingabe, rechts die Vorschau. Betreff und Inhalt akzeptieren Platzhalter.
 
 [![Die Aktion E-Mail senden mit Markdown-Editor und Vorschau](../../../img/screenshots/flows/action-email.png)](../../../img/screenshots/flows/action-email.png)
 **E-Mail senden:** Empfänger, Betreff und ein Markdown-Editor mit Vorschau.
@@ -64,7 +62,7 @@ enthält.
 **Szenario:** Ein neu angelegtes Objekt wird per HTTP-POST an ein anderes System gemeldet.
 
 - Wählen Sie die Aktion **API aufrufen** und setzen Sie die **Methode** (GET, POST, PUT, PATCH, DELETE) und die **URL**.
-- Füllen Sie den **Body** mit Platzhaltern, zum Beispiel `{"neu":"{{object-name}}","id":"{{object-id}}"}`. Ausgehende Aufrufe lassen sich über einen Proxy leiten.
+- Füllen Sie **Inhalt (optional)** mit Platzhaltern, zum Beispiel `{"neu":"{{object-name}}","id":"{{object-id}}"}`. Ausgehende Aufrufe lassen sich über einen Proxy leiten.
 
 [![Die Aktion API aufrufen mit Methode, URL und Body](../../../img/screenshots/flows/action-callapi.png)](../../../img/screenshots/flows/action-callapi.png)
 **API aufrufen:** die Methode, die URL und ein optionaler Body mit Platzhaltern.
