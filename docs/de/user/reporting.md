@@ -1,44 +1,99 @@
 ---
-title: Berichtsmanager
+title: Report Manager
 description: Berichte über Objekte
 lang: de
 ---
 
-# Berichtsmanager
+# Report Manager
 
-Mit einem Bericht können Sie Dokumentationsdaten gezielt filtern und zusammenfassen. Er ähnelt in vielerlei Hinsicht der [Such- und Filterfunktion des Finders](finder/search-filters-and-reports.md), bietet jedoch mehr Möglichkeiten, Bedingungen mit der formatierten Ausgabe zu kombinieren.
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 korrigiert aus dem Code von 4.0.0-rc.5 (`js/src/modules/Reports`, `js/src/filters/*.js`, `js/src/filters/Criteria/constants.js`, `modules.reports.*` in `l10n/static/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026; die Seite „Create Report“ und ihre Dialoge wurden geöffnet und abgebrochen, es wurde kein Bericht gespeichert). -->
 
-Der Report-Manager von i-doit up ist der einfache Weg, die richtigen Antworten zu finden. Filtere zuerst, welche Objekte im Bericht angezeigt werden sollen. Du kannst jedes Attribut für die Filterung verwenden. Als Ergebnis werden die gefilterten Objekte in Tabellenform verarbeitet, und es liegt an dir, zu definieren, welche Attribute in den Spalten angezeigt werden sollen.
+Ein Bericht stellt Dokumentationsdaten gezielt gefiltert zusammen.
+Er ähnelt der [Suche und den Filtern des Finders](finder/search-filters-and-reports.md), bietet aber mehr Operatoren, verknüpft Bedingungen mit _Und_ und _Oder_, lässt Sie die Spalten frei wählen und wird gespeichert, sodass Sie ihn jederzeit erneut ausführen können.
+Berichte werden beim Öffnen erzeugt und zeigen deshalb immer die aktuellen Daten.
 
-!!! tip "Ein Anwendungsbeispiel findest du [hier](usecases/reports.md)."
+Sie erstellen einen Bericht in zwei Schritten: Zuerst filtern Sie, welche Objekte enthalten sind, dann legen Sie fest, welche Attribute in den Spalten angezeigt werden.
+Wie Sie Berichte erstellen, ausführen, teilen und löschen, beschreibt [Report Manager](reporting/report-manager.md).
+
+!!! tip "Ein Anwendungsbeispiel finden Sie [hier](usecases/reports.md)."
+
+![Die Seite „Create Report“ mit den Buttons „Save“ und „Cancel“, den Feldern „Title“ (Pflichtfeld) und „Description“, dem Abschnitt „What objects should be included in your report?“ mit dem Hinweis „No filters selected“, dem Feld „Quick filter“, einer Bedingungszeile mit „And“, „Add attribute“ und „Select operator“, dem Button „Add filter“ und dem Abschnitt „What attributes should be shown in your report?“ mit der Spalte „General -> Name“ und dem Button „Add attribute“.](../img/user/reporting/create-report.png)
+
+## Objekte: Filter
+
+Der Abschnitt **Welche Objekte sollen in Ihren Bericht aufgenommen werden?** legt fest, welche Objekte der Bericht enthält.
+Ohne Filter besagt der Hinweis _Keine Filter ausgewählt_, dass alle verfügbaren Objekte im Bericht angezeigt werden.
+
+Ein Filter besteht immer aus einem Attribut, einem Operator und einem Wert.
+
+- **Filter hinzufügen** öffnet den Dialog **Filter hinzufügen**: Wählen Sie unter **Kategorie** eine Kategorie, dann ein Attribut, dann den **Operator** und den Wert, und klicken Sie auf **Speichern**.
+    Das Suchfeld **Nach Attributen suchen** findet Attribute nach Namen.
+- **Schnellfilter** (_Geben Sie ein, um nach verfügbaren Filtern zu suchen_) fügt einen Filter hinzu, wenn Sie den Namen des Attributs eintippen.
+- In der Bedingungszeile verknüpft das erste Feld den Filter mit den vorherigen: **Und** oder **Oder**.
+- Filter lassen sich zu Bedingungsblöcken und Bedingungsgruppen zusammenfassen (**Block hinzufügen**, **Gruppe hinzufügen**, beschriftet mit _1. Bedingungsblock_, _1. Bedingungsgruppe_ und so weiter), um Ausdrücke wie _(A und B) oder C_ zu bilden.
+
+![Der Dialog „Add filter“ mit dem Suchfeld „Search for attributes“. Links die Liste „Category“ mit der ausgewählten Kategorie „Model“, in der Mitte ihre Attribute mit „Vendor“ ausgewählt, rechts „Model -> Vendor“ mit dem geöffneten Dropdown „Operator“ und den Optionen is, like, is not, in list und not in list. Unten die Buttons „Save“ (deaktiviert) und „Cancel“.](../img/user/reporting/add-filter.png)
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Blöcke und Gruppen wurden auf der Instanz nicht angelegt (Beschriftungen aus `modules.reports.folder.report.create.conditions.edit.*`); wie man sie in der Oberfläche genau anlegt, ist mit einem Testbericht zu prüfen. -->
+
+### Operatoren
+
+Die Operatoren hängen vom Typ des Attributs ab:
+
+| Attributtyp | Operatoren |
+|---|---|
+| Text, Textfeld | `is`, `like`, `is not`, `not like` |
+| Dialog-Listen, Ja/Nein-Felder, Objektverknüpfungen | `is`, `like`, `is not`, `in list`, `not in list` |
+| Zahlen | `is`, `is not`, `less than`, `greater than`, `less than or equal`, `greater than or equal`, `in range` |
+| Datum und Uhrzeit | `is`, `is not`, `earlier than`, `later than`, `not later than`, `not earlier than`, `in range` |
+| Kontrollkästchen | `is`, `is not` |
+
+| Operator | Beschreibung |
+|---|---|
+| `is` | Trifft genau auf den angegebenen Wert zu; Groß- und Kleinschreibung wird nicht beachtet |
+| `is not` | Trifft zu, wenn der Wert nicht genau dem angegebenen Wert entspricht; Groß- und Kleinschreibung wird nicht beachtet |
+| `in list` | Trifft auf einen der ausgewählten Werte zu |
+| `not in list` | Trifft auf keinen der ausgewählten Werte zu |
+| `like` | Trifft zu, wenn der Wert den Text enthält, zum Beispiel trifft `cd` auf `abcdefg` zu |
+| `not like` | Trifft zu, wenn der Wert den Text nicht enthält |
+| `less than`, `greater than`, `less than or equal`, `greater than or equal` | Vergleicht Zahlen |
+| `earlier than`, `later than` | Trifft zu, wenn der Zeitpunkt vor oder nach dem angegebenen Wert liegt |
+| `not earlier than`, `not later than` | Trifft zu, wenn der Zeitpunkt am oder nach dem angegebenen Wert liegt, beziehungsweise am oder vor dem angegebenen Wert |
+| `in range` | Trifft zu, wenn der Wert zwischen einem Start- und einem Endwert liegt. Der Endwert muss höher sein als der Startwert (_Der Wert muss höher sein als der Wert des Bereichsstarts._) |
 
 ## Spalten
 
-Im ersten Abschnitt definieren Sie das Ausgabeformat des Berichts, in dem Sie die Attribute auswählen, die später als Spalten im Bericht angezeigt werden sollen. Bei Attributen, die mit anderen Objekten verknüpft sind, finden Sie am Ende der Zeile eine Schaltfläche "+". Damit können Sie eine Kette von verknüpften Attributen erstellen.
+Der Abschnitt **Welche Attribute sollen in Ihrem Bericht angezeigt werden?** legt die Spalten der Ergebnistabelle fest.
+Ein neuer Bericht beginnt mit der Spalte **Allgemein -> Name**; ein Bericht benötigt mindestens ein Attribut (_Fügen Sie mindestens ein Attribut hinzu, um einen Bericht zu erstellen._).
+
+Klicken Sie auf **Attribut hinzufügen**, um den Dialog **Attribute hinzufügen** zu öffnen:
+
+![Der Dialog „Add attributes“ mit dem Suchfeld „Search for attributes“. Links „Selected attributes 1“ und die Liste „Category“ mit „All attributes 322“, Access, Accounting, Address and contact und weiteren. Rechts „All attributes“ mit „Select all attributes (322)“, „Select all attributes of Access (8)“ und Kontrollkästchen für die Attribute Title, URL, Username und weitere. Unten die Buttons „Save“ und „Cancel“.](../img/user/reporting/add-attributes.png)
+
+- Aktivieren Sie die Attribute, oder eine ganze Kategorie mit **Alle Attribute von {category} auswählen (n)**.
+- **Ausgewählte Attribute** listet auf, was Sie bisher ausgewählt haben.
+- **Speichern** fügt die Spalten hinzu; **Abbrechen** verwirft die Auswahl.
+
+Bei Attributen, die auf andere Objekte verweisen, können Sie Attribute der verknüpften Objekte hinzufügen und so eine Kette verknüpfter Informationen bilden.
+Verknüpfte Attribute werden festgelegt, nachdem der Bericht gespeichert wurde (_Verknüpfte Attribute nach dem Speichern festlegen._).
 
 !!! info "Beispiel"
-    Angenommen, Sie möchten alle Firmenwagen und die Adressen ihrer Besitzer in einem Bericht auflisten. Sie wählen die Attribute "Hersteller" und "Modell" aus der Kategorie "Modell" aus. Um die Kontaktadressen der Besitzer zu erhalten, wählen Sie zunächst das Attribut "Name" aus der Kategorie "Kontakt" aus. Anschließend klicken Sie auf die Schaltfläche "+", um die Attribute "Straße", "Ort" und "Postleitzahl" aus der Kategorie "Adresse und Kontakt" auszuwählen.
+    Sie möchten alle Firmenwagen und die Adressen ihrer Besitzer in einem Bericht auflisten.
+    Sie wählen die Attribute `Vendor` und `Model` der Kategorie `Model`.
+    Um die Adressen der Besitzer zu erhalten, wählen Sie das Attribut `Name` der Kategorie `Contact` und fügen dann die Attribute `Street address`, `City` und `Postcode` der Kategorie `Address and contact` des verknüpften Kontakts hinzu.
 
-## Bedingungen
+<!-- REVIEW (`cpm358`, 2026-12-10): Die Kette verknüpfter Attribute (früher der Button `+` am Ende der Zeile) wurde auf der Instanz nicht geprüft, weil sie nur in einem gespeicherten Bericht verfügbar ist. -->
 
-Um die Ergebnismenge einzugrenzen, können Sie im zweiten Abschnitt Bedingungen definieren. Eine Bedingung besteht immer aus einem Attribut, einem Operator und einem Wert. Mehrere Bedingungen können mit den logischen Operatoren `AND` oder `OR` kombiniert werden.
-
-Sie wählen ein Attribut aus, das mit einem bestimmten Wert übereinstimmen soll. Der Operator gibt Ihnen eine gewisse Flexibilität hinsichtlich der genauen Übereinstimmung der Bedingung.
-
-| Operator           | Beschreibung                                                                                         |
-| ------------------ | ---------------------------------------------------------------------------------------------------- |
-| `is`               | Entspricht genau dem angegebenen Wert; Groß-/Kleinschreibung wird nicht berücksichtigt               |
-| `is like`          | Entspricht, wenn der Wert genau nicht gefunden wird; Groß-/Kleinschreibung wird nicht berücksichtigt |
-| `in list`          | Entspricht einer Liste von Werten                                                                    |
-| `not in list`      | Entspricht, wenn der Wert nicht in der Liste der angegebenen Werte enthalten ist                     |
-| `like`             | Entspricht dem Text im Wert, jedoch mit Platzhaltern, z. B. entspricht `cd` dem Wert `abcdefg`       |
-| `not like`         | Entspricht, wenn der Wert nicht gefunden wird, jedoch mit Platzhaltern                               |
-| `earlier than`     | Entspricht, wenn der Zeitpunkt vor dem angegebenen Wert liegt                                        |
-| `not earlier than` | Trifft zu, wenn der Zeitpunkt nicht früher als der angegebene Wert war                               |
-| `later than`       | Trifft zu, wenn der Zeitpunkt später als der angegebene Wert war                                     |
-| `not later than`   | Trifft zu, wenn der Zeitpunkt nicht später als der angegebene Wert war                               |
-| `in range`         | Trifft zu, wenn der Zeitpunkt innerhalb eines Bereichs lag                                           |
+Der Abschnitt **Vorschau** zeigt das Ergebnis, während Sie den Bericht erstellen (_Überprüfen Sie, ob Ihr Bericht Ihren Anforderungen entspricht._).
 
 ## Ergebnis
 
-Wenn Sie einen Bericht ausführen, wird eine Tabelle mit den von Ihnen ausgewählten Attributen als Tabellenspalten angezeigt. Die Liste der Objekte wird nach den von Ihnen ausgewählten Bedingungen gefiltert. Jede Zeile in der Tabelle steht für ein Objekt.
+Wenn Sie einen Bericht öffnen, zeigt i-doit up eine Tabelle mit den ausgewählten Attributen als Spalten.
+Jede Zeile ist ein Objekt, das den Filtern entspricht.
+Siehe [Bericht ausführen](reporting/report-manager.md#bericht-ausführen).
+
+## Weiterführende Informationen
+
+- [Report Manager](reporting/report-manager.md)
+- [Suche, Filter und Berichte](finder/search-filters-and-reports.md)
+- [Anwendungsbeispiel: Berichte](usecases/reports.md)

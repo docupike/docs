@@ -1,276 +1,294 @@
 ---
-title: Dokumentation am Arbeitsplatz
-description: Wie man einen kompletten Arbeitsplatz dokumentiert
+title: Arbeitsplatzdokumentation
+description: Wie Sie einen vollständigen Arbeitsplatz dokumentieren
 lang: de
 ---
 
-# Eine vollständige Dokumentation des Arbeitsplatzes
+# Eine vollständige Arbeitsplatzdokumentation
 
-In diesem Anwendungsfall erstellen wir ein Gebäude, weisen diesem Gebäude verschiedene Räume zu und dokumentieren den Arbeitsplatz eines Mitarbeiters vollständig.
+In diesem Anwendungsfall legen wir ein Gebäude an, ordnen ihm Räume zu und dokumentieren den Arbeitsplatz eines Mitarbeiters vollständig: die Person, den Arbeitsplatz, den Client mit seinen technischen Daten, einen Monitor und eine Dockingstation in einer eigenen Klasse.
 
-## Schritt 1: Gebäude und Räume erstellen
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet und geprüft auf der Doku-Instanz mit ihren Musterdaten (Gebäude Hauptverwaltung Hamburg, Client PC-GF-001, Person Anna Müller, Arbeitsplatz WP-EK-01). Neue Screenshots entstanden rein lesend: Dialoge wurden geöffnet und mit Cancel geschlossen, nichts wurde gespeichert. Bilder, die gespeicherte Daten oder eine hochgeladene Datei brauchen (Massenbearbeitung, CSV-Import, Liste Purpose, Invoices, Accounting und Display eines Monitors; die Muster-Monitore haben keine Display-Daten), ließen sich nicht nachstellen und zeigen weiter die Vorgängerversion (Produktname „docupike“); sie sind im Text gekennzeichnet. -->
 
-Um später Geräte, Verträge, Personen und andere Assets zu Gebäuden und Räumen hinzufügen zu können, müssen diese zunächst erstellt werden.
+## Schritt 1: Gebäude und Räume anlegen
 
-Wenn Sie keine Gebäude und Räume eingeben möchten, sondern die Dokumentation ausschließlich auf deren Geräte beschränken möchten, können Sie diesen Schritt überspringen oder zu einem späteren Zeitpunkt durchführen.
+Damit Sie Geräte, Verträge, Personen und andere Assets später Gebäuden und Räumen zuordnen können, legen Sie zuerst die Gebäude und Räume an.
+Wenn Sie nur Geräte dokumentieren möchten, können Sie diesen Schritt überspringen oder später nachholen.
 
-Die Beziehungen zwischen verschiedenen Objekten können in i-doit up jederzeit hinzugefügt, aufgelöst, geändert oder gelöscht werden.
+Beziehungen zwischen Objekten lassen sich in i-doit up jederzeit hinzufügen, ändern oder entfernen.
 
-Damit ist i-doit up die optimale Lösung für die Dokumentation und Verknüpfung von Assets.
+### Gebäude anlegen
 
-### Gebäude erstellen
+Öffnen Sie **Inventar > Finder**.
+Die Seitenleiste listet alle Klassen, in denen Sie Objekte anlegen können.
+In i-doit up steht ein Objekt für ein Asset: ein Gebäude, ein Notebook, eine Person oder einen Vertrag.
+Die Klasse eines Objekts entscheidet, welche Kategorien und damit welche Informationen zur Verfügung stehen.
 
-In der linken Navigation finden Sie alle Klassen, mit denen Sie neue Objekte/Geräte erstellen können. In i-doit up stellt ein Objekt ein Asset dar. Ein Objekt kann also ein Gebäude, ein Notebook oder ein anderes Gerät, eine Person oder ein Vertrag sein.
+![Die Objektseite des Gebäudes Hauptverwaltung Hamburg mit geöffneter Kategorie General. Die Seitenleiste listet die Kategorien der Klasse Building, darunter Address and contact, Building information, Location, Location (linked objects) und Location details.](../../img/screenshots/create-buildings-rooms-and-workplaces/image001.png)
+**Gebäudeobjekt:** Bei Gebäuden stehen zum Beispiel die Adresse und die im Gebäude befindlichen Objekte als Kategorien zur Verfügung.
 
-Je nach Klasse, in der ein Objekt erstellt wird, werden über die aktivierten Kategorien unterschiedliche Informationen vom Benutzer abgefragt.
+![Die Objektseite des Clients PC-GF-001 mit der Kategorieliste der Klasse Client: Access, Accounting, Assigned licenses, Contacts, Contracts, CPU, Display, Form factor, General, Graphics card, Host name, IP networking, Location, Memory, Model und Warranty.](../../img/screenshots/create-buildings-rooms-and-workplaces/image002.png)
+**Client-Objekt:** Auch bei Clients lassen sich Kontakte und Verträge verknüpfen, der Schwerpunkt liegt aber auf technischen Informationen.
 
-<!--TODO[![Für Gebäude stehen z. B. wichtige Kontakte und aktuelle Verträge als Kategorien zur Verfügung](../../img/screenshots/create-buildings-rooms-and-workplaces/image001.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image001.png){:target="_blank"}-->
+!!! tip
+    Jede Klasse lässt sich anpassen. Administratoren fügen unter **Einstellungen > CMDB-Konfiguration > Klassen** Kategorien hinzu oder entfernen sie, siehe [Klassen](../../admin/custom-classes.md).
 
-**Gebäudeobjekt:** Für Gebäude stehen z. B. wichtige Kontakte und aktuelle Verträge als Kategorien zur Verfügung.
+Wir legen jetzt ein Gebäude namens „Branch“ an:
 
-<!--TODO[![Kontakte und Verträge können auch in Kundenobjekten verknüpft werden, aber hier liegt der Schwerpunkt ebenfalls auf technischen Informationen](../../img/screenshots/create-buildings-rooms-and-workplaces/image002.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image002.png){:target="_blank"}-->
+1. Wählen Sie im Finder die Klasse **Gebäude**.
+2. Klicken Sie auf **Neues Objekt**.
+3. Geben Sie den Namen `Branch` ein und speichern Sie.
 
-**Kundenobjekt:** Kontakte und Verträge können auch in Kundenobjekten verknüpft werden, aber der Fokus liegt hier ebenfalls auf technischen Informationen.
+![Der Dialog „Create new object“ mit dem eingegebenen Namen Branch, der Klasse Building und Number of objects 1 (max. 100) sowie den Buttons Save und Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image003.png)
 
-!!!Tipp
-    Jede Klasse kann vollständig angepasst werden. Wenn Sie bestimmte Kategorien nicht benötigen, können Sie diese in den Einstellungen entfernen.
-    Sie können auch benötigte Kategorien aktivieren oder eigene Kategorien erstellen.
+### Räume anlegen und zuordnen
 
-Wir erstellen nun ein neues Gebäude namens "Filiale". In der linken Navigation wählen wir die Klasse "Gebäude" aus. Nun klicken wir auf die Schaltfläche "Neues Objekt", um ein neues Gebäude zu erstellen. Wir vergeben den Namen "Filiale" und speichern das Objekt.
+Als Nächstes legen Sie die Räume des Gebäudes an, entweder einzeln im Finder oder per CSV-Import (siehe [Variante 2](#variante-2-raume-per-csv-anlegen)).
 
-<!--TODO[![Mit i-doit up lassen sich neue Assets superschnell erstellen](../../img/screenshots/create-buildings-rooms-and-workplaces/image003.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image003.png){:target="_blank"}-->
+Wählen Sie im Finder die Klasse **Raum**.
 
-Mit i-doit up lassen sich neue Assets superschnell erstellen
+![Der Finder mit der gewählten Klasse Room; die Tabelle listet die Räume der Musterdaten.](../../img/screenshots/create-buildings-rooms-and-workplaces/image004.png)
 
-### Räume erstellen und zuweisen
+1. Klicken Sie auf **Neues Objekt**, geben Sie einen Namen ein und setzen Sie **Anzahl der Objekte** auf die Anzahl der Räume, zum Beispiel 5 (bis zu 100 Objekte auf einmal). Benennen Sie die Räume danach bei Bedarf um.
+2. Haken Sie alle neuen Räume in der Tabelle an und klicken Sie auf **Bearbeiten**.
+3. Wählen Sie in der Massenbearbeitung die Kategorie **Standort** und wählen Sie für alle Räume das Gebäude „Branch“ als Standort, siehe [Massenaktionen](../finder/bulk-actions.md).
 
-Als Nächstes werden die Räume des Gebäudes erstellt. Dazu können Sie die Räume entweder über die linke Navigation erstellen oder als CSV-Datei importieren.
+![Massenbearbeitung der Kategorie Location für mehrere Räume (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image005.png)
 
-Über die linke Navigation wechseln wir zur Klasse "Raum".
+Um das Ergebnis zu prüfen, öffnen Sie **Inventar > Standorte**.
 
-<!--TODO[![Standorte bearbeiten](../../img/screenshots/create-buildings-rooms-and-workplaces/image004.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image004.png){:target="_blank"}-->
+![Das Menü Inventory in der oberen Navigation mit den Einträgen Finder, Locations und Networks.](../../img/screenshots/create-buildings-rooms-and-workplaces/image006.png)
 
-Hier erstellen wir nun 5 Räume. Die Anzahl der zu erstellenden Räume kann in der Eingabemaske frei variiert werden. In diesem Beispiel erstellen wir 5 neue Räume mit 2 festen Nummern.
+Das Gebäude erscheint jetzt mit seinen Räumen im Standortbaum.
 
-Wir aktivieren das Häkchen für alle 5 Räume und klicken auf den Button "Bearbeiten".
+![Die Ansicht Locations mit dem im Standortbaum gewählten Gebäude Hauptverwaltung Hamburg.](../../img/screenshots/create-buildings-rooms-and-workplaces/image007.png)
 
-Hier wechseln wir in die Kategorie "Standort" und können den Standort aller Räume anpassen. Hier wählen wir als Standort unser Gebäude, das wir erstellt haben.
+Mehr zu Standortbäumen: [Standorte](locations.md).
 
-<!--TODO[![Menü](../../img/screenshots/create-buildings-rooms-and-workplaces/image005.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image005.png){:target="_blank"}-->
+### Variante 2: Räume per CSV anlegen
 
-Der Standort kann über die Schaltfläche "Inventar" in der oberen Navigation aufgerufen werden.
+Sie können die Räume auch aus einer CSV-Datei importieren, zum Beispiel mit einer Spalte für den Namen und einer für den Standort.
+Den Import starten Sie im Finder über das Symbol **Import aus CSV-Datei**; die sechs Schritte sind unter [Daten importieren](import-data.md) beschrieben.
 
-<!--TODO[![Standorte](../../img/screenshots/create-buildings-rooms-and-workplaces/image006.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image006.png){:target="_blank"}-->
+1. Laden Sie die Datei hoch und legen Sie Kopfzeile und Trennzeichen fest.
 
-Die Niederlassung wird nun mit den untergeordneten Räumen in der linken Navigation angezeigt.
+    ![Schritt 2 des CSV-Imports mit den Einstellungen für Kopfzeile und Trennzeichen (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image008.png)
 
-<!--TODO[![Standortansicht](../../img/screenshots/create-buildings-rooms-and-workplaces/image007.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image007.png){:target="_blank"}-->
+2. Wählen Sie die Klasse **Raum**.
 
-Die Erstellung der Organisationsobjekte ist damit abgeschlossen.
+    ![Klassenauswahl im CSV-Import (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image009.png)
 
-### Variante 2: Räume über CSV erstellen
+3. Ordnen Sie die erste Spalte dem Attribut **Name** (Kategorie **Allgemein**) und die zweite Spalte **Standort** (Kategorie **Standort**) zu.
 
-Um Objekte über CSV-Dateien zu erstellen, können Sie beliebige CSV-Dateien verwenden. Der Import erfolgt in der jeweiligen Klasse über das Import-Symbol. Laden Sie Ihre CSV-Datei hoch und konfigurieren Sie im nächsten Schritt, ob Ihre Tabelle Spaltenüberschriften verwendet und welches Trennzeichen verwendet wird.
+    ![Attributzuordnung im CSV-Import (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image010.png)
 
-<!--TODO[![CSV importieren](../../img/screenshots/create-buildings-rooms-and-workplaces/image008.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image008.png){:target="_blank"}-->
+4. Da es sich um neue Objekte handelt, beantworten Sie _Möchten Sie Daten von bereits vorhandenen Objekten aktualisieren?_ mit **Nein**, prüfen die Vorschau und klicken auf **Import starten**.
 
-Wählen Sie im nächsten Schritt die Klasse aus, in der neue Objekte erstellt werden sollen.
+Prüfen Sie das Ergebnis anschließend unter **Inventar > Standorte**.
 
-<!--TODO[![Klasse auswählen](../../img/screenshots/create-buildings-rooms-and-workplaces/image009.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image009.png){:target="_blank"}-->
+![Das Menü Inventory mit dem Eintrag Locations.](../../img/screenshots/create-buildings-rooms-and-workplaces/image011.png)
 
-Im letzten Schritt müssen Sie auswählen, welche Spalte für welches Attribut verwendet werden soll. In unserem Beispiel wählen wir für die erste Spalte den Namen und für die zweite Spalte den Standort.
-
-<!--TODO[![Attribut Zuordnung](../../img/screenshots/create-buildings-rooms-and-workplaces/image010.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image010.png){:target="_blank"}-->
-
-Da es sich um neue Objekte handelt, kann die Frage "Möchten Sie Daten bereits vorhandener Objekte aktualisieren?" mit "Nein" beantwortet werden. Änderungen sind hier erforderlich, wenn bereits vorhandene Objekte aktualisiert werden sollen.
-
-<!--TODO[![Inventar](../../img/screenshots/create-buildings-rooms-and-workplaces/image011.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image011.png){:target="_blank"}-->
-
-Der Speicherort kann über die Schaltfläche **"Inventar"** in der oberen Navigationsleiste aufgerufen werden.
-
-<!--TODO[![Standardsicht](../../img/screenshots/create-buildings-rooms-and-workplaces/image012.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image012.png){:target="_blank"}-->
-
-Der Zweig wird nun mit seinen untergeordneten Räumen in der linken Navigation angezeigt.
+![Der Standortbaum mit dem Gebäude und seinen Räumen.](../../img/screenshots/create-buildings-rooms-and-workplaces/image012.png)
 
 ## Schritt 2: Personen anlegen
 
-Nun ist es an der Zeit, einige Personen zu unserer Dokumentation hinzuzufügen. Wie Räume und Gebäude können diese über die Klasse "Person" angelegt werden.
+Jetzt fügen wir Personen hinzu. Wie Räume und Gebäude lassen sie sich einzeln in der Klasse **Person** anlegen.
+Oft möchten Sie aber viele Personen auf einmal anlegen, zum Beispiel aus einem Export eines Kundenverwaltungssystems, des Active Directory oder einer Tabellenkalkulation.
 
-Häufig möchten Sie jedoch zunächst eine große Anzahl von Personen anlegen. Sei es als Export aus einem Kundenverwaltungssystem, dem Active Directory oder Excel.
+In diesem Beispiel importieren wir die folgende Personenliste:
 
-In diesem Beispiel importieren wir die folgende Liste von Personen.
-<!-- cSpell:disable -->
-| **Mitarbeiter-ID** | **Name**             | **Berufsbezeichnung**  | **Geschäftliche E-Mail-Adresse** | **Telefonnummer** |
-| ------------------ | -------------------- | ---------------------- | -------------------------------- | ----------------- |
-| `E001`             | `Ambrose Tretgall`   | CEO                    | `tretgall@docupike.com`          | `+49211699310`    |
-| `E002`             | `Audrey Blondcrew`   | CFO                    | `blondcrew@docupike.com`         | `+49211699310`    |
-| `E003`             | `Channing Wheatend`  | CMO                    | `wheatend@docupike.com`          | `+49211699310`    |
-| `E004`             | `Clarissa Baudstaff` | IT-Managerin           | `baudstaff@docupike.com`         | `+49211699310`    |
-| `E005`             | `Davin Silvercocke`  | Vertriebsbuchhalter    | `silvercocke@docupike.com`       | `+49211699310`    |
-| `E006`             | `Dorian Glewrodger`  | Vertriebsbuchhalter    | `glewrodger@docupike.com`        | `+49211699310`    |
-| `E007`             | `Ethan Groomstone`   | Vertriebsbuchhalter    | `groomstone@docupike.com`        | `+49211699310`    |
-| `E008`             | `George Smith`       | Leitender IT-Ingenieur | `smith@docupike.com`             | `+49211699310`    |
-| `E009`             | `Fabian Prickflour`  | IT-Ingenieur           | `prickflour@docupike.com`        | `+49211699310`    |
-| `E010`             | `Fenton Wrightley`   | Vertriebsbuchhalter    | `wrightley@docupike.com`         | `+49211699310`    |
-<!-- cSpell:enable -->
-### Personen über CSV-Import erstellen
+| **Personalnummer** | **Name**             | **Funktion**       | **Geschäftliche E-Mail**   | **Telefon**    |
+| ------------------ | -------------------- | ------------------ | -------------------------- | -------------- |
+| `E001`             | `Ambrose Tretgall`   | CEO                | `tretgall@example.com`     | `+49 40 1234567` |
+| `E002`             | `Audrey Blondcrew`   | CFO                | `blondcrew@example.com`    | `+49 40 1234567` |
+| `E003`             | `Channing Wheatend`  | CMO                | `wheatend@example.com`     | `+49 40 1234567` |
+| `E004`             | `Clarissa Baudstaff` | IT Manager         | `baudstaff@example.com`    | `+49 40 1234567` |
+| `E005`             | `Davin Silvercocke`  | Sales Accountant   | `silvercocke@example.com`  | `+49 40 1234567` |
+| `E006`             | `Dorian Glewrodger`  | Sales Accountant   | `glewrodger@example.com`   | `+49 40 1234567` |
+| `E007`             | `Ethan Groomstone`   | Sales Accountant   | `groomstone@example.com`   | `+49 40 1234567` |
+| `E008`             | `George Smith`       | Senior IT Engineer | `smith@example.com`        | `+49 40 1234567` |
+| `E009`             | `Fabian Prickflour`  | IT Engineer        | `prickflour@example.com`   | `+49 40 1234567` |
+| `E010`             | `Fenton Wrightley`   | Sales Accountant   | `wrightley@example.com`    | `+49 40 1234567` |
 
-Dazu wechseln wir in die Klasse "Person" und wählen den CSV-Import aus.
+### Personen per CSV-Import anlegen
 
+Wählen Sie im Finder die Klasse **Person** und klicken Sie auf das Symbol **Import aus CSV-Datei**.
 
-<!--TODO[![Finder](../../img/screenshots/create-buildings-rooms-and-workplaces/image013.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image013.png){:target="_blank"}-->
+![Der Finder mit der gewählten Klasse Person; neben New object und Edit steht das Symbol Import from CSV file.](../../img/screenshots/create-buildings-rooms-and-workplaces/image013.png)
 
-Hier laden wir unsere CSV-Datei hoch.
+Laden Sie die CSV-Datei hoch.
+Mit dem richtigen Trennzeichen zeigt die Vorschau die Daten in Spalten:
 
-<!--TODO[![Datenansicht bei korrektem Trennzeichen](../../img/screenshots/create-buildings-rooms-and-workplaces/image014.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image014.png){:target="_blank"}-->
+![CSV-Vorschau mit dem richtigen Trennzeichen (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image014.png)
 
-Die Daten sollten nun strukturiert angezeigt werden. Wenn Sie ein falsches Trennzeichen ausgewählt haben, werden die Daten nicht korrekt angezeigt. In diesem Fall sollten Sie Ihre CSV-Datei überprüfen oder ein anderes Trennzeichen auswählen.
+Wählen Sie das falsche Trennzeichen, stehen alle Werte in einer Spalte. Prüfen Sie dann die Datei oder wählen Sie das andere Trennzeichen.
 
-<!--TODO[![Datenansicht bei Auswahl des falschen Trennzeichens](../../img/screenshots/create-buildings-rooms-and-workplaces/image015.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image015.png){:target="_blank"}-->
+![CSV-Vorschau mit dem falschen Trennzeichen (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image015.png)
 
-Datenansicht bei Auswahl des falschen Trennzeichens
+Ordnen Sie anschließend die Spalten den Attributen der Klasse Person zu:
 
-Im nächsten Schritt werden die Spalten den Datenfeldern zugeordnet. Dazu ordnen wir nun die Werte aus unserer CSV-Datei den Felder in i-doit up zu. Das Ergebnis sieht wie folgt aus:
+![Attributzuordnung für Personen (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image016.png)
 
-<!--TODO[![Attribut Zuordnung](../../img/screenshots/create-buildings-rooms-and-workplaces/image016.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image016.png){:target="_blank"}-->
+## Schritt 3: Den Arbeitsplatz dokumentieren
 
-## Schritt 3: Arbeitsplatz dokumentieren
+Legen Sie den Arbeitsplatz in der Klasse **Arbeitsplatz** an: Wählen Sie im Finder die Klasse, klicken Sie auf **Neues Objekt** und geben Sie einen Namen ein, zum Beispiel `Workplace Smith`.
+Öffnen Sie dann die Kategorie **Standort** des Arbeitsplatzes und wählen Sie den Raum.
 
-Über die Klasse "Arbeitsplatz" kann nun ein neuer Arbeitsplatz angelegt werden. Alternativ kann ein Arbeitsplatz auch direkt im jeweiligen Raum über die Standortansicht angelegt werden. Navigieren Sie dazu zu einem der angelegten Räume und klicken Sie auf die Schaltfläche "Neues Objekt".
+Alternativ starten Sie beim Raum: Wählen Sie unter **Inventar > Standorte** den Raum und klicken Sie auf **Objekt hinzufügen**.
+Der Dialog **Objekte hinzufügen** platziert vorhandene Objekte im Raum: Haken Sie den Arbeitsplatz an und klicken Sie auf **Umziehen**. Mit **Neues Objekt** im Dialog legen Sie ein fehlendes Objekt vorher an.
 
-<!--TODO[![Neues Objekt aus der Standortansicht erstellen](../../img/screenshots/create-buildings-rooms-and-workplaces/image017.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image017.png){:target="_blank"}-->
+![Der Dialog „Add objects“ für den Raum Büro GF 01 mit dem Hinweis „Select objects you want to add to the current location.“, einem Suchfeld, der Klassenliste mit All objects (221) und der Objekttabelle mit dem Button New object. Unten die Buttons Move und Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image017.png)
 
-Der Arbeitsplatz ist nun automatisch mit dem Raum verknüpft. In der linken Navigation wählen wir nun die Kategorie "Kontakte". In dieser Kategorie können Benutzer, Administratoren und andere wichtige Kontakte eingetragen werden.
+Benutzer, Administratoren und andere wichtige Kontakte erfassen Sie in der Kategorie **Kontakte**:
+Klicken Sie auf **Neuer Eintrag**, wählen Sie unter **Name** die Person „George Smith“ und unter **Rolle** die Rolle „Benutzer“ und speichern Sie.
 
-Über die Schaltfläche "Neuer Eintrag" verknüpfen wir nun unseren erstellten Benutzer "George Smith" und weisen ihm die Rolle "Benutzer" zu.
+![Der Dialog „New entry“ der Kategorie Contacts mit den Feldern Name (REQUIRED, „Select object“) und Role („Select role“) und den Buttons Save und Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image018.png)
 
-<!--TODO[![Benutzer erstellen](../../img/screenshots/create-buildings-rooms-and-workplaces/image018.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image018.png){:target="_blank"}-->
+!!! note "Kontakte eines Arbeitsplatzes"
+    In der Standardkonfiguration enthält die Klasse **Arbeitsplatz** nur die Kategorien **Allgemein** und **Standort**.
+    Um Kontakte für den Arbeitsplatz selbst zu erfassen, fügt ein Administrator der Klasse die Kategorie **Kontakte** hinzu (**Einstellungen > CMDB-Konfiguration > Klassen > Arbeitsplatz > Kategorie hinzufügen**).
+    Andernfalls tragen Sie die Person in der Kategorie **Kontakte** jedes Geräts ein, wie oben für einen Client gezeigt.
 
 ### Verknüpfte Objekte
 
-Durch die Verknüpfung des Arbeitsplatzes mit der Person "George Smith" wird nun auch ein Eintrag für den Arbeitsplatz in der Person verknüpft.
+Die Verknüpfung wirkt in beide Richtungen.
+Öffnen Sie die Person „George Smith“, listet die Kategorie **Kontakte (verknüpfte Objekte)** alle Objekte, in denen George Smith als Kontakt eingetragen ist.
 
-Wenn Sie nun das Objekt "George Smith" in der Klasse "Person" öffnen, sehen Sie alle Objekte, in denen George Smith als Kontakt in der Kategorie "Kontakte (verknüpfte Objekte)" eingetragen ist. So hat man immer eine beidseitige Verknüpfung von Informationen.
+![Die Person Anna Müller mit der Kategorie Contacts (linked objects): eine Tabelle mit 93 Objekten, etwa WLAN-Access-Points, Switches, Clients und Routern, mit den Spalten Name, Class, Role und Location.](../../img/screenshots/create-buildings-rooms-and-workplaces/image019.png)
 
-<!--TODO[![TEXT](../../img/screenshots/create-buildings-rooms-and-workplaces/image019.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image019.png){:target="_blank"}-->
+Öffnen Sie den Raum, in dem der Arbeitsplatz steht, listet die Kategorie **Standort (verknüpfte Objekte)** den Arbeitsplatz.
+Das ist eine physische Beziehung; deshalb erscheint sie dort und nicht unter **Kontakte (verknüpfte Objekte)**.
+Unter **Inventar > Standorte** sehen Sie dieselben Objekte, wenn Sie den Raum wählen.
 
-Wenn Sie den Raum öffnen, dem Sie den Arbeitsplatz zugewiesen haben, finden Sie in der Kategorie "Standort (verknüpfte Objekte)" auch einen Eintrag für den Arbeitsplatz von George Smith. Hier besteht eine physische Verbindung, daher wird diese Beziehung in der Kategorie "Standort (verknüpfte Objekte)" und nicht in "Kontakte (verknüpfte Objekte)" angezeigt.
+![Die Ansicht Locations mit dem gewählten Raum Büro GF 01: Die Tabelle listet die sieben darin platzierten Objekte – drei Drucker, ein Mobiltelefon, einen Monitor, den Client PC-GF-001 und ein VoIP-Telefon.](../../img/screenshots/create-buildings-rooms-and-workplaces/image020.png)
 
-<!--TODO[![TEXT](../../img/screenshots/create-buildings-rooms-and-workplaces/image020.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image020.png){:target="_blank"}-->
+!!! warning "Workplace ist keine Standortklasse"
+    In der Standardkonfiguration ist **Arbeitsplatz** keine Standortklasse: Ein Arbeitsplatz lässt sich in einem Raum platzieren, Geräte lassen sich aber nicht _in_ einem Arbeitsplatz platzieren.
+    Um Client, Monitor und Dockingstation über die Kategorie **Standort** dem Arbeitsplatz zuzuordnen, setzt ein Administrator zuerst **Standortklasse** der Klasse Workplace auf **Wird als Standort verwendet** (**Einstellungen > CMDB-Konfiguration > Klassen > Arbeitsplatz**), siehe [Standorte](locations.md#eine-andere-klasse-als-standort-verwenden).
+    Ohne diese Einstellung platzieren Sie die Geräte im Raum und verknüpfen die Person in der Kategorie **Kontakte** jedes Geräts.
 
-### Workstation-Geräte erstellen
+<!-- REVIEW (`cpm358`, 2026-12-10): Auf der 4.0-Instanz hat die Klasse Workplace Location Class „Disable“ und nur die Kategorien General und Location; der bisherige Text (Geräte im Arbeitsplatz platziert, Kategorie „Location (linked objects)“ des Arbeitsplatzes) funktioniert daher nicht ohne Änderung der Klasse. Bitte entscheiden, ob Workplace standardmäßig eine Standortklasse sein soll. -->
 
-Die Erstellung der Organisationsobjekte ist nun abgeschlossen. Jetzt müssen wir die Geräte zur Workstation hinzufügen.
+### Arbeitsplatzgeräte anlegen
 
-Wir wechseln in der linken Navigation zur Klasse "Client" oder kehren zur Standortansicht zurück und wählen die erstellte Workstation aus.
+Jetzt fügen wir die Geräte hinzu.
+Wählen Sie im Finder die Klasse **Client**.
 
-<!--TODO[![Inventar](../../img/screenshots/create-buildings-rooms-and-workplaces/image021.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image021.png){:target="_blank"}-->
+![Der Finder mit der gewählten Klasse Client.](../../img/screenshots/create-buildings-rooms-and-workplaces/image021.png)
 
-Hier erstellen wir nun über die Schaltfläche "Neuer Eintrag" einen neuen Client.
+Legen Sie mit **Neues Objekt** einen neuen Client an.
 
-Die Kategorie "Allgemein" enthält allgemeine Informationen zum Objekt. Sie wird in jeder Klasse automatisch aktiviert. Neben dem Namen können hier auch Tags vergeben oder eine zusätzliche Beschreibung eingefügt werden.
+Die Kategorie **Allgemein** enthält allgemeine Informationen zum Objekt und steht in jeder Klasse zur Verfügung.
+Neben dem Namen können Sie Tags vergeben oder eine Beschreibung ergänzen.
 
 **Sichtbare Felder anpassen**
 
-Über das Zahnrad-Symbol können in jeder Kategorie die anzuzeigenden Felder angepasst werden. So lässt sich die Ansicht individuell anpassen und auf das notwendige Minimum beschränken.
+Mit dem Zahnradsymbol neben dem Kategorienamen öffnen Sie den Dialog **Attribute bearbeiten** und wählen, welche Attribute in der Kategorie angezeigt werden.
+Haken Sie die Attribute an oder ab und klicken Sie auf **Bestätigen**.
+So lässt sich die Ansicht auf das nötige Minimum beschränken.
 
-<!--TODO[![Attribute konfigurieren](../../img/screenshots/create-buildings-rooms-and-workplaces/image022.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image022.png){:target="_blank"}-->
+![Der Dialog „Edit attributes“ der Kategorie General mit einem Suchfeld, den angehakten Attributes (6) Name, System ID, Lifecycle stage, Purpose, Tags und Description sowie den nicht angehakten Hidden Attributes (8) Object ID, Documentation state, Class, Created by, Created, Changed by, Last change und Tenant. Unten Confirm und Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image022.png)
 
-Durch Aktivieren oder Deaktivieren der jeweiligen Attribute werden diese in der Übersicht ein- oder ausgeblendet. In diesem Beispiel haben wir die Attribute für Objekt-ID, Erstellt von und Geändert von aktiviert.
+Nicht angezeigte Attribute werden unter den sichtbaren gesammelt (_… weitere Attribute_, **Zeigen**).
+Sie können zum Beispiel die Attribute **Objekt-ID**, **Erstellt von** und **Geändert von** einblenden:
 
-!!!Info
-    **Objekt-ID:** Automatisch generierte ID, die einmal vergeben wird und zur Identifizierung eines Objekts dient.
-    **Erstellt von:** Zeigt den Namen des Benutzers an, der das Objekt erstellt hat.
-    **Geändert von:** Zeigt den Namen des Benutzers an, der das Objekt zuletzt geändert hat.
+!!! info
+    **Objekt-ID:** Wird einmalig automatisch vergeben und kennzeichnet das Objekt.
+    **Erstellt von:** Der Benutzer, der das Objekt angelegt hat.
+    **Geändert von:** Der Benutzer, der das Objekt zuletzt geändert hat.
 
-<!--TODO[![Attribute bearbeiten](../../img/screenshots/create-buildings-rooms-and-workplaces/image023.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image023.png){:target="_blank"}-->
+![Die Kategorie General des Clients PC-GF-001.](../../img/screenshots/create-buildings-rooms-and-workplaces/image023.png)
 
-Als Namen vergeben wir nun eine passende Bezeichnung für das Notizbuch. In diesem Beispiel nennen wir das Gerät "Notizbuch Smith".
+Als Namen vergeben wir eine Bezeichnung für das Notebook, zum Beispiel „Notebook Smith“.
+Unter **System-ID** können Sie eine eigene Identifikationsnummer eintragen, falls vorhanden.
 
-Als System-ID können wir nun unsere eigene **Identifikationsnummer** vergeben (sofern vorhanden).
+Bei Bedarf wählen Sie im Attribut **Zweck** einen Verwendungszweck. Neue Werte für solche Listen lassen sich direkt im Feld hinzufügen.
 
-Bei Bedarf kann im Attribut Feld "Zweck" ein Verwendungszweck definiert werden. Dazu doppelklicken wir auf das Feld und erstellen über das Listensymbol einen neuen Verwendungszweck.
+![Einen neuen Wert zur Liste des Attributs Purpose hinzufügen (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image024.png)
 
-<!--TODO[![TEXT](../../img/screenshots/create-buildings-rooms-and-workplaces/image024.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image024.png){:target="_blank"}-->
+Alle Objekte lassen sich mit Tags versehen, um sie zu gruppieren und gezielt auszuwerten.
 
-Alle Objekte können mit Tags versehen werden, um sie zusätzlich zu gruppieren und gezielt auswerten zu können.
+### Allgemeine Informationen dokumentieren
 
-### Dokumentation allgemeiner Informationen
+Die Seitenleiste der Objektseite listet die Kategorien der Klasse.
 
-In der linken Navigation können zusätzliche Informationen aus den aktivierten Kategorien für die jeweilige Klasse ausgewählt werden.
+![Der Client PC-GF-001 mit der Kategorie Accounting: Inventory number, Currency, Cost center, Purchased at, Cost unit, Recurring, Investment cost und Annual operation expense.](../../img/screenshots/create-buildings-rooms-and-workplaces/image025.png)
 
-<!--TODO[![TEXT](../../img/screenshots/create-buildings-rooms-and-workplaces/image025.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image025.png){:target="_blank"}-->
+In der Kategorie **Buchhaltung** erfassen Sie kaufmännische Informationen zum Gerät, zum Beispiel Inventarnummer, Kostenstelle, Kostenträger, Investitionskosten, Betriebskosten und Kaufdatum.
 
-In der Kategorie Buchhaltung können finanzielle Informationen zum Gerät eingegeben werden. Hier werden unter anderem die Inventarnummer, die Kostenstelle, die Kosteneinheit, die Investitionskosten, die Betriebskosten und der Kauf dokumentiert.
+Weitere nützliche Kategorien für Clients:
 
-Weitere interessante Kategorien zur Erfassung von Kundeninformationen sind unter anderem die folgenden:
+![Der Client PC-GF-001 mit der Kategorie Warranty: Warranty start date, Warranty period amount, Warranty period unit, Warranty ends und Vendor contact.](../../img/screenshots/create-buildings-rooms-and-workplaces/image026.png)
 
-<!--TODO[![Garantie bearbeiten](../../img/screenshots/create-buildings-rooms-and-workplaces/image026.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image026.png){:target="_blank"}-->
+**Garantie:** Erfasst Garantieansprüche und -zeiträume.
 
-**Garantie:** In der Kategorie "Garantie" können Garantieansprüche und -zeiten erfasst werden.
+![Ein neuer Eintrag in der Kategorie Invoices (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image027.png)
 
-<!--TODO[![Neue Rechnung erstellen](../../img/screenshots/create-buildings-rooms-and-workplaces/image027.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image027.png){:target="_blank"}-->
+**Rechnungen:** Erfasst Rechnungen zum Gerät. In der Standardkonfiguration ist diese Kategorie der Klasse Client nicht zugeordnet; ein Administrator fügt sie unter **Einstellungen > CMDB-Konfiguration > Klassen > Client** mit **Kategorie hinzufügen** hinzu.
 
-**Rechnungen:** Rechnungen für das Gerät können in der Kategorie "Rechnungen" erfasst werden.
+## Technische Informationen dokumentieren
 
-## Dokumentation technischer Informationen
-
-Neben allgemeinen Informationen sind insbesondere für Geräte und Systeme auch technische Informationen für die Dokumentation erforderlich. Für unser erstelltes Notebook werden wir nun Informationen zur CPU, zum Arbeitsspeicher, zur Festplatte und zur Grafikkarte erfassen.
+Geräte und Systeme brauchen auch technische Informationen.
+Für unser Notebook erfassen wir CPU, Arbeitsspeicher, Festplatte und Grafikkarte.
 
 ### CPU
 
-Um die CPU einzugeben, wechseln wir in der linken Navigation in die Kategorie CPU. Hier können über den Button "Neuer Eintrag" physische CPUs hinzugefügt werden.
+In der Kategorie **CPU** fügen Sie physische CPUs mit **Neuer Eintrag** hinzu.
+Neben Hersteller und Modell können Sie Taktfrequenz, Anzahl der Kerne und Threads dokumentieren.
 
-Neben dem Hersteller und Modell können hier auch die CPU-Frequenz, die Anzahl der CPU-Kerne und bei Bedarf der SMT-Multiplikator dokumentiert werden.
+![Der Client PC-GF-001 mit der Kategorie CPU: ein Eintrag Intel Core i5-12500 mit Taktfrequenz, Kernen und Threads.](../../img/screenshots/create-buildings-rooms-and-workplaces/image028.png)
 
-<!--TODO[![CPU-Eintrag erstellen](../../img/screenshots/create-buildings-rooms-and-workplaces/image028.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image028.png){:target="_blank"}-->
+### Memory
 
-### Arbeitsspeicher
+In der Kategorie **Speicher** dokumentieren Sie Größe und Typ des Arbeitsspeichers, den Steckplatz sowie Hersteller und Modell.
 
-In der Kategorie "Speicher" können die Größe und der Typ des RAM, der verwendete Steckplatz sowie Hersteller und Modell dokumentiert werden.
+![Der Dialog „New entry“ der Kategorie Memory mit den Feldern Size, Size (unit) mit GB, Type, Slot, Vendor, Model („Choose Vendor first“) und Number of entries (REQUIRED, max. 100) sowie den Buttons Save und Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image029.png)
 
-<!--TODO[![Speichereintrag erstellen](../../img/screenshots/create-buildings-rooms-and-workplaces/image029.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image029.png){:target="_blank"}-->
+Legen Sie für jedes eingebaute Modul einen eigenen Eintrag mit seinem Steckplatz an.
 
-Für jedes installierte Modul sollte ein separater Steckplatz angegeben werden.
+![Der Client PC-GF-001 mit der Kategorie Memory: zwei Einträge mit je 8 GB DDR4.](../../img/screenshots/create-buildings-rooms-and-workplaces/image030.png)
 
-<!--TODO[![Separate Steckplätze erstellen](../../img/screenshots/create-buildings-rooms-and-workplaces/image030.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image003.png){:target="_blank"}-->
+## Peripherie dokumentieren
 
-## Dokumentation Peripherie
+Auf dieselbe Weise legen Sie einen Monitor in der Klasse **Anzeige** an.
+Wählen Sie in der Kategorie **Standort** den Raum (oder den Arbeitsplatz, wenn er eine Standortklasse ist) und erfassen Sie die technischen Daten in der Kategorie **Anzeige**.
 
-Genauso wie wir den Client zum Arbeitsplatz hinzugefügt haben, können wir einen Monitor in der Klasse "Anzeige" hinzufügen.
+![Die Kategorie Display eines Monitors (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image031.png)
 
-Wieder wählen wir den erstellten Arbeitsplatz als Speicherort aus und geben alle erforderlichen Informationen in der Kategorie "Anzeige" ein.
+Wenn Sie die Kosten der Monitore später auswerten möchten, füllen Sie auch die Kategorie **Buchhaltung** aus.
+In der Standardkonfiguration enthält die Klasse Monitor nur die Kategorien General, Form factor, Location, Model und Display; ein Administrator fügt **Buchhaltung** mit **Kategorie hinzufügen** hinzu.
 
-<!--TODO[![Kategorie Anzeige](../../img/screenshots/create-buildings-rooms-and-workplaces/image031.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image031.png){:target="_blank"}-->
+![Die Kategorie Accounting eines Monitors (Vorgängerversion).](../../img/screenshots/create-buildings-rooms-and-workplaces/image032.png)
 
-Bitte füllen Sie auch die Kategorie "Abrechnung" aus, wir werden diese Informationen später auswerten.
+## Eine neue Klasse für Dockingstationen anlegen
 
-<!--TODO[![Kategorie Buchhaltung](../../img/screenshots/create-buildings-rooms-and-workplaces/image032.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image032.png){:target="_blank"}-->
+Sie können eigene Klassen für bestimmte Geräte oder Systeme anlegen.
+In diesem Beispiel legen wir eine Klasse für Dockingstationen an und fügen dem Arbeitsplatz ein Gerät dieser Klasse hinzu.
+Dafür brauchen Sie das Recht, Klassen zu verwalten, siehe [Klassen](../../admin/custom-classes.md).
 
-## Neue Klasse für Dockingstationen erstellen
+Öffnen Sie die Einstellungen über den Avatar oben rechts und **Einstellungen**.
 
-Für Ihre Dokumentation möchten Sie möglicherweise eigene Klassen erstellen, um bestimmte Geräte oder Systeme zu dokumentieren. In diesem Beispiel erstellen wir eine eigene Klasse für Dockingstationen und fügen ein Gerät dieser Klasse zu unserer Workstation hinzu.
+![Das Benutzermenü oben rechts mit den Einträgen Give feedback, Settings und Logout.](../../img/screenshots/create-buildings-rooms-and-workplaces/image033.png)
 
-<!--TODO[![Einstellungen](../../img/screenshots/create-buildings-rooms-and-workplaces/image033.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image033.png){:target="_blank"}-->
+1. Öffnen Sie in der Seitenleiste **CMDB-Konfiguration > Klassen** und klicken Sie auf **Neue Klasse**.
+2. Geben Sie den Namen `Docking station` ein und wählen Sie eine Collection, zum Beispiel „Infrastruktur“. Die Collection lässt sich später ändern; Klassen ohne Collection werden im Finder nicht angezeigt.
 
-Wir wechseln über die Navigation oben rechts zu den Einstellungen.
+    ![Der Dialog „Create new class“ mit dem eingegebenen Namen Docking station, dem leeren Feld Collection und der Warnung „No Collection selected: Classes without any collections remain hidden in the system and users are unable to use the class.“](../../img/screenshots/create-buildings-rooms-and-workplaces/image034.png)
 
-Hier sehen wir in der linken Navigation den Menüpunkt CMDB-Konfiguration -> Klassen. Im nächsten Schritt erstellen wir über die Schaltfläche "Neue Klasse" eine neue Klasse für Dockingstationen. Als Kollektion wählen wir nun "Infrastruktur" aus. Die Kollektion können wir später jederzeit ändern. Mehr dazu später.
+3. Dockingstationen brauchen Investitionskosten und einen festen Standort. Fügen Sie mit **Kategorie hinzufügen** die Kategorien **Standort** und **Buchhaltung** hinzu.
+4. Lassen Sie **Standortklasse** auf **Deaktivieren**. Diese Einstellung ist nur nötig, wenn die Klasse andere Objekte enthalten soll, zum Beispiel Etagen, Schränke oder Werkstätten.
 
-<!--TODO[![Neue Klasse erstellen](../../img/screenshots/create-buildings-rooms-and-workplaces/image034.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image034.png){:target="_blank"}-->
+![Die Klasse Workplace unter Settings > CMDB Configuration > Classes mit den Reitern Details und Statistics, dem Feld Location Class, den Collections, den Tabellenspalten und den enthaltenen Kategorien General und Location.](../../img/screenshots/create-buildings-rooms-and-workplaces/image035.png)
 
-Für Dockingstationen sollen die Investitionskosten erfasst und ein fester Standort zugewiesen werden. Dazu aktivieren wir nun über die Schaltfläche "Kategorie hinzufügen" die Kategorien "Standort" und "Buchhaltung".
+Wechseln Sie dann zurück in den Finder und wählen Sie die Collection „Infrastruktur“.
+Dort finden Sie die neue Klasse **Docking station** und legen ein Gerät an.
+Erfassen Sie die Investitionskosten und wählen Sie in der Kategorie **Standort** den Standort.
 
-Bei Bedarf können wir nun ein separates Symbol für die Anzeige in der Klassenübersicht auswählen.
+Ist die Klasse Workplace eine Standortklasse, listet der Arbeitsplatz von George Smith jetzt in der Kategorie **Standort (verknüpfte Objekte)** das Notebook, den Monitor und die Dockingstation.
 
-Den Punkt "Standortklasse" können wir auf "Deaktiviert" belassen. Diese Option muss nur aktiviert werden, wenn wir die Klasse als Standort für andere Objekte verwenden möchten. Beispiele hierfür wären Etagen, Schränke, Werkstätten oder Ähnliches.
+## Weiterführende Informationen
 
-<!--TODO[![Klassenübersicht](../../img/screenshots/create-buildings-rooms-and-workplaces/image035.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image035.png){:target="_blank"}-->
-
-Nun wechseln wir zurück zum CMDB-Finder und rufen die Kollektion "Infrastruktur" auf. Hier finden wir unsere neue Dockingstation-Klasse und können ein neues Gerät anlegen.
-
-Hier können wir nun die Investitionskosten eingeben und den Arbeitsplatz von George Smith über die Kategorie "Standort" verknüpfen.
-
-Sehen wir uns nun den Arbeitsplatz von George Smith an. Dazu wechseln wir zurück zur Klasse "Arbeitsplatz" und öffnen diese.
-
-In der Kategorie "Standort (verknüpfte Objekte)" sehen wir nun drei verknüpfte Objekte. Unser erstelltes Notebook, den dazugehörigen Bildschirm und die Dockingstation.
+- [Standorte](locations.md)
+- [Daten importieren](import-data.md)
+- [Schnellbearbeitung in Listen](quick-edit-in-lists.md)
+- [Klassen](../../admin/custom-classes.md)

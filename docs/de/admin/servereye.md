@@ -6,6 +6,8 @@ lang: de
 
 # servereye Integration
 
+<!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar. Das servereye-Add-on ist auf der Doku-Instanz nicht installiert (`GET /api/v2/addon` listet nur das DMS-Add-on), und sein Quelltext liegt nicht vor. Inhalt unverändert; zu prüfen auf einer Instanz mit dem Add-on, insbesondere der Klassenname **servereye import**, die Liste der synchronisierten Kategorien, der Menüeintrag **Add-ons > servereye settings** und die Anmeldung über servereye. -->
+
 Das Servereye-Add-on dient zur Synchronisierung aller Daten aus Servereye mit i-doit up. Die Konfiguration des Add-ons erfolgt automatisch während des Registrierungsvorgangs.
 
 ## Übersicht

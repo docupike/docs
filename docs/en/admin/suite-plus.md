@@ -1,5 +1,7 @@
 # Suite+ bridge
 
+<!-- REVIEW (`cpm358`, 2026-12-10): not verifiable in round 2. The Suite+ bridge add-on is not installed on the documentation instance (`GET /api/v2/addon` lists only the DMS add-on), and its source is not part of `4.0.0-rc.5`. The core only contains the translation keys `suite-plus.category.*` (categories Services, Components, Hardware details, Suite Software), which this page does not mention. Statements below are unchanged from the previous version and need a check on an instance with the bridge. -->
+
 The **Suite+ bridge** keeps the objects in i-doit up and the assets in **Suite+**, the separate GRC product by i-doit GmbH, in step.
 Once the bridge is connected for your tenant, objects you create in i-doit up appear as assets in Suite+ and assets you create in Suite+ appear as i-doit up objects, so the same items do not need to be maintained in two places.
 
@@ -91,7 +93,10 @@ Once the bridge is active for a tenant, sessions are exchanged automatically:
 - Opening i-doit up while logged in to Suite+ logs you in as the corresponding i-doit up user; your i-doit up rights and permissions apply.
 - Opening a Suite+ asset from the [Open in Suite+](#per-object-jump-open-in-suite) widget logs you in to Suite+ as the corresponding user.
 
-Mechanically, clicking *Open in Suite+* opens a new tab on the matching Suite+ workspace (the subdomain pattern is `<tenant>.suite.i-doit.coffee`) and hands it a short-lived federated JWT issued by the bridge middleware.
+Mechanically, clicking *Open in Suite+* opens a new tab on the matching Suite+ workspace and hands it a short-lived federated JWT issued by the bridge middleware.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): removed the subdomain pattern of the Suite+ workspaces from the sentence above, because it named an internal host name; the customer-facing pattern has to come from the Suite+ team. -->
+
 Suite+ exchanges the JWT for a session and redirects to the corresponding asset detail page.
 You never see a second login screen during a successful jump.
 

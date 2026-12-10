@@ -1,5 +1,7 @@
 # Flows
 
+<!-- REVIEW (`cpm358`, 2026-12-10): Not verified against i-doit up 4.0: the Flows add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on) and its source is not part of the up 4.0.0-rc.5 code. Only the touchpoints with the core UI were checked (Add-ons menu in the top bar, widgets panel on the object page, Settings > Rights > Add-on rights) and match 4.0. Text, field names and screenshots are from the 3.3 release of the add-on; please confirm with the current add-on version. -->
+
 The Flows add-on automates repetitive tasks in i-doit up.
 A flow reacts to a trigger, for example a button on an object, a schedule, or a change in the CMDB, and then runs one or more actions, for example creating an object or sending an e-mail.
 This page explains the building blocks of a flow and how to find and manage your flows.

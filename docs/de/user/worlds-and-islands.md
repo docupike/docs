@@ -1,5 +1,7 @@
 # Welten und Inseln
 
+<!-- REVIEW (`cpm358`, 2026-12-10): geprüft gegen i-doit up 4.0.0-rc.5 (`src/Bundles/WorldsAndIslandsBundle`, Rechte in `src/Bundles/AdvancedSecurityBundle/Resources/translations/messages.en.json`) und die Doku-Instanz (4.0.0-rc.4 mit DMS-Add-on 2.0.0-rc.2, 10.12.2026): Die Welt „Licenses“ und die Inseln „Licenses“ und „Documents“ sind vorhanden, das Dashboard verhält sich wie beschrieben. Die Bildschirmfotos aus 3.3.0 entsprechen noch dem Aufbau; die Kopfleiste darin zeigt den früheren Button „Upgrade“. -->
+
 Welten und Inseln (Worlds and Islands) sind Dashboards mit Widgets, die Ihre Dokumentation zusammenfassen.
 
 - Eine **Welt** sammelt Daten über alle Objekte eines Themas, zum Beispiel über alle Lizenzen Ihres Mandanten.
@@ -9,9 +11,9 @@ Welten und Inseln (Worlds and Islands) sind Dashboards mit Widgets, die Ihre Dok
 
 In der deutschen Oberfläche heißen der Menüpunkt und die Gruppe derzeit noch englisch: **Worlds** und **Islands**.
 
-i-doit up 3.3.0 bringt eine Welt und eine Insel mit, beide zum Thema Lizenzen.
+i-doit up bringt eine Welt und eine Insel mit, beide zum Thema Lizenzen (seit i-doit up 3.3.0).
 Ihre Widgets und die Daten, die sie brauchen, beschreibt [Lizenz-Welt und Lizenz-Insel](license-world-and-island.md).
-Add-ons können weitere Inseln hinzufügen.
+Add-ons können weitere Inseln hinzufügen, zum Beispiel die Insel **Documents** des DMS-Add-ons, siehe [Dokumente (DMS)](dms.md).
 
 ## Voraussetzungen
 
@@ -32,7 +34,7 @@ Die Änderung wirkt, sobald Sie die Seite neu laden.
 
 [![Obere Navigation mit dem Menüpunkt Worlds und der Lizenz-Welt mit dem Eintrag Lizenzen in der Seitenleiste](../img/screenshots/user/worlds-and-islands/world_navigation.png)](../img/screenshots/user/worlds-and-islands/world_navigation.png)
 
-Die Adresse einer Welt hat die Form `/worlds/<welt>/<ansicht>`, für die Lizenz-Welt `/worlds/license-world/license`.
+Die Adresse einer Welt beginnt mit `/worlds/<welt>`, für die Lizenz-Welt `/worlds/license-world`.
 
 ## Eine Insel öffnen
 
@@ -74,7 +76,7 @@ Klicken Sie auf **Cancel** (oder **Abbrechen**, je nach Browser), um auf der Sei
 
 1. Klicken Sie auf **Bearbeiten**.
 2. Klicken Sie auf **Widgets hinzufügen**.
-3. Im Fenster **Add widget** finden Sie die Widgets links nach Themen sortiert, oder Sie suchen nach einem Widget.
+3. Im Fenster **Widget hinzufügen** finden Sie die Widgets links nach Themen sortiert, oder Sie suchen nach einem Widget.
     Mit **All chart types** zeigen Sie nur eine Diagrammart an.
 4. Wählen Sie ein Widget und klicken Sie auf **Add widget**.
 

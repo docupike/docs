@@ -1,89 +1,107 @@
 # Preset configuration
 
-A **preset** controls which attributes are shown as table columns in the Finder, in what order, and which classes the preset applies to.
-The active preset is shown in the dropdown labelled with its name (for example **Class default**) above the Finder table.
+<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/ObjectsView/containers/Presets`, `js/src/modules/CmdbConfiguration/components/Classifications/Presets`, `src/Bundles/PresetBundle/config/routes/v2.yaml`, `presets.*` and `modules.presets.*` in `l10n/static/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). The settings page "Views and Theming > View presets" described before no longer exists in 4.0. -->
+
+A **preset** defines which attributes the Finder table shows as columns and in which order.
+Every class has a **Class default** preset; in addition, you can save your own **custom presets**.
+The active preset is shown in the dropdown above the table, for example **Class default**.
+
 ## Rights
 
-No administrative right is required to switch presets or to edit the column selection of your own personal preset.
-Saving a column choice together with a search term and filters under a name uses the [Save search](saved-views.md) dialog and is also available to every user.
+No right is required to switch presets or to create, change, rename, and delete your own custom presets.
+The API routes for user presets (`/api/v2/preset/user`, `/api/v2/preset/{id}`) do not check a right.
+
+The columns of the **Class default** preset of a class are set by an administrator in the class settings, see [Class default columns](#class-default-columns).
 
 ## Switch the active preset
 
-Open the dropdown labelled with the current preset name (for example **Class default**).
-Pick the preset you want.
-The table redraws immediately with the new column set.
+1. Open the dropdown with the name of the active preset, for example **Class default**.
+
+    ![The open preset dropdown of the Finder with "Add preset", the search field "Search for preset", the entry "Class default" with a check mark, and the group "Custom presets" with the text "No custom presets yet".](../../img/user/finder/preset-dropdown.png)
+
+2. Pick a preset.
+    **Search for preset** filters the list by name.
+
+The table redraws with the columns of the preset.
+
+The dropdown contains:
+
+| Entry | Meaning |
+|---|---|
+| **Add preset** | Saves the current columns as a new custom preset under a name (dialog **Add preset**, field **Preset name**). |
+| **Class default** | The default columns of the class. |
+| **Custom presets** | Your own presets, or _No custom presets yet_. |
+
+A preset with changes that are not saved yet carries the marker **Unsaved** or **Modified**.
 
 ## Configure a preset
 
-1. Click the **Edit** icon-button (pencil-on-list icon) to the right of the preset dropdown.
-2. The **Configure preset** drawer opens from the right side of the page.
+Click the column icon to the right of the preset dropdown.
+The drawer **Configure preset** opens on the right side of the page.
 
-The drawer shows two side-by-side lists.
+![The drawer "Configure preset" for the preset "Class default". At the top the pencil and trash icons, the dropdown "All attributes", and the field "Search for attributes". Left the list "Available attributes (309)" with the categories General, Access, and Accounting and their attributes, for example "Changed by", "Created", and "Object ID". In the middle two arrow buttons. Right the list "Columns in table (7)" with Name, Documentation state, Description, Last change, Class, Purpose, and Lifecycle stage. At the bottom the buttons "Save as", "Update" (disabled), and "Close".](../../img/user/finder/configure-preset.png)
 
-### Header of the drawer
+### Header
 
-- The drawer title is **Configure preset** with a **Close** (×) button at the far right.
-- Below the title the active preset name is shown (for example **Class default**), followed by:
-    - **Rename preset**: pencil icon.
-    - **Delete**: trash icon (only enabled for custom presets, not built-ins).
-- A class-context combobox (for example **All attributes ⌄**) and a **Search for attributes** input filter what appears in the lists.
+| Element | Meaning |
+|---|---|
+| Preset name and type | The name of the preset and below it **Class default** or **Custom preset** |
+| Pencil icon (**Rename preset**) | Renames a custom preset. For the class default it is disabled: _Class default can not be renamed._ |
+| Trash icon (**Delete**) | Deletes a custom preset after the confirmation _Delete preset?_ (_Preset will be deleted permanently. This action cannot be undone._, button **Yes, delete**). For the class default it is disabled: _It is not possible to delete the class default._ |
+| **All attributes** | Limits the lists to the attributes of one class. |
+| **Search for attributes** | Filters both lists by name. |
 
-### Left list, Available attributes (n)
+### Available attributes
 
-A category-grouped tree of every attribute that *could* be added to the preset.
+The left list **Available attributes (n)** shows all attributes that you can add, grouped by category, with the number of attributes per category.
 
-- Each category row shows a **+ Add 1 category** action at the right edge that adds every attribute of that category to the preset.
-- Each attribute row shows a **+ Add 1 attribute** action that adds only that attribute.
-- Two icon buttons above the list, **Expand all** and **Collapse all**: toggle the category tree open or closed.
+- Select a category or an attribute and click **Add 1 category** or **Add 1 attribute**.
+- Or select several attributes and click the right-arrow button between the lists (**Add n attributes**).
+- Or drag attributes into the right list (_Drop here to add column_).
+- **Expand all** and **Collapse all** open or close all categories.
 
-### Right list, Columns in table (n)
+### Columns in table
 
-The attributes currently in the preset, in display order.
+The right list **Columns in table (n)** shows the columns of the table in their order.
 
-- Each row shows a small **× (Close)** action that removes the attribute from the preset.
-- Three reorder buttons sit at the top right of the list:
-    - **↕**: move the selected row up or down.
-    - **↑-bar**: move the selected row to the top.
-    - **↓-bar**: move the selected row to the bottom.
-- Rows can also be reordered with **drag and drop**: every row is `draggable` and can be picked up directly.
+- **Remove 1 attribute**, the left-arrow button, or dragging back (_Drop here to remove column_) removes columns.
+- The button **Change order** offers **Send to top**, **Move up**, **Move down**, and **Send to bottom** for the selected columns.
+    Select several columns to move them as a group.
+- **Expand all** and **Collapse all** open or close the categories.
 
-### Bottom of the drawer
+### Save
 
-- **+ Save as**: save the current configuration as a new personal preset.
-- **Update**: write the changes back to the active preset.
-- **Close**: close the drawer without saving.
+| Button | Effect |
+|---|---|
+| **Save as** | Saves the columns as a new custom preset under a name. |
+| **Update** | Saves the changes in the active custom preset. For the class default it is disabled (_Default preset cannot be modified_). |
+| **Close** | Closes the drawer. Unsaved changes are marked with _Unsaved changes_. |
 
-## Save the column selection as a reusable search
+When you change the columns of the class default, the drawer shows the hint _You can save changes to default as custom preset._: save them with **Save as**.
 
-The **Configure preset** drawer stores the column choice on the active preset.
-To save the column choice together with the current search term and filters under a name you can re-apply later, use the [Save search](saved-views.md) dialog instead.
+## Typical workflow: your own columns for a class
 
-## Manage shared presets (admin)
+1. In the Finder, click the class in the class list, for example **Switch**.
+2. Click the column icon.
+3. Add the attributes you need, for example **Model > Vendor** and **Model > Serial number**, and remove the columns you do not need.
+4. Sort the columns with **Change order** or by drag and drop.
+5. Click **Save as** and enter a name.
 
-Administrators manage presets that are available to all users from a separate page.
+The new preset appears under **Custom presets** in the preset dropdown and can be chosen in [Save search](saved-views.md) under **Preset for**.
 
-1. Open **Settings** from the user menu (top right).
-2. Go to **Views and Theming > View presets**.
-3. Click **New preset +** to create a new shared preset, or click an existing preset in the list to edit it.
+## Class default columns
 
-### Create a new preset
+The columns of **Class default** for a class are set in the settings of the class:
+**Settings > CMDB Configuration > Classes**, open the class and click **Edit** next to its table columns.
+The dialog **Edit table columns** works like the drawer described above and shows a **Table columns preview**.
+**Reset** returns the columns to the default of the class after the confirmation _Reset table columns to default?_.
+The change applies to all users.
+See [Classes and collections](../../admin/class-collection-management.md).
 
-Clicking **New preset +** opens a **Create new preset** modal with three fields:
-
-- **Name** (required), free-text, placeholder `Type a name`.
-- **Preset for**: combobox with classes; supports multiple selections, placeholder `Select values…`.
-- **Set as default** (required), `Yes` or `No`.
-
-The **Save** button is disabled until the required fields are filled.
-The columns selection is configured **after** the preset is saved by opening it from the list (which uses the same **Configure preset** drawer described above).
-
-### List view
-
-The list groups presets by class scope, with **All classes** as the default group.
-Each entry shows the preset name and the number of selected attributes.
-A copy/duplicate icon next to each entry creates an independent copy.
+<!-- REVIEW (`cpm358`, 2026-12-10): the class settings were not opened on the documentation instance (area of another group); labels from `presets.manageAttributes.editPresetModal.*` and `presets.manageAttributes.resetClassPreset.*`. Which right is required to edit the class default columns: the route `PUT /api/v2/class/{id}/columns` has no `_rights` entry; the settings page itself is presumably limited to "Manage Classes". To be checked. -->
 
 ## Further readings
 
-- [Save search](saved-views.md), store a search term plus filters plus a preset under a name.
+- [Save search](saved-views.md): store a search term, filters, and a preset under a name.
 - [Search, filters, and reports](search-filters-and-reports.md)
+- [Finder](finder.md)

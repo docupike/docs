@@ -36,49 +36,75 @@ Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 <!-- REVIEW: Der Screenshot der Seite Lizenzen braucht einen echten Lizenzdienst. Die Doku-Instanz läuft mit einer Lizenz-Attrappe (09.12.2026), die einen Demo-Lizenznamen und rohe Metrik-Schlüssel zeigt; ihre Screenshots eignen sich nicht zur Veröffentlichung. -->
 
+<!-- REVIEW (`cpm358`, 2026-12-10): Die beiden Screenshots unten stammen von der Doku-Instanz mit Lizenz-Attrappe (4.0.0-rc.4, englische Oberfläche). Der Lizenzname ist unkenntlich gemacht, die Metriken zeigen ihre rohen Schlüssel, und jedes Limit zeigt „–/∞“, weil die Attrappe keine Nutzung meldet. Beide Screenshots vor der Veröffentlichung mit einer echten Lizenz neu aufnehmen. -->
+
+![Die Seite Licenses in den Einstellungen von i-doit up. Neben der Überschrift „Licenses“ stehen die Buttons „Open shop“, „Refresh now“ und „Push usage now“. Der Abschnitt „Licenses“ listet eine Lizenz mit „Active from“ und „Active to“ (open-ended); ihr Name ist unkenntlich gemacht. Darunter folgen der Abschnitt „Purchased products“ mit dem Text „No products purchased under this subscription yet.“ und der Abschnitt „Metrics“ mit einem Suchfeld und den Spalten „Metric“ und „Status“.](../img/admin/licenses.png)
+
 Die Seite enthält die folgenden Abschnitte:
 
 | Abschnitt | Inhalt |
 |---|---|
-| **Lizenzen** | Die Lizenzen Ihres Abonnements mit **Gültig ab** und **Gültig bis**. Eine Lizenz ohne Enddatum zeigt _unbefristet_. |
+| **Lizenzen** | Die Lizenzen Ihres Abonnements mit **Lizenz**, **Gültig ab** und **Gültig bis**. Eine Lizenz ohne Enddatum zeigt _unbefristet_. Ohne Lizenz zeigt der Abschnitt _Keine aktiven Lizenzen._ |
 | **Gekaufte Produkte** | Die Produkte Ihres Abonnements mit **Produkt**, **Variante**, **Gültigkeit**, **Menge** und **Status** (_aktiv_, _geplant_, _abgelaufen_). Angezeigt werden nur aktive Produkte; mit **Alle anzeigen** sehen Sie auch geplante und abgelaufene. |
-| **Metriken** | Jede Metrik Ihrer Lizenz mit ihrer Nutzung und dem Status **Innerhalb des Limits** oder **Limit überschritten**. Funktionen zeigen _enthalten_ oder _nicht enthalten_. Mit **Metriken durchsuchen** filtern Sie die Liste. |
-| **Gemeldete Nutzung** | Die Nutzungswerte, die der Lizenzdienst für diese Instanz und für Ihr gesamtes Abonnement gespeichert hat, mit dem Zeitpunkt der letzten Meldung. |
+| **Metriken** | Jede Metrik Ihrer Lizenz mit ihrem **Status**, siehe [Metrik-Tabelle lesen](#metrik-tabelle-lesen). Mit **Metriken durchsuchen** filtern Sie die Liste. Metriken, die nicht zu i-doit up gehören, zum Beispiel Metriken von Add-ons, stehen gesammelt unter der Tabelle bei **Weitere Metriken** (mit ihrer Anzahl); klicken Sie auf **Zeigen**, um die Liste zu öffnen. |
+| **Gemeldete Nutzung** | Zunächst zugeklappt; klicken Sie auf **Zeigen**. Die rohen Nutzungswerte, die der Lizenzdienst erfasst hat, in den Spalten **Aktuelle Instanz** und **Gesamtnutzung** (Ihr gesamtes Abonnement), mit **Zuletzt gemeldet am**. Ein Wert, den der Lizenzdienst nicht kennt, ist als _nicht erkannt_ markiert. Vor der ersten Meldung zeigt der Abschnitt _Diese Instanz hat noch keine Nutzung gemeldet._ |
 
-Manche Metriken werden aus mehreren Werten berechnet, zum Beispiel aus den Objekten mehrerer Produkte.
-Klicken Sie auf den Aufklapp-Button in der Zeile einer solchen Metrik, um zu sehen, wie sich der Wert zusammensetzt.
+Die Seite bietet diese Buttons:
 
-Die Seite bietet außerdem diese Buttons:
+| Button | Was er tut |
+|---|---|
+| **Shop öffnen** | Öffnet den i-doit-Shop für Ihr Abonnement in einem neuen Browser-Tab. Sie sind im Shop automatisch angemeldet. Ohne das Recht **Shop** ist der Button deaktiviert. |
+| **Jetzt aktualisieren** | Holt die Lizenz beim Lizenzdienst ab. i-doit up bestätigt mit _Anfrage akzeptiert_; die Aktualisierung läuft wenige Augenblicke später. |
+| **Nutzung jetzt senden** | Meldet die aktuelle Nutzung an den Lizenzdienst. Auch das läuft wenige Augenblicke später. |
 
-- **Jetzt aktualisieren** holt die Lizenz sofort beim Lizenzdienst ab.
-- **Nutzung jetzt senden** meldet die aktuelle Nutzung sofort.
-- **Shop öffnen** öffnet den i-doit-Shop für Ihr Abonnement in einem neuen Browser-Tab.
-- **Vertrieb kontaktieren** öffnet die Kontaktseite des i-doit-Vertriebs.
+Solange ein Limit überschritten oder die Lizenz ungültig ist, erscheint oben auf der Seite ein Hinweis, siehe [Wenn ein Limit erreicht ist](#wenn-ein-limit-erreicht-ist).
+Der Hinweis hat die Buttons **Vertrieb kontaktieren** und **Shop öffnen**.
+**Vertrieb kontaktieren** öffnet die Kontaktseite des i-doit-Vertriebs in einem neuen Browser-Tab; der Button erscheint nur, wenn eine Vertriebsadresse konfiguriert ist.
+
+### Metrik-Tabelle lesen
+
+![Die Metrik-Tabelle auf der Seite Licenses. Jede Zeile zeigt den Schlüssel einer Metrik, zum Beispiel „api-calls-per-day“, „objects“, „users“ oder „white-labeling“. Limits zeigen ein grünes Status-Symbol und „–/∞“, Funktionen ein grünes Häkchen. Unter der Tabelle steht der zugeklappte Abschnitt „Reported usage“ mit dem Button „Hide“.](../img/admin/licenses-metrics.png)
+
+Die Spalte **Status** zeigt jede Metrik je nach Art:
+
+| Anzeige | Bedeutung |
+|---|---|
+| Grünes oder rotes Kreissymbol und `genutzt/Limit` | Ein Limit. Das Symbol bedeutet **Innerhalb des Limits** (grün) oder **Limit überschritten** (rot); fahren Sie mit der Maus darüber, um den Text zu sehen. `∞` steht für unbegrenzt. `–` statt der Nutzung bedeutet, dass (noch) keine Nutzung gemeldet wurde. |
+| Grünes Häkchen oder rotes Kreuz | Eine Funktion, die Ihre Lizenz enthält (_enthalten_) oder nicht enthält (_nicht enthalten_). |
+| Aufklapp-Button vor dem Namen | Eine Metrik, die aus mehreren Werten berechnet wird. Klicken Sie auf den Button, um die Werte zu sehen: Jede Zeile zeigt die Nutzung und, wenn ein Wert mehrfach zählt, `Nutzung × Gewicht = Ergebnis`. |
+
+Überschrittene Metriken stehen immer oben.
+Die Spalte **Metrik** zeigt den Namen, den der Lizenzdienst liefert.
+Liefert der Lizenzdienst keinen Namen, zeigt die Spalte den Schlüssel der Metrik, zum Beispiel `api-calls-per-day`.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Die Metrik-Tabelle fällt auf den rohen Schlüssel zurück (`build-metric-rows.ts:102`, `title: metric.title || raw?.title || key`), obwohl i-doit up übersetzte Namen für seine Metriken hat (`modules.license.metric-titles.*`, in Tooltips und Bannern über `licenseMetricTitle()` verwendet). Als Befund für die Entwicklung gemeldet. Ob der echte Lizenzdienst Namen liefert, ist nicht bekannt; mit der Attrappe zeigen alle Metriken ihre Schlüssel. -->
 
 ## Metriken von i-doit up
 
-Der Abschnitt **Metriken** zeigt jede Metrik mit dem Namen, den der Lizenzdienst liefert.
-In Tooltips, Meldungen und Bannern verwendet i-doit up für seine eigenen Metriken die folgenden Namen:
+Die folgende Tabelle erklärt jede Metrik von i-doit up: den Schlüssel in der Metrik-Tabelle, den Namen, den i-doit up in Tooltips, Meldungen und Bannern verwendet, und was gezählt oder freigeschaltet wird.
 
-| Metrik | Art |
-|---|---|
-| Objekte | Limit |
-| Benutzer | Limit |
-| Mandanten | Limit |
-| Benutzerdefinierte Klassen | Limit |
-| Benutzerdefinierte Kategorien | Limit |
-| Benutzerdefinierte Attribute | Limit |
-| Berichte | Limit |
-| API-Tokens | Limit |
-| API-Aufrufe pro Tag | Limit |
-| Rechteverwaltung | Funktion |
-| CSV-Import und -Export | Funktion |
-| Pflichtattribute | Funktion |
-| Validierung | Funktion |
-| Mobile Oberfläche | Funktion |
-| Whitelabeling | Funktion |
+| Schlüssel | Name | Art | Bedeutung |
+|---|---|---|---|
+| `objects` | Objekte | Limit | Die Anzahl der Objekte in dieser Instanz, über alle Mandanten. Archivierte und gelöschte Objekte zählen mit, solange sie existieren. Der Wert wird an den Lizenzdienst gemeldet; das Anlegen von Objekten sperrt i-doit up nicht. |
+| `object-bucket` | Objekte | Berechnetes Limit | Das Objekt-Kontingent Ihres gesamten Abonnements. Der Lizenzdienst berechnet es aus den Objekten mehrerer Produkte, zum Beispiel mehrerer Instanzen. Klappen Sie die Zeile auf, um die Anteile zu sehen. i-doit up sperrt deswegen nichts. |
+| `users` | Benutzer | Limit | Die Anzahl der Benutzerkonten, einschließlich System- und API-Benutzer. Geprüft beim Anlegen eines Benutzers. |
+| `tenants` | Mandanten | Limit | Die Anzahl der [Mandanten](tenants.md). Geprüft beim Anlegen eines Mandanten. |
+| `classes` | Benutzerdefinierte Klassen | Limit | Die Anzahl der aktiven Klassen, die Sie selbst angelegt haben (Klassen ohne Systemkonstante). Geprüft beim Anlegen einer Klasse. |
+| `categories` | Benutzerdefinierte Kategorien | Limit | Die Anzahl der aktiven benutzerdefinierten Kategorien. Geprüft beim Anlegen einer Kategorie. |
+| `properties` | Benutzerdefinierte Attribute | Limit | Die Anzahl der aktiven Attribute, ohne die internen Attributtypen für verknüpfte Einträge und dynamische Werte. Geprüft beim Anlegen eines Attributs. |
+| `reports` | Berichte | Limit | Die Anzahl der aktiven Berichte. Geprüft beim Anlegen eines Berichts. |
+| `api-tokens` | API-Tokens | Limit | Die Anzahl der [App-Tokens](app-tokens.md) aller Benutzer. Geprüft beim Hinzufügen einer App. |
+| `api-calls-per-day` | API-Aufrufe pro Tag | Limit | Die Anzahl der API-Aufrufe des laufenden Tages (Serverzeit); der Zähler beginnt um Mitternacht neu. Ist das Limit erreicht, lehnt i-doit up weitere API-Aufrufe bis zum nächsten Tag mit dem HTTP-Status 403 ab. |
+| `rights` | Rechteverwaltung | Funktion | Die Seiten **Benutzergruppen**, **Rollen**, **Rechte**, **Berechtigungen** und **Zwei-Faktor-Authentifizierung** sowie das Zuweisen von Rollen, Gruppen und Mandanten an Benutzer. Enthalten, solange Ihre Lizenz sie nicht ausdrücklich ausschließt. |
+| `csv` | CSV-Import und -Export | Funktion | Der CSV-Import. |
+| `required-properties` | Pflichtattribute | Funktion | Attribute im [Kategorie-Generator](category-builder.md) als Pflicht markieren. Enthalten, solange Ihre Lizenz sie nicht ausdrücklich ausschließt. |
+| `validation` | Validierung | Funktion | [Validierungsregeln](attribute-validation.md) für Attribute. Enthalten, solange Ihre Lizenz sie nicht ausdrücklich ausschließt. |
+| `mobile-ui` | Mobile Oberfläche | Funktion | Die [mobile Oberfläche](../user/mobile.md). |
+| `white-labeling` | Whitelabeling | Funktion | Die Seite [Whitelabeling](whitelabeling.md). |
 
 Metriken von Add-ons erscheinen unter **Weitere Metriken**.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Tabelle aus dem Code von 4.0.0-rc.5 abgeleitet: Zähler in `IdoitGroupLicenseBundle/Usage/UsageChecker/*.php` und `IdoitGroupLicenseBundle/README.md` („Usage: the 13 keys“), Standardfunktionen `rights`, `required-properties`, `validation` (README „Enforcement“), `object-bucket` in `AnalyticsBundle/MetricType/LicensedType.php`, Durchsetzung von `api-calls-per-day` in `ApiBundle/Listener/ApiCallsCounterEventSubscriber.php`. Ob `csv` auch den CSV-Export abdeckt, ist im Code nicht erkennbar (nur der Import-Button prüft `i-doit:csv`, `pages/Import/components/Trigger.js:46`). -->
 
 <!-- REVIEW: Welche Metriken zu welchem Produkt oder Tarif gehören, legt der Shop bzw. das `SFM` fest, nicht i-doit up. Martin: Link auf Preisliste oder Shop ergänzen? -->
 
@@ -91,6 +117,7 @@ i-doit up prüft die Lizenz immer dann, wenn Sie etwas anlegen, das eine Metrik 
 - Versuchen Sie es trotzdem, zeigt i-doit up die Meldung **Lizenzlimit erreicht**.
 
 API-Tokens, Add-ons und andere Integrationen arbeiten in jedem Lizenzzustand weiter.
+Einzige Ausnahme ist die Metrik **API-Aufrufe pro Tag**: Ist ihr Limit erreicht, werden API-Aufrufe bis zum nächsten Tag abgelehnt.
 
 ### Karenzzeit
 

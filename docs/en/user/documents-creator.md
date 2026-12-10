@@ -6,9 +6,12 @@ lang: en
 
 # Documents Creator
 
+<!-- REVIEW (`cpm358`, 2026-12-10): not verifiable in round 2: the Documents Creator add-on is not installed on the documentation instance (`GET /api/v2/addon` lists only the DMS add-on) and its code is not part of the i-doit up repository. Content unchanged except the menu name (the top navigation is called "Reporting" in 4.0) and typos. To be checked on an instance with the add-on. -->
+
 The Documents Creator converts your documentation data into user-friendly PDF documents. This allows you to reach a diverse audience - from tech-savvy stakeholders to the less digitally fluent decision-makers.
 
-The documents can serve as a documentation basis for audits, conformity checks and customer reporting.The Documents Creator is available in the submenu of `Reports` in the main navigation bar.
+The documents can serve as a documentation basis for audits, conformity checks and customer reporting.
+The Documents Creator is available in the menu **Reporting** of the main navigation bar.
 
 ## Rights
 
@@ -33,7 +36,7 @@ Each document needs to have a Document title and can have a description.
 
 ### Chapters
 
-`Title page` and `Table of content` are the default Chapter, which can not be deleted but reordered. You can a add chapter via the `Add` button to organize your document.
+`Title page` and `Table of content` are the default Chapter, which can not be deleted but reordered. You can add a chapter via the `Add` button to organize your document.
 
 #### Sections
 
@@ -60,7 +63,7 @@ Accelerate your communication: Instead of manually crafting and distributing doc
 
 ### Mailings
 
-Each entry needs a title, recipient(s) which can also be added by direct input, a subject and a message. After that you can set a execution date and configure if the mailing should be done in an interval. When you check `Repeat execution` you can select a `End date of execution` and an interval. When the configuration is done you see the mailing list with all configured mailings. Here you can alter a mailing, pause the mailing or check the `Logs of execution` for errors.
+Each entry needs a title, recipient(s) which can also be added by direct input, a subject and a message. After that you can set an execution date and configure if the mailing should be done in an interval. When you check `Repeat execution` you can select a `End date of execution` and an interval. When the configuration is done you see the mailing list with all configured mailings. Here you can alter a mailing, pause the mailing or check the `Logs of execution` for errors.
 
 ## Further readings
 

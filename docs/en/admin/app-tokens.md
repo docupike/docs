@@ -32,8 +32,14 @@ The number of app tokens is limited by the metric **API tokens** of your license
 When the limit is reached, **Add app** is disabled, see [Licenses](licenses.md#when-a-limit-is-reached).
 
 If [two-factor authentication](two-factor-authentication.md) is active, you have to confirm your second factor before i-doit up creates a token.
-The list of apps then shows a **2FA status** column, see [Effect on API tokens](two-factor-authentication.md#effect-on-api-tokens).
+
+The list of apps always shows the column **2FA status**.
+It tells whether a token was created in a session verified with 2FA (_Issued in a 2FA-verified session_), without 2FA verification (_Issued without 2FA verification_), or before i-doit up recorded this (_Legacy — verification status unknown_), see [Effect on API tokens](two-factor-authentication.md#effect-on-api-tokens).
+
+![The page "Apps" of a user in i-doit up with the columns "Name" and "2FA status". The app "Flows default actor" has the status "Legacy — verification status unknown".](../img/admin/two-factor-authentication/apps-list-legacy-status.png)
+
 <!-- REVIEW (`cpm358`): screenshot `app-tokens-apps-tab.png` was taken before 3.4.0 and probably lacks the 2FA status column; check on the 4.0 instance. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): checked: in 4.0.0-rc.4 the Apps page always has the column "2FA status" (`modules/UserApplications/UserApplications.js:69-74`), so `app-tokens-apps-tab.png` above is outdated. A new screenshot needs an app on the documentation instance, which would mean creating a token (not allowed in this round). Until then the 3.4.0 screenshot `apps-list-legacy-status.png`, which shows the column, is used here as well. Creating a token needs one of the rights in Users (`docu/users/*`, `AdvancedSecurityBundle/config/routes/versions.yaml:26`); renaming and deleting need Add users or Edit users. -->
 
 ## Create an app token
 

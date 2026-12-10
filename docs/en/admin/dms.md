@@ -31,11 +31,11 @@ These accounts are regular DMS users; administrator rights in i-doit up do not m
 
 Access to documents and folders is managed in the DMS with **Manage access**, see the DMS documentation.
 
-<!-- REVIEW: "regular DMS users" is a conclusion from the code (`IsSuperAdmin` is not set in `sso.service.ts`), not checked in the DMS. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): "regular DMS users" is a conclusion from the code (`IsSuperAdmin` is not set in `sso.service.ts`), not checked in the DMS. -->
 
 ## Self-hosted instances
 
-<!-- REVIEW: the following is taken from the TechOps documentation of the DMS (`docs/techops-client-registration.md` in `v2.0.0-rc.2`). Whether self-hosted customers run the DMS themselves, and which commands they get, is open (Martin). -->
+<!-- REVIEW (`cpm358`, 2026-12-10): the following is taken from the TechOps documentation of the DMS (`docs/techops-client-registration.md` in `v2.0.0-rc.2`). Whether self-hosted customers run the DMS themselves, and which commands they get, is open (Martin). -->
 
 The add-on runs as its own service next to the DMS.
 It needs a service token of the DMS:

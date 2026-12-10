@@ -31,11 +31,11 @@ Diese Konten sind normale DMS-Benutzer; Administratorrechte in i-doit up machen 
 
 Den Zugriff auf Dokumente und Ordner verwalten Sie im DMS mit **Zugriff verwalten**, siehe die DMS-Dokumentation.
 
-<!-- REVIEW: „normale DMS-Benutzer“ ist ein Schluss aus dem Code (`IsSuperAdmin` wird in `sso.service.ts` nicht gesetzt), im DMS nicht geprüft. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): „normale DMS-Benutzer“ ist ein Schluss aus dem Code (`IsSuperAdmin` wird in `sso.service.ts` nicht gesetzt), im DMS nicht geprüft. -->
 
 ## Selbst betriebene Instanzen
 
-<!-- REVIEW: Das Folgende stammt aus der TechOps-Dokumentation des DMS (`docs/techops-client-registration.md` in `v2.0.0-rc.2`). Ob Kunden mit selbst betriebener Instanz das DMS selbst betreiben und welche Befehle sie bekommen, ist offen (Martin). -->
+<!-- REVIEW (`cpm358`, 2026-12-10): Das Folgende stammt aus der TechOps-Dokumentation des DMS (`docs/techops-client-registration.md` in `v2.0.0-rc.2`). Ob Kunden mit selbst betriebener Instanz das DMS selbst betreiben und welche Befehle sie bekommen, ist offen (Martin). -->
 
 Das Add-on läuft als eigener Dienst neben dem DMS.
 Es braucht ein Dienst-Token des DMS:

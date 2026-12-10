@@ -27,9 +27,11 @@ After that, i-doit up asks for a code after the password at every login.
 To configure 2FA you need the right **Manage two-factor authentication**.
 To grant it, open **Settings** from the user menu (top right), go to **User management > Rights**, select **Administration** under **i-doit up**, and click **New right**.
 
-![The dialog "Create new right" for the "Administration" rights of i-doit up. The field "User / Role / Group" is empty, and the rights "Manage Permissions", "Manage Rights", "Manage Roles", "Manage two-factor authentication", and "Manage Licenses" are listed as checkboxes.](../img/admin/two-factor-authentication/right-manage-2fa-dialog.png)
+![The dialog "Create new right" for the "Administration" rights of i-doit up. The field "User / Role / Group" is empty. Below are the option "All available Rights (Including future updates)" and the checkboxes "Manage Licenses", "Shop", "Manage Permissions", "Manage Rights", "Manage Roles", "Manage two-factor authentication", and "Manage whitelabeling".](../img/admin/two-factor-authentication/right-manage-2fa-dialog.png)
 
-To reset the 2FA of a user you need the right to edit users, see [Reset 2FA for a user](#reset-2fa-for-a-user).
+To reset the 2FA of a user you need the right **Edit users**, see [Reset 2FA for a user](#reset-2fa-for-a-user).
+
+The page **Two-Factor Authentication** also requires the license metric **Rights management**, which every license includes unless it excludes it explicitly, see [Licenses](licenses.md#metrics-of-i-doit-up).
 
 ## Configure 2FA
 
@@ -129,17 +131,23 @@ While 2FA is active, creating an API token requires a 2FA verification:
 -   The user enters a current code in **Two-factor code (2fa)** when adding the app.
     With the **Email** method, **Send code** sends the code to the registered email address.
 
-The list of apps shows a **2FA status** column for every token:
+The list of apps always shows the column **2FA status**, also while 2FA is inactive:
 
 | Status | Meaning |
 |---|---|
 | **Issued in a 2FA-verified session** | The token was created with a 2FA verification. |
 | **Issued without 2FA verification** | The token was created while 2FA was not required. |
-| **Legacy** with "verification status unknown" | The token was created before i-doit up recorded the 2FA status of tokens. |
+| **Legacy — verification status unknown** | The token was created before i-doit up recorded the 2FA status of tokens. |
 
 ![The page "Apps" of a user in i-doit up with the columns "Name" and "2FA status". The app "Flows default actor" has the status "Legacy" with "verification status unknown".](../img/admin/two-factor-authentication/apps-list-legacy-status.png)
 
 Use the status to find tokens that were created without 2FA and replace them if your security policy requires it.
+
+The column exists only on the **Apps** page of each user.
+i-doit up has no list that shows the 2FA status of all tokens at once, and no list that shows which users have set up their second factor.
+The user list in **Settings > User management > Users** has no 2FA column, also not under **More**.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): checked on the documentation instance and in the code of 4.0.0-rc.5: the only 2FA status column is `modules/UserApplications/UserApplications.js:69-74` (`twoFactorVerified`); the user list columns (`pages/Settings/UserSettings/constants/Columns.js`) and filters have none. Martin asked for a screenshot of a list with the column "2FA status": the screenshot above (from 3.4.0, app "Flows default actor") still matches 4.0. A new 4.0 screenshot with an app would need a new app token on the documentation instance (write access, not allowed in this round); the Apps page of the user admin shows the column header only ("No results found"). An overview of the 2FA enrollment per user is reported as a suggestion for development. -->
 
 ## Further readings
 

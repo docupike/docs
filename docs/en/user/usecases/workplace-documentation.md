@@ -6,262 +6,289 @@ lang: en
 
 # A complete Workplace documentation
 
-In this use case, we will create a building, assign different rooms to this building and fully document an employee's workplace.
+In this use case, we create a building, assign rooms to it, and fully document an employee's workplace: the person, the workplace, the client with its technical data, a monitor, and a docking station in a class of its own.
 
-## Step-1: Create buildings and rooms
+<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 and checked on the documentation instance with its sample data (building Hauptverwaltung Hamburg, client PC-GF-001, person Anna Müller, workplace WP-EK-01). New screenshots were taken read-only: dialogs were opened and closed with Cancel, nothing was saved. Images that need saved data or an uploaded file (bulk edit, CSV import, Purpose list, Invoices, Accounting and Display of a monitor; the sample monitors have no display data) could not be reproduced and still show the predecessor version (product name "docupike"); they are marked in the text. -->
 
-In order to be able to add devices, contracts, people and other assets to buildings and rooms later, they must be created first.
-If you do not want to enter buildings and rooms, but want to limit the documentation purely to their devices, you can skip this step or do it at a later time.
+## Step 1: Create buildings and rooms
 
-The relationships between different objects can be added, resolved, modified or deleted in i-doit up at any time.
-This makes i-doit up the optimal solution for documenting and linking assets.
+To add devices, contracts, people, and other assets to buildings and rooms later, create the buildings and rooms first.
+If you want to document only devices, you can skip this step or do it later.
 
-### Create building
+Relationships between objects can be added, changed, or removed in i-doit up at any time.
 
-In the left navigation you will find all the classes that you can use to create new objects / devices. In i-doit up, an object represents an asset. An object can therefore be a building, a notebook or other device, a person or a contract.
-Depending on the class in which an object is created, different information is requested from the user via the activated categories.
+### Create a building
 
-[![For buildings, e.g. important contacts and current contracts are available as categories](../../img/screenshots/create-buildings-rooms-and-workplaces/image001.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image001.png)
-**Building Object:** For buildings, e.g. important contacts and current contracts are available as categories.
+Open **Inventory > Finder**.
+The sidebar lists all classes in which you can create objects.
+In i-doit up, an object represents an asset: a building, a notebook, a person, or a contract.
+The class of an object decides which categories, and therefore which information, are available.
 
-[![Contacts and contracts can also be linked in client objects, but the focus here is also on technical information](../../img/screenshots/create-buildings-rooms-and-workplaces/image002.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image002.png)
-**Client Object:** Contacts and contracts can also be linked in client objects, but the focus here is also on technical information.
+![The object page of the building Hauptverwaltung Hamburg with the category General opened. The sidebar lists the categories of the class Building, including Address and contact, Building information, Location, Location (linked objects), and Location details.](../../img/screenshots/create-buildings-rooms-and-workplaces/image001.png)
+**Building object:** For buildings, for example, the address and the objects located in the building are available as categories.
 
-!!!tip
-    Each class can be fully customized. If you don't need certain categories, you can remove them in the settings.
-    You can also enable needed categories or create a custom categories.
+![The object page of the client PC-GF-001 with the category list of the class Client: Access, Accounting, Assigned licenses, Contacts, Contracts, CPU, Display, Form factor, General, Graphics card, Host name, IP networking, Location, Memory, Model, and Warranty.](../../img/screenshots/create-buildings-rooms-and-workplaces/image002.png)
+**Client object:** Contacts and contracts can also be linked to clients, but the focus is on technical information.
 
-We are now creating a new building called "Branch". In the left navigation, we select the class "Building". Now we click on the button "New object" to create a new building. We assign the name "Branch" and save the object.
+!!! tip
+    Each class can be customized. Administrators add or remove categories in **Settings > CMDB Configuration > Classes**, see [Classes](../../admin/custom-classes.md).
 
-[![Creating new assets is super quick with i-doit up](../../img/screenshots/create-buildings-rooms-and-workplaces/image003.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image003.png) Creating new assets is super quick with i-doit up
+We now create a building called "Branch":
+
+1. In the Finder, select the class **Building**.
+2. Click **New object**.
+3. Enter the name `Branch` and save.
+
+![The dialog "Create new object" with the name Branch entered, the class Building, and the Number of objects 1 (max. 100), and the buttons Save and Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image003.png)
 
 ### Create and assign rooms
 
-Next, the rooms of the building are created. For this, you can either create the rooms via the left navigation or import them as a CSV file.
+Next, create the rooms of the building, either one by one in the Finder or with a CSV import (see [Variant 2](#variant-2-create-rooms-via-csv)).
 
-Via the left navigation, we switch to the class "Room".
+In the Finder, select the class **Room**.
 
-[![Edit locations](../../img/screenshots/create-buildings-rooms-and-workplaces/image004.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image004.png)
+![The Finder with the class Room selected; the table lists the rooms of the sample data.](../../img/screenshots/create-buildings-rooms-and-workplaces/image004.png)
 
-Here we now create 5 rooms. The number of rooms to be created can be freely varied in the input mask. In this example, we create 5 new rooms with 2 fixed numbers.
+1. Click **New object**, enter a name, and set **Number of objects** to the number of rooms, for example 5 (up to 100 objects at once). Rename the rooms afterwards if necessary.
+2. Tick all new rooms in the table and click **Edit**.
+3. In the bulk editing, select the category **Location** and select the building "Branch" as location for all rooms, see [Bulk actions](../finder/bulk-actions.md).
 
-We activate the tick for all 5 rooms and click on the button "Edit".
+![Bulk editing of the category Location for several rooms (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image005.png)
 
-Here we change to the category "Location" and can adjust the location of all rooms. Here we choose as a location our building that we have created.
+To check the result, open **Inventory > Locations**.
 
-[![Menu](../../img/screenshots/create-buildings-rooms-and-workplaces/image005.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image005.png)
+![The menu Inventory in the top navigation with the entries Finder, Locations, and Networks.](../../img/screenshots/create-buildings-rooms-and-workplaces/image006.png)
 
-The location can be accessed via the "Inventory" button in the upper navigation.
+The building is now shown in the location tree with its rooms.
 
-[![Locations](../../img/screenshots/create-buildings-rooms-and-workplaces/image006.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image006.png)
+![The Locations view with the building Hauptverwaltung Hamburg selected in the location tree.](../../img/screenshots/create-buildings-rooms-and-workplaces/image007.png)
 
-The branch is now displayed with the subordinate rooms in the left navigation.
-
-[![Location view](../../img/screenshots/create-buildings-rooms-and-workplaces/image007.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image007.png)
-
-The creation of the organizational objects is thus completed.
+More about location trees: [Locations](locations.md).
 
 ### Variant 2: Create rooms via CSV
 
-To create objects via CSV files, you can use any CSV files. The import is done in the respective class via the import icon. Upload your CSV file and configure in the next step whether your table uses columns headers and which separator is used.
+You can also import the rooms from a CSV file, for example with one column for the name and one for the location.
+The import is started in the Finder with the icon **Import from CSV file**; the six steps are described in [Import data](import-data.md).
 
-[![Import csv](../../img/screenshots/create-buildings-rooms-and-workplaces/image008.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image008.png)
+1. Upload the file and set header and separator.
 
-In the next step, select the class in which new objects are to be created.
+    ![Step 2 of the CSV import with header and separator settings (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image008.png)
 
-[![Select Class](../../img/screenshots/create-buildings-rooms-and-workplaces/image009.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image009.png)
+2. Select the class **Room**.
 
-In the last step, you have to select which column should be used for which attribute. In our example we choose for the first column for the name and the second column for the location.
+    ![Class selection in the CSV import (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image009.png)
 
-[![Attribute mapping](../../img/screenshots/create-buildings-rooms-and-workplaces/image010.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image010.png)
+3. Map the first column to the attribute **Name** (category **General**) and the second column to **Location** (category **Location**).
 
-Since these are new objects, the question "Do you want to update data of already existing objects?" can be left at No. Changes are necessary here if already existing objects are to be updated.
+    ![Attribute mapping in the CSV import (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image010.png)
 
-[![Inventory](../../img/screenshots/create-buildings-rooms-and-workplaces/image011.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image011.png)
+4. Since these are new objects, answer _Do you want to update data of already existing objects?_ with **No**, check the preview, and click **Start import**.
 
-The location can be accessed via the **"Inventory"** button in the top navigation.
+Then check the result in **Inventory > Locations**.
 
-[![Location view](../../img/screenshots/create-buildings-rooms-and-workplaces/image012.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image012.png)
+![The menu Inventory with the entry Locations.](../../img/screenshots/create-buildings-rooms-and-workplaces/image011.png)
 
-The Branch is now displayed with its child rooms in the left navigation.
+![The location tree with the building and its rooms.](../../img/screenshots/create-buildings-rooms-and-workplaces/image012.png)
 
-## Step-2: Create persons
+## Step 2: Create persons
 
-Now it's time to add a few people to our documentation. Like rooms and buildings, these can be created via the "Person" class.
+Now we add people. Like rooms and buildings, they can be created one by one in the class **Person**.
+Often, however, you want to create many people at once, for example from an export of a customer management system, the Active Directory, or a spreadsheet.
 
-Often, however, you want to create a large number of people initially. Whether as an export from a customer management system, the Active Directory or Excel.
-
-In this example, we will import the following list of people.
+In this example, we import the following list of people:
 
 | **Employee ID** | **Name**             | **Job Title**      | **Business e-mail**        | **Telephone**  |
 | --------------- | -------------------- | ------------------ | -------------------------- | -------------- |
-| `E001`          | `Ambrose Tretgall`   | CEO                | `tretgall@docupike.com`    | `+49211699310` |
-| `E002`          | `Audrey Blondcrew`   | CFO                | `blondcrew@docupike.com`   | `+49211699310` |
-| `E003`          | `Channing Wheatend`  | CMO                | `wheatend@docupike.com`    | `+49211699310` |
-| `E004`          | `Clarissa Baudstaff` | IT Manager         | `baudstaff@docupike.com`   | `+49211699310` |
-| `E005`          | `Davin Silvercocke`  | Sales Accountant   | `silvercocke@docupike.com` | `+49211699310` |
-| `E006`          | `Dorian Glewrodger`  | Sales Accountant   | `glewrodger@docupike.com`  | `+49211699310` |
-| `E007`          | `Ethan Groomstone`   | Sales Accountant   | `groomstone@docupike.com`  | `+49211699310` |
-| `E008`          | `George Smith`       | Senior IT Engineer | `smith@docupike.com`       | `+49211699310` |
-| `E009`          | `Fabian Prickflour`  | IT Engineer        | `prickflour@docupike.com`  | `+49211699310` |
-| `E010`          | `Fenton Wrightley`   | Sales Accountant   | `wrightley@docupike.com`   | `+49211699310` |
+| `E001`          | `Ambrose Tretgall`   | CEO                | `tretgall@example.com`     | `+49 40 1234567` |
+| `E002`          | `Audrey Blondcrew`   | CFO                | `blondcrew@example.com`    | `+49 40 1234567` |
+| `E003`          | `Channing Wheatend`  | CMO                | `wheatend@example.com`     | `+49 40 1234567` |
+| `E004`          | `Clarissa Baudstaff` | IT Manager         | `baudstaff@example.com`    | `+49 40 1234567` |
+| `E005`          | `Davin Silvercocke`  | Sales Accountant   | `silvercocke@example.com`  | `+49 40 1234567` |
+| `E006`          | `Dorian Glewrodger`  | Sales Accountant   | `glewrodger@example.com`   | `+49 40 1234567` |
+| `E007`          | `Ethan Groomstone`   | Sales Accountant   | `groomstone@example.com`   | `+49 40 1234567` |
+| `E008`          | `George Smith`       | Senior IT Engineer | `smith@example.com`        | `+49 40 1234567` |
+| `E009`          | `Fabian Prickflour`  | IT Engineer        | `prickflour@example.com`   | `+49 40 1234567` |
+| `E010`          | `Fenton Wrightley`   | Sales Accountant   | `wrightley@example.com`    | `+49 40 1234567` |
 
 ### Create persons via CSV import
 
-To do this, we switch to the "Person" class and select the CSV import.
+In the Finder, select the class **Person** and click the icon **Import from CSV file**.
 
-[![Finder](../../img/screenshots/create-buildings-rooms-and-workplaces/image013.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image013.png)
+![The Finder with the class Person selected; next to New object and Edit is the icon Import from CSV file.](../../img/screenshots/create-buildings-rooms-and-workplaces/image013.png)
 
-Here we upload our CSV file.
+Upload the CSV file.
+With the correct separator, the preview shows the data in columns:
 
-[![Data view when the separator is correct](../../img/screenshots/create-buildings-rooms-and-workplaces/image014.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image014.png)
+![CSV preview with the correct separator (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image014.png)
 
-The data should now be displayed in a structured way. If you select an incorrect separator, the data will not be displayed correctly. In this case you should check your CSV file or select another separator.
+If you select the wrong separator, all values appear in one column. In this case, check the file or select the other separator.
 
-[![Data-view when you select the wrong separator](../../img/screenshots/create-buildings-rooms-and-workplaces/image015.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image015.png)
+![CSV preview with the wrong separator (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image015.png)
 
-Data-view when you select the wrong separator
+Then map the columns to the attributes of the class Person:
 
-The next step is to map the columns to the data fields. To do this, we now map the values from our CSV file to the category fields in i-doit up. The result looks like this:
+![Attribute mapping for persons (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image016.png)
 
-[![Attribute mapping](../../img/screenshots/create-buildings-rooms-and-workplaces/image016.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image016.png)
+## Step 3: Document the workplace
 
-## Step-3: Document the Workplace
+Create the workplace in the class **Workplace**: in the Finder, select the class, click **New object**, and enter a name, for example `Workplace Smith`.
+Then open the category **Location** of the workplace and select the room.
 
-A new workstation can now be created via the "Workplace" class. Alternatively, a workstation can also be created directly in the respective room via the Location view. To do this, navigate to one of the created rooms and click on the "New object" button.
+Alternatively, start from the room: in **Inventory > Locations**, select the room and click **Add object**.
+The dialog **Add objects** places existing objects in the room: tick the workplace and click **Move**. With **New object** in the dialog you can create a missing object first.
 
-[![Create new object from Location view](../../img/screenshots/create-buildings-rooms-and-workplaces/image017.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image017.png)
+![The dialog "Add objects" for the room Büro GF 01 with the hint "Select objects you want to add to the current location.", a search field, the class list with All objects (221), and the object table with the button New object. At the bottom the buttons Move and Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image017.png)
 
-The Workplace is now automatically linked to the room. In the left navigation we now select the category "Contacts". In this category, users, administrators and other important contacts can be entered.
+Users, administrators, and other important contacts are entered in the category **Contacts**:
+click **New entry**, select the person "George Smith" in **Name**, select the role "User" in **Role**, and save.
 
-Via the button "New entry" we now link our created user "George Smith" and assign the role "User".
+![The dialog "New entry" of the category Contacts with the fields Name (REQUIRED, "Select object") and Role ("Select role") and the buttons Save and Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image018.png)
 
-[![Create user](../../img/screenshots/create-buildings-rooms-and-workplaces/image018.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image018.png)
+!!! note "Contacts of a workplace"
+    In the default configuration, the class **Workplace** contains only the categories **General** and **Location**.
+    To enter contacts for the workplace itself, an administrator adds the category **Contacts** to the class (**Settings > CMDB Configuration > Classes > Workplace > Add category**).
+    Otherwise, enter the person in the category **Contacts** of each device, as shown above for a client.
 
 ### Linked objects
 
-By linking the workstation with the person "George Smith", an entry for the workstation is now also linked in the person.
+The link works in both directions.
+If you open the person "George Smith", the category **Contacts (linked objects)** lists all objects in which George Smith is entered as a contact.
 
-If you now open the object "George Smith" in the class "Person", you will see all objects in which George Smith is entered as a contact in the category "Contacts (linked Objects)". Thus one always has a two-sided linkage of information.
+![The person Anna Müller with the category Contacts (linked objects): a table of 93 objects, such as wireless access points, switches, clients, and routers, with the columns Name, Class, Role, and Location.](../../img/screenshots/create-buildings-rooms-and-workplaces/image019.png)
 
-[![TEXT](../../img/screenshots/create-buildings-rooms-and-workplaces/image019.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image019.png)
+If you open the room in which the workplace is located, the category **Location (linked objects)** lists the workplace.
+This is a physical relationship, so it appears there and not in **Contacts (linked objects)**.
+In **Inventory > Locations**, the same objects are listed when you select the room.
 
-If you open the room to which you have assigned the Workplace, you will also find an entry for George Smith's Workplace in the "location (linked objects)" category. Here there is a physical connection, so this relationship is shown in the category "location (linked objects" and not in "contacts(linked objects)".
+![The Locations view with the room Büro GF 01 selected: the table lists the seven objects placed in it, three printers, a cellular phone, a monitor, the client PC-GF-001, and a VoIP phone.](../../img/screenshots/create-buildings-rooms-and-workplaces/image020.png)
 
-[![TEXT](../../img/screenshots/create-buildings-rooms-and-workplaces/image020.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image020.png)
+!!! warning "Workplace is not a location class"
+    In the default configuration, **Workplace** is not a location class: a workplace can be placed in a room, but devices cannot be placed _in_ a workplace.
+    To assign client, monitor, and docking station to the workplace via the category **Location**, an administrator first sets **Location Class** of the class Workplace to **Is used as location** (**Settings > CMDB Configuration > Classes > Workplace**), see [Locations](locations.md#use-another-class-as-a-location).
+    Without this setting, place the devices in the room and link the person in the category **Contacts** of each device.
 
-### Create workstation devices
+<!-- REVIEW (`cpm358`, 2026-12-10): on the 4.0 instance the class Workplace has Location Class "Disable" and only the categories General and Location, so the previous text (devices placed in the workplace, category "Location (linked objects)" of the workplace) does not work without changing the class. Please decide whether Workplace should be a location class by default. -->
 
-The creation of the organizational objects is now complete. Now we need to add the devices to the workstation.
+### Create workplace devices
 
-We switch to the "Client" class in the left navigation or go back to the Location-view and select the created workstation.
+Now we add the devices.
+In the Finder, select the class **Client**.
 
-[![Inventory](../../img/screenshots/create-buildings-rooms-and-workplaces/image021.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image021.png)
+![The Finder with the class Client selected.](../../img/screenshots/create-buildings-rooms-and-workplaces/image021.png)
 
-Here we now create a new client via the button "New entry".
+Create a new client with **New object**.
 
-The General category contains general information about the object. It is automatically activated in every class. In addition to the name, tags can also be assigned here or an additional description can be inserted.
+The category **General** contains general information about the object and is available in every class.
+In addition to the name, you can assign tags or add a description.
 
 **Customize visible fields**
 
-Using the gear icon, the fields to be displayed can be customized in each category. This way the view can be customized and limited to the necessary minimum.
+With the gear icon next to the category name, you open the dialog **Edit attributes** and choose which attributes are shown in the category.
+Tick or untick the attributes and click **Confirm**.
+This way the view can be limited to the necessary minimum.
 
-[![Configure attributes](../../img/screenshots/create-buildings-rooms-and-workplaces/image022.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image022.png)
+![The dialog "Edit attributes" of the category General with a search field, the ticked Attributes (6) Name, System ID, Lifecycle stage, Purpose, Tags, and Description, and the unticked Hidden Attributes (8) Object ID, Documentation state, Class, Created by, Created, Changed by, Last change, and Tenant. At the bottom Confirm and Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image022.png)
 
-By activating or deactivating the respective attributes, they are shown or hidden in the overview. In this example we have activated the attributes for Object-ID, Created by and Changed by.
+Attributes that are not shown are collected below the visible ones (_… more attributes_, **Show**).
+For example, you can show the attributes **Object ID**, **Created by**, and **Changed by**:
 
-!!!Info
-    **Object ID:** Automatically generated ID that is assigned once and used to identify an object.
-    **Created by:** Shows the name of the user who created the object.
-    **Changed by:** Shows the name of the user who last changed the object.
+!!! info
+    **Object ID:** Generated automatically once; identifies the object.
+    **Created by:** The user who created the object.
+    **Changed by:** The user who last changed the object.
 
-[![Edit attributes](../../img/screenshots/create-buildings-rooms-and-workplaces/image023.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image023.png)
+![The category General of the client PC-GF-001.](../../img/screenshots/create-buildings-rooms-and-workplaces/image023.png)
 
-As a name, we now assign an appropriate designation for the notebook. In this example, we name the device "Notebook Smith".
+As name, we enter a designation for the notebook, for example "Notebook Smith".
+In **System ID** you can enter your own identification number, if available.
 
-As a system ID, we can now assign our own **identification number** (if available).
+If necessary, select a purpose in the attribute **Purpose**. New values for such lists can be added directly in the field.
 
-If necessary, a purpose can be defined in the attribute field "Purpose". To do this, we double-click on the field and create a new purpose via the list icon.
+![Adding a new value to the list of the attribute Purpose (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image024.png)
 
-[![TEXT](../../img/screenshots/create-buildings-rooms-and-workplaces/image024.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image024.png)
-
-All objects can be tagged in order to group them additionally and to be able to evaluate them specifically.
+All objects can be tagged to group them and to evaluate them specifically.
 
 ### Documentation of general information
 
-In the left navigation, additional information can be selected from the enabled categories for the respective class.
+The sidebar of the object page lists the categories of the class.
 
-[![TEXT](../../img/screenshots/create-buildings-rooms-and-workplaces/image025.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image025.png)
+![The client PC-GF-001 with the category Accounting: Inventory number, Currency, Cost center, Purchased at, Cost unit, Recurring, Investment cost, and Annual operation expense.](../../img/screenshots/create-buildings-rooms-and-workplaces/image025.png)
 
-In the category Accounting, financial information about the device can be entered. Here, among other things, the inventory number, the cost center, the cost unit, the investment costs, the operating costs and the purchase are documented.
+In the category **Accounting**, enter financial information about the device, for example the inventory number, the cost center, the cost unit, the investment costs, the operating costs, and the purchase.
 
-Other interesting categories for capturing client information include the following:
+Other useful categories for clients:
 
-[![Edit warranty](../../img/screenshots/create-buildings-rooms-and-workplaces/image026.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image026.png)
+![The client PC-GF-001 with the category Warranty: Warranty start date, Warranty period amount, Warranty period unit, Warranty ends, and Vendor contact.](../../img/screenshots/create-buildings-rooms-and-workplaces/image026.png)
 
-**Warranty:** The Warranty category can be used to record warranty claims and times.
+**Warranty:** Records warranty claims and periods.
 
-[![Create new invoice](../../img/screenshots/create-buildings-rooms-and-workplaces/image027.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image027.png)
+![A new entry in the category Invoices (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image027.png)
 
-**Invoices:** Invoices for the device can be entered in the Invoices category.
+**Invoices:** Records invoices for the device. In the default configuration this category is not assigned to the class Client; an administrator adds it with **Add category** in **Settings > CMDB Configuration > Classes > Client**.
 
 ## Documentation of technical information
 
-In addition to general information, technical information is also necessary for documentation, especially for devices and systems. For our created notebook, we will now record information about the CPU, RAM, hard disk and graphics card.
+Devices and systems also need technical information.
+For our notebook, we record the CPU, memory, storage, and graphics card.
 
 ### CPU
 
-To enter the CPU, we switch to the CPU category in the left navigation. Here, physical CPU's can be added via the button "New Entry".
+In the category **CPU**, add physical CPUs with **New entry**.
+Besides vendor and model, you can document the clock speed, the number of cores, and the threads.
 
-Besides the manufacturer and model, the CPU frequency, the number of CPU cores and, if required, the SMT multiplier can also be documented here.
-
-[![Create cpu entry](../../img/screenshots/create-buildings-rooms-and-workplaces/image028.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image028.png)
+![The client PC-GF-001 with the category CPU: one entry Intel Core i5-12500 with clock speed, cores, and threads.](../../img/screenshots/create-buildings-rooms-and-workplaces/image028.png)
 
 ### Memory
 
-In the Memory category, the size and type of the RAM, the slot used, and the manufacturer and model can be documented.
+In the category **Memory**, document size and type of the RAM, the slot, and vendor and model.
 
-[![Create memory entry](../../img/screenshots/create-buildings-rooms-and-workplaces/image029.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image029.png)
+![The dialog "New entry" of the category Memory with the fields Size, Size (unit) with GB, Type, Slot, Vendor, Model ("Choose Vendor first"), and Number of entries (REQUIRED, max. 100), and the buttons Save and Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image029.png)
 
-A separate slot should be specified for each installed module.
+Add one entry per installed module and enter its slot.
 
-[![Create separate slots](../../img/screenshots/create-buildings-rooms-and-workplaces/image030.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image003.png)
+![The client PC-GF-001 with the category Memory: two entries of 8 GB DDR4 each.](../../img/screenshots/create-buildings-rooms-and-workplaces/image030.png)
 
 ## Document periphery
 
-Exactly as we added the client to the Workplace, we can add a monitor in the "Monitor" class.
-Again, we select the created Workplace as the location and enter all the necessary information in the Display category.
+In the same way, add a monitor in the class **Monitor**.
+Select the room (or the workplace, if it is a location class) in the category **Location** and enter the technical data in the category **Display**.
 
-[![Category display](../../img/screenshots/create-buildings-rooms-and-workplaces/image031.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image031.png)
+![The category Display of a monitor (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image031.png)
 
-Please also fill in the Accounting category, we will evaluate this information later.
+If you want to evaluate the costs of monitors later, also fill in the category **Accounting**.
+In the default configuration, the class Monitor contains only the categories General, Form factor, Location, Model, and Display; an administrator adds **Accounting** with **Add category**.
 
-[![Category accounting](../../img/screenshots/create-buildings-rooms-and-workplaces/image032.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image032.png)
+![The category Accounting of a monitor (predecessor version).](../../img/screenshots/create-buildings-rooms-and-workplaces/image032.png)
 
-## Create new class for docking stations
+## Create a new class for docking stations
 
-For your documentation, you may want to create your own classes to document specific devices or systems. In this example, we will create our own class for docking stations and add a device of this class to our workstation.
+You can create your own classes for specific devices or systems.
+In this example, we create a class for docking stations and add a device of this class to the workplace.
+This requires the right to manage classes, see [Classes](../../admin/custom-classes.md).
 
-[![Settings](../../img/screenshots/create-buildings-rooms-and-workplaces/image033.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image033.png)
+Open the settings with the avatar at the top right and **Settings**.
 
-We switch to the settings via the upper right navigation.
+![The user menu at the top right with the entries Give feedback, Settings, and Logout.](../../img/screenshots/create-buildings-rooms-and-workplaces/image033.png)
 
-Here we see in the left navigation the menu item CMDB Configuration -\> Classes. In the next step we create a new class via the button "New Class" for docking stations. We now select "Infrastructure" as the collection. We can always change the collection at a later time. More about this later.
+1. In the sidebar, open **CMDB Configuration > Classes** and click **New class**.
+2. Enter the name `Docking station` and select a collection, for example "Infrastructure". The collection can be changed later; classes without a collection are not shown in the Finder.
 
-[![Create new class](../../img/screenshots/create-buildings-rooms-and-workplaces/image034.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image034.png)
+    ![The dialog "Create new class" with the name Docking station entered, the empty field Collection, and the warning "No Collection selected: Classes without any collections remain hidden in the system and users are unable to use the class."](../../img/screenshots/create-buildings-rooms-and-workplaces/image034.png)
 
-For docking stations, the investment costs are to be recorded and a fixed location is to be assigned. To do this, we now activate the categories "Location" and "Accounting" via the "Add category" button.
+3. Docking stations need investment costs and a fixed location. Add the categories **Location** and **Accounting** with **Add category**.
+4. Leave **Location Class** on **Disable**. This setting is only needed if the class should contain other objects, for example floors, racks, or workshops.
 
-If necessary, we can now select a separate icon for the display in the class overview.
+![The class Workplace in Settings > CMDB Configuration > Classes with the tabs Details and Statistics, the field Location Class, the collections, the table columns, and the containing categories General and Location.](../../img/screenshots/create-buildings-rooms-and-workplaces/image035.png)
 
-We can leave the item "Location Class" on Disable. This option must only be activated if we want the class to be used as a location for other objects. Examples for this would be floors, cabinets, workshops or similar.
+Then switch back to the Finder and select the collection "Infrastructure".
+There you find the new class **Docking station** and create a device.
+Enter the investment costs and select the location in the category **Location**.
 
-[![Classes overview](../../img/screenshots/create-buildings-rooms-and-workplaces/image035.png)](../../img/screenshots/create-buildings-rooms-and-workplaces/image035.png)
+If the class Workplace is a location class, George Smith's workplace now lists the notebook, the monitor, and the docking station in the category **Location (linked objects)**.
 
-Now we switch back to the CMDB Finder and call up the Collection Infrastructure. Here we find our new docking station class and can create a new device.
+## Further readings
 
-Here we can now enter the investment costs and link George Smith's workstation via the Location category.
-
-Let's now take a look at George Smith's workstation. To do this, we switch back to the Workplace class and open it.
-
-We can now see three linked objects in the category "Location(linked objects)". Our created notebook, the corresponding display and the docking station.
+- [Locations](locations.md)
+- [Import data](import-data.md)
+- [Quick edit in lists](quick-edit-in-lists.md)
+- [Classes](../../admin/custom-classes.md)

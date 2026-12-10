@@ -7,7 +7,9 @@ lang: de
 
 # :bootstrap-data-protection: Anwendungsfall Datenschutz
 
-Das Add-on **Datenschutz** finden Sie in der Navigation unter **Bestandsaufnahme**.
+<!-- REVIEW (`cpm358`, 2026-12-10): Nicht auf i-doit up 4.0 geprüft: Das Datenschutz-Add-on ist auf der 4.0-Doku-Instanz nicht installiert (GET /api/v2/addon listet nur das DMS-Add-on). Korrigiert wurden nur der Menüname (Inventory statt „Bestandsaufnahme“) und Tippfehler. Die Begriffe wurden mit dem Add-on-Quellcode der Version 1.1.0 verglichen (Menü „Data protection“ im Menü Inventory, Collection „Data protection“, Klassen und Kategorien wie Processing activities, Implemented measures (TOMs), Information security domain, Measure (TOM), Threat, External data processor, Button „Export PDF“). Diese deutsche Seite verwendet übersetzte Bezeichnungen, die Oberfläche des Add-ons ist englisch; ob das Add-on unverändert auf 4.0 läuft und wie die Vorschau-Schaltfläche heißt, bitte mit der aktuellen Add-on-Version bestätigen. -->
+
+Das Add-on **Datenschutz** (in der Oberfläche **Data protection**) finden Sie in der Navigation unter **Inventar**.
 
 Die Klassen des Add-ons finden Sie unter "Finder → Datenschutz". Dies ist eine Kollektion, die alle Klassen enthält, die für eine DSGVO-konforme Dokumentation erforderlich sind.
 
@@ -29,20 +31,22 @@ In diesem Abschnitt möchten wir folgende Fragen beantworten:
 
 Zunächst müssen wir einen neuen Eintrag für **Verarbeitungsaktivitäten** erstellen. In der geöffneten Maske müssen wir ein Objekt der Klasse **Prozess** mit dem Namen "Newsletter" erstellen. Nach der Erstellung verknüpfen Sie das Objekt und schließen Sie die Erstellung des Eintrags ab. Dieses Objekt ist nun mit der **Verarbeitungsaktivität** verknüpft. Im nächsten Schritt öffnen Sie die **Aktionen** über die Schaltfläche vor "Newsletter", wo Sie **Details zu** dem dokumentierten Objekt sehen können. **Verarbeitete Daten** legen fest, welche Informationen verarbeitet werden. **Verarbeitungszweck** und Verwaltungsdokumente dokumentieren, warum diese Daten erhoben werden. **Externe Verarbeiter** dokumentieren die Übermittlung von Daten an externe Parteien.
 
-### Processed data category
+### Kategorie Verarbeitete Daten
 
-A new entry is created in the **Processed Data** category. There we specify what is being processed, for example `Sending emails`. Next, under **Data categories**, we enter the category of data to be processed, for example `Email addresses`. Also `First name` and `Last name`.
-These are examples of **Data categories**; a scope can also be used here, for example `General data`.
-We have now specified what is being processed. Under **Affected persons**, we now specify by whom the data is processed, for example by `Customers`.
+In der Kategorie **Verarbeitete Daten** wird ein neuer Eintrag angelegt. Dort geben wir an, was verarbeitet wird, zum Beispiel `E-Mails versenden`. Anschließend tragen wir unter **Datenkategorien** ein, welche Art von Daten verarbeitet wird, zum Beispiel `E-Mail-Adressen`, außerdem `Vorname` und `Nachname`.
+Das sind Beispiele für **Datenkategorien**; hier kann auch ein Oberbegriff stehen, zum Beispiel `Allgemeine Daten`.
+Damit ist festgelegt, was verarbeitet wird. Unter **Betroffene Personen** geben wir nun an, wessen Daten verarbeitet werden, zum Beispiel die von `Kunden`.
 
-Next, we document who can view this data in the **Organization** or **Information Security Domain**, for example a group of people called `Team Marketing`.
-Now we define the **Legal basis** on which the data is processed, reasons must be given as to why personal data is processed.
-There are predefined **Legal basis**, in this example we have a contract that states that we are allowed to send emails and we have also received consent via the website.
-Further information can be stored under **Legal basis description**.
+Als Nächstes dokumentieren wir unter **Organisation** oder **Informationssicherheitsbereich**, wer diese Daten einsehen kann, zum Beispiel eine Personengruppe namens `Team Marketing`.
+Dann legen wir die **Rechtsgrundlage** fest, auf der die Daten verarbeitet werden; es muss begründet werden, warum personenbezogene Daten verarbeitet werden.
+Es gibt vordefinierte Rechtsgrundlagen. In diesem Beispiel haben wir einen Vertrag, der den Versand von E-Mails erlaubt, und zusätzlich eine Einwilligung über die Website.
+Weitere Angaben lassen sich unter **Beschreibung der Rechtsgrundlage** hinterlegen.
 
-Next, **Is the data collected directly from the data subject?** asks where the data was obtained from, for example from a `Partner` or was this data collected by us. In our case, we received the data directly from the customer.
-If the data was not collected by the customer, it must be explained under **Data origin** where the data comes from.
-The last point **Transfer to third countries or international organizations** refers to whether the data is transferred to non-EU countries or to external parties, and where the data is transferred to is documented here.
+Danach fragt **Werden die Daten direkt bei der betroffenen Person erhoben?**, woher die Daten stammen, zum Beispiel von einem `Partner`, oder ob wir sie selbst erhoben haben. In unserem Fall haben wir die Daten direkt vom Kunden erhalten.
+Wurden die Daten nicht bei der betroffenen Person erhoben, muss unter **Datenherkunft** erklärt werden, woher sie stammen.
+Der letzte Punkt, **Übermittlung an Drittländer oder internationale Organisationen**, betrifft die Frage, ob die Daten in Länder außerhalb der EU oder an externe Stellen übermittelt werden; wohin sie übermittelt werden, wird hier dokumentiert.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): Absatz aus dem Englischen übersetzt (fehlte in der DE-Fassung seit 3.3.0). Die deutschen Feldnamen des GDPR-Add-ons sind nicht belegt: Das Add-on ist auf der Doku-Instanz nicht installiert, und die deutschen Texte stehen nicht im up-Quelltext. -->
 
 ### Verarbeitungszweck und Verwaltungskategorie
 
@@ -102,6 +106,6 @@ Wir tragen das **Überprüfungsdatum**, den Namen der Person, die die Überprüf
 
 ## Exportieren oder Vorschau des Datenschutzprotokolls
 
-Sie öffnen das Add-on über das Menü "Inventar → Datenschutz" und klicken auf die Schaltfläche "PDF exportieren" oder "Vorschau".
+Sie öffnen das Add-on über das Menü **Inventar → Data protection** und klicken auf die Schaltfläche "PDF exportieren" oder "Vorschau".
 
 Die Schaltfläche "Vorschau" öffnet die PDF-Vorschau in i-doit up und die Schaltfläche "PDF exportieren" lädt die PDF-Datei herunter.

@@ -29,6 +29,8 @@ Open **Settings** from the user menu (top right) and go to **Administration > Ad
 
 <!-- REVIEW: screenshot from the documentation instance with the license mock (2026-12-09). The DMS add-on shows "Not in subscription" because the mock sells no products; replace it with a screenshot of a regular subscription if the hint is confusing here. -->
 
+<!-- REVIEW (`cpm358`, 2026-12-10): screenshot checked against the documentation instance on 2026-12-10, it still matches the page. -->
+
 The table lists every add-on of your subscription and every add-on installed on the instance:
 
 | Column | Content |
@@ -46,18 +48,28 @@ Click **Refresh** to fetch the license and read the list again, for example afte
 2. Click **Enable** or **Disable** in the row of the add-on.
 3. When you disable an add-on, confirm the dialog **Disable add-on?** with **Disable**.
 
+![The dialog "Disable add-on?" on the Add-on management page. It reads "DMS Add-on is switched off. Its pages and menu entries disappear until you enable it again." and offers the buttons "Disable" and "Cancel".](../img/admin/addon-management-disable-dialog.png)
+
+i-doit up confirms the change with _Add-on enabled_ or _Add-on disabled_.
+If the add-on itself reports an error while it is switched, i-doit up shows _Add-on reported an error_; the change is still saved, check the add-on.
+
 A disabled add-on keeps its data.
 Its pages and menu entries disappear until you enable it again.
 The change is visible without reloading the page.
 
-You can enable an add-on only if it is installed on the instance and part of your subscription.
-If your license is not active, the page shows _Your license is not active, so add-ons can't be enabled_ with a link to **Licenses**.
+You can enable an add-on only if it is installed on the instance and part of your subscription:
+
+- An add-on with the status _Not installed yet_ has no button; instead the row reads _Purchased add-ons are installed automatically. Refresh in a moment._
+- For an add-on with the hint _Not in subscription_, **Enable** is disabled; its tooltip reads _This add-on is not part of your subscription and cannot be enabled._
+- If your license is not active, the page shows _Your license is not active, so add-ons can't be enabled_ with the link **Go to Licenses**, and **Enable** is disabled for all add-ons.
+
 Disabling always works.
+If your subscription contains no add-ons yet, the page shows _No add-ons are available for your subscription yet._
 
 ## Add-on rights
 
 Add-ons control access to their features with the standard rights system.
-After installation, the rights of an add-on appear in the rights administration under **Add-ons**.
+After installation, the rights of an add-on appear on the **Rights** page in the group **Add-on rights**, with one entry per add-on, for example **DMS Add-on** with the right **Access DMS**.
 Assign them to users, groups, or roles the same way as other rights.
 See [Rights and permissions](rights-and-permissions.md).
 

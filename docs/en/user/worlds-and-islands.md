@@ -1,5 +1,7 @@
 # Worlds and Islands
 
+<!-- REVIEW (`cpm358`, 2026-12-10): checked against i-doit up 4.0.0-rc.5 (`src/Bundles/WorldsAndIslandsBundle`, rights in `src/Bundles/AdvancedSecurityBundle/Resources/translations/messages.en.json`) and the documentation instance (4.0.0-rc.4 with DMS add-on 2.0.0-rc.2, 2026-12-10): the World "Licenses" and the islands "Licenses" and "Documents" are present, the dashboard behaves as described. The screenshots from 3.3.0 still match the layout; the top bar in them shows the former button "Upgrade". -->
+
 Worlds and Islands are dashboards with widgets that summarize your documentation.
 
 - A **World** collects data across all objects of one topic, for example all licenses of your tenant.
@@ -7,9 +9,9 @@ Worlds and Islands are dashboards with widgets that summarize your documentation
 - An **Island** is a dashboard inside a single object.
     It belongs to one or more classes and shows data of the object you have opened.
 
-i-doit up 3.3.0 ships one World and one Island, both about licenses.
+i-doit up ships one World and one Island, both about licenses (since i-doit up 3.3.0).
 See [License World and License Island](license-world-and-island.md) for their widgets and the data they need.
-Add-ons can add further Islands.
+Add-ons can add further Islands, for example the island **Documents** of the DMS add-on, see [Documents (DMS)](dms.md).
 
 ## Before you start
 
@@ -30,7 +32,7 @@ The change takes effect when you reload the page.
 
 [![Top navigation with the item Worlds and the License world with the sidebar entry Licenses](../img/screenshots/user/worlds-and-islands/world_navigation.png)](../img/screenshots/user/worlds-and-islands/world_navigation.png)
 
-The address of a World has the form `/worlds/<world>/<view>`, for the License World `/worlds/license-world/license`.
+The address of a World starts with `/worlds/<world>`, for the License World `/worlds/license-world`.
 
 ## Open an Island
 

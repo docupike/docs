@@ -4,6 +4,8 @@ render_macros: false
 
 # Flows selbst betreiben
 
+<!-- REVIEW (`cpm358`, 2026-12-10): die Seite des Add-ons (Docker-Stack, Umgebungsvariablen) ist nicht prüfbar, weil der Quelltext des Add-ons auf diesem Host nicht vorliegt. Korrigiert gegen `4.0.0-rc.5` (`AddonBundle/Command/UnregisterAddonCommand.php`): `docu:addons:unregister` verlangt die ID des Add-ons. Die ID `i-doit.flows` ist aus Hersteller und Kennung abgeleitet wie in `GET /api/v2/addon` (`i-doit.dms`); prüfen mit `bin/console docu:addons:list`. -->
+
 Diese Seite beschreibt, wie Sie das Add-on Flows als Docker-Container-Stack betreiben und bei i-doit up registrieren.
 Sie listet außerdem die Einstellungen des Add-on-Dienstes.
 
@@ -66,7 +68,7 @@ bin/console docu:addons:register "<PUBLIC_URL>" --force
 ```
 
 !!! danger "Abmelden löscht alle Daten von Flows"
-    Wenn das Add-on mit `bin/console docu:addons:unregister` abgemeldet wird, löscht es alles, was es für diese i-doit-up-Instanz gespeichert hat: Flows, Flow-Gruppen, Logs, Verlauf, den Wert von `{{counter}}` und die Verbindung zu i-doit up.
+    Wenn das Add-on mit `bin/console docu:addons:unregister i-doit.flows` abgemeldet wird, löscht es alles, was es für diese i-doit-up-Instanz gespeichert hat: Flows, Flow-Gruppen, Logs, Verlauf, den Wert von `{{counter}}` und die Verbindung zu i-doit up.
     Es widerruft die API-Tokens, die es für Flow-Benutzer erstellt hat, und entfernt seine Webhooks.
     Die Benutzerkonten in i-doit up bleiben erhalten.
     Das lässt sich nicht rückgängig machen.

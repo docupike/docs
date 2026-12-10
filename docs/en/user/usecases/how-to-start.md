@@ -42,7 +42,7 @@ One of the most important questions is: Who works with the IT documentation? Who
 
 ## Know your Existing Documentation
 
-Seldom is it the case that you really start from scratch. At a rough estimate, approximately 100 percent of our customers use the rival product of i-doit up called Excel. Lists of IP addresses, lists of rooms and contacts, rack plans … we have seen it all documented in a two-dimensional form. Perhaps you also have other specialized tools which create the current ITSM landscape. Do you want them to be replaced by i-doit up? Can collected data be reused? Are there exports or interfaces? In this context, data integration is an important keyword.
+Seldom is it the case that you really start from scratch. At a rough estimate, approximately 100 percent of our customers use the rival product of i-doit up called Excel. Lists of IP addresses, lists of rooms and contacts, rack plans … we have seen it all documented in a two-dimensional form. Perhaps you also have other specialized tools which create the current ITSM landscape. Do you want them to be replaced by i-doit up? Can collected data be reused? Are there exports or interfaces? In this context, data integration is an important keyword: with the [CSV import](import-data.md) you can bring existing lists into i-doit up.
 
 But in each case, do you have to enter the data manually or can it be processed automatically?
 
@@ -54,7 +54,7 @@ _You only see what you know._
 
 Does this sound familiar? You are right; this is a quote by _Johann Wolfgang von Goethe_. In connection with this article, it means that administration and management will find it difficult to keep an overview of the IT infrastructure without documentation which is in sufficient detail and up-to-date.
 
-n this context, the aim is to bridge the gap between richness of detail and abstraction. When you have to decide whether new information should be included in the IT documentation or not, ask yourself the following question: What would be the benefits of recording these details in this way, preserving them and making them available to others? Documentation which is too detailed bears the risk of becoming too much for the reader and seems to be unusable. Does every cable in the computer center have to be recorded with details about length and color? Or is it sufficient to record the port connections between active network components?
+In this context, the aim is to bridge the gap between richness of detail and abstraction. When you have to decide whether new information should be included in the IT documentation or not, ask yourself the following question: What would be the benefits of recording these details in this way, preserving them and making them available to others? Documentation which is too detailed bears the risk of becoming too much for the reader and seems to be unusable. Does every cable in the computer center have to be recorded with details about length and color? Or is it sufficient to record the port connections between active network components?
 
 Many of our customers start with the listing of locations (buildings, rooms, racks) to map server and network infrastructures. Then the next steps follow quickly: software and services, clients and workstations, passive components (patch panels and cables).
 
@@ -83,3 +83,14 @@ And when a strong (service) partner is required, we and our partners offer works
 "So where do I start now?" It’s not quite simple to answer this question. Otherwise we could have spared you by elaborating on this subject.
 
 In fact, the answer depends on many factors which have to be observed. Every IT organization and infrastructure is different and is subject to a good degree of dynamics. Therefore, we can’t give you a general answer. It is and will always remain an individual task to implement IT documentation. Feel free to contact us! We’re happy to help you!
+
+## First steps in i-doit up
+
+These use cases help you with the first steps:
+
+- [IT documentation and naming conventions](it-documentation-and-naming-conventions.md): agree on names before you create the first objects.
+- [Locations](locations.md): build the location tree from buildings to rooms and racks.
+- [Import data](import-data.md): import existing lists from CSV files.
+- [Workplace documentation](workplace-documentation.md): document a complete workplace with person, devices, and location.
+- [Rights assignment](rights-assignment.md): give colleagues exactly the access they need.
+- [Reports](reports.md): evaluate your documentation.

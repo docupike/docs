@@ -57,6 +57,10 @@ Geben Sie Farben als sechs Hexadezimalziffern ein, zum Beispiel `1B2A49`, oder w
 | **Text** | Text des Eintrags. |
 | **Link** | Ziel des Eintrags. |
 
+Im unteren Teil der Seite stehen die Links der Anmeldeseite, **Copyright-Firma** und der Abschnitt **Benutzermenü**:
+
+![Der untere Teil der Seite Whitelabeling. Unter „Links“ stehen die fünf Standardlinks „Imprint“, „Terms of Service“, „Data Processing Agreement“, „Privacy Policy“ und „i-doit up“ mit je einem Löschsymbol, darunter „Add link“ und „Use default links“. Es folgen das Feld „Copyright company“ mit dem Platzhalter „i-doit GmbH“ und der Abschnitt „User menu“ mit dem Schalter „Show "Give feedback"“ und den Feldern „Text“ und „Link“. Unten stehen die Buttons „Save“ und „Reset to defaults“.](../img/admin/whitelabeling-user-menu.png)
+
 ## Bilder hochladen
 
 1. Klicken Sie neben der Einstellung auf **Bild auswählen**.

@@ -1,5 +1,7 @@
 # Rights and flow users
 
+<!-- REVIEW (`cpm358`, 2026-12-10): not verifiable in round 2: the Flows add-on is not installed on the documentation instance, and its source is not available on this host. Content unchanged. -->
+
 Two add-on rights control who can use Flows and who can choose the user a flow runs as.
 Flow users are the i-doit up users whose permissions the actions of a flow use.
 This page describes both.

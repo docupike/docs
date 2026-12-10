@@ -1,54 +1,73 @@
 # Finder filtern
 
-Über die Schaltfläche **Filter** oberhalb der Finder-Tabelle wird das Dialogfeld *Filter festlegen* geöffnet, in dem Sie die Ergebnisse nach beliebigen Attributen in beliebigen Kategorien eingrenzen können.
-Filter können zusammen mit der Spaltenvoreinstellung und dem Suchbegriff über [Suche speichern](saved-views.md) gespeichert werden.
+<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 korrigiert aus dem Code von 4.0.0-rc.5 (`js/src/modules/Filtering`, `js/src/filters/*.js`, `modules.filter.*` in `l10n/static/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). -->
 
-## Öffnen Sie das Dialogfeld
+Der Button **Filter** oben rechts im Finder öffnet den Dialog **Filter setzen**.
+Damit grenzen Sie die Tabelle nach dem Wert eines beliebigen Attributs ein, zum Beispiel auf alle Objekte eines Herstellers oder alle Objekte in einer Lebenszyklusphase.
+Filter lassen sich zusammen mit einem Suchbegriff und einem Spalten-Preset speichern, siehe [Suche speichern](saved-views.md).
 
-Klicken Sie oben rechts im Finder über der Tabelle auf **Filter**.
-Das Dialogfeld **Filter festlegen** wird in der Mitte der Seite geöffnet.
+## Dialog öffnen
+
+Klicken Sie rechts neben dem Suchfeld auf **Filter**.
+Der Dialog **Filter setzen** öffnet sich.
+
+![Der Dialog „Set filter“ mit drei Spalten. Links die Liste der Kategorien, zum Beispiel „Installed software“, „IP addresses“, „License batches“, „Location“, „Memory“ und die ausgewählte Kategorie „Model“. In der Mitte die Attribute von Model: Vendor (ausgewählt), Model, Product ID, Serial number, Service tag, Firmware, Portable und Keyboard layout. Rechts die Beschriftung „Vendor is in list“ mit dem Feld „Select values...“. Oben rechts ein Suchfeld und das Schließen-Symbol, unten rechts die Buttons „Show results“ (deaktiviert) und „Cancel“.](../../img/user/finder/set-filter.png)
 
 ## Layout
 
-Das Dialogfeld besteht aus drei nebeneinander angeordneten Spalten.
+| Bereich | Inhalt |
+|---|---|
+| **Kopfzeile** | Titel **Filter setzen**, Suchfeld **Search**, Schließen-Symbol |
+| **Linke Spalte** | Alle Kategorien der Instanz, alphabetisch. Ein Klick auf eine Kategorie zeigt ihre Attribute. |
+| **Mittlere Spalte** | Die Attribute der ausgewählten Kategorie. Ein Klick auf ein Attribut legt seinen Wert fest. |
+| **Rechte Spalte** | Die Beschriftung _{Attribute} {operator}_, zum Beispiel _Vendor is in list_, und die Eingabe für den Wert |
+| **Fußzeile** | **Ergebnisse anzeigen** und **Abbrechen** |
 
-### Spalte 1, Kategorien
+Das Suchfeld in der Kopfzeile filtert die Kategorien und Attribute nach Namen.
+So finden Sie ein Attribut, ohne zu scrollen.
 
-Eine scrollbare Liste aller Attributkategorien in der Instanz (Zugriff, Buchhaltung, Adresse und Kontakt, Datenkategorie, Kontakte, Verträge, Controller, CPU, …).
-Die Auswahl einer Kategorie bestimmt den Inhalt von Spalte 2.
+## Operatoren und Werte
 
-### Spalte 2, Attribute
+Im Dialog können Sie den Operator nicht wählen.
+Jeder Attributtyp hat einen festen Operator:
 
-Die Attribute der aktuell ausgewählten Kategorie (zum Beispiel *Zugriff* listet *Titel*, *URL*, *Benutzername*, *Passwort* usw. auf).
-Die Auswahl eines Attributs bestimmt den Inhalt von Spalte 3.
+| Attributtyp | Beschriftung im Dialog | Eingabe |
+|---|---|---|
+| Text, Textbereich | _is like_ | Freitext, Platzhalter _Wert eingeben_. Der Wert passt auch als Teil des Textes. |
+| Dialog-Listen, Ja/Nein-Felder, Objektverknüpfungen | _is in list_ | Mehrfachauswahl, Platzhalter _Werte auswählen..._ |
+| Zahlen, Datumsangaben, Uhrzeiten | _is in range_ | Zwei Felder **From** und **To**. Beide sind Pflicht. |
+| Checkboxen | _is_ | Angehakt oder nicht angehakt |
 
-### Spalte 3, Filterwert
+Für andere Operatoren, zum Beispiel _is not_, _not like_ oder _earlier than_, verwenden Sie einen [Bericht](../reporting/report-manager.md).
 
-Eine Beschriftung der Form **{Attribut} ist wie**, unter der sich ein einzelnes Textfeld befindet (Platzhalter *Wert eingeben*).
-Geben Sie den Wert ein, nach dem Sie filtern möchten.
-Bei Attributen mit begrenzten Auswahlmöglichkeiten wird das Eingabefeld zu einer Dropdown-Liste mit gültigen Werten.
+## Filter festlegen
 
-## Suche
+1. Klicken Sie auf **Filter**.
+2. Klicken Sie in der linken Spalte auf die Kategorie, zum Beispiel **Modell**.
+3. Klicken Sie in der mittleren Spalte auf das Attribut, zum Beispiel **Hersteller**.
+4. Geben Sie den Wert in der rechten Spalte ein oder wählen Sie ihn aus.
+5. Wiederholen Sie die Schritte 2 bis 4 für weitere Attribute.
+6. Klicken Sie auf **Ergebnisse anzeigen**.
 
-Über das **Suchfeld** oben rechts im Dialogfeld können Sie die Spalten 1 und 2 nach Namen filtern, sodass Sie direkt zu einem Attribut springen können, ohne scrollen zu müssen.
-
-## Schaltflächen
-
-- **Ergebnisse anzeigen**: Wendet alle von Ihnen festgelegten Filter an und schließt das Dialogfeld.
-    Die Schaltfläche ist deaktiviert, bis mindestens ein Filter einen Wert enthält.
-- **Abbrechen**: Schließt das Dialogfeld, ohne die Tabelle zu ändern.
+**Ergebnisse anzeigen** bleibt deaktiviert, bis mindestens ein Filter einen Wert hat und jeder Bereich beide Werte hat.
+Der Dialog schließt sich, und die Tabelle und die Klassenliste zeigen nur noch die passenden Objekte.
+Die Filter werden Teil der Adresse der Seite, sodass Sie das Ergebnis als Lesezeichen speichern können.
 
 ## Filter kombinieren
 
-Mit jeder Zeile, die Sie ausfüllen, wird ein Filter hinzugefügt; die Tabelle zeigt Objekte an, die **allen** Filtern entsprechen (logisches UND).
-Um einen Filter zu entfernen, öffnen Sie den Dialog erneut, löschen Sie den Wert und klicken Sie dann auf *Ergebnisse anzeigen*.
+Jedes Attribut, das Sie ausfüllen, fügt einen Filter hinzu.
+Die Tabelle zeigt die Objekte, die **allen** Filtern und dem Suchbegriff entsprechen (logisches UND).
+Um einen Filter zu ändern oder zu entfernen, öffnen Sie den Dialog erneut, ändern oder leeren Sie den Wert und klicken Sie auf **Ergebnisse anzeigen**.
+**Abbrechen** schließt den Dialog, ohne die Tabelle zu ändern.
 
 ## Filter zusammen mit der Suche speichern
 
-Sobald ein Filter aktiv ist, erscheint neben dem Suchfeld des Finders die Schaltfläche **Speichern**.
-Verwenden Sie diese, um die Filterkombination zusammen mit der aktiven Spaltenvoreinstellung und etwaigen Suchbegriffen als [gespeicherte Suche](saved-views.md) zu speichern.
+Wenn ein Suchbegriff oder ein Filter aktiv ist, zeigt das Suchfeld den Button **Speichern**.
+Damit speichern Sie die Filter zusammen mit dem Suchbegriff und einem Spalten-Preset als [gespeicherte Suche](saved-views.md).
 
 ## Siehe auch
 
+- [Suche, Filter und Berichte](search-filters-and-reports.md)
 - [Suche speichern](saved-views.md)
-- [Voreinstellung speichern](preset-configuration.md)
+- [Berichtsmanager](../reporting/report-manager.md)
+- [Preset-Konfiguration](preset-configuration.md)

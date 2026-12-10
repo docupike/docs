@@ -1,5 +1,7 @@
 # Model Context Protocol (MCP)
 
+<!-- REVIEW (`cpm358`, 2026-12-10): geprüft gegen den Quelltext des MCP-Add-ons 1.0.1 (`public/addon.json`, `src/mcp/tools`, `src/config/config.service.ts`); das Add-on ist auf der Doku-Instanz nicht installiert, daher wurden die Screenshots nicht neu aufgenommen. Korrigiert: Zu den Schreibwerkzeugen gehört das Anlegen von Reports, ein Werkzeug zum Duplizieren gibt es nicht. -->
+
 Das **MCP-Add-on** ermöglicht einem KI-Client wie Claude, Ihre i-doit-up-CMDB über das [Model Context Protocol](https://modelcontextprotocol.io) zu lesen und zu bearbeiten, den offenen Standard für die Anbindung von KI-Clients an externe Daten.
 Sobald die Verbindung besteht, kann der Client Objekte suchen, Kategorien und Klassen einsehen und, sofern der Schreibzugriff aktiviert ist, CMDB-Inhalte in Ihrem Namen anlegen und aktualisieren.
 Das Add-on läuft als eigener Dienst neben i-doit up und wird über Ihre i-doit-up-URL und ein App-Token angesprochen, sodass jeder Aufruf als echter i-doit-up-Benutzer authentifiziert ist.
@@ -12,7 +14,7 @@ MCP ist ein offener Standard, über den KI-Clients einheitlich mit externen Werk
 Das i-doit-up-MCP-Add-on implementiert die Serverseite dieses Standards für Ihre CMDB, sodass ein MCP-fähiger Client folgendes kann:
 
 - **Suchen und Lesen** von Objekten, Objektkategorien, Klassen, Dialog-Werten und Berichten.
-- **Anlegen und Aktualisieren** von Objekten, Kategorieeinträgen, Klassen und Dialog-Werten, sofern der Schreibzugriff für den Mandanten aktiviert ist.
+- **Anlegen und Ändern** von Objekten, Kategorieeinträgen, Klassen, Dialog-Werten und Reports, sofern der Schreibzugriff für den Mandanten aktiviert ist.
 
 Der Client hält nie eine Datenbankverbindung.
 Jede Anfrage läuft über die i-doit-up-API mit dem App-Token, das Sie hinterlegen, sodass der Client genau die Daten sieht und genau die Rechte des Benutzers beachtet, dem das Token gehört.
@@ -99,7 +101,7 @@ Der Aufruf erscheint dann innerhalb weniger Sekunden im [Zugriffsprotokoll](#das
 Standardmäßig kann der Client Ihre CMDB lesen und, sofern der Schreibzugriff aktiviert ist, verändern.
 
 - **Lese**-Aktionen suchen und sichten Objekte, Objektkategorien, Klassen, Dialog-Werte und Berichte.
-- **Schreib**-Aktionen legen CMDB-Inhalte wie Objekte, Kategorieeinträge, Klassen und Dialog-Werte an, aktualisieren, duplizieren und löschen sie.
+- **Schreib**-Aktionen legen CMDB-Inhalte an, aktualisieren und löschen sie: Sie legen Objekte, Kategorieeinträge und Klassen an und aktualisieren sie, löschen Objekte und Kategorieeinträge und legen Dialog-Werte und Reports an.
 
 Der Schreibzugriff ist eine Einstellung pro Mandant und in der aktuellen Version standardmäßig aktiviert.
 Diese Einstellung ist in der aktuellen Version noch nicht in der Oberfläche verfügbar; damit ein Client nur liest, geben Sie seinem Token einen Benutzer, dessen Rechte keine Änderungen erlauben.

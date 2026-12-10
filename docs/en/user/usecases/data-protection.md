@@ -7,10 +7,12 @@ lang: en
 
 # :bootstrap-data-protection: Data protection use case
 
+<!-- REVIEW (`cpm358`, 2026-12-10): Not verified on i-doit up 4.0: the Data protection add-on is not installed on the 4.0 documentation instance (GET /api/v2/addon lists only the DMS add-on). Only typos were corrected. Terms were compared with the add-on source of version 1.1.0 (menu "Data protection" in the Inventory menu, collection "Data protection", classes and categories such as Processing activities, Implemented measures (TOMs), Information security domain, Measure (TOM), Threat, External data processor, button "Export PDF"); they match. Whether the add-on runs unchanged on 4.0 and the preview label ("Preview" in the text) should be confirmed with the current add-on version. -->
+
 The **Data protection** add-on can be found in the Navigation at **Inventory**.
 The classes of the add-on can be found under `Finder → Data protection`. This is a collection that contains all the classes required for GDPR-compliant documentation.
 
-The **Date protection** add-on provides two important areas, the **Processing activities** (data processing of information) and **Implemented measures** (implemented measures TOMS).
+The **Data protection** add-on provides two important areas, the **Processing activities** (data processing of information) and **Implemented measures** (implemented measures TOMS).
 
 Let's start with the overview of the add-on. Essentially, we distinguish between two organizational units that can be used to carry out the GDPR documentation. One is **Organization** and the other is **Information Security Domain**. **Organization** are usually the entire company or several companies for which you want to document information security, while **Information Security Domain** are sub-units, for example, if you have different information security requirements that are divided into different departments, such as `Administration` and `Production`, you want to make different documentation here.
 
@@ -25,7 +27,7 @@ We want to answer these questions in this section:
 - Who can access this data?
 - Has a data processing agreement been signed?
 
-First we need to create a new entry for **Processing activities**, in the opened mask we need to create a **Process** class object called `Newsletter`. After the creation link the object and finish the entry creation.This object is now linked in the **Processing activity**. The next step is to open the **Actions** via the button in front of the `Newsletter`, where we can see **Detail of** the documented object. **Processes data** determines which information is processed. **Processing purpose** and management documents why this data is collected. **External processors** documents the transfer of data to external parties.
+First we need to create a new entry for **Processing activities**, in the opened mask we need to create a **Process** class object called `Newsletter`. After the creation link the object and finish the entry creation. This object is now linked in the **Processing activity**. The next step is to open the **Actions** via the button in front of the `Newsletter`, where we can see **Detail of** the documented object. **Processed data** determines which information is processed. **Processing purpose** and management documents why this data is collected. **External processors** documents the transfer of data to external parties.
 
 ### Processed data category
 
@@ -61,7 +63,7 @@ An **External processor** can be an **Organization**, there is also an extra cla
 The aim of this section is to document all the necessary information about the Implemented measures. Here we will create **Threat**, **Measure (TOM)** class objects and fill in the Category **Security measure**.
 In this section, we want to answer these questions:
 
-- Which threads do we have?
+- Which threats do we have?
 - Which measures do we want to implement?
 - What is the probability of occurrence?
 

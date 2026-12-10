@@ -45,6 +45,7 @@ The following categories are assigned to the class by default:
 -   Installed OS
 -   Installed software
 -   Host name
+-   Assigned licenses
 
 ## Further readings
 

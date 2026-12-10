@@ -1,5 +1,7 @@
 # Suite+ Bridge
 
+<!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar. Das Add-on Suite+ Bridge ist auf der Doku-Instanz nicht installiert (`GET /api/v2/addon` listet nur das DMS-Add-on), und sein Quelltext ist nicht Teil von `4.0.0-rc.5`. Der Kern enthält nur die Übersetzungsschlüssel `suite-plus.category.*` (Kategorien Services, Components, Hardware details, Suite Software), die diese Seite nicht erwähnt. Die Aussagen unten sind gegenüber der vorigen Fassung unverändert und müssen auf einer Instanz mit Bridge geprüft werden. -->
+
 Die **Suite+ Bridge** hält Objekte in i-doit up und Assets in **Suite+** (dem separaten GRC-Produkt von i-doit GmbH) synchron.
 Sobald die Bridge für Ihren Mandanten eingerichtet ist, erscheinen Objekte, die Sie in i-doit up anlegen, als Assets in Suite+, und Assets, die Sie in Suite+ anlegen, erscheinen als i-doit-up-Objekte.
 So müssen Sie dieselben Einträge nicht an zwei Stellen pflegen.
@@ -92,7 +94,10 @@ Bei aktiver Bridge tauschen i-doit up und Suite+ Sitzungen automatisch aus:
 - Wenn Sie i-doit up öffnen, während Sie in Suite+ angemeldet sind, werden Sie als der zugehörige i-doit-up-Benutzer angemeldet; Ihre i-doit-up-Rechte und -Berechtigungen gelten.
 - Wenn Sie über das Widget [In Suite+ öffnen](#sprung-zum-suite-objekt) ein Suite+-Asset aufrufen, werden Sie in Suite+ als der zugehörige Benutzer angemeldet.
 
-Konkret läuft das so: ein Klick auf *In Suite+ öffnen* öffnet einen neuen Tab im passenden Suite+-Workspace (Subdomain-Muster `<tenant>.suite.i-doit.coffee`) und übergibt ihm ein kurzlebiges, von der Bridge-Middleware ausgestelltes föderiertes JWT.
+Konkret läuft das so: ein Klick auf *In Suite+ öffnen* öffnet einen neuen Tab im passenden Suite+-Workspace und übergibt ihm ein kurzlebiges, von der Bridge-Middleware ausgestelltes föderiertes JWT.
+
+<!-- REVIEW (`cpm358`, 2026-12-10): das Subdomain-Muster der Suite+-Workspaces aus dem Satz oben entfernt, weil es einen internen Hostnamen nannte; das Muster für Kunden muss vom Suite+-Team kommen. -->
+
 Suite+ tauscht das JWT gegen eine Sitzung und leitet auf die Asset-Detailseite weiter.
 Einen zweiten Login-Bildschirm sehen Sie bei einem erfolgreichen Sprung nicht.
 

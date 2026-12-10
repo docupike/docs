@@ -4,6 +4,8 @@ render_macros: false
 
 # Run Flows yourself
 
+<!-- REVIEW (`cpm358`, 2026-12-10): the add-on side (Docker stack, environment variables) is not verifiable, because the source of the add-on is not available on this host. Corrected against `4.0.0-rc.5` (`AddonBundle/Command/UnregisterAddonCommand.php`): `docu:addons:unregister` requires the ID of the add-on. The ID `i-doit.flows` is derived from vendor and identifier as in `GET /api/v2/addon` (`i-doit.dms`); check it with `bin/console docu:addons:list`. -->
+
 This page describes how to run the Flows add-on as a Docker container stack and register it with i-doit up.
 It also lists the settings of the add-on service.
 
@@ -66,7 +68,7 @@ bin/console docu:addons:register "<PUBLIC_URL>" --force
 ```
 
 !!! danger "Unregistering deletes all Flows data"
-    When the add-on is unregistered with `bin/console docu:addons:unregister`, it deletes everything it stored for this i-doit up instance: flows, flow groups, logs, history, the `{{counter}}` value, and the connection to i-doit up.
+    When the add-on is unregistered with `bin/console docu:addons:unregister i-doit.flows`, it deletes everything it stored for this i-doit up instance: flows, flow groups, logs, history, the `{{counter}}` value, and the connection to i-doit up.
     It revokes the API tokens it created for flow users and removes its webhooks.
     The i-doit up user accounts stay.
     This cannot be undone.

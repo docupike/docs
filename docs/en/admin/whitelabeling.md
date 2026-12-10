@@ -57,6 +57,10 @@ Enter a color value as six hexadecimal digits, for example `1B2A49`, or pick the
 | **Text** | Text of the entry. |
 | **Link** | Target of the entry. |
 
+The lower part of the page holds the links of the login page, **Copyright company**, and the section **User menu**:
+
+![The lower part of the Whitelabeling page. Under "Links" are the five default links "Imprint", "Terms of Service", "Data Processing Agreement", "Privacy Policy", and "i-doit up", each with a delete icon, followed by "Add link" and "Use default links". Below are the field "Copyright company" with the placeholder "i-doit GmbH" and the section "User menu" with the switch "Show "Give feedback"" and the fields "Text" and "Link". At the bottom are the buttons "Save" and "Reset to defaults".](../img/admin/whitelabeling-user-menu.png)
+
 ## Upload images
 
 1. Click **Choose image** next to the setting.

@@ -4,6 +4,8 @@ render_macros: false
 
 # n8n-Integration
 
+<!-- REVIEW (`cpm358`, 2026-12-10): der Webhook-Teil wurde gegen `4.0.0-rc.5` geprüft (`WebhookBundle`: Auslösertypen, Routen, `X-Signature` mit `hash_hmac('sha256', …)`); die Ereignistypen `cmdb.entry.deleted`, `system.user.login` und `system.user.login-failed` fehlten und sind ergänzt. Die n8n-Nodes selbst (Release-Zip, Aktionen, n8n-Version 2.43.4) sind hier nicht prüfbar. Die Einrückung des Docker-Compose-Beispiels wurde korrigiert. -->
+
 [n8n](https://n8n.io) ist ein Werkzeug zur Workflow-Automatisierung, das Anwendungen über visuelle Workflows verbindet.
 Diese Seite beschreibt, wie Sie n8n an i-doit up anbinden: die i-doit-up-Nodes in n8n installieren, ein App-Token erstellen und das Credential in n8n einrichten.
 Danach beschreibt sie die Aktionen des Nodes und wie Sie einen Workflow über einen Webhook aus i-doit up starten.
@@ -42,10 +44,10 @@ n8n lädt das Paket als eigene Erweiterung (Custom Extension) aus dem Ordner, au
     ```yaml
     services:
         n8n:
-        environment:
-            N8N_CUSTOM_EXTENSIONS: /home/node/custom/i-n8n-nodes
-        volumes:
-            - ./i-n8n-nodes:/home/node/custom/i-n8n-nodes:ro
+            environment:
+                N8N_CUSTOM_EXTENSIONS: /home/node/custom/i-n8n-nodes
+            volumes:
+                - ./i-n8n-nodes:/home/node/custom/i-n8n-nodes:ro
     ```
 
     Behalten Sie Ihre bestehenden Einträge bei, zum Beispiel das Volume für `/home/node/.n8n`, damit Ihre Workflows und Credentials erhalten bleiben.
@@ -256,7 +258,7 @@ Bewahren Sie das Secret auf, es wird nur einmal angezeigt, und Ihr Workflow brau
 
 `triggerInfo` wählt das Ereignis.
 Die Objekt- und Eintragsereignisse nehmen unter `class` optional eine Liste von Klassen-Kennungen an, um nur auf Objekte dieser Klassen zu reagieren.
-Die Eintragsereignisse nehmen zusätzlich die zu überwachende `category` an.
+Die Eintragsereignisse (`cmdb.entry.*`) nehmen zusätzlich die zu überwachende `category` an.
 
 | `type` | Löst aus, wenn |
 |---|---|
@@ -264,7 +266,9 @@ Die Eintragsereignisse nehmen zusätzlich die zu überwachende `category` an.
 | `cmdb.object.deleted` | ein Objekt gelöscht wurde |
 | `cmdb.entry.created` | ein Kategorieeintrag angelegt wurde, `category` nennt die Kategorie |
 | `cmdb.entry.updated` | ein Kategorieeintrag geändert wurde, `category` nennt die Kategorie |
+| `cmdb.entry.deleted` | ein Kategorieeintrag gelöscht wurde, `category` nennt die Kategorie |
 | `system.user.created`, `system.user.updated`, `system.user.deleted` | ein Benutzerkonto angelegt, geändert oder gelöscht wurde |
+| `system.user.login`, `system.user.login-failed` | sich ein Benutzer angemeldet hat oder eine Anmeldung fehlgeschlagen ist |
 | `system.tenant.created`, `system.tenant.updated`, `system.tenant.deleted` | ein Mandant angelegt, geändert oder gelöscht wurde |
 
 `GET /api/v2/webhook` listet die Webhooks des Mandanten, `PUT /api/v2/webhook/{id}` ändert einen, und `DELETE /api/v2/webhook/{id}` entfernt ihn.

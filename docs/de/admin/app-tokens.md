@@ -32,8 +32,14 @@ Die Anzahl der App-Tokens begrenzt die Metrik **API-Tokens** Ihrer Lizenz.
 Ist das Limit erreicht, ist **App hinzufügen** deaktiviert, siehe [Lizenzen](licenses.md#wenn-ein-limit-erreicht-ist).
 
 Ist die [Zwei-Faktor-Authentifizierung](two-factor-authentication.md) aktiv, bestätigen Sie Ihren zweiten Faktor, bevor i-doit up ein Token erzeugt.
-Die Liste der Apps zeigt dann die Spalte **2FA-Status**, siehe [Auswirkung auf API-Tokens](two-factor-authentication.md#auswirkung-auf-api-tokens).
+
+Die Liste der Apps zeigt immer die Spalte **2FA-Status**.
+Sie gibt an, ob ein Token in einer mit 2FA bestätigten Sitzung erstellt wurde (_In einer 2FA-verifizierten Sitzung erstellt_), ohne 2FA-Verifizierung (_Ohne 2FA-Verifizierung erstellt_) oder bevor i-doit up das gespeichert hat (_Legacy — Verifizierungsstatus unbekannt_), siehe [Auswirkung auf API-Tokens](two-factor-authentication.md#auswirkung-auf-api-tokens).
+
+![Die Seite "Apps" eines Benutzers in i-doit up mit den Spalten "Name" und "2FA status". Die App "Flows default actor" hat den Status "Legacy — verification status unknown".](../img/admin/two-factor-authentication/apps-list-legacy-status.png)
+
 <!-- REVIEW (`cpm358`): Screenshot `app-tokens-apps-tab.png` stammt von vor 3.4.0 und zeigt die 2FA-Spalte vermutlich nicht; an der 4.0-Instanz prüfen. -->
+<!-- REVIEW (`cpm358`, 2026-12-10): geprüft: In 4.0.0-rc.4 hat die Seite Apps immer die Spalte „2FA status“ (`modules/UserApplications/UserApplications.js:69-74`), `app-tokens-apps-tab.png` oben ist also veraltet. Ein neuer Screenshot braucht eine App auf der Doku-Instanz, also ein neues Token (in dieser Runde nicht erlaubt). Bis dahin wird hier zusätzlich der 3.4.0-Screenshot `apps-list-legacy-status.png` verwendet, der die Spalte zeigt. Zum Erzeugen eines Tokens genügt eines der Rechte unter Benutzer (`docu/users/*`, `AdvancedSecurityBundle/config/routes/versions.yaml:26`); Umbenennen und Löschen erfordern Benutzer hinzufügen oder Benutzer bearbeiten. -->
 
 ## App-Token erstellen
 

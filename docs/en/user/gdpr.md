@@ -7,6 +7,8 @@ lang: en
 
 # :bootstrap-data-protection: Data protection
 
+<!-- REVIEW (`cpm358`, 2026-12-10): not verifiable in round 2: the Data protection add-on is not installed on the documentation instance (`GET /api/v2/addon` lists only the DMS add-on) and its code is not part of the i-doit up repository. Content unchanged. Open points: (1) the section "Rights" names Download, Manage documents, and Manage mailing, which are the rights of the Documents Creator; the rights of the Data protection add-on are to be checked. (2) The paths `Finder → Data protection` and `Inventory → Data protection` and the trial and plan statements (Premium, Pro) are to be checked against 4.0 and the current price list (Martin). -->
+
 The **General Data Protection Regulation (GDPR)** sets out detailed requirements for companies and organizations to collect, store and manage personal data. It applies to European organizations that process personal data of individuals in the EU, as well as organizations outside the EU that target individuals living in the EU. For more information visit [official Website](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm) of the EU.
 
 The Data protection addon is available for all **trial** users for 30 days.

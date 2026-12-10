@@ -33,6 +33,7 @@ The following categories are assigned to the class by default:
 -   Contacts
 -   Installed OS
 -   Installed software
+-   Assigned licenses
 
 ## Further readings
 

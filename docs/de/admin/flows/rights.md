@@ -1,5 +1,7 @@
 # Rechte und Flow-Benutzer
 
+<!-- REVIEW (`cpm358`, 2026-12-10): in Runde 2 nicht prüfbar: Das Flows-Add-on ist auf der Doku-Instanz nicht installiert, und sein Quelltext liegt auf diesem Host nicht vor. Inhalt unverändert. -->
+
 Zwei Add-on-Rechte steuern, wer Flows nutzen darf und wer den Benutzer wählen darf, als der ein Flow läuft.
 Flow-Benutzer sind die i-doit-up-Benutzer, deren Berechtigungen die Aktionen eines Flows nutzen.
 Diese Seite beschreibt beides.
