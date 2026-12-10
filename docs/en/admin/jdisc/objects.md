@@ -52,7 +52,10 @@ If the matching profile ties the JDisc device to another object or would create 
 For an object that was never synced, the widget searches the JDisc of every online bridge by title, computer name, MAC address, and IP address; if it finds several devices, choose the right one.
 The last sync and its result come from the newest sync log of the bridge, so syncs started from a schedule, with **Start sync**, or from the widget all count.
 
-Objects that did not come from JDisc show "This object isn't managed by JDisc".
+Objects that are not linked to JDisc show the badge **Not linked to JDisc** and the text "This object was not found in JDisc".
+Without an online bridge, **Sync now** and **More sync options** are unavailable on these objects.
+
+![The widget "JDisc" of the object "srv-app-03" with the badge "Not linked to JDisc", the unavailable button "Sync now", and the text "This object was not found in JDisc".](../../img/admin/jdisc/jdisc-widget-not-linked.png)
 
 You can still edit an object that comes from JDisc.
 The next sync replaces the data that JDisc writes; everything else stays as you set it.

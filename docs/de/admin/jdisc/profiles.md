@@ -7,7 +7,7 @@ Wie Sie damit einen Sync starten, beschreibt [JDisc-Geräte synchronisieren](syn
 ## Wo Sie die Profile finden
 
 Die JDisc-Einstellungen sind Teil der Einstellungen von i-doit up.
-Öffnen Sie das Benutzermenü, wählen Sie **Einstellungen** und suchen Sie die Gruppe **JDisc** unten in der linken Seitenleiste:
+Öffnen Sie das Benutzermenü, wählen Sie **Einstellungen** und suchen Sie die Gruppe **JDisc** in der linken Seitenleiste:
 
 -   **Sync-Profile** legt fest, welche JDisc-Geräte in welche Klasse von i-doit up synchronisiert werden.
     Dafür ist das Recht **Sync-Profile verwalten** nötig.
@@ -69,7 +69,9 @@ Ein Tab, der Aufmerksamkeit braucht, zeigt ein Warnzeichen mit der Anzahl der Pr
 Verlassen Sie den Editor über das Menü, bleiben Ihre Änderungen für diesen Browser-Tab erhalten; wenn Sie das Profil wieder öffnen, wählen Sie **Änderungen wiederherstellen** oder **Verwerfen**.
 
 Die Gerätetypen, Anzahlen und Benutzer, die der Editor zeigt, werden alle 6 Stunden über eine Online-Bridge aus JDisc gelesen.
-Bei mehreren Online-Bridges wählt **Vorschaudaten aus**, von welcher Bridge die Vorschauen lesen, und **Daten neu laden** liest sie erneut.
+**Vorschaudaten aus** nennt die Bridge, von der die Vorschauen lesen, und wählt sie bei mehreren Online-Bridges aus.
+Ohne Online-Bridge zeigt das Feld, dass keine Bridge online ist.
+**Daten neu laden** liest die Daten erneut.
 
 ### Informationsbereiche
 
@@ -257,6 +259,7 @@ Ist das der Fall, wird das vorhandene Objekt aktualisiert, sonst wird ein neues 
 So werden Dubletten vermieden.
 
 Der Bereich **Matching-Profile** listet die Matching-Profile mit der Spalte **Abgleich**, die die Merkmale in der Reihenfolge zeigt, in der sie geprüft werden.
+**Abgleichsmerkmale** filtert die Liste.
 Der Editor ist eine Seite mit diesen Abschnitten: **Allgemein**, **Abgleichsmerkmale**, **Gerätefamilien**, **Blacklist** und **Weitere Optionen**.
 
 ### Abgleichsmerkmale
@@ -280,6 +283,7 @@ Mindestens ein Merkmal muss eingeschaltet sein.
 ### Gerätefamilien
 
 -   **Hardware und virtuelle Maschinen** werden über die Reihenfolge der Abgleichsmerkmale abgeglichen, dann über das Objekt, das sich das Add-on für das Gerät gemerkt hat.
+    LXC-Container werden wie virtuelle Maschinen abgeglichen.
 -   **Cloud-Ressourcen** werden über die ID abgeglichen, die ihnen der Cloud-Anbieter gibt, solange **Cloud-Ressourcen über ihre JDisc-Ressourcen-ID erkennen** eingeschaltet ist, was der Standard ist.
 -   **Kubernetes-Dienste** werden über ihre Kubernetes-UID abgeglichen, solange **Kubernetes-Dienste über ihre JDisc-Ressourcen-ID erkennen** eingeschaltet ist, was der Standard ist.
 
@@ -297,6 +301,7 @@ Unter **Weitere Optionen** schalten Sie **Private IP-Adressen ignorieren** ein, 
 
 **Vorschau** neben dem Titel des Profils zeigt, was ein Sync mit den aktuellen Einstellungen tun würde, einschließlich ungespeicherter Änderungen, ohne etwas in i-doit up zu ändern.
 Wählen Sie ein Sync-Profil, bei mehreren Online-Bridges auch eine Bridge, und klicken Sie auf **Vorschau ausführen**.
+Ohne Online-Bridge meldet der Dialog, dass keine Bridge online ist.
 **Ergebnis** zeigt je Gerät, ob der Sync ein vorhandenes Objekt **Aktualisieren**, ein neues **Anlegen** oder es als **Mehrdeutig** überspringen würde.
 **Erkannt über** und **Abgleichswert** nennen das Merkmal und den Wert, die das Objekt gefunden haben.
 **Nur was Aufmerksamkeit braucht** behält die Geräte, deren Klasse abweicht (**Klasse weicht ab**), und die mehrdeutigen, und **Grund** nennt, was zu ändern ist.

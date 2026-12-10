@@ -23,7 +23,7 @@ Starting a sync needs the right **Start JDisc syncs**.
 ## Browse JDisc and sync a selection
 
 Open **Device list** in the sidebar of the bridge page, or **Show device list** in the bridge list, to browse all devices JDisc has discovered.
-The list shows the name, device type, domain, operating system, IP address, serial number, the object in i-doit up (**i-doit up object**), and when JDisc last saw the device.
+The list shows the name, device type, domain, operating system, the support status of the operating system (**OS support**), IP address, serial number, the object in i-doit up (**i-doit up object**), and when JDisc last saw the device.
 
 -   **Filter** searches the name, type, operating system, manufacturer, model, serial number, IP address, object title, and JDisc ID.
 -   **Domains** shows only the chosen domains, and **Sync status** shows only devices that are **Not synced** or **Synced**.
@@ -46,14 +46,18 @@ Users and the contacts of the primary users are synced only by a sync of all dev
 
 When you choose a sync profile, the dialog shows the estimate under **Expected result**:
 
--   Three approximate figures: **New objects**, **Existing objects updated**, and **Objects after the sync** against the object limit of your i-doit up.
+-   The approximate figures **New objects** and **Existing objects updated**.
+    The dialog can also show **Objects after the sync** against the object limit of your i-doit up.
 -   One line per kind of object, each with new and updated objects: **Devices**, and **Applications**, **Persons**, **Operating systems**, **Networks**, and **VLANs** when the sync profile syncs them.
 -   **Not counted** names the kinds of objects the figures leave out: databases, clusters, and Kubernetes objects.
     The sync creates these objects as well, so it adds more objects than the figures show.
 
 The first numbers appear within a few seconds.
 Then the dialog matches every device with the chosen matching profile, every application by title, and every person by e-mail and title, exactly as the sync would, and updates the figures.
+Until the matching is done, the dialog says so, and the figures count the devices without matching, so existing objects can appear as new objects.
 With software, this takes minutes, but you can already start the sync.
+
+![The dialog "Start sync" with the preset sync and matching profiles and the expected result with the new and updated objects, and one line each for devices, applications, persons, operating systems, networks, and VLANs.](../../img/admin/jdisc/jdisc-start-sync.png)
 
 The estimate can show these warnings:
 
@@ -94,7 +98,7 @@ Check the result with **Preview** in the matching profile first.
 Only one sync runs at a time in your i-doit up, for all bridges together.
 While a sync runs or is paused, the bridge pages and the bridge list show a notice with the bridge, the progress, and who started it.
 **Show progress** opens the sync log of that sync.
-Until it has finished, nothing can start another sync, and the start buttons say why when you point at them.
+Until it has finished, nothing can start another sync.
 
 The **Overview** of a running sync shows the time since the start, a progress bar, the current step, and the latest log lines, with these buttons:
 
@@ -104,6 +108,10 @@ The **Overview** of a running sync shows the time since the start, a progress ba
 -   **Stop**: after you confirm, the sync stops after the current step, usually within two minutes.
     Objects written so far stay, and the log is saved with the status **Stopped**.
     A device that was being written is listed as skipped, and the next sync writes it completely.
+
+**Synced devices** and **Log** of a running or paused sync are available as soon as the sync has finished.
+
+![The "Overview" of a running sync log with the status "Running", the progress bar, the step "Syncing the applications", the buttons "Pause" and "Stop", the latest log lines, and the facts of the run.](../../img/admin/jdisc/jdisc-sync-running.png)
 
 Leaving the page does not stop the sync.
 When it ends, a notification reports the result.
@@ -139,6 +147,7 @@ Scheduled syncs need the rights **Manage scheduled syncs**, **Start JDisc syncs*
 ## Sync logs
 
 **Sync logs** on the bridge page lists the past syncs, newest first, with their status, start and end, trigger (**Manual**, **Single device**, or the schedule), the user who started them, the profiles, and the numbers of devices **Created**, **Updated**, **Skipped**, and **Failed**.
+Unchanged devices are not counted.
 The icons at the start of a row open the log (**Open log**) or save it as a text file (**Download log**).
 Click the tab icon next to a number to open the devices with that result.
 

@@ -50,7 +50,8 @@ Ordnet das Matching-Profil das JDisc-Gerät einem anderen Objekt zu oder würde 
 Bei einem Objekt, das noch nie synchronisiert wurde, sucht das Widget im JDisc jeder Online-Bridge über Titel, Computernamen, MAC-Adresse und IP-Adresse; findet es mehrere Geräte, wählen Sie das richtige.
 Der letzte Sync und sein Ergebnis stammen aus dem neuesten Sync-Protokoll der Bridge, daher zählen Syncs aus einem Zeitplan, mit **Synchronisierung starten** oder aus dem Widget gleichermaßen.
 
-Objekte, die nicht aus JDisc stammen, zeigen "Dieses Objekt wird nicht von JDisc verwaltet".
+Objekte, die nicht mit JDisc verknüpft sind, zeigen im Widget ein Badge, dass sie nicht mit JDisc verknüpft sind, und den Hinweis, dass das Objekt in JDisc nicht gefunden wurde.
+Ohne Online-Bridge sind **Jetzt synchronisieren** und **Weitere Synchronisierungsoptionen** an diesen Objekten nicht verfügbar.
 
 Ein Objekt aus JDisc können Sie weiterhin bearbeiten.
 Der nächste Sync ersetzt die Daten, die JDisc schreibt; alles andere bleibt so, wie Sie es gesetzt haben.

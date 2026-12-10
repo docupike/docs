@@ -5,7 +5,7 @@ Diese Seite listet die Meldungen des Add-ons, die Gründe, aus denen ein Gerät 
 
 ## Wenn JDisc nicht erreichbar ist
 
-Die Geräteliste, **Discovery-Info**, die Schätzung, **CMDB-Struktur prüfen** und die Matching-Vorschau lesen ihre Daten über die Bridge aus JDisc.
+Die Geräteliste, **Discovery-Info**, die Schätzung und die Matching-Vorschau lesen ihre Daten über die Bridge aus JDisc.
 Schlägt das fehl, zeigt die Seite das Problem, **Was ist schiefgegangen** und **Was Sie tun können**, mit den Schaltflächen **JDisc-Server-Einstellungen öffnen** und **Erneut versuchen**.
 
 | Anzeige | Bedeutung | Was zu tun ist |
@@ -18,6 +18,12 @@ Schlägt das fehl, zeigt die Seite das Problem, **Was ist schiefgegangen** und *
 | **Die i-doit up jdisc bridge antwortet nicht** | Die Bridge läuft nicht oder erreicht i-doit up nicht. | Starten Sie die Bridge oder ihren Dienst. |
 
 Die Einstellungen der Bridge zu öffnen, erfordert die Rechte **i-doit up jdisc bridges verwalten** und **JDisc-Einstellungen verwalten**.
+
+## Wenn die Matching-Vorschau nicht vergleichen kann
+
+Liefert i-doit up weniger Objekte, als es hat, meldet die Matching-Vorschau das, zum Beispiel 527 von 528 Objekten, und kann nicht zuverlässig vergleichen.
+Entweder war i-doit up ausgelastet, zum Beispiel während eines Syncs, oder Ihr i-doit up-Benutzer darf nicht jedes Objekt lesen.
+Starten Sie die Vorschau später erneut, oder bitten Sie einen Administrator von i-doit up um das Recht, alle Objekte zu lesen.
 
 ## Wenn eine Einstellungsseite nicht lädt
 

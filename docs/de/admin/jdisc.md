@@ -9,7 +9,8 @@ Die übrigen Seiten dieses Abschnitts beschreiben die Einrichtung, die Syncs, di
 Das Add-on läuft als eigener Dienst neben i-doit up.
 Ein kleines Programm, die **i-doit up jdisc bridge**, läuft in Ihrem Netzwerk neben JDisc und gibt die Anfragen des Add-ons an JDisc weiter.
 
--   Die Bridge baut eine ausgehende, verschlüsselte WebSocket-Verbindung zum Add-on auf, in der Regel über Port 443.
+-   Die Bridge baut eine ausgehende WebSocket-Verbindung zum Add-on auf, zu der Adresse und dem Port, die die Einrichtung anzeigt, in der Regel Port 443.
+    Läuft i-doit up über HTTPS, ist die Verbindung verschlüsselt.
     Von außen muss nichts die Bridge erreichen, und JDisc muss nicht aus dem Internet erreichbar sein.
 -   Die Bridge liest JDisc über die GraphQL-API von JDisc mit einem JDisc-Benutzer, den Sie bei der Einrichtung eingeben.
 -   Ein Sync liest die Geräte über die Bridge aus JDisc und schreibt sie als Objekte in i-doit up.
@@ -40,7 +41,7 @@ Das Add-on ergänzt i-doit up um diese Einträge:
 
 -   **JDisc** erscheint in der Navigation unter **Add-ons**.
     Der Eintrag öffnet die Liste der Bridges oder die Einrichtung der ersten Bridge.
--   Die Gruppe **JDisc** erscheint unten in der Seitenleiste der Einstellungen, mit **Sync-Profile** und **Matching-Profile**.
+-   Die Gruppe **JDisc** erscheint in der linken Seitenleiste der Einstellungen, mit **Sync-Profile** und **Matching-Profile**.
     Ohne eines der Profilrechte wird die Gruppe nicht angezeigt.
 -   Neun Add-on-Rechte erscheinen, siehe [JDisc-Rechte](jdisc/rights.md).
 -   Das Widget **JDisc** erscheint auf Objekten, siehe [JDisc-Objekte und Widget](jdisc/objects.md).

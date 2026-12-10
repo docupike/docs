@@ -12,7 +12,7 @@ Betreiben Sie die Bridge nach Möglichkeit auf dem JDisc-Server selbst, als Wind
     Ein Sync fragt bei JDisc die Details jedes Geräts ab, oft Tausende Anfragen.
     Auf dem JDisc-Server bleiben sie auf dem Rechner, mit `localhost` als JDisc-Host, und nur die Ergebnisse gehen an i-doit up.
 -   **Weniger Firewall-Regeln.**
-    Die Bridge baut die Verbindung zum Add-on immer selbst auf, nur ausgehend, in der Regel über Port 443.
+    Die Bridge baut die Verbindung zum Add-on immer selbst auf, nur ausgehend, über den Port, den die Einrichtung anzeigt, in der Regel 443.
     Nichts muss die Bridge erreichen, und der Web-Port von JDisc muss für keinen anderen Rechner geöffnet werden.
 -   **Nur ein Rechner zu betreuen.**
     Der Dienst startet mit dem JDisc-Server und startet nach einem Absturz neu.

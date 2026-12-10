@@ -7,7 +7,7 @@ This page lists the messages of the add-on, the reasons a device was not written
 
 ## When JDisc cannot be reached
 
-The device list, **Discovery Info**, the estimate, **Check CMDB structure**, and the matching preview read their data from JDisc through the bridge.
+The device list, **Discovery Info**, the estimate, and the matching preview read their data from JDisc through the bridge.
 When that fails, the page shows the problem, **What went wrong**, and **What you can do**, with the buttons **Open JDisc server settings** and **Try again**.
 
 | Shown | What it means | What to do |
@@ -20,6 +20,12 @@ When that fails, the page shows the problem, **What went wrong**, and **What you
 | **The i-doit up jdisc bridge doesn't answer** | The bridge is not running or cannot reach i-doit up. | Start the bridge or its service. |
 
 Opening the bridge settings needs the rights **Manage i-doit up jdisc bridges** and **Manage JDisc settings**.
+
+## When the matching preview cannot compare
+
+If i-doit up returns fewer objects than it has, the matching preview says so, for example _i-doit up returned 527 of 528 objects, so the preview can't compare reliably_.
+Either i-doit up was busy, for example during a sync, or your i-doit up user may not read every object.
+Start the preview again later, or ask an i-doit up administrator for the right to read all objects.
 
 ## When a settings page cannot load
 

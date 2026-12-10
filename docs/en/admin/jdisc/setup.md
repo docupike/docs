@@ -18,10 +18,12 @@ As long as no bridge is set up, the page shows **Set up an i-doit up jdisc bridg
 For further bridges, click **New i-doit up jdisc bridge** in the bridge list, which opens the same steps in a dialog.
 
 Each step consists of numbered parts that you do one after the other.
-The current part is blue and marked **Current step**, later parts are grey, and finished parts are green with a check mark and marked **Done**.
+The current part is blue and marked **Current step**, later parts are grey and marked **Next**, and finished parts are green with a check mark and marked **Done**.
 A part that waits for the bridge is yellow, pulses, and is marked **Waiting**.
-**Next** is available as soon as all parts of the step are done; its tooltip says what is still missing.
+**Next** is available as soon as all parts of the step are done.
+In Step 1, its tooltip says what is still missing.
 The address of the page keeps the step, so a reload continues where you were.
+If you open **JDisc** under **Add-ons** again before the bridge has connected, the setup shows Step 1 with an empty name.
 The setup needs the right **Manage i-doit up jdisc bridges**.
 
 ### Step 1: Downloads
@@ -34,6 +36,8 @@ The setup needs the right **Manage i-doit up jdisc bridges**.
 3.  **Download the registration file**: click **Download registration file**.
     This creates the bridge and saves `i-doit-up-jdisc-bridge-registration.json`, which tells the program which bridge it is.
     **Download it again** saves the file of the same bridge again and does not create a new bridge.
+
+![Step 1 "Downloads" of the setup with the bridge name entered and marked "Done", the current part "Download the i-doit up jdisc bridge" with the button "Download the program", the grey part "Download the registration file" marked "Next", and the unavailable button "Next".](../../img/admin/jdisc/jdisc-setup-step1.png)
 
 !!! warning "Keep the registration file like a password"
     The registration file contains the credentials of the bridge.

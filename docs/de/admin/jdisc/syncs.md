@@ -21,7 +21,7 @@ Einen Sync zu starten, erfordert das Recht **JDisc-Synchronisierungen starten**.
 ## JDisc durchsuchen und eine Auswahl synchronisieren
 
 Öffnen Sie **Geräteliste** in der Seitenleiste der Bridge-Seite oder **Geräteliste anzeigen** in der Bridge-Liste, um alle Geräte zu durchsuchen, die JDisc erkannt hat.
-Die Liste zeigt Name, Gerätetyp, Domäne, Betriebssystem, IP-Adresse, Seriennummer, das Objekt in i-doit up (**i-doit up-Objekt**) und wann JDisc das Gerät zuletzt gesehen hat.
+Die Liste zeigt Name, Gerätetyp, Domäne, Betriebssystem, den Support-Status des Betriebssystems (**OS-Support**), IP-Adresse, Seriennummer, das Objekt in i-doit up (**i-doit up-Objekt**) und wann JDisc das Gerät zuletzt gesehen hat.
 
 -   **Filter** durchsucht Name, Typ, Betriebssystem, Hersteller, Modell, Seriennummer, IP-Adresse, Objekttitel und JDisc-ID.
 -   **Bereiche** zeigt nur die gewählten Domänen, und **Synchronisierungsstatus** zeigt nur Geräte, die **Nicht synchronisiert** oder **Synchronisiert** sind.
@@ -44,13 +44,15 @@ Benutzer und die Kontakte der Hauptbenutzer werden nur bei einem Sync aller Ger�
 
 Wenn Sie ein Sync-Profil wählen, zeigt der Dialog die Schätzung unter **Erwartetes Ergebnis**:
 
--   Drei ungefähre Zahlen: **Neue Objekte**, **Vorhandene Objekte aktualisiert** und **Objekte nach der Synchronisierung** im Vergleich zum Objektlimit Ihres i-doit up.
+-   Die ungefähren Zahlen **Neue Objekte** und **Vorhandene Objekte aktualisiert**.
+    Der Dialog kann zusätzlich **Objekte nach der Synchronisierung** im Vergleich zum Objektlimit Ihres i-doit up zeigen.
 -   Eine Zeile je Objektart, jeweils mit neuen und aktualisierten Objekten: **Geräte** sowie **Anwendungen**, **Personen**, **Betriebssysteme**, **Netze** und **VLANs**, wenn das Sync-Profil diese synchronisiert.
 -   **Nicht mitgezählt** nennt die Objektarten, die die Zahlen auslassen: Datenbanken, Cluster und Kubernetes-Objekte.
     Der Sync legt auch diese Objekte an, er fügt also mehr Objekte hinzu, als die Zahlen zeigen.
 
 Die ersten Zahlen erscheinen innerhalb weniger Sekunden.
 Danach gleicht der Dialog jedes Gerät mit dem gewählten Matching-Profil ab, jede Anwendung über den Titel und jede Person über E-Mail und Titel, genau wie der Sync es täte, und aktualisiert die Zahlen.
+Bis der Abgleich fertig ist, weist der Dialog darauf hin, und die Zahlen zählen die Geräte ohne Abgleich, sodass vorhandene Objekte als neue Objekte erscheinen können.
 Mit Software dauert das Minuten, Sie können den Sync aber bereits starten.
 
 Die Schätzung kann diese Warnungen zeigen:
@@ -92,7 +94,7 @@ Prüfen Sie das Ergebnis zuerst mit **Vorschau** im Matching-Profil.
 In Ihrem i-doit up läuft immer nur ein Sync gleichzeitig, für alle Bridges zusammen.
 Solange ein Sync läuft oder pausiert ist, zeigen die Bridge-Seiten und die Bridge-Liste einen Hinweis mit der Bridge, dem Fortschritt und der Person, die ihn gestartet hat.
 **Fortschritt anzeigen** öffnet das Sync-Protokoll dieses Syncs.
-Bis er beendet ist, lässt sich kein weiterer Sync starten, und die Start-Schaltflächen nennen den Grund, wenn Sie auf sie zeigen.
+Bis er beendet ist, lässt sich kein weiterer Sync starten.
 
 Die **Übersicht** eines laufenden Syncs zeigt die Zeit seit dem Start, einen Fortschrittsbalken, den aktuellen Schritt und die neuesten Protokollzeilen, mit diesen Schaltflächen:
 
@@ -102,6 +104,8 @@ Die **Übersicht** eines laufenden Syncs zeigt die Zeit seit dem Start, einen Fo
 -   **Stoppen**: Nach Ihrer Bestätigung stoppt der Sync nach dem aktuellen Schritt, in der Regel innerhalb von zwei Minuten.
     Bis dahin geschriebene Objekte bleiben erhalten, und das Protokoll wird mit dem Status **Gestoppt** gespeichert.
     Ein Gerät, das gerade geschrieben wurde, wird als übersprungen aufgeführt, und der nächste Sync schreibt es vollständig.
+
+**Synchronisierte Geräte** und **Protokoll** eines laufenden oder pausierten Syncs sind verfügbar, sobald der Sync beendet ist.
 
 Das Verlassen der Seite stoppt den Sync nicht.
 Wenn er endet, meldet eine Benachrichtigung das Ergebnis.
@@ -137,6 +141,7 @@ Geplante Syncs erfordern die Rechte **Geplante Synchronisierungen verwalten**, *
 ## Sync-Protokolle
 
 **Sync-Protokolle** auf der Bridge-Seite listet die bisherigen Syncs, die neuesten zuerst, mit ihrem Status, Start und Ende, Auslöser (**Manuell**, **Einzelnes Gerät** oder der Zeitplan), der Person, die sie gestartet hat, den Profilen und der Anzahl der Geräte **Angelegt**, **Aktualisiert**, **Übersprungen** und **Fehlgeschlagen**.
+Unveränderte Geräte werden nicht mitgezählt.
 Die Symbole am Anfang einer Zeile öffnen das Protokoll (**Protokoll öffnen**) oder speichern es als Textdatei (**Protokoll herunterladen**).
 Klicken Sie auf das Tab-Symbol neben einer Anzahl, um die Geräte mit diesem Ergebnis zu öffnen.
 

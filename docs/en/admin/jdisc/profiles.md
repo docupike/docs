@@ -9,7 +9,7 @@ How to start a sync with them is described in [Sync JDisc devices](syncs.md).
 ## Where to find the profiles
 
 The JDisc settings are part of the i-doit up settings.
-Open the user menu, select **Settings**, and find the group **JDisc** at the bottom of the left sidebar:
+Open the user menu, select **Settings**, and find the group **JDisc** in the left sidebar:
 
 -   **Sync Profile** decides which JDisc devices are synced and into which i-doit up class.
     It needs the right **Manage sync profiles**.
@@ -71,7 +71,9 @@ A tab that needs attention shows a warning sign with the number of problems.
 If you leave the editor through the menu, your changes are kept for this browser tab; when you open the profile again, choose **Restore changes** or **Discard**.
 
 The device types, counts, and users the editor shows are read from JDisc through an online bridge every 6 hours.
-With several online bridges, **Preview data from** chooses which bridge the previews read from, and **Reload data** reads them again.
+**Preview data from** names the bridge the previews read from, and with several online bridges, it chooses the bridge.
+Without an online bridge, it shows **None online**.
+**Reload data** reads the data again.
 
 ### Information domains
 
@@ -259,6 +261,7 @@ If it is, the existing object is updated, otherwise a new object is created.
 This prevents duplicates.
 
 The **Matching Profile** area lists the matching profiles with the column **Matching**, which shows the attributes in the order they are checked.
+**Matching attributes** filters the list.
 The editor is one page with these sections: **General**, **Matching attributes**, **Device families**, **Blacklist**, and **Additional options**.
 
 ### Matching attributes
@@ -282,6 +285,7 @@ At least one attribute must be on.
 ### Device families
 
 -   **Hardware and virtual machines** are matched by the order of the matching attributes, then by the object the add-on recorded for the device.
+    LXC containers are matched like virtual machines.
 -   **Cloud resources** are matched by the ID the cloud provider gives them while **Match cloud resources by their JDisc resource ID** is on, which is the default.
 -   **Kubernetes services** are matched by their Kubernetes UID while **Match Kubernetes services by their JDisc resource ID** is on, which is the default.
 
@@ -299,6 +303,7 @@ Under **Additional options**, switch on **Ignore private IP addresses** when the
 
 **Preview** next to the title of the profile shows what a sync would do with the current settings, including unsaved changes, without changing anything in i-doit up.
 Choose a sync profile, and a bridge if several are online, then click **Run preview**.
+Without an online bridge, the dialog says "No i-doit up jdisc bridge is online".
 **Outcome** shows per device whether the sync would **Update** an existing object, **Create** a new one, or skip it as **Ambiguous**.
 **Matched by** and **Matching value** name the attribute and the value that found the object.
 **Only what needs attention** keeps the devices whose class differs (**Class differs**) and the ambiguous ones, and **Reason** says what to change.

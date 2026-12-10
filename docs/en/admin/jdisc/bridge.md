@@ -12,7 +12,7 @@ Run the bridge on the JDisc server itself where you can, installed as a Windows 
     A sync asks JDisc for the details of every device, often thousands of requests.
     On the JDisc server they stay on the machine, with `localhost` as the JDisc host, and only the results travel to i-doit up.
 -   **Fewer firewall rules.**
-    The bridge always opens the connection to the add-on itself, outgoing only, usually on port 443.
+    The bridge always opens the connection to the add-on itself, outgoing only, on the port that the setup shows, usually 443.
     Nothing has to reach the bridge, and the web port of JDisc does not have to be opened to another machine.
 -   **One machine to look after.**
     The service starts with the JDisc server and restarts after a crash.

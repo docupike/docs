@@ -37,6 +37,7 @@ JBoss
 JS
 LAP-123
 LLDP
+LXC
 MCP
 MacOS
 MariaDB

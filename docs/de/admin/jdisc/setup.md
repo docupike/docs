@@ -18,10 +18,12 @@ Solange keine Bridge eingerichtet ist, zeigt die Seite **i-doit up jdisc bridge 
 Für weitere Bridges klicken Sie in der Bridge-Liste auf **Neue i-doit up jdisc bridge**, das öffnet dieselben Schritte in einem Dialog.
 
 Jeder Schritt besteht aus nummerierten Teilen, die Sie nacheinander erledigen.
-Der aktuelle Teil ist blau und mit **Aktueller Schritt** markiert, spätere Teile sind grau, und erledigte Teile sind grün mit einem Häkchen und mit **Erledigt** markiert.
+Der aktuelle Teil ist blau und mit **Aktueller Schritt** markiert, spätere Teile sind grau und als nächste Teile markiert, und erledigte Teile sind grün mit einem Häkchen und mit **Erledigt** markiert.
 Ein Teil, der auf die Bridge wartet, ist gelb, pulsiert und ist mit **Wartet** markiert.
-**Weiter** ist verfügbar, sobald alle Teile des Schritts erledigt sind; sein Tooltip nennt, was noch fehlt.
+**Weiter** ist verfügbar, sobald alle Teile des Schritts erledigt sind.
+In Schritt 1 nennt sein Tooltip, was noch fehlt.
 Die Adresse der Seite merkt sich den Schritt, daher setzt ein Neuladen dort fort, wo Sie waren.
+Öffnen Sie **JDisc** unter **Add-ons** erneut, bevor sich die Bridge verbunden hat, zeigt die Einrichtung Schritt 1 mit leerem Namen.
 Die Einrichtung braucht das Recht **i-doit up jdisc bridges verwalten**.
 
 ### Schritt 1: Downloads
