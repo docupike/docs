@@ -58,6 +58,11 @@ Eine 30-tägige Testversion ist direkt über die Add-ons-Übersicht verfügbar.
 
 Das Add-on **Documents Creator** erstellt anhand konfigurierbarer Vorlagen Dokumente aus Ihren CMDB-Daten.
 
+### DMS
+
+Das Add-on **DMS** bettet das Dokumentenmanagementsystem DMS in i-doit up ein, sodass Sie Objekten Dokumente zuordnen können.
+Siehe [DMS-Add-on](dms.md).
+
 ## Siehe auch
 
 - [Rechte und Berechtigungen](rights-and-permissions.md)
