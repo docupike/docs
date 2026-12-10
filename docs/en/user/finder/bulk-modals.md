@@ -1,7 +1,5 @@
 # Bulk-action dialogs
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/pages/EditPage`, `js/src/modules/ObjectCreation`, `js/src/modules/ClassEditing`, `modules.category-edit.*`, `modules.object-creation.*`, `modules.edit-class.*` in `l10n/static/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; dialogs opened and cancelled, nothing saved). The former description (multi-edit modal with "Leave unchanged / Set value / Clear value", duplicating several objects with a name suffix) did not match the product. -->
-
 The actions in the menu **Edit** above the Finder table (see [Bulk actions](bulk-actions.md)) open a page or a dialog in which you make or confirm the change.
 This page describes them.
 

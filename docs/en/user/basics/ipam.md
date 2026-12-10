@@ -6,8 +6,6 @@ The **Networks** page gives you a tree of all networks of the tenant, their usag
 
 For the per-object category that records the addresses of a server, client, or other device, see [IP networking](ip-networking.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`NetworkBundle`, `js/src/pages/Network`, translations `NetworkBundle/Resources/translations`) and the documentation instance (4.0.0-rc.4, 10.12.2026). The screenshots ipam-overview.png, ipam-donut.png, and ipam-network-detail.png must be retaken once the sample data contain a second network as subnetwork and the address range, sorting, and usage figures of the network view match the behaviour described here (findings in R3-G2). -->
-
 ## Open the Networks page
 
 Open **Inventory > Networks** in the top bar.

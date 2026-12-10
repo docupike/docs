@@ -1,7 +1,5 @@
 # Creating custom categories
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten from the code of `4.0.0-rc.5` (`js/src/pages/Settings/Category`, `js/src/modules/CmdbConfiguration`) and the documentation instance (4.0.0-rc.4, 2026-12-10). The example category was built in the Category Builder but not saved. This page and [Category Builder](category-builder.md) overlap; a merge is proposed in the findings, the navigation was not changed. -->
-
 Custom categories let you document information that the categories of i-doit up do not cover, for example the details of a maintenance contract or a compliance attestation.
 This page walks through the complete process with an example: create the category, add attributes, assign classes, and check the result on an object.
 The screen itself is described in [Category Builder](category-builder.md).
@@ -70,8 +68,6 @@ A custom category can only be deleted when no object uses it.
 
 Categories that ship with i-doit up show no trash icon.
 See [Manage classes and collections](class-collection-management.md#categories).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): the category delete dialog uses `DeleteClassificationPopup.js` (via `DeleteCategoryPopup.js`); its texts were taken from that component and the translation keys `modules.settings.cmdb-configuration.categories.*`, the dialog was not opened, because the instance has no custom category that could be deleted. -->
 
 ## Further readings
 

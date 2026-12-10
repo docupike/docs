@@ -11,8 +11,6 @@ Er speichert einen Filter (welche Objekte) und eine Liste von Spalten (welche At
 Dieser Anwendungsfall baut einen solchen Report Schritt für Schritt mit den Musterdaten eines Stadtwerks auf.
 Die Referenz für alle Felder finden Sie unter [Report Manager](../reporting.md) und [Report Manager – Überblick](../reporting/report-manager.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von 4.0.0-rc.5 (`js/src/modules/Reports`, Routen `ReportBundle/config/routes/spa.yaml` und `v2.yaml`, Übersetzungen `modules.reports.*`) und geprüft auf der Doku-Instanz (4.0.0-rc.4). Der Report wurde im Editor aufgebaut, aber nicht gespeichert: Die Doku-Instanz darf nicht verändert werden (keine schreibende Anfrage aufgezeichnet). -->
-
 ## Voraussetzungen
 
 - Das Recht **Berichte verwalten** (**Einstellungen > Benutzerverwaltung > Rechte > Berichte**).
@@ -94,8 +92,6 @@ Die Vorschau zeigt nur wenige Zeilen; das vollständige Ergebnis steht nach dem 
 
 [![Ein gespeicherter Report mit den Details und der Ergebnistabelle](../../img/screenshots/user/usecases/reports/report-view.png)](../../img/screenshots/user/usecases/reports/report-view.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): report-view.png zeigt die Version vor 4.0 (Oktober 2025, Beispiel „Contracts ending 2025“); zum Neuaufnehmen braucht es einen gespeicherten Report, was auf der nur lesend genutzten Doku-Instanz nicht möglich ist. Einträge des Share-Menüs aus den Übersetzungen des DataExportBundle (data-export.share.csv.*), auf der Instanz nicht geöffnet. -->
-
 ## Weitere Beispiele mit den Musterdaten
 
 | Frage | Filter | Spalten |
@@ -103,8 +99,6 @@ Die Vorschau zeigt nur wenige Zeilen; das vollständige Ergebnis steht nach dem 
 | Welcher Client gehört wem? | **Klasse (Allgemein)** in list **Client** | **Kontakte → Name**, **Modell → Modell** |
 | Was steht in einem Gebäude? | **Standort (Standort)** mit dem Gebäude oder der Etage | **Allgemein → Klasse**, **Standort → Standort** |
 | Bei welchen Geräten läuft die Garantie aus? | **Klasse (Allgemein)** in list mit den Geräteklassen, dazu ein Datumsfilter auf das Garantieende | Attribute aus **Garantie**, **Modell → Hersteller** |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Die drei zusätzlichen Beispiele wurden nicht auf der Instanz aufgebaut; die Attributnamen stammen aus dem Attributdialog des Report-Editors (Kategorien Contacts, Location, Model, Warranty). Operatoren für Standort- und Datumsfilter nicht geprüft. -->
 
 ## Weiterführende Informationen
 

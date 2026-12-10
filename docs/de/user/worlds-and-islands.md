@@ -1,7 +1,5 @@
 # Welten und Inseln
 
-<!-- REVIEW (`cpm358`, 2026-12-10): geprüft gegen i-doit up 4.0.0-rc.5 (`src/Bundles/WorldsAndIslandsBundle`, Rechte in `src/Bundles/AdvancedSecurityBundle/Resources/translations/messages.en.json`) und die Doku-Instanz (4.0.0-rc.4 mit DMS-Add-on 2.0.0-rc.2, 10.12.2026): Die Welt „Licenses“ und die Inseln „Licenses“ und „Documents“ sind vorhanden, das Dashboard verhält sich wie beschrieben. Die Bildschirmfotos aus 3.3.0 entsprechen noch dem Aufbau; in Runde 3 wurde die Kopfleiste aus ihnen herausgeschnitten. -->
-
 Welten und Inseln (Worlds and Islands) sind Dashboards mit Widgets, die Ihre Dokumentation zusammenfassen.
 
 - Eine **Welt** sammelt Daten über alle Objekte eines Themas, zum Beispiel über alle Lizenzen Ihres Mandanten.

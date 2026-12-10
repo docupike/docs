@@ -86,8 +86,6 @@ The administrator account of a new installation has **All rights**.
 The user only sees objects of the tenants the user is assigned to.
 Check the tenant assignment as described in [Tenants](../../admin/tenants.md#assign-users-to-a-tenant).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Not checked whether a user created via New user is assigned to the default tenant automatically. The dialog has no tenant field (instance, Settings > Users > New user); a user without tenant sees "No tenant assigned" (translation modules.settings.permissions.no-tenants-page.title). Checking would require creating a user. -->
-
 ### Create the permissions
 
 Permissions are created on **Settings > User management > Permissions** with **New permission**.
@@ -139,8 +137,6 @@ You can also create all three in one dialog: click **Add** after the first block
 
 [![Dialog Create new permission: scope All Objects, tenant All tenants, category Location, all attributes, permission Read; the field User / Role / Group is blurred](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): All permission and dialog screenshots were taken on the read-only documentation instance (4.0.0-rc.4) without saving (closed with Cancel, no write request). The groups Accounting, External, and Application admin do not exist there, and the fields Scope, Category, and Permission stay disabled until a subject is chosen; therefore the existing role "user" was selected as a stand-in and the field User / Role / Group is blurred in the permission screenshots. -->
-
 The new permissions take effect with the next request of the affected users.
 A new login is not necessary.
 
@@ -159,8 +155,6 @@ Categories without a permission show **No permission** instead of their content.
 
 [![Object view with categories showing No permission](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): The four test screenshots (c1-test-permissions, c1-table-limited-permissions, c1-table-no-permissions, c1-display-with-no-permission) show an older version (before 4.0). Retaking them needs a restricted user on a writable instance. The texts match 4.0: "No permission" (modules.settings.permissions.denied), "Limited permissions" / "Permissions denied" (modules.object-creation.errors.object-no-permissions, modules.notifications.permission-denied). -->
-
 ## Addition: Allow reports
 
 The new user cannot open the Report Manager yet.
@@ -177,9 +171,6 @@ The Report Manager needs the right **Manage reports** (rights topic **Reports**)
 [![Settings > Rights with the rights topic Reports selected and the dialog Create new right: the field User / Role / Group, the option All available Rights (Including future updates) and the check box Manage reports](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)
 
 With **Manage reports**, the group can open **Reporting > Report Manager**, run reports and create its own.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Not verified whether report results are filtered by the permissions of the reading user. The result endpoint GET /api/v2/report/{id}/result has no _rights requirement (ReportBundle/config/routes/v2.yaml); testing needs a restricted user. -->
-
 
 ## Case 2: External service providers see one location
 

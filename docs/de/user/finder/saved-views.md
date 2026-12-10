@@ -1,7 +1,5 @@
 # Suche speichern
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 vervollständigt aus dem Code von 4.0.0-rc.5 (`js/src/modules/Views`, `js/src/modules/ObjectsView/containers/SearchSuggestions/components/SavedFilters`, `src/Bundles/PresetBundle/config/routes/v2.yaml`, `modules.views.*` und `searchBar.savedFilters.*` in `l10n/static/messages.en.json`). Der Dialog „Save search“ wurde auf der Doku-Instanz geprüft (4.0.0-rc.4, 10.12.2026). Die Instanz enthält keine gespeicherte Suche, und es darf keine angelegt werden; die Abschnitte „Gespeicherte Suche anwenden“ und „Gespeicherte Suchen verwalten“ sind deshalb nur aus dem Code geschrieben. -->
-
 Eine **gespeicherte Suche** hält einen Suchbegriff, die aktiven Filter und ein Spalten-[Preset](preset-configuration.md) unter einem Namen fest.
 Später wenden Sie die ganze Kombination über das Suchfeld des Finders erneut an.
 Gespeicherte Suchen sind persönlich: Andere Benutzer sehen sie nicht.

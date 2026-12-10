@@ -1,7 +1,5 @@
 # Massenaktion-Dialoge
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von 4.0.0-rc.5 (`js/src/pages/EditPage`, `js/src/modules/ObjectCreation`, `js/src/modules/ClassEditing`, `modules.category-edit.*`, `modules.object-creation.*`, `modules.edit-class.*` in `l10n/static/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026; Dialoge geöffnet und abgebrochen, nichts gespeichert). Die bisherige Beschreibung (Modalfenster zur Mehrfachbearbeitung mit „Leave unchanged / Set value / Clear value“, Duplizieren mehrerer Objekte mit Namenszusatz) passte nicht zum Produkt. -->
-
 Die Aktionen im Menü **Bearbeiten** über der Finder-Tabelle (siehe [Massenaktionen](bulk-actions.md)) öffnen eine Seite oder einen Dialog, in dem Sie die Änderung vornehmen oder bestätigen.
 Diese Seite beschreibt sie.
 
@@ -66,7 +64,7 @@ Objekte, die Sie nicht ändern dürfen, werden ausgelassen (_Eingeschränkte Ber
 
 ## Archivieren, löschen, wiederherstellen
 
-Die Statusänderungen fragen in einem Dialog nach einer Bestätigung, zum Beispiel _Objekt archivieren?_, siehe [Massenaktionen](bulk-actions.md#statusänderung-bestätigen).
+Die Statusänderungen fragen in einem Dialog nach einer Bestätigung, zum Beispiel _Objekt archivieren?_, siehe [Massenaktionen](bulk-actions.md#statusanderung-bestatigen).
 
 ## Weiterführende Informationen
 

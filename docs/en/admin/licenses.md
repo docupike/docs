@@ -16,8 +16,6 @@ See [Rights and permissions](rights-and-permissions.md).
 
 Open **Settings** from the user menu (top right) and go to **Administration > Licenses**.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): the two screenshots below come from the documentation instance with a mock license (4.0.0-rc.4). The license name is blurred, and every limit shows "–/∞" because the mock reports no usage. Take both screenshots again with a real license before publishing. -->
-
 ![The Licenses page in the settings of i-doit up. Next to the heading "Licenses" are the buttons "Open shop", "Refresh now", and "Push usage now". The section "Licenses" lists one license with "Active from" and "Active to" (open-ended); its name is blurred. Below are the section "Purchased products" with the text "No products purchased under this subscription yet." and the section "Metrics" with a search field and the columns "Metric" and "Status".](../img/admin/licenses.png)
 
 The page contains the following sections:
@@ -77,8 +75,6 @@ The following table explains every metric of i-doit up: its key, the name i-doit
 | `white-labeling` | Whitelabeling | Feature | The [Whitelabeling](whitelabeling.md) page. |
 
 Metrics of add-ons appear under **Other metrics**.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): table derived from the code of 4.0.0-rc.5 (`IdoitGroupLicenseBundle/Usage/UsageChecker/*.php`, `IdoitGroupLicenseBundle/README.md`, `AnalyticsBundle/MetricType/LicensedType.php`). Whether `csv` also covers the CSV export is not visible in the code (only the import button checks `i-doit:csv`, `pages/Import/components/Trigger.js:46`). -->
 
 ## Further readings
 

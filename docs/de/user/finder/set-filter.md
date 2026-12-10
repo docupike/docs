@@ -1,7 +1,5 @@
 # Finder filtern
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 korrigiert aus dem Code von 4.0.0-rc.5 (`js/src/modules/Filtering`, `js/src/filters/*.js`, `modules.filter.*` in `l10n/static/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). -->
-
 Der Button **Filter** oben rechts im Finder öffnet den Dialog **Filter setzen**.
 Damit grenzen Sie die Tabelle nach dem Wert eines beliebigen Attributs ein, zum Beispiel auf alle Objekte eines Herstellers oder alle Objekte in einer Lebenszyklusphase.
 Filter lassen sich zusammen mit einem Suchbegriff und einem Spalten-Preset speichern, siehe [Suche speichern](saved-views.md).

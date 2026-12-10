@@ -7,8 +7,6 @@ lang: de
 
 # :bootstrap-data-protection: Anwendungsfall Datenschutz
 
-<!-- REVIEW (`cpm358`, 2026-12-10): gegen den Code von addon-gdpr v1.2.0-rc.0 geprüft (Manifest `public/addon.json`, `frontend/src/pages/*`): Menü, Kollektion, Klassen, Kategorien, Attribute und Buttons. Bilder folgen, wenn das Add-on auf der Doku-Instanz installiert ist. -->
-
 Dieser Anwendungsfall führt mit zwei Beispielen durch das Add-on [Data Protection](../gdpr.md): einem Newsletter als Verarbeitungstätigkeit und einer Gebäudeversicherung als Maßnahme.
 Das Add-on bringt keine deutschen Texte mit; Klassen, Kategorien, Attribute und Buttons heißen auch in der deutschen Oberfläche englisch und stehen hier deshalb englisch.
 

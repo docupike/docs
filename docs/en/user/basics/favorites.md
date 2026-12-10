@@ -8,8 +8,6 @@ i-doit up has two kinds of favorites:
 
 This page explains how you set and remove both kinds.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/Favorite/containers/FavoriteIcon.js`, `modules/ObjectDetails/containers/ObjectDetailsContent.js` with the favorite type `classification-<class id>`, `modules/ObjectsView/containers/SelectedClassificationsHeading.js`, `FavoriteBundle` with one favorite list per user and type) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). No favorite was set on the instance; the dialogs were closed with Cancel. -->
-
 ## Who sees your favorites
 
 Favorites are personal.

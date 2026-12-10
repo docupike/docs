@@ -10,8 +10,6 @@ Sie können Attributwerte direkt in den Objektlisten des Finders und der Ansicht
 Sie müssen dafür nicht jedes Objekt öffnen.
 Dieser Anwendungsfall zeigt, wie Sie einen Wert in einer einzelnen Zelle ändern und wie Sie denselben Wert für viele Objekte auf einmal setzen.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von 4.0.0-rc.5 (`js/src/modules/InlineEditing/controls/Menu.js`, `InlineControl.js`, `InlineControlPasteMenuItem.js`, `js/src/library/helpers/selection.js`, Übersetzungen `inline-edit.menu.*`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, Klasse Printer der Musterdaten). Zellen wurden markiert, Menü und Editor geöffnet und mit Escape geschlossen; kein Wert wurde gespeichert (keine schreibende Anfrage aufgezeichnet). -->
-
 ## Voraussetzungen
 
 - Die Objekte existieren – von Hand angelegt, über den [CSV-Import](import-data.md) oder über die API.
@@ -74,8 +72,6 @@ Welche Einträge erscheinen, hängt vom Attribut und von der Kategorie ab:
 - Grenzen Sie die Liste zuerst mit der Suche und den Filtern des Finders auf genau die Objekte ein, die Sie ändern möchten.
 - Für Änderungen an vielen Kategorien mehrerer Objekte auf einmal verwenden Sie die Mehrfachbearbeitung (**Bearbeiten** über der Tabelle), siehe [Massenaktionen](../finder/bulk-actions.md).
 - Jede Änderung wird in der Historie des Objekts aufgezeichnet.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): „Jede Änderung wird in der Historie aufgezeichnet“ stammt aus dem Widget History auf der Objektseite (Instanz) und wurde nicht mit einer Inline-Änderung getestet, weil auf der Doku-Instanz nichts gespeichert werden darf. -->
 
 ## Weiterführende Informationen
 

@@ -7,8 +7,6 @@ lang: de
 
 # :bootstrap-data-protection: Data Protection
 
-<!-- REVIEW (`cpm358`, 2026-12-10): aus dem Code von addon-gdpr v1.2.0-rc.0 geschrieben (Manifest `public/addon.json`, `frontend/src/pages/*`). Bilder folgen, wenn das Add-on auf der Doku-Instanz installiert ist. -->
-
 Die **Datenschutz-Grundverordnung (DSGVO)** legt detaillierte Anforderungen für Unternehmen und Organisationen zur Erhebung, Speicherung und Verwaltung personenbezogener Daten fest. Sie gilt für europäische Organisationen, die personenbezogene Daten von Personen in der EU verarbeiten, sowie für Organisationen außerhalb der EU, die sich an Personen mit Wohnsitz in der EU richten. Weitere Informationen finden Sie auf der [offiziellen Website](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm) der EU.
 
 Das Add-on **Data protection** dokumentiert in i-doit up, was die DSGVO verlangt:

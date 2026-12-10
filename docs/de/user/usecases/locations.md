@@ -10,8 +10,6 @@ Der Standort von Hardware und anderen Komponenten ist ein wesentlicher Teil jede
 In i-doit up bauen Sie aus Objekten wie Land, Stadt, Gebäude, Etagen und Räumen einen Standortbaum auf und platzieren alle anderen Objekte darin.
 Dieser Anwendungsfall zeigt, wie Sie einen solchen Baum einrichten und das Ergebnis in der Ansicht **Standorte** prüfen.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von `4.0.0-rc.5` (Klassenformular `app/js/src/modules/CmdbConfiguration/containers/LocationClass.js`, Übersetzungen `modules.settings.cmdb-configuration.classifications.is-location`, `categories.LOCATION.*`) und geprüft auf der Doku-Instanz mit ihren Musterdaten (Hauptverwaltung Hamburg). Die Screenshots entstanden rein lesend: Es wurde kein Objekt angelegt oder verschoben und keine Klasseneinstellung geändert. -->
-
 Die Ansicht Locations selbst (Baum, Tabelle, **Umziehen**, Drag & Drop) ist ausführlich unter [Standorte](../basics/locations.md) beschrieben.
 
 ## Standortklassen

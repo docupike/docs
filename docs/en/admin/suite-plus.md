@@ -1,7 +1,5 @@
 # Suite+ bridge
 
-<!-- REVIEW (`cpm358`, 2026-12-10): checked on the documentation instance with the suite plus Add-on, connected to a Suite+ instance: menu entry, settings page, right, categories, the widget with and without Suite+ counterpart, and the transfer of one object from i-doit up to Suite+ (2026-12-10, a new asset with the object's name). Still not verifiable there: the jump with Open in Suite+, single sign-on, the Suite+ → i-doit up direction, deletion, the locale of embedded data, and the Suite+ side. -->
-
 The **Suite+ bridge** keeps the objects in i-doit up and the assets in **Suite+**, the separate GRC product by i-doit GmbH, in step.
 Once the bridge is connected for your tenant, objects you create in i-doit up appear as assets in Suite+ and assets you create in Suite+ appear as i-doit up objects, so the same items do not need to be maintained in two places.
 
@@ -104,8 +102,6 @@ Once the bridge is active for a tenant, sessions are exchanged automatically:
 - Opening a Suite+ asset from the [Open in Suite+](#per-object-jump-open-in-suite) widget logs you in to Suite+ as the corresponding user.
 
 Mechanically, clicking *Open in Suite+* opens a new tab on the matching Suite+ workspace and hands it a short-lived federated JWT issued by the bridge middleware.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): removed the subdomain pattern of the Suite+ workspaces from the sentence above, because it named an internal host name; the customer-facing pattern has to come from the Suite+ team. -->
 
 Suite+ exchanges the JWT for a session and redirects to the corresponding asset detail page.
 You never see a second login screen during a successful jump.

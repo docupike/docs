@@ -4,8 +4,6 @@ Ein **Objekt** ist die Grundeinheit der Dokumentation in i-doit up.
 Jeder Server, jede Person, jeder Raum, jedes Netz, jede Lizenz und jeder Vertrag ist ein Objekt.
 Diese Seite erklärt, woraus ein Objekt besteht, welche Status es haben kann und wo Sie mit Objekten arbeiten.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`shared/modules/Ranking/consts`, Übersetzungen `modules.ranking.*`, `modules.object-creation.*`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 256 Objekte, 10.12.2026). Die frühere Fassung hat Dokumentationsstatus (Active, Archived, Deleted) und Lebenszyklus (In operation, …) vermischt; berichtigt. -->
-
 ![Der Finder mit allen 256 Objekten der Doku-Instanz. Links die Klassenliste mit der Zahl der Objekte je Klasse, rechts die Tabelle mit den Spalten Name, Documentation state, Description, Last change, Class und Purpose, zum Beispiel das Supernetz 10.0.0.0/8 SWM Corporate, mehrere Personengruppen, die Person Anna Müller und WLAN-Access-Points, alle Active.](../../img/user/basics/objects-finder.png)
 
 ## Woraus ein Objekt besteht
@@ -20,8 +18,6 @@ Diese Seite erklärt, woraus ein Objekt besteht, welche Status es haben kann und
 | **Lebenszyklus** | Attribut _Lebenszyklusphase_ in _Allgemein_, das den realen Gegenstand beschreibt, zum Beispiel _In Betrieb_ oder _Gelagert_. |
 
 Über seine Klasse gehört ein Objekt außerdem zu einer oder mehreren [Kollektionen](collections.md).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): „Namen müssen nicht eindeutig sein“ ist aus dem Dialog zum Anlegen geschlossen, der mehreren Objekten mit der Einstellung „None“ denselben Namen gibt (`ObjectsCreationStrategies.js`, Vorschau auf der Doku-Instanz). Ob sich je Klasse eine Eindeutigkeitsprüfung einschalten lässt, wurde nicht untersucht. -->
 
 ## Dokumentationsstatus
 

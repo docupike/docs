@@ -1,7 +1,5 @@
 # Mobile UI
 
-<!-- REVIEW (`cpm358`, 2026-12-09): new in i-doit up 4.0, written from the code of `4.0.0-rc.5` (mobile/, `docs/frontend/mobile.md`, `MobileController`, `MobileRedirectSubscriber`). Screenshots from the documentation instance (4.0.0-rc.4, 2026-12-09). Checked again and extended on 2026-12-10 (menu Object groups, Filters, multi-value categories, Network, Account; second screenshot with a 390 × 844 phone viewport). The sources of the mobile frontend (`mobile/`) are not part of the rc.5 export used on 2026-12-10; the additions come from the instance. -->
-
 i-doit up has its own user interface for phones and tablets.
 With the mobile UI you search and open objects, browse locations and networks, edit entries, and create objects on the go.
 This page explains how to open the mobile UI, what you can do with it, and where its limits are.

@@ -4,8 +4,6 @@ Eine **Kategorie** fasst zusammengehörige Informationen über ein Objekt zusamm
 Die Felder in einer Kategorie sind ihre **Attribute**, zum Beispiel _Name_, _Lebenszyklusphase_ und _Beschreibung_ in _Allgemein_.
 Diese Seite erklärt die beiden Arten von Kategorien und wie Sie wählen, welche Kategorien und Attribute Sie sehen.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`modules/ObjectDetails`: `uiConfiguration.js`, `ObjectDetailsSagas.js`, `HideCategoryDialog.js` mit `setUserSetting`; Übersetzungen `modules.object-details.*`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026; 59 Kategorien, davon 56 Klassen zugewiesen). -->
-
 ## Kategorien und Klassen
 
 Jede [Klasse](classes.md) hat ihre eigenen Kategorien.

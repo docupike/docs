@@ -1,7 +1,5 @@
 # Filter the Finder
 
-<!-- REVIEW (`cpm358`, 2026-12-10): corrected for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/Filtering`, `js/src/filters/*.js`, `modules.filter.*` in `l10n/static/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). -->
-
 The button **Filters** at the top right of the Finder opens the dialog **Set filter**.
 With it you narrow the table down by the value of any attribute, for example all objects of a vendor or all objects in a lifecycle stage.
 Filters can be saved together with a search term and a column preset, see [Save search](saved-views.md).

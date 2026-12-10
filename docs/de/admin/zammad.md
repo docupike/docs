@@ -1,7 +1,5 @@
 # Zammad-Integration
 
-<!-- REVIEW (`cpm358`, 2026-12-10): geschrieben aus dem Add-on-Repository `i-doit-up-zammad`, Tag `v1.0.0-rc.1` (Commit `3ba09f2`, Manifest meldet `1.0.0`), seinem Benutzerhandbuch und einem Blick (nur lesend) auf die QA-Instanz (i-doit up 4.0.0-rc.3, 09.12.2026). Faktenblatt mit Quellen: `fakten-up/zammad.md`. -->
-
 Das Add-on **Zammad Interface** verbindet i-doit up mit dem Helpdesk Zammad.
 Damit legen Sie Zammad-Tickets direkt an einem Objekt an, sehen an jedem Objekt, welche Tickets es betreffen, und sehen in Zammad, welche Objekte ein Ticket betrifft.
 Diese Seite erklärt die Einrichtung für Administratoren und die tägliche Arbeit mit Tickets.
@@ -17,8 +15,6 @@ Die Oberfläche des Add-ons ist englisch, auch wenn i-doit up auf Deutsch einges
 - **Zammad-Administrator:** Eine Person, die Zammad administriert, legt das API-Token an.
 - **Gleiche E-Mail-Adresse:** Eine Person benötigt in i-doit up und in Zammad dieselbe E-Mail-Adresse.
     Das Add-on ordnet Benutzer über die E-Mail-Adresse zu, sowohl für Tickets, die in ihrem Namen angelegt werden, als auch für die Anmeldung ohne erneutes Passwort (Single Sign-on).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): offen: welche Zammad-Varianten unterstützt werden und unter welchem öffentlichen Namen die i-doit-up-Integration von Zammad angeboten wird. Das README des Add-ons nennt den Zammad-Fork `docupike/zammad`; ob dieser Name öffentlich ist, ist nicht bekannt, deshalb nennt ihn die Seite nicht. -->
 
 ## Was das Add-on in i-doit up anlegt
 
@@ -63,8 +59,6 @@ Legen Sie das Token für ein eigenes Zammad-Konto mit der Rolle **Admin** an, da
     - **Integrations** (`admin.integration`): verbindet die i-doit-up-Integration von Zammad und schaltet sie ein.
 6. Klicken Sie auf **Create** und kopieren Sie das Token.
     Zammad zeigt es nur einmal an.
-
-<!-- REVIEW (`cpm358`, 2026-12-09): Die Zammad-Beschriftungen stammen aus dem Benutzerhandbuch des Add-ons (`docs/user/USER_GUIDE.de.md`, `v1.0.0-rc.1`) und seinem Screenshot des Token-Dialogs; die Zammad-Oberfläche wurde für diese Seite nicht erneut geprüft. Ob ein deutsches Zammad andere Beschriftungen zeigt, ist offen. -->
 
 ## Zammad in i-doit up verbinden
 
@@ -122,8 +116,6 @@ Berechtigungen gehören zum Token: Fehlt eine, legen Sie in Zammad ein neues Tok
 Das Widget **Zammad** erscheint dann nur an Objekten dieser Klassen.
 Ohne Auswahl zeigt das Feld _All classes (no filter)_, und alle Klassen sind eingeschlossen.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): offen: Neben der Standardverknüpfung über die i-doit-up-Integration von Zammad (`native`) kennt das Add-on die Verknüpfungsmodi `tag`, `field` und `both`, die nur über die Einstellungs-API gesetzt werden (README). In `field`/`both` zeigt dieser Reiter zusätzlich **Register / update i-doit up search field**. Entscheiden, ob diese Modi dokumentiert werden. -->
-
 ## Mit Tickets arbeiten
 
 ### Ticket an einem Objekt anlegen
@@ -151,10 +143,6 @@ Neue Tickets erscheinen unter Umständen erst nach einigen Sekunden.
 Das Suchfeld filtert die Liste nach dem Titel, und die Zeile unter der Liste zeigt die Anzahl der Tickets, zum Beispiel _3 tickets_ oder während der Suche _1 of 3 tickets_.
 Der Button neben einem Ticket öffnet es in Zammad, und Sie sind dort automatisch angemeldet.
 
-![Der Bereich Widgets eines Server-Objekts mit dem Zammad-Widget. Das Widget zeigt ein Suchfeld, den Button „Create ticket“, ein Ticket „#46002“ mit dem Status „new“ und einem Button zum Öffnen in einem neuen Tab sowie die Zeile „1 ticket“. Unten links steht die Benachrichtigung „Ticket created: Zammad ticket #46002 has been created successfully.“](../img/admin/zammad-widget.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Bild mit neutralen Testdaten neu aufnehmen: Der Screenshot stammt von der QA-Instanz und zeigt einen QA-Tickettitel. Auf der Doku-Instanz ist das Zammad-Add-on nicht installiert. -->
-
 ### Alle Tickets im Überblick
 
 Öffnen Sie in der oberen Leiste **Add-ons > Zammad**.
@@ -169,10 +157,6 @@ Die Seite **Zammad tickets** listet alle Tickets, die mit Objekten von i-doit up
     Ein Objekt, das es in i-doit up nicht mehr gibt, erscheint als _Deleted object_.
 - **Create ticket** legt ein Ticket für Objekte Ihrer Wahl an.
 - Passt nichts zur Suche oder zum Filter, zeigt die Seite _No tickets found_; **Clear search and filters** zeigt wieder alle Tickets.
-
-![Die Seite „Zammad tickets“ mit dem Button „Create ticket“, dem Statusfilter „All statuses“ und dem Feld „Search tickets“. Die Tabelle hat die Spalten „ID“, „Title“, „Affected objects“, „Status“ und „Updated“ und zeigt ein Ticket. Unter der Tabelle stehen die Anzahl der Tickets und die Seitennavigation.](../img/admin/zammad-ticket-overview.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Bild mit neutralen Testdaten neu aufnehmen: Der Screenshot stammt von der QA-Instanz und zeigt einen QA-Tickettitel. Auf der Doku-Instanz ist das Zammad-Add-on nicht installiert. -->
 
 ### In Zammad
 

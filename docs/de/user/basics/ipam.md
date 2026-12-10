@@ -6,8 +6,6 @@ Die Seite **Netzwerke** zeigt einen Baum aller Netzwerke des Mandanten, ihre Aus
 
 Die Kategorie je Objekt, die die Adressen eines Servers, Clients oder anderen Geräts erfasst, beschreibt [IP-Vernetzung](ip-networking.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`NetworkBundle`, `js/src/pages/Network`, Übersetzungen `NetworkBundle/Resources/translations`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Bilder ipam-overview.png, ipam-donut.png und ipam-network-detail.png müssen neu aufgenommen werden, sobald die Musterdaten ein zweites Netzwerk als Subnetz enthalten und Adressbereich, Sortierung und Nutzungszahlen der Netzwerkansicht dem hier beschriebenen Verhalten entsprechen (Findings in R3-G2). -->
-
 ## Seite Networks öffnen
 
 Öffnen Sie in der oberen Leiste **Inventar > Netzwerke**.

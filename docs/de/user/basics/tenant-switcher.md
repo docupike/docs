@@ -4,8 +4,6 @@ Der **Mandantenwechsler** ist das Menü oben links auf jeder Seite, direkt recht
 Er zeigt den Namen des Mandanten, in dem Sie arbeiten, darunter die Beschriftung *Mandant*.
 Alle Objekte, Klassen und Einstellungen, die Sie sehen, gehören zu diesem Mandanten.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`js/src/modules/TenantsSelect`, `modules/Errors/components/NoTenants.js`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Instanz hat nur den Mandanten „Default“; ein Wechsel wurde nicht ausprobiert. Ein Bild mit mehreren Mandanten würde die Liste besser zeigen. -->
-
 ![Der geöffnete Mandantenwechsler: das Suchfeld „Search tenant“, der Mandant „Default“ mit Häkchen, der Markierung „Default“ und der Objektanzahl 256, darunter nach einer Linie der Eintrag „Tenants settings“.](../../img/user/basics/tenant-switcher.png)
 
 ## Das Menü

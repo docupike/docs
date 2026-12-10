@@ -1,7 +1,5 @@
 # Benutzerverwaltung
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von `4.0.0-rc.5` (`pages/Settings/UserSettings`, `modules/UserGroupsSettings`, `modules/UserRolesSettings`, `modules/RoleDetailsPage`, Routen in `App/config/routes/settings/*.yaml` und `CqrsIntegrationBundle/config/routes/v2/command.yaml`) und auf der Doku-Instanz geprüft (4.0.0-rc.4, 10.12.2026). Die bisherige Seite nannte Rechte, die es nicht gibt (Benutzer verwalten, Gruppen verwalten), Felder, die es nicht gibt (Vorname, Nachname, Einladungs-E-Mail), und einen Button Bearbeiten. Die Doku-Instanz hat nur den Benutzer admin, daher zeigt kein Screenshot einen zweiten Benutzer. Die deutschen Bezeichnungen stammen aus `messages.de.json`, die Screenshots zeigen die englische Oberfläche. -->
-
 Benutzer, Benutzergruppen und Rollen legen fest, wer sich bei i-doit up anmelden darf und was er tun darf.
 Diese Seite erklärt, wie Administratoren Benutzer, Benutzergruppen und Rollen anlegen und pflegen.
 Was ein Benutzer tun darf, steuern [Rechte und Berechtigungen](rights-and-permissions.md), die Sie Benutzern, Gruppen oder Rollen zuweisen.
@@ -120,16 +118,12 @@ Setzen Sie auf der Seite **Konto** den **Status** auf **Deaktiviert**.
 Ein deaktivierter Benutzer kann sich nicht mehr anmelden; das Konto, seine Zuweisungen und seine App-Tokens bleiben erhalten.
 Setzen Sie den Status wieder auf **Aktiviert**, um die Anmeldung wieder zu erlauben.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Abweisung der Anmeldung aus `App/Security/UserChecker.php` (`AccountDisabledException`). Ob App-Tokens eines deaktivierten Benutzers weiter API-Aufrufe authentifizieren, ist nicht geprüft. -->
-
 ### Benutzer löschen
 
 1. Klicken Sie in der Zeile des Benutzers auf das Papierkorbsymbol, oder öffnen Sie den Benutzer und klicken Sie oben rechts auf **Löschen**.
 2. Bestätigen Sie die Frage _Möchten Sie den Benutzer {Name} wirklich löschen?_.
 
 Löschen Sie Ihr eigenes Konto, warnt i-doit up _Dadurch wird Ihr Konto gelöscht._ und meldet Sie ab.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Was mit Objekten, Historieneinträgen und App-Tokens eines gelöschten Benutzers geschieht, beschreibt die Oberfläche nicht; im Code nicht geprüft. -->
 
 ### Passwort setzen oder ändern
 
@@ -197,8 +191,6 @@ Eine neue Instanz hat zwei Rollen:
 |---|---|
 | **admin** | **Alle Rechte** in jeder Rechte-Methode, die Berechtigung **Alle Berechtigungen** auf **Alle Objekte** und **Erstellen, Archivieren / Löschen / Wiederherstellen** im **Objektlebenszyklus**. |
 | **user** | Die Berechtigung **Lesen** auf **Alle Objekte**, keine Rechte. |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Inhalt der Rollen auf der Doku-Instanz abgelesen (Seite Rechte, Methoden Administration und Benutzer: admin = „All rights“; Seite Berechtigungen: Zeilen von admin und user). Nicht geprüft, ob die beiden Rollen gegen Löschen geschützt sind; im Code ist kein Schutz erkennbar. -->
 
 ### Rolle anlegen
 

@@ -1,7 +1,5 @@
 # Mobile Oberfläche
 
-<!-- REVIEW (`cpm358`, 2026-12-09): neu in i-doit up 4.0, aus dem Code von `4.0.0-rc.5` geschrieben (mobile/, `docs/frontend/mobile.md`, `MobileController`, `MobileRedirectSubscriber`). Screenshots von der Doku-Instanz (4.0.0-rc.4, 09.12.2026). Am 10.12.2026 erneut geprüft und ergänzt (Menü Object groups, Filter, mehrwertige Kategorien, Netzwerk, Konto; zweiter Screenshot mit einem 390 × 844 großen Smartphone-Viewport). Die Quellen der mobilen Oberfläche (`mobile/`) sind im rc.5-Export vom 10.12.2026 nicht enthalten; die Ergänzungen stammen von der Instanz. Die deutschen Bezeichnungen auf dieser Seite sind nicht gegen die deutsche mobile Oberfläche geprüft (die Instanz läuft auf Englisch); die englischen Originale stehen in den Screenshots. -->
-
 i-doit up hat eine eigene Oberfläche für Smartphones und Tablets.
 Mit der mobilen Oberfläche suchen und öffnen Sie Objekte, durchsuchen Standorte und Netze, bearbeiten Einträge und legen unterwegs Objekte an.
 Diese Seite erklärt, wie Sie die mobile Oberfläche öffnen, was Sie damit tun können und wo ihre Grenzen liegen.

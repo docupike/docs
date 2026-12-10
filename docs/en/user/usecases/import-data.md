@@ -9,8 +9,6 @@ lang: en
 To bring existing data into i-doit up, for example from a spreadsheet, an inventory tool, or another CMDB, use the **CSV import**.
 The import creates new objects of one class or updates existing objects, and fills the attributes you map to the columns of the file.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): checked for i-doit up 4.0 against the code of `4.0.0-rc.5` (`app/js/src/pages/Import`, translations `import.*` in `src/Bundles/ImportBundle/Resources/translations/messages.en.json`) and on the documentation instance. Only step 1 could be photographed: uploading a file already stores it on the server, so the steps after the upload were not reproduced. The images of steps 2 to 6 show the predecessor version (product name "docupike"); the field labels in the text are taken from the 4.0 code. -->
-
 ## Requirements
 
 | Requirement | Details |
@@ -20,8 +18,6 @@ The import creates new objects of one class or updates existing objects, and fil
 | Number of rows | The number of rows per file is limited. If the file has more rows than allowed, the upload fails with a message that the file contains too many rows. |
 | One class per file | All rows of a file are imported into the same class. Split mixed data into one file per class. |
 | Rights | **Settings > Rights > Import**: **Import** (open the import) and **Process** (run it). You also need the permission to create or edit objects of the target class, see [Rights assignment](rights-assignment.md). |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): The exact meaning of the two rights Import and Process was not verified in the code. -->
 
 !!! tip "Prepare the file"
     - Put one object per row and one attribute per column.

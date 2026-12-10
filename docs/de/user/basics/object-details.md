@@ -4,8 +4,6 @@ Die **Objektdetailseite** zeigt ein Objekt mit allen seinen Kategorien.
 Hier lesen und bearbeiten Sie die Attributwerte, sehen den Verlauf und die Dokumente des Objekts und ändern seinen Dokumentationsstatus.
 Diese Seite erklärt den Aufbau der Seite, die Aktionen in der Kopfzeile und wie Sie Kategorien, Attribute und Widgets an Ihre Arbeit anpassen.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`modules/ObjectDetails`, `modules/Finder/containers/Actions`, `shared/modules/Ranking`, `widgets/`, Übersetzungen `l10n/static/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, Objekt SRV-RZ01-U01, 10.12.2026). Screenshots von der Doku-Instanz. -->
-
 ## Ein Objekt öffnen
 
 - Klicken Sie im [Finder](../finder/finder.md) oder unter [Standorte](locations.md) auf das Pfeilsymbol am Anfang der Zeile des Objekts.

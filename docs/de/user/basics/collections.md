@@ -4,8 +4,6 @@ Eine **Kollektion** fasst [Klassen](classes.md) nach Themen zusammen, zum Beispi
 Kollektionen geben dem Finder seine Struktur: Wählen Sie eine Kollektion, zeigt die Klassenliste nur die Klassen dieser Kollektion.
 Diese Seite erklärt, wie Sie Kollektionen im Finder und in der mobilen Oberfläche nutzen und wie Sie wählen, welche Kollektionen Sie sehen.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`modules/Finder/components/PersonalCollectionPopup.js` mit `setUserSetting`, Übersetzungen `docu.topNavigation.tabs.Finder.*`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Der Dialog „Collection view settings“ wurde mit Cancel geschlossen. -->
-
 ## Standard-Kollektionen
 
 i-doit up bringt 13 Kollektionen mit:

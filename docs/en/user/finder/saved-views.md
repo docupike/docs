@@ -1,7 +1,5 @@
 # Save search
 
-<!-- REVIEW (`cpm358`, 2026-12-10): completed for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/Views`, `js/src/modules/ObjectsView/containers/SearchSuggestions/components/SavedFilters`, `src/Bundles/PresetBundle/config/routes/v2.yaml`, `modules.views.*` and `searchBar.savedFilters.*` in `l10n/static/messages.en.json`). The dialog "Save search" was checked on the documentation instance (4.0.0-rc.4, 2026-12-10). The instance contains no saved search and none may be created, so the sections "Apply a saved search" and "Manage saved searches" are written from the code only. -->
-
 A **saved search** stores a search term, the active filters, and a column [preset](preset-configuration.md) under a name.
 You apply the whole combination again later from the search field of the Finder.
 Saved searches are personal: other users do not see them.

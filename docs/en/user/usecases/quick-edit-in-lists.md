@@ -10,8 +10,6 @@ You can change attribute values directly in the object lists of the Finder and t
 You do not have to open every object.
 This use case shows how to change one value in a single cell and how to set the same value for many objects at once.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/InlineEditing/controls/Menu.js`, `InlineControl.js`, `InlineControlPasteMenuItem.js`, `js/src/library/helpers/selection.js`, translations `inline-edit.menu.*`) and checked on the documentation instance (4.0.0-rc.4, class Printer of the sample data). Cells were selected, the menu and the editor were opened and closed with Escape; no value was saved (no write request recorded). -->
-
 ## Requirements
 
 - The objects exist, created by hand, with the [CSV import](import-data.md) or through the API.
@@ -74,8 +72,6 @@ Which entries appear depends on the attribute and the category:
 - Use the search and the filters of the Finder first to list exactly the objects you want to change.
 - For changes to many categories of several objects at once, use the multi-edit page (**Edit** above the table), see [Bulk actions](../finder/bulk-actions.md).
 - Every change is recorded in the history of the object.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): "Every change is recorded in the history" is taken from the History widget on the object page (instance) and not tested with an inline change, because nothing may be saved on the documentation instance. -->
 
 ## Further readings
 

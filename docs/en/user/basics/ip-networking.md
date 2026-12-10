@@ -4,8 +4,6 @@ The **IP networking** category records the IP addresses of an object, for exampl
 Each entry is one address with its subnet mask and the **Network** object it belongs to.
 The network itself is described by the **Network definition** category on a Network object, see [IP address management](ipam.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of `4.0.0-rc.5` (`categoryConfiguration/cmdb.ip_networking.json`, `cmdb.network_definition.json`, `cmdb.object_ip.json`, `Entity/Category/Network/IpNetworking.php`, `js/src/modules/Network`) and the documentation instance (4.0.0-rc.4, 10.12.2026). The former statement that the category **IP addresses** was "formerly IP List" and is a multi-value variant with a **Host** attribute is not supported by the code: **IP addresses** is the address table of a Network object. -->
-
 ## Where you find the category
 
 **IP networking** is a multi-value category: one object can have any number of addresses.

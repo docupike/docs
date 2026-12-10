@@ -1,7 +1,5 @@
 # Benutzerdefinierte Klassen erstellen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): neu geschrieben aus dem Code von `4.0.0-rc.5` (`js/src/modules/CmdbConfiguration`, `routes/settings/cmdb.yaml`, `AdvancedSecurityBundle/config/default/rights.yaml`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Doku-Instanz hat keine benutzerdefinierte Klasse, daher sind die Felder Title und Icon einer benutzerdefinierten Klasse nur aus `ClassificationForm.js` beschrieben. Dialoge wurden geöffnet und mit Cancel geschlossen; nichts wurde gespeichert. Korrektur: Das Recht „Klassen verwalten“ gehört zu den Rechten CMDB, nicht zu den Rechten Administration. -->
-
 Die Klassen, die i-doit up mitbringt, decken die meisten Anforderungen der IT-Dokumentation ab.
 Fehlt im Standardmodell ein Konzept, kann ein Administrator eine **benutzerdefinierte Klasse** anlegen: einen neuen Objekttyp mit eigenem Symbol, eigenen Kategorien und eigenen Kollektionszugehörigkeiten.
 Diese Seite beschreibt, wie Sie eine Klasse anlegen und welche Einstellungen eine Klasse hat.
@@ -40,8 +38,6 @@ Wählen Sie eine Klasse in der Liste aus, um ihre Details zu sehen.
 Der Reiter **Details** enthält die Einstellungen der Klasse, der Reiter **Statistiken** zeigt, wie viele Objekte sie verwenden.
 
 ![Die Klasse Server in den Einstellungen. Die Liste links zeigt die Klassen mit Symbol und Anzahl der Kategorien; Server ist ausgewählt. Die Details zeigen den Button Delete, die Reiter Details und Statistics, die Felder Location Class („Disable“) und Collections („Hardware“), den Abschnitt „Table columns“ mit den Buttons Edit und Reset default und einer Vorschautabelle sowie die Liste „Containing categories (19)“ mit dem Button Add category. Die Vorschautabelle ist von einer Ladeanzeige überdeckt.](../img/admin/cmdb-classes.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Screenshot neu aufnehmen: Seine Vorschautabelle ist von einer Ladeanzeige überdeckt (siehe Befunde). -->
 
 | Feld | Beschreibung |
 |---|---|
@@ -102,8 +98,6 @@ Die Kategorie wird sofort aus dieser Klasse entfernt, die Kategorie selbst wird 
 Die Kategorie **Allgemein** lässt sich so nicht entfernen.
 
 Eine Kategorie können Sie auch im [Kategorie-Builder](category-builder.md#kategorie-einstellungen) im Feld **Klassen** Klassen zuordnen.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Ob die Werte einer Kategorie in den Objekten erhalten bleiben, wenn die Kategorie aus ihrer Klasse entfernt wird, und beim erneuten Zuordnen wieder erscheinen, wurde nicht geprüft (dafür müsste gespeichert werden). -->
 
 ## Statistik
 

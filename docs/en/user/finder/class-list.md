@@ -1,7 +1,5 @@
 # Class list
 
-<!-- REVIEW (`cpm358`, 2026-12-10): checked against i-doit up 4.0.0-rc.5 (`modules.objects-view.sidebar.*` in `l10n/static/messages.en.json`) and the documentation instance (4.0.0-rc.4, 2026-12-10); content unchanged, screenshots added. -->
-
 The **class list** is the left sidebar of the Finder.
 It shows every class of the selected collection with the number of objects in each one and is the main way to filter the Finder table by class.
 

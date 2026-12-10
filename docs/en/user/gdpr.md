@@ -7,8 +7,6 @@ lang: en
 
 # :bootstrap-data-protection: Data protection
 
-<!-- REVIEW (`cpm358`, 2026-12-10): written from the code of addon-gdpr v1.2.0-rc.0 (manifest `public/addon.json`, `frontend/src/pages/*`). Images follow when the add-on is installed on the documentation instance. -->
-
 The **General Data Protection Regulation (GDPR)** sets out detailed requirements for companies and organizations to collect, store and manage personal data. It applies to European organizations that process personal data of individuals in the EU, as well as organizations outside the EU that target individuals living in the EU. For more information visit [official Website](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm) of the EU.
 
 The **Data protection** add-on documents in i-doit up what the GDPR asks for:

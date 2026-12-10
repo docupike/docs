@@ -4,8 +4,6 @@ Die Ansicht **Standorte** zeigt Ihre Objekte danach, wo sie sich befinden: in ei
 Sie verwendet dieselbe Objekttabelle wie der Finder, doch statt der Klassenliste zeigt die Seitenleiste den Standortbaum.
 Diese Seite erklärt den Aufbau, wie Sie Objekte einem Standort hinzufügen und wie Sie Objekte mit dem Button **Verschieben** oder per Drag & Drop verschieben.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`, `modules/MoveObjects`, Route `docu.location` in `src/App/config/routes/spa.yaml`, Übersetzungen `modules.objects-view.sidebar.locations.*`, `move-from-location.*`, `move-to-location.*`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Alle Dialoge wurden geöffnet und mit Cancel geschlossen; nichts wurde verschoben (danach geprüft: keine schreibende Anfrage, Standortbaum unverändert). -->
-
 ## Ansicht öffnen
 
 Öffnen Sie in der oberen Navigation **Inventar > Standorte**.
@@ -76,8 +74,6 @@ i-doit up ändert die Kategorie **Standort** jedes verschobenen Objekts und zeig
 
 ## Objekte per Drag & Drop verschieben
 
-<!-- REVIEW (`cpm358`, 2026-12-09, erneut geprüft am 2026-12-10): neu in i-doit up 4.0, aus dem Code von `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`). Die Bestätigung führt dieselbe Verschiebung aus wie der Button Move (`locationDragMove.saga.js` ruft `handleMoveObjects` auf); eine eigene Rechteprüfung für Drag & Drop wurde nicht gefunden. Screenshots von der Doku-Instanz (4.0.0-rc.4, 10.12.2026), Dialoge mit Cancel geschlossen. -->
-
 Sie können Objekte auch mit der Maus verschieben:
 
 - **Im Baum:** Ziehen Sie einen Standort auf einen anderen Standort im Baum.
@@ -117,8 +113,6 @@ Sie können Objekte nicht ablegen
 
 - Um einen Standort und seine Objekte zu sehen, brauchen Sie die Berechtigung **Lesen** dafür; eine Berechtigung mit dem Geltungsbereich **Objekte am Standort (und Unterstandorte)** umfasst einen ganzen Teilbaum.
 - Um Objekte zu verschieben, brauchen Sie die Berechtigung **Bearbeiten** für die Kategorie **Standort** der Objekte, die Sie verschieben.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Aussage zu den Rechten beim Verschieben ist aus dem Code geschlossen: Move, Add object und Drag & Drop rufen alle `handleMoveObjects` auf (`modules/MoveObjects/Shared/handleMoveObjects.saga.js`), das die Kategorie Location ändert; nicht verschobene Objekte meldet i-doit up mit „Some objects couldn’t be moved“. Mit einem eingeschränkten Benutzer auf der Instanz nicht getestet. -->
 
 Siehe [Berechtigungen](../../admin/permissions.md) und [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
 

@@ -79,7 +79,6 @@ The toolbar above the table offers **Upload**, **Link**, **Folder**, and **Assig
 
 ![The Island "Documents" of the object "Server" with two assigned documents and the widget "Documents" on the right.](../img/user/dms/up-island-documents.png)
 
-
 -   To assign existing documents, click **Assign documents**.
     The dialog **Documents for this object** opens.
     Select the documents and click **Save**, or click **Close** to cancel.

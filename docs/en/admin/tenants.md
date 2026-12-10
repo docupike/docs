@@ -1,7 +1,5 @@
 # Tenants
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/TenantsSettings`, `pages/Settings/TenantDetailsPage`, `modules/TenantsSelect`, `CqrsIntegrationBundle/Domain/User/Domain.php`, `Permissions/Acl/AclEntry.php`, routes `AdvancedSecurityBundle/config/routes/v2.yaml`) and checked on the documentation instance (4.0.0-rc.4, one tenant "Default", 2026-12-10). Corrected: the right is "Manage" in the method Tenants; a tenant with objects cannot be deleted (the former page said deleting removes all objects); deleting is done in the list, not on the details page; the tenant selector is always shown; rights are not tenant-specific. -->
-
 i-doit up can divide one instance into several **tenants**.
 Every object belongs to exactly one tenant, and a user sees only the objects of the tenants assigned to the user.
 This page explains how to create, rename, and delete tenants, how to assign users, and how tenants affect permissions.
@@ -33,8 +31,6 @@ Use the filter **Title** to find a tenant.
 i-doit up confirms with _Tenant {title} created_.
 The new tenant is empty.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): not checked whether a new tenant gets its own copies of classes, categories, or reports, or shares the configuration of the instance. The code scopes objects, permissions, and IP address checks per tenant; Martin/development to confirm what else is per tenant. -->
-
 <a id="assign-users-to-a-tenant"></a>
 
 ### Rename a tenant and manage its users
@@ -57,8 +53,6 @@ The page **{title} details** shows the field **Name** and the table **Assigned u
 
 A tenant that still contains objects cannot be deleted.
 i-doit up then shows _Tenant can't be deleted_: delete all objects of the tenant first and try again.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): the check is in the dialog (`modules/TenantsSettings/containers/Deletion.js:19`, `tenant?.objects !== 0`); whether the backend refuses as well was not checked. What happens to users whose default tenant is deleted is not visible in the code. -->
 
 ## Assign tenants to a user
 

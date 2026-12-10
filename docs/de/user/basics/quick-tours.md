@@ -5,8 +5,6 @@ Eine Schnelltour ist ein Dialog mit wenigen Seiten, jede mit einer Animation ode
 Sie öffnet sich automatisch, wenn Sie einen Bereich mit einer Tour zum ersten Mal öffnen.
 Alle Touren lassen sich jederzeit über **Anleitung erkunden** nachlesen.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von `4.0.0-rc.5` (`js/src/modules/Onboarding`: `data.tsx`, `OnboardingModal.tsx`, `TutorialPage.tsx`, `FirstTime.tsx`, `OnboardingDrawer.tsx`, `onboarding.saga.js`; Benutzereinstellungen `onboarding.global` und `onboarding.page` in `SettingsBundle/config/default/definitions.yaml`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die frühere Fassung beschrieb drei Touren mit Pop-overs an einzelnen Bedienelementen und eine Wiedergabe, die zur Seite navigiert; beides gibt es im Code nicht. -->
-
 Die Beschriftungen und Seitentitel folgen der deutschen Oberfläche.
 
 ## So verhält sich eine Tour
@@ -65,8 +63,6 @@ Er führt Sie nicht zu der Seite, zu der die Tour gehört, und setzt nicht zurü
 
 Es gibt keine Einstellung, um Touren für einen Mandanten oder für alle Benutzer abzuschalten.
 Jeder Benutzer schließt jede Tour einmal.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Ob ein Benutzer oder Administrator den Zustand „gesehen“ zurücksetzen kann, damit Touren wieder erscheinen, ist in der Oberfläche nicht vorgesehen; der Zustand liegt in den Benutzereinstellungen `onboarding.global` und `onboarding.page`. Entscheidung Martin, ob das erwähnenswert ist (zum Beispiel für Schulungen). -->
 
 ## Weiterführende Informationen
 

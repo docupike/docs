@@ -1,7 +1,5 @@
 # Mandanten
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`modules/TenantsSettings`, `pages/Settings/TenantDetailsPage`, `modules/TenantsSelect`, `CqrsIntegrationBundle/Domain/User/Domain.php`, `Permissions/Acl/AclEntry.php`, Routen `AdvancedSecurityBundle/config/routes/v2.yaml`) und auf der Doku-Instanz geprüft (4.0.0-rc.4, ein Mandant „Default“, 10.12.2026). Korrigiert: Das Recht heißt „Verwalten“ in der Methode Mandanten; ein Mandant mit Objekten lässt sich nicht löschen (die bisherige Seite sagte, Löschen entferne alle Objekte); gelöscht wird in der Liste, nicht auf der Detailseite; die Mandantenauswahl wird immer angezeigt; Rechte gelten nicht je Mandant. Deutsche Bezeichnungen aus `messages.de.json`, Screenshots mit englischer Oberfläche. -->
-
 i-doit up kann eine Instanz in mehrere **Mandanten** aufteilen.
 Jedes Objekt gehört zu genau einem Mandanten, und ein Benutzer sieht nur die Objekte der ihm zugewiesenen Mandanten.
 Diese Seite erklärt, wie Sie Mandanten anlegen, umbenennen und löschen, wie Sie Benutzer zuweisen und wie Mandanten Berechtigungen beeinflussen.
@@ -33,8 +31,6 @@ Mit dem Filter **Titel** finden Sie einen Mandanten.
 i-doit up bestätigt mit _Mandant {Titel} erstellt_.
 Der neue Mandant ist leer.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Nicht geprüft, ob ein neuer Mandant eigene Kopien von Klassen, Kategorien oder Berichten erhält oder die Konfiguration der Instanz teilt. Der Code trennt Objekte, Berechtigungen und die IP-Adressprüfung je Mandant; Martin/Entwicklung: Was ist noch mandantenbezogen? -->
-
 ### Mandant umbenennen und Benutzer verwalten
 
 Klicken Sie in der Zeile des Mandanten auf das Pfeilsymbol.
@@ -55,8 +51,6 @@ Die Seite **{Titel} Details** zeigt das Feld **Name** und die Tabelle **Zugewies
 
 Ein Mandant, der noch Objekte enthält, lässt sich nicht löschen.
 i-doit up zeigt dann _Mandant kann nicht gelöscht werden_: Löschen Sie zuerst alle Objekte des Mandanten und versuchen Sie es erneut.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Prüfung steckt im Dialog (`modules/TenantsSettings/containers/Deletion.js:19`, `tenant?.objects !== 0`); ob auch das Backend ablehnt, ist nicht geprüft. Was mit Benutzern geschieht, deren Standardmandant gelöscht wird, ist im Code nicht erkennbar. -->
 
 ## Mandanten einem Benutzer zuweisen
 

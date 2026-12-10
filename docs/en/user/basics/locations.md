@@ -4,8 +4,6 @@ The **Locations** view shows your objects by where they are: in a tree of countr
 It uses the same object table as the Finder, but instead of the class list the sidebar shows the location tree.
 This page explains the layout, how you add objects to a location, and how you move objects with the **Move** button or by drag and drop.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`, `modules/MoveObjects`, route `docu.location` in `src/App/config/routes/spa.yaml`, translations `modules.objects-view.sidebar.locations.*`, `move-from-location.*`, `move-to-location.*`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). All dialogs were opened and closed with Cancel; nothing was moved (checked afterwards: no write request, location tree unchanged). -->
-
 ## Open the view
 
 Open **Inventory > Locations** in the top navigation.
@@ -76,8 +74,6 @@ i-doit up changes the category **Location** of each moved object and shows the r
 
 ## Move objects by drag and drop
 
-<!-- REVIEW (`cpm358`, 2026-12-09, checked again 2026-12-10): new in i-doit up 4.0, from the code of `4.0.0-rc.5` (`app/js/src/modules/LocationDragMove`). The confirmation runs the same move as the Move button (`locationDragMove.saga.js` calls `handleMoveObjects`); a separate rights check for drag and drop was not found. Screenshots from the documentation instance (4.0.0-rc.4, 2026-12-10), dialogs closed with Cancel. -->
-
 You can also move objects with the mouse:
 
 - **In the tree:** drag a location onto another location in the tree.
@@ -117,8 +113,6 @@ You cannot drop objects
 
 - To see a location and its objects you need the **Read** permission for them; a permission with the scope **Objects in location (and Sublocations)** covers a whole subtree.
 - To move objects you need the **Edit** permission for the category **Location** of the objects you move.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): the rights statement for moving is a conclusion from the code: Move, Add object, and drag and drop all call `handleMoveObjects` (`modules/MoveObjects/Shared/handleMoveObjects.saga.js`), which changes the category Location; failed objects are reported as "Some objects couldn’t be moved". Not tested with a restricted user on the instance. -->
 
 See [Permissions](../../admin/permissions.md) and [Rights and permissions](../../admin/rights-and-permissions.md).
 

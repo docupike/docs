@@ -6,8 +6,6 @@ lang: en
 
 # Report Manager
 
-<!-- REVIEW (`cpm358`, 2026-12-10): corrected for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/Reports`, `js/src/filters/*.js`, `js/src/filters/Criteria/constants.js`, `modules.reports.*` in `l10n/static/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; the page "Create Report" and its dialogs were opened and cancelled, no report was saved). -->
-
 A report compiles documentation data filtered in a targeted manner.
 It is similar to the [search and filters of the Finder](finder/search-filters-and-reports.md), but offers more operators, combines conditions with _And_ and _Or_, lets you choose the columns freely, and is stored so you can run it again at any time.
 Reports are generated when you open them, so they always show the current data.
@@ -33,8 +31,6 @@ A filter always consists of an attribute, an operator, and a value.
 - Filters can be grouped into condition blocks and condition groups (**Add block**, **Add group**, labelled _1. Condition block_, _1. Condition group_, and so on) to build expressions such as _(A and B) or C_.
 
 ![The dialog "Add filter" with the search field "Search for attributes". Left the list "Category" with the selected category "Model", in the middle its attributes with "Vendor" selected, right "Model -> Vendor" with the open dropdown "Operator" and the options is, like, is not, in list, and not in list. At the bottom the buttons "Save" (disabled) and "Cancel".](../img/user/reporting/add-filter.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10): blocks and groups were not built on the instance (labels from `modules.reports.folder.report.create.conditions.edit.*`); the exact way to create them in the UI is to be checked with a test report. -->
 
 ### Operators
 
@@ -81,8 +77,6 @@ Linked attributes are set after the report has been saved (_Set linked attribute
     You want to report all company cars and the addresses of their owners.
     You select the attributes `Vendor` and `Model` of the category `Model`.
     To get the addresses of the owners, you select the attribute `Name` of the category `Contact` and then add the attributes `Street address`, `City`, and `Postcode` of the category `Address and contact` of the linked contact.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): the chain of linked attributes (formerly the `+` button at the end of the line) was not checked on the instance, because it is only available in a saved report. -->
 
 The section **Preview** shows the result while you build the report (the hint asks you to check whether the report fulfills your needs).
 

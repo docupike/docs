@@ -1,7 +1,5 @@
 # User management
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of `4.0.0-rc.5` (`pages/Settings/UserSettings`, `modules/UserGroupsSettings`, `modules/UserRolesSettings`, `modules/RoleDetailsPage`, routes in `App/config/routes/settings/*.yaml` and `CqrsIntegrationBundle/config/routes/v2/command.yaml`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). The former page named rights that do not exist (Manage Users, Manage Groups), fields that do not exist (First name, Last name, invitation email), and an Edit button. The documentation instance has only the user admin, so no screenshot shows a second user. -->
-
 Users, user groups, and roles control who can log in to i-doit up and what they are allowed to do.
 This page explains how administrators create and maintain users, user groups, and roles.
 What a user may do is set with [rights and permissions](rights-and-permissions.md), which you assign to users, groups, or roles.
@@ -120,16 +118,12 @@ Set **Status** on the **Account** page to **Disabled**.
 A disabled user can no longer log in; the account, its assignments, and its app tokens are kept.
 Set the status back to **Enabled** to allow the login again.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): login refusal from `App/Security/UserChecker.php` (`AccountDisabledException`). Whether app tokens of a disabled user still authenticate API calls was not checked. -->
-
 ### Delete a user
 
 1. Click the trash icon in the row of the user, or open the user and click **Delete** at the top right.
 2. Confirm the question _Are you sure you want to delete user {name}?_.
 
 If you delete your own account, i-doit up warns _This will delete your account._ and logs you out.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): what happens to objects, history entries, and app tokens of a deleted user is not described in the UI; not checked in the code. -->
 
 ### Set or change a password
 
@@ -197,8 +191,6 @@ A new instance has two roles:
 |---|---|
 | **admin** | **All rights** in every rights method, the permission **All permissions** on **All Objects**, and **Create, Archive / Delete / Restore** in **Object lifecycle**. |
 | **user** | The permission **Read** on **All Objects**, no rights. |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): role contents read on the documentation instance (Rights page, method Administration and Users: admin = "All rights"; Permissions page: admin and user rows). Not checked whether the two roles are protected against deletion; the code has no visible protection. -->
 
 ### Create a role
 

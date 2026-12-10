@@ -4,8 +4,6 @@ The **Profile** page holds your personal display settings: time zone, language, 
 If two-factor authentication is switched on, you also set up your second factor here.
 The settings apply to your user account in every tenant and on every device.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): section "Language and region" extended for i-doit up 4.0 from the code of `4.0.0-rc.5` (`pages/Settings/Profile/components/UserProfilePage.tsx`, `modules/SettingsPage/definitions/Setting.js`, `SettingsBundle/config/default/definitions.yaml`, `DateFormatSelectDefinition.php`, `TimeFormatSelectDefinition.php`) and the documentation instance (4.0.0-rc.4, 10.12.2026; nothing saved). -->
-
 ## Open the page
 
 Open the [user menu](user-menu.md) (avatar at the top right), choose **Settings**, and then **Profile** in the group **Settings** of the sidebar.

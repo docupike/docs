@@ -14,9 +14,6 @@ See [Rights and permissions](rights-and-permissions.md).
 
 Open **Settings** from the user menu (top right) and go to **Administration > Add-on management**.
 
-
-<!-- REVIEW (`cpm358`, 2026-12-10): screenshot of the Add-on management page follows with a license that includes the add-ons (Martin, 2026-12-10); the documentation instance shows "Not in subscription" for every add-on. -->
-
 The table lists the add-ons of the instance:
 
 | Column | Content |

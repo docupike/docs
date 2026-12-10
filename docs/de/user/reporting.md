@@ -6,8 +6,6 @@ lang: de
 
 # Report Manager
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 korrigiert aus dem Code von 4.0.0-rc.5 (`js/src/modules/Reports`, `js/src/filters/*.js`, `js/src/filters/Criteria/constants.js`, `modules.reports.*` in `l10n/static/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026; die Seite „Create Report“ und ihre Dialoge wurden geöffnet und abgebrochen, es wurde kein Bericht gespeichert). -->
-
 Ein Bericht stellt Dokumentationsdaten gezielt gefiltert zusammen.
 Er ähnelt der [Suche und den Filtern des Finders](finder/search-filters-and-reports.md), bietet aber mehr Operatoren, verknüpft Bedingungen mit _Und_ und _Oder_, lässt Sie die Spalten frei wählen und wird gespeichert, sodass Sie ihn jederzeit erneut ausführen können.
 Berichte werden beim Öffnen erzeugt und zeigen deshalb immer die aktuellen Daten.
@@ -33,8 +31,6 @@ Ein Filter besteht immer aus einem Attribut, einem Operator und einem Wert.
 - Filter lassen sich zu Bedingungsblöcken und Bedingungsgruppen zusammenfassen (**Block hinzufügen**, **Gruppe hinzufügen**, beschriftet mit _1. Bedingungsblock_, _1. Bedingungsgruppe_ und so weiter), um Ausdrücke wie _(A und B) oder C_ zu bilden.
 
 ![Der Dialog „Add filter“ mit dem Suchfeld „Search for attributes“. Links die Liste „Category“ mit der ausgewählten Kategorie „Model“, in der Mitte ihre Attribute mit „Vendor“ ausgewählt, rechts „Model -> Vendor“ mit dem geöffneten Dropdown „Operator“ und den Optionen is, like, is not, in list und not in list. Unten die Buttons „Save“ (deaktiviert) und „Cancel“.](../img/user/reporting/add-filter.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Blöcke und Gruppen wurden auf der Instanz nicht angelegt (Beschriftungen aus `modules.reports.folder.report.create.conditions.edit.*`); wie man sie in der Oberfläche genau anlegt, ist mit einem Testbericht zu prüfen. -->
 
 ### Operatoren
 
@@ -82,15 +78,13 @@ Verknüpfte Attribute werden festgelegt, nachdem der Bericht gespeichert wurde (
     Sie wählen die Attribute `Vendor` und `Model` der Kategorie `Model`.
     Um die Adressen der Besitzer zu erhalten, wählen Sie das Attribut `Name` der Kategorie `Contact` und fügen dann die Attribute `Street address`, `City` und `Postcode` der Kategorie `Address and contact` des verknüpften Kontakts hinzu.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Kette verknüpfter Attribute (früher der Button `+` am Ende der Zeile) wurde auf der Instanz nicht geprüft, weil sie nur in einem gespeicherten Bericht verfügbar ist. -->
-
 Der Abschnitt **Vorschau** zeigt das Ergebnis, während Sie den Bericht erstellen (_Überprüfen Sie, ob Ihr Bericht Ihren Anforderungen entspricht._).
 
 ## Ergebnis
 
 Wenn Sie einen Bericht öffnen, zeigt i-doit up eine Tabelle mit den ausgewählten Attributen als Spalten.
 Jede Zeile ist ein Objekt, das den Filtern entspricht.
-Siehe [Bericht ausführen](reporting/report-manager.md#bericht-ausführen).
+Siehe [Bericht ausführen](reporting/report-manager.md#bericht-ausfuhren).
 
 ## Weiterführende Informationen
 

@@ -3,8 +3,6 @@
 The **DHCP scopes** category records the address ranges of a network that are managed by DHCP: ranges a DHCP server hands out, reserves, or must not use.
 i-doit up uses the scopes in three places: the **Configuration** column of the IP address table, the selection of the next free address, and the *In DHCP scopes / Not in DHCP scopes* figures of the usage statistics.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`Entity/Category/Network/DhcpConfiguration.php`, `DhcpStatusEnumType.php`, `Repository/IpNetworkingRepository.php`, translations `network.dhcp-range.*`) and the documentation instance (4.0.0-rc.4, 10.12.2026). The sample data contain no DHCP scope; a screenshot of a filled scope table and of the grouped scope rows in the IP address table needs a scope to be created and is still missing. -->
-
 ## Where you find it
 
 DHCP scopes are a category of the class **Network**.

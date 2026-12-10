@@ -6,8 +6,6 @@ lang: de
 
 # Attributvalidierung
 
-<!-- REVIEW (`cpm358`, 2026-12-10): neu geschrieben aus dem Code von `4.0.0-rc.5` (`GET /api/v2/property-type` auf der Doku-Instanz, `CqrsIntegrationBundle/ValidationType`, `js/src/pages/Settings/Category/components/AttributeSettingsSidebar`, Übersetzungsschlüssel `categoryBuilder.attributeSettings.validation-rules` und `validator`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Es wurde keine Validierung gespeichert; die Fehlermeldungen stammen aus der Übersetzungsdatei und wurden nicht an einem Objekt gesehen. -->
-
 Eine CMDB ist nur nützlich, wenn die Qualität ihrer Daten bekannt ist.
 Validierungen sorgen dafür, dass Werte in einem Attribut Ihren Regeln folgen, zum Beispiel einem Namensschema für Hostnamen, einer Pflicht-Vertragsnummer oder einem Datum, das nicht in der Vergangenheit liegen darf.
 Idealerweise stammen diese Regeln aus Ihrem Configuration Management Plan (CMP).
@@ -29,8 +27,6 @@ Sie benötigen das Recht **Kategorien verwalten** (_Manage Categories_) in den R
 Validierungen wirken bei jedem neuen oder geänderten Wert; Benutzer sehen die Fehlermeldung am Feld und können den Eintrag erst speichern, wenn der Wert alle Regeln erfüllt.
 
 ![Die Attribute Settings eines Short-text-Attributs mit dem Titel „Contract number“. Unter den Feldern Attribute title, Prefix und Suffix und den Checkboxen Hide attribute und Disable attribute steht der Abschnitt Validations mit dem Text „Validations are additive. Logical conflicts in validations can prevent users from adding values to this attribute.“ Er enthält die General validations „Mark as required“ und „Mark as unique“, die Operator validations Minimum Length und Maximum Length sowie unter Other validations das Feld Regular expression zwischen zwei Schrägstrichen und die Checkbox Case insensitive.](../img/admin/attribute-validation-text.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Ob vorhandene Werte, die gegen eine neu hinzugefügte Regel verstoßen, markiert werden und ob auch Importe und die API geprüft werden, wurde nicht getestet (dafür sind gespeicherte Daten nötig). Die serverseitige Prüfung läuft in `PropertyTypes::validate()`, was dafür spricht, dass auch Schreibzugriffe über die API geprüft werden. -->
 
 ## Validierungen sind additiv
 

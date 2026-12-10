@@ -1,7 +1,5 @@
 # Report Manager
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/Reports`, `src/Bundles/ReportBundle/config/routes/spa.yaml`, `src/Bundles/AdvancedSecurityBundle/config/default/rights.yaml`, `modules.reports.*` and `data-export.share.csv.*` in the translation files) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). The instance contains no report and none may be created, so "Run a report", "Share and export", "Edit", and "Delete" are written from the code only. -->
-
 The **Report Manager** is the place to save, browse, and run object reports.
 A report stores which objects to include (filters) and what to show about them (columns), so you can ask the same question again at any time.
 How filters, operators, and columns work is described in [Reporting overview](../reporting.md).

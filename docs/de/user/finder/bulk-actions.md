@@ -1,7 +1,5 @@
 # Massenaktionen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 korrigiert aus dem Code von 4.0.0-rc.5 (`js/src/modules/Finder/containers/Actions/Actions.js`, `js/src/shared/modules/Ranking`, `modules.finder.*` und `modules.ranking.*` in `l10n/static/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026; Menüs und Dialoge geöffnet und abgebrochen, nichts ausgeführt). -->
-
 Der Button **Bearbeiten** über der Finder-Tabelle und der Pfeil daneben sind der Einstieg für Aktionen auf die ausgewählten Objekte: bearbeiten, duplizieren, die Klasse ändern und den Status ändern (archivieren, löschen, wiederherstellen).
 Beide sind deaktiviert, bis mindestens eine Zeile ausgewählt ist.
 
@@ -28,7 +26,7 @@ Klicken Sie auf den Pfeil neben **Bearbeiten**, um das Menü zu öffnen:
 |---|---|
 | **Bearbeiten (n)** | Öffnet die ausgewählten Objekte auf der Seite zur Mehrfachbearbeitung. Alle Objekte müssen zur selben Klasse gehören. Siehe [Massenaktion-Dialoge](bulk-modals.md#seite-zur-mehrfachbearbeitung-edit-n). |
 | **Duplizieren** | Öffnet den Dialog **Duplikat von {object}** für das ausgewählte Objekt. Die Aktion steht nur zur Verfügung, wenn genau ein Objekt ausgewählt ist. Siehe [Massenaktion-Dialoge](bulk-modals.md#duplicate). |
-| **Klasse ändern (n)** | Öffnet den Dialog **Klasse ändern** für die ausgewählten Objekte. Siehe [Massenaktion-Dialoge](bulk-modals.md#klasse-ändern-change-class-n). |
+| **Klasse ändern (n)** | Öffnet den Dialog **Klasse ändern** für die ausgewählten Objekte. Siehe [Massenaktion-Dialoge](bulk-modals.md#klasse-andern-change-class-n). |
 
 ### Gruppe Change state
 

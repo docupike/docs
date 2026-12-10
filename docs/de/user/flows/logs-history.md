@@ -1,7 +1,5 @@
 # Logs und Verlauf
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit zwei Beispiel-Flows, ihren Ausführungen und Änderungen (10.12.2026): Listen, Filter, Logeintrag und Details einer Änderung stimmen. Nicht geprüft: der Status Übersprungen, ein gelöschter Flow im Logeintrag und verzögerte Ausführungen. -->
-
 Flows hält jede Ausführung eines Flows in den **Logs** fest und jede Änderung an einem Flow im **Verlauf**.
 Diese Seite beschreibt beide Ansichten.
 

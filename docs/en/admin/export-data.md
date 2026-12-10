@@ -6,8 +6,6 @@ lang: en
 
 # Export Data
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`ExportBundle`: `Message/Handler/StartExportMessageHandler.php`, `Archive/ZipHelper.php`, `Domain/Export/Domain.php`; `pages/Settings/Export`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10, dialog opened and cancelled, no export started). Corrected: the file name uses underscores (`i-doit_up_export_…`). Not checked: what a finished export looks like on the page, because starting an export writes to the instance. -->
-
 With **Export data** you download all data of your instance as one machine-readable file.
 i-doit up stores every change as an event; the export contains all events from the beginning until now.
 
@@ -48,8 +46,6 @@ It contains:
 
 The file contains all data of the instance.
 Keep it secure.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): structure from `ZipHelper::createArchive` (meta.json with `version`, `date`, `events`) and `StartExportMessageHandler` (`LIMIT = 2000`, `events/events-{offset}-{end}.json`). Whether the events contain password hashes or app token hashes was not checked; Martin/development: is there a description of the event format for customers, and can an export be imported anywhere? -->
 
 ## Delete the export file
 

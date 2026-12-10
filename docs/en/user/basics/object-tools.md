@@ -3,8 +3,6 @@
 The section **Tools** at the bottom of the sidebar on the [object details page](object-details.md) collects pages that are not categories: **History**, **Permissions**, and **Relations**.
 This page explains the history and the permissions of an object; the relations have their own page.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/Logbook`, `modules/ObjectDetails/containers/Permissions`, `modules/PermissionsSettings`, translations `history.*`, `modules.settings.permissions.*`) and checked on the documentation instance (4.0.0-rc.4, object SRV-RZ01-U01, 2026-12-10). Relations added for 4.0 (route in `v4.0.0-rc.5`, see relations.md). -->
-
 ## Open the tools
 
 1. Open the object.
@@ -53,8 +51,6 @@ The page **Permissions on object** lists every permission that applies to this o
 Use it to answer the question _Who can read or change this object?_ without searching the permission settings.
 
 ![Tools > Permissions of the server SRV-RZ01-U01 with the heading "Permissions on object" and an icon that opens the permission settings. The table has the columns "User / Role / Group", Scope, Scope Details, Permission, and Category and lists three permissions: admin with All Objects and All permissions, admin with Object lifecycle and Create, Delete, and user with All Objects and Read. Below the table "3 permissions".](../../img/user/basics/object-tools-permissions.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10, round 3): retake object-tools-permissions.png once the column Scope Details stays empty for scopes without details (finding in R3-G2). -->
 
 ### Requirements
 

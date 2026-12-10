@@ -14,9 +14,6 @@ Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Administration > Add-on-Verwaltung**.
 
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Bild der Seite Add-on-Verwaltung folgt mit einer Lizenz, die die Add-ons enthält (Martin, 10.12.2026); die Doku-Instanz zeigt bei jedem Add-on „Not in subscription“. -->
-
 Die Tabelle listet die Add-ons der Instanz:
 
 | Spalte | Inhalt |

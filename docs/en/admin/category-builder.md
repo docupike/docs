@@ -1,7 +1,5 @@
 # Category Builder
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten from the code of `4.0.0-rc.5` (`js/src/pages/Settings/Category`, `routes/settings/index.yaml`, `GET /api/v2/property-type`) and the documentation instance (4.0.0-rc.4, 2026-12-10). Screenshots show unsaved states: nothing was saved on the instance, so the save notifications, the error banner, and the dialog "Save changes and delete attributes" are described from the code only. -->
-
 The **Category Builder** is the editor for categories in i-doit up.
 You use it to create a [custom category](custom-categories.md) and to change it later.
 This page describes the screen, the attribute types, and the attribute settings.
@@ -78,8 +76,6 @@ The new attribute is selected immediately, so that you can enter its title on th
 | Other attributes | **True/False** | Yes or no | **True value**, **False value** (default _Yes_ and _No_) |
 | | **Color** | A color | none |
 
-<!-- REVIEW (`cpm358`, 2026-12-10): the difference between "Dialog+" (users extend the list) and "Single select pulldown" (fixed list) is concluded from the names and from i-doit; the option components `DialogPlusOptions` and `SingleSelectOptions` were not traced into the object view. -->
-
 **Classes for object scope** limits the objects users can select to the chosen classes.
 If no class is selected, users can select any object they have permissions or rights for.
 
@@ -96,8 +92,6 @@ The available validations differ per type, see [Attribute validation](attribute-
 | **Hide attribute** | Hides the attribute. In the category list, hidden attributes are listed under **Hidden Attributes**. |
 | **Disable attribute** | Deactivates the attribute. |
 | **Validations** | Rules that a value must meet, see [Attribute validation](attribute-validation.md). |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): what "Hide attribute" and "Disable attribute" change for users on the object (hidden in the category form, kept or removed in reports and the API, existing values) was not checked on the instance, because that needs a save. Code: `GeneralSettings.tsx` sets `hidden` and `status` (`STATUS_INACTIVE`). -->
 
 In the middle area, a hidden attribute shows an eye icon and a disabled attribute a crossed-out circle.
 

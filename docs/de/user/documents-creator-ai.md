@@ -6,8 +6,6 @@ lang: de
 
 # Documents Creator mit KI
 
-<!-- REVIEW (`cpm358`, 2026-12-10): aus dem Code von addon-documents v2.0.1-rc.1 geschrieben (`frontend/src/pages/Documents/*`, `frontend/src/api/useAiAction.ts`, `src/agent/*`, `frontend/src/locales/{en,de}.json`). Die Bilder stammen aus einer früheren Version des Add-ons; neue Bilder folgen, wenn das Add-on auf der Doku-Instanz installiert ist. -->
-
 Der [Documents Creator](documents-creator.md) kann ein KI-Modell nutzen, um aus einer kurzen Beschreibung ein ganzes Dokument zu entwerfen, einem bestehenden Dokument ein Kapitel hinzuzufügen und einen von Ihnen geschriebenen Text zu verbessern.
 Die generierten Kapitel sind gewöhnliche Kapitel mit Markdown-Abschnitten, Sie bearbeiten, sortieren und exportieren sie also wie jeden anderen Inhalt.
 Alles, was die KI geschrieben hat, bleibt als solches gekennzeichnet, in der Dokumentübersicht, im Editor und im PDF.

@@ -1,7 +1,5 @@
 # Suche, Filter und Berichte
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von 4.0.0-rc.5 (`js/src/modules/ObjectsView/containers/SearchSuggestions`, `searchBar.*` und `modules.objects-view.filter.*` in `l10n/static/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). -->
-
 Der Finder bietet drei Wege, die angezeigten Objekte einzugrenzen, vom schnellsten bis zum am besten wiederverwendbaren: die Suche, Filter sowie gespeicherte Suchen oder Berichte.
 Diese Seite erklärt das Suchfeld und wann Sie welches Werkzeug verwenden.
 
@@ -54,8 +52,6 @@ Um eine Suche später wiederzuverwenden, speichern Sie sie:
 - Ein **Bericht** ist eine gespeicherte Zusammenstellung aus Bedingungen und Spalten im [Berichtsmanager](../reporting/report-manager.md).
     Berichte werden bei jedem Öffnen neu ausgewertet, zeigen also immer die aktuellen Daten.
     Sie lassen sich als CSV-Datei exportieren.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Ob Berichte für alle Benutzer mit dem Recht „Manage reports“ sichtbar sind oder nur für ihren Ersteller, ist nicht geprüft; die Instanz enthält keinen Bericht, und es darf keiner angelegt werden. Die Liste hat die Spalten „Created by“ und „Last modified by“, was auf gemeinsam genutzte Berichte hindeutet. -->
 
 ## Das richtige Werkzeug wählen
 

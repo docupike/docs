@@ -1,7 +1,5 @@
 # Rechte und Berechtigungen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (Rechte-Definitionen in `AdvancedSecurityBundle/config/default/rights.yaml` und den `rights.yaml` der übrigen Bundles, Routen-Anforderungen `_rights`/`_license`, `Permissions/Acl/AclEntry.php`) und auf der Doku-Instanz geprüft (4.0.0-rc.4, 10.12.2026): Die Rechte je Methode stammen aus dem Dialog „Create new right“ jeder Methode. Korrigiert: Rechte gelten nicht je Mandant (die Rechte-Entität hat keinen Mandanten); die Beispielrechte „Benutzer verwalten“ und „Konfiguration bearbeiten“ gibt es nicht. Deutsche Bezeichnungen aus `messages.de.json`, Screenshots mit englischer Oberfläche. -->
-
 i-doit up steuert mit zwei sich ergänzenden Konzepten, was Benutzer tun dürfen:
 
 - **Rechte** legen fest, welche Funktionen und Einstellungsseiten ein Benutzer verwenden darf, zum Beispiel Benutzer anlegen, Klassen verwalten oder Daten exportieren.
@@ -103,8 +101,6 @@ Diese Rechte gibt es in i-doit up 4.0, gruppiert nach Thema und Methode wie auf 
 | **Inseln** | **Zugriff auf alle Inseln** | Siehe [Rechte für Welten und Inseln](#rechte-fur-welten-und-inseln). |
 
 Add-ons bringen eigene Rechte unter **Add-on-Rechte** mit, zum Beispiel **DMS Add-on** mit dem Recht **Access DMS**, siehe [Add-on-Verwaltung](addons.md#rechte-von-add-ons).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Kurzbeschreibungen von Automatisierung, CMDB-Kollektionen/-Klassen, Berichten, Import und Beziehungen sind aus den Routen-Anforderungen abgeleitet, nicht einzeln in der Oberfläche geprüft. -->
 
 ## Mandanten
 

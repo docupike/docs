@@ -3,8 +3,6 @@
 Der Abschnitt **Werkzeuge** am Ende der Seitenleiste der [Objektdetailseite](object-details.md) fasst Seiten zusammen, die keine Kategorien sind: **Verlauf**, **Berechtigungen** und **Beziehungen**.
 Diese Seite erklärt den Verlauf und die Berechtigungen eines Objekts; die Beziehungen haben eine eigene Seite.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`modules/Logbook`, `modules/ObjectDetails/containers/Permissions`, `modules/PermissionsSettings`, Übersetzungen `history.*`, `modules.settings.permissions.*`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, Objekt SRV-RZ01-U01, 10.12.2026). Relations für 4.0 ergänzt (Route in `v4.0.0-rc.5`, siehe relations.md). -->
-
 ## Tools öffnen
 
 1. Öffnen Sie das Objekt.
@@ -53,8 +51,6 @@ Die Seite **Berechtigungen für Objekt** listet jede Berechtigung, die für dies
 Damit beantworten Sie die Frage _Wer darf dieses Objekt lesen oder ändern?_, ohne die Berechtigungseinstellungen zu durchsuchen.
 
 ![Tools > Permissions des Servers SRV-RZ01-U01 mit der Überschrift „Permissions on object“ und einem Symbol, das die Berechtigungseinstellungen öffnet. Die Tabelle hat die Spalten „User / Role / Group“, Scope, Scope Details, Permission und Category und listet drei Berechtigungen: admin mit All Objects und All permissions, admin mit Object lifecycle und Create, Delete sowie user mit All Objects und Read. Unter der Tabelle „3 permissions“.](../../img/user/basics/object-tools-permissions.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10, Runde 3): object-tools-permissions.png neu aufnehmen, sobald die Spalte Scope Details bei Bereichen ohne Details leer bleibt (Finding in R3-G2). -->
 
 ### Voraussetzungen
 

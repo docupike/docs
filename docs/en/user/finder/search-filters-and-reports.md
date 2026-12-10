@@ -1,7 +1,5 @@
 # Search, filters, and reports
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/ObjectsView/containers/SearchSuggestions`, `searchBar.*` and `modules.objects-view.filter.*` in `l10n/static/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). -->
-
 The Finder offers three ways to narrow down the objects you see, from the quickest to the most reusable: the search, filters, and saved searches or reports.
 This page explains the search field and when to use which tool.
 
@@ -53,8 +51,6 @@ To reuse a search later, store it:
     See [Save search](saved-views.md).
 - A **report** is a stored set of conditions and columns in the [Report Manager](../reporting/report-manager.md).
     Reports are evaluated each time you open them, so they always show the current data, and they can be exported as a CSV file.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): whether reports are visible to all users with the right "Manage reports" or only to their creator is not checked; the instance contains no report and none may be created. The list has the columns "Created by" and "Last modified by", which suggests shared reports. -->
 
 ## Choosing the right tool
 

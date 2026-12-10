@@ -10,8 +10,6 @@ The location of hardware and other components is an essential part of an IT docu
 In i-doit up you build a location tree from objects such as a country, a city, a building, floors, and rooms, and place every other object in it.
 This use case shows how you set up such a tree and how you check the result in the **Locations** view.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of `4.0.0-rc.5` (classification form `app/js/src/modules/CmdbConfiguration/containers/LocationClass.js`, translations `modules.settings.cmdb-configuration.classifications.is-location`, `categories.LOCATION.*`) and checked on the documentation instance with its sample data (Hauptverwaltung Hamburg). Screenshots were taken read-only: no object was created or moved and no class setting was changed. -->
-
 The Locations view itself (tree, table, **Move**, drag and drop) is described in detail in [Locations](../basics/locations.md).
 
 ## Location classes

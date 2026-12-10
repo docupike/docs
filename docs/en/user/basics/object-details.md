@@ -4,8 +4,6 @@ The **object details page** shows one object with all its categories.
 Here you read and edit the attribute values, see the history and the documents of the object, and change its documentation state.
 This page explains the layout of the page, the actions in the header, and how you adapt categories, attributes, and widgets to your needs.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/ObjectDetails`, `modules/Finder/containers/Actions`, `shared/modules/Ranking`, `widgets/`, translations `l10n/static/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, object SRV-RZ01-U01, 2026-12-10). Screenshots from the documentation instance. -->
-
 ## Open an object
 
 - In the [Finder](../finder/finder.md) or in [Locations](locations.md), click the arrow icon at the start of the object's row.

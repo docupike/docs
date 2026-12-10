@@ -1,7 +1,5 @@
 # Preset-Konfiguration
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von 4.0.0-rc.5 (`js/src/modules/ObjectsView/containers/Presets`, `js/src/modules/CmdbConfiguration/components/Classifications/Presets`, `src/Bundles/PresetBundle/config/routes/v2.yaml`, `presets.*` und `modules.presets.*` in `l10n/static/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die früher beschriebene Einstellungsseite „Views and Theming > View presets“ gibt es in 4.0 nicht mehr. -->
-
 Ein **Preset** (Spaltenvoreinstellung) legt fest, welche Attribute die Finder-Tabelle als Spalten zeigt und in welcher Reihenfolge.
 Jede Klasse hat ein Preset **Default-Preset**; zusätzlich können Sie eigene **Benutzerdefinierte Presets** speichern.
 Das aktive Preset steht im Dropdown über der Tabelle, zum Beispiel **Default-Preset**.

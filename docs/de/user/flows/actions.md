@@ -4,8 +4,6 @@ render_macros: false
 
 # Aktionen und Platzhalter
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): die fünf Formulare der Aktionen, der Attribut-Picker und Variable einfügen stimmen. Nicht geprüft: wie ein Lauf einwertige und mehrwertige Kategorien schreibt, Platzhalter in Textwerten von Objekt aktualisieren sowie Datei- und Bildfelder. -->
-
 Aktionen sind das, was ein Flow tut.
 Ein Flow braucht mindestens eine Aktion.
 Diese Seite beschreibt die fünf Aktionstypen und die Platzhalter, die Sie in ihren Feldern nutzen können.

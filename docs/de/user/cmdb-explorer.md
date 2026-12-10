@@ -1,7 +1,5 @@
 # CMDB-Explorer
 
-<!-- REVIEW (`cpm358`, 2026-12-10): neu, geschrieben aus dem Add-on-Repository `addon-cmdb-explorer` (Branch `milestone/no-ref/release/v1.0.0`, Commit `b9fef6b` vom 08.12.2026): Benutzerdoku `docs/user/USER_DOCUMENTATION.md` und `docs/visio/user/USER_DOCUMENTATION.md`, Manifest `apps/addon-backend/src/manifest/manifest.ts`, Host-Bundle `apps/addon-frontend/src`, Oberflächentexte `apps/visio-web/src/i18n/de.ts`, e2e-Tests `e2e/standalone.spec.ts` und `deep-relations-handover.md`. Nicht auf einer Instanz geprüft: Das Add-on ist auf der Doku-Instanz nicht installiert, daher hat die Seite keine Bilder. Bilder vom Dialog „Auswählen, was geladen wird“, vom Graphen mit Seitenleiste, vom Bereich Filter und vom Widget Explorer aufnehmen, sobald das Add-on mit Musterdaten auf der Doku-Instanz läuft. Einige Oberflächentexte des Explorers gibt es nur auf Englisch; die Seite nennt sie so, wie sie angezeigt werden. Bilder folgen: Das Add-on kommt nächste Woche auf die Doku-Instanz, dann werden die Screenshots ergänzt. -->
-
 Der CMDB-Explorer zeigt die Objekte Ihrer CMDB und ihre [Beziehungen](basics/relations.md) als interaktiven Graphen.
 Sie beginnen bei einem Objekt und sehen über mehrere Ebenen, wovon es abhängt und was von ihm abhängt.
 Im Bearbeitungsmodus legen Sie außerdem Objekte und Beziehungen an, ändern Objekte und planen Änderungen, bevor Sie sie in i-doit up schreiben.

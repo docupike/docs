@@ -35,8 +35,6 @@ Sie gibt an, ob ein Token in einer mit 2FA bestätigten Sitzung erstellt wurde (
 
 ![Die Seite "Apps" eines Benutzers in i-doit up mit den Spalten "Name" und "2FA status". Die App "Flows default actor" hat den Status "Legacy — verification status unknown".](../img/admin/two-factor-authentication/apps-list-legacy-status.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): geprüft: In 4.0.0-rc.4 hat die Seite Apps immer die Spalte „2FA status“ (`modules/UserApplications/UserApplications.js:69-74`), `app-tokens-apps-tab.png` oben ist also veraltet. Ein neuer Screenshot braucht eine App auf der Doku-Instanz, also ein neues Token (in dieser Runde nicht erlaubt). Bis dahin wird hier zusätzlich der 3.4.0-Screenshot `apps-list-legacy-status.png` verwendet, der die Spalte zeigt. Zum Erzeugen eines Tokens genügt eines der Rechte unter Benutzer (`docu/users/*`, `AdvancedSecurityBundle/config/routes/versions.yaml:26`); Umbenennen und Löschen erfordern Benutzer hinzufügen oder Benutzer bearbeiten. -->
-
 ## App-Token erstellen
 
 1. Öffnen Sie das Benutzermenü (Avatar oben rechts) und wählen Sie **Einstellungen**.

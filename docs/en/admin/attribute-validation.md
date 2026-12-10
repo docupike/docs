@@ -6,8 +6,6 @@ lang: en
 
 # Attribute validation
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten from the code of `4.0.0-rc.5` (`GET /api/v2/property-type` on the documentation instance, `CqrsIntegrationBundle/ValidationType`, `js/src/pages/Settings/Category/components/AttributeSettingsSidebar`, translation keys `categoryBuilder.attributeSettings.validation-rules` and `validator`) and the documentation instance (4.0.0-rc.4, 2026-12-10). No validation was saved; the error messages are taken from the translation file, not seen on an object. -->
-
 A CMDB is only useful if its data has a known quality.
 Validations make sure that values entered in an attribute follow your rules, for example a naming scheme for host names, a mandatory contract number, or a date that must not lie in the past.
 Ideally, these rules come from your Configuration Management Plan (CMP).
@@ -29,8 +27,6 @@ You need the right **Manage Categories** in the **CMDB** rights, because validat
 Validations take effect for every new or changed value; users see the error message at the field and cannot save the entry until the value meets all rules.
 
 ![The Attribute Settings of a Short text attribute titled "Contract number". Below the fields Attribute title, Prefix, and Suffix and the check boxes Hide attribute and Disable attribute is the section Validations with the text "Validations are additive. Logical conflicts in validations can prevent users from adding values to this attribute." It contains the General validations "Mark as required" and "Mark as unique", the Operator validations Minimum Length and Maximum Length, and under Other validations the field Regular expression between two slashes and the check box Case insensitive.](../img/admin/attribute-validation-text.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10): whether existing values that violate a newly added rule are flagged, and whether imports and the API are checked as well, was not tested (needs saved data). The server-side check runs in `PropertyTypes::validate()`, which suggests that API writes are validated too. -->
 
 ## Validations are additive
 

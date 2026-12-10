@@ -5,8 +5,6 @@ A Quick tour is a dialog with a few pages, each with an animation or a picture a
 It opens automatically the first time you open an area that has one.
 All tours can be read again at any time in the **Explore guide**.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of `4.0.0-rc.5` (`js/src/modules/Onboarding`: `data.tsx`, `OnboardingModal.tsx`, `TutorialPage.tsx`, `FirstTime.tsx`, `OnboardingDrawer.tsx`, `onboarding.saga.js`; user settings `onboarding.global` and `onboarding.page` in `SettingsBundle/config/default/definitions.yaml`) and the documentation instance (4.0.0-rc.4, 10.12.2026). The earlier version described three tours with pop-overs on single controls and a replay that navigates to the page; neither exists in the code. -->
-
 ## How a tour behaves
 
 When you open an area with a tour that you have not seen yet, the dialog **Quick tour** opens over the page.
@@ -63,8 +61,6 @@ It does not move you to the page the tour belongs to, and it does not reset whet
 
 There is no setting to switch tours off for a tenant or for all users.
 Each user closes each tour once.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Whether a user or an administrator can reset the "seen" state so that tours open again is not provided in the user interface; the state is stored in the user settings `onboarding.global` and `onboarding.page`. Martin to decide whether this is worth mentioning (for example for trainings). -->
 
 ## Further readings
 

@@ -4,8 +4,6 @@ A **category** groups related information about an object, for example _General_
 The fields inside a category are its **attributes**, for example _Name_, _Lifecycle stage_, and _Description_ in _General_.
 This page explains the two kinds of categories and how you choose which categories and attributes you see.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/ObjectDetails`: `uiConfiguration.js`, `ObjectDetailsSagas.js`, `HideCategoryDialog.js` with `setUserSetting`; translations `modules.object-details.*`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; 59 categories, 56 of them assigned to classes). -->
-
 ## Categories and classes
 
 Each [class](classes.md) has its own set of categories.

@@ -4,8 +4,6 @@ The **tenant switcher** is the menu at the top left of every page, directly to t
 It shows the name of the tenant you are working in, with the label *Tenant* below it.
 All objects, classes and settings you see belong to this tenant.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`js/src/modules/TenantsSelect`, `modules/Errors/components/NoTenants.js`) and the documentation instance (4.0.0-rc.4, 10.12.2026). The instance has only the tenant "Default"; switching was not tried. A screenshot with several tenants would show the list better. -->
-
 ![The opened tenant switcher: the search field "Search tenant", the tenant "Default" with a check mark, the marker "Default" and the object count 256, and below a line the entry "Tenants settings".](../../img/user/basics/tenant-switcher.png)
 
 ## The menu

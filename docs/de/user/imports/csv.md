@@ -6,8 +6,6 @@ lang: de
 
 # CSV-Import
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von 4.0.0-rc.5 (`js/src/pages/Import`, `src/Bundles/ImportBundle`, Übersetzungen `src/Bundles/ImportBundle/Resources/translations/messages.en.json`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026; der Dialog wurde bis zur Dateiauswahl geöffnet, nichts wurde importiert). Die bisherigen festen Grenzen (128 MB, 250 Zeilen) sind in 4.0 nicht fest: Die Größe ergibt sich aus der Serverkonfiguration. -->
-
 Der CSV-Import legt Objekte einer Klasse aus einer CSV-Datei („comma-separated values“, durch Kommas getrennte Werte) an oder aktualisiert sie.
 Ein Dialog mit sechs Schritten führt Sie vom Hochladen bis zum Start des Imports.
 

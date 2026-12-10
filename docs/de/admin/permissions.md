@@ -1,7 +1,5 @@
 # Berechtigungen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von `4.0.0-rc.5` (`modules/PermissionsSettings`, `AdvancedSecurityBundle/config/default/permissions.yaml`, `Permissions/Definition/Scope/*.php`, `Permissions/Acl/AclEntry.php`) und auf der Doku-Instanz geprüft (4.0.0-rc.4, 10.12.2026). Korrigiert: die Liste der Bereiche, die zwei Berechtigungsarten im Dialog, das Feld Mandant und die Aussage, Berechtigungen gehörten zum aktiven Mandanten. Die Lebenszyklus-Variante des Dialogs wurde auf der Instanz nicht geöffnet (das Optionsfeld reagierte nicht auf den automatisierten Klick); sie ist aus `NewPermissionsPopup.js` und `CreationParameterType.php` beschrieben. Deutsche Bezeichnungen aus `messages.de.json`, Screenshots mit englischer Oberfläche. -->
-
 Berechtigungen legen fest, was ein Benutzer mit Objekten tun darf: Kategorieeinträge lesen, erstellen, bearbeiten oder löschen und Objekte erstellen, archivieren, löschen oder wiederherstellen.
 [Rechte](rights-and-permissions.md) legen fest, welche Funktionen ein Benutzer verwenden darf; Berechtigungen legen fest, an welchen Objekten.
 Diese Seite erklärt die Seite **Berechtigungen**, die Bereiche und wie Sie Berechtigungen vergeben und entfernen.
@@ -44,8 +42,6 @@ Der Dialog **Neue Berechtigung erstellen** bietet zwei Arten:
 | **Objektlebenszyklus: Erstellen, Archivieren, Wiederherstellen und Löschen** | Objekte erstellen und ihren Status ändern, optional beschränkt auf eine Klasse. | **Erstellen**, **Archivieren / Löschen / Wiederherstellen** |
 
 Ein Benutzer braucht beides: Um einen Server anzulegen und seine Kategorien auszufüllen, benötigt er **Erstellen** im **Objektlebenszyklus** für die Klasse und **Erstellen** oder **Bearbeiten** auf Kategorieeinträge.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Das Zusammenspiel ist aus dem Code abgeleitet (`CreationScope::createAcl` vergibt je Klasse auf die Kategorie `cmdb.general`, Kategorie-Bereiche auf Kategorieeinträge); nicht mit einem eingeschränkten Benutzer getestet, weil die Doku-Instanz nur den Benutzer admin hat. -->
 
 ## Bereiche
 

@@ -1,7 +1,5 @@
 # Benutzerdefinierte Kategorien erstellen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): neu geschrieben aus dem Code von `4.0.0-rc.5` (`js/src/pages/Settings/Category`, `js/src/modules/CmdbConfiguration`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Beispielkategorie wurde im Kategorie-Builder aufgebaut, aber nicht gespeichert. Diese Seite und [Kategorie-Builder](category-builder.md) überschneiden sich; eine Zusammenlegung ist in den Befunden vorgeschlagen, die Navigation wurde nicht geändert. -->
-
 Mit benutzerdefinierten Kategorien dokumentieren Sie Informationen, die die Kategorien von i-doit up nicht abdecken, zum Beispiel die Details eines Wartungsvertrags oder einen Compliance-Nachweis.
 Diese Seite führt an einem Beispiel durch den ganzen Ablauf: Kategorie anlegen, Attribute hinzufügen, Klassen zuordnen und das Ergebnis an einem Objekt prüfen.
 Die Oberfläche selbst ist unter [Kategorie-Builder](category-builder.md) beschrieben.
@@ -70,8 +68,6 @@ Eine benutzerdefinierte Kategorie lässt sich nur löschen, wenn kein Objekt sie
 
 Kategorien, die i-doit up mitbringt, zeigen kein Papierkorbsymbol.
 Siehe [Klassen und Kollektionen verwalten](class-collection-management.md#kategorien).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Der Löschdialog für Kategorien verwendet `DeleteClassificationPopup.js` (über `DeleteCategoryPopup.js`); die Texte stammen aus dieser Komponente und den Übersetzungsschlüsseln `modules.settings.cmdb-configuration.categories.*`. Der Dialog wurde nicht geöffnet, weil die Instanz keine löschbare benutzerdefinierte Kategorie hat. -->
 
 ## Siehe auch
 

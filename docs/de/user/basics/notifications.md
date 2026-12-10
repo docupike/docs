@@ -5,8 +5,6 @@ Diese Seite erklärt, wie sich Benachrichtigungen verhalten, und listet die häu
 
 Zur Aufzeichnung von Änderungen siehe den Abschnitt *Verlauf* in der [oberen Leiste](top-bar.md#history) und die [Objekt-Tools](object-tools.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`js/src/modules/NotificationPopups`, `components/NotificationPopup.js`, `scss/modules/NotificationPopup.scss`, die Sagas, die die Benachrichtigungen erzeugen) und den Übersetzungsdateien. Korrigiert: Benachrichtigungen schließen sich nicht nach einigen Sekunden von selbst. Kein Bild: Jede Benachrichtigung auf dieser Seite ist Folge eines Schreibvorgangs, der auf der Doku-Instanz nicht erlaubt ist. Ein Bild (zum Beispiel „New object has been created.“ mit Filter und Open) sollte auf einer Testinstanz aufgenommen werden. -->
-
 Die Meldungstexte folgen der deutschen Oberfläche.
 
 ## Aufbau einer Benachrichtigung

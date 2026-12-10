@@ -4,8 +4,6 @@ Die Seite **Profil** enthält Ihre persönlichen Anzeigeeinstellungen: Zeitzone,
 Ist die Zwei-Faktor-Authentifizierung eingeschaltet, richten Sie hier auch Ihren zweiten Faktor ein.
 Die Einstellungen gelten für Ihr Benutzerkonto in jedem Mandanten und auf jedem Gerät.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Abschnitt „Sprache und Region“ für i-doit up 4.0 erweitert aus dem Code von `4.0.0-rc.5` (`pages/Settings/Profile/components/UserProfilePage.tsx`, `modules/SettingsPage/definitions/Setting.js`, `SettingsBundle/config/default/definitions.yaml`, `DateFormatSelectDefinition.php`, `TimeFormatSelectDefinition.php`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026; nichts gespeichert). -->
-
 ## Seite öffnen
 
 Öffnen Sie das [Benutzermenü](user-menu.md) (Avatar oben rechts), wählen Sie **Einstellungen** und dann in der Seitenleiste in der Gruppe **Einstellungen** den Eintrag **Profil**.

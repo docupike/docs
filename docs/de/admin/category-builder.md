@@ -1,7 +1,5 @@
 # Kategorie-Builder
 
-<!-- REVIEW (`cpm358`, 2026-12-10): neu geschrieben aus dem Code von `4.0.0-rc.5` (`js/src/pages/Settings/Category`, `routes/settings/index.yaml`, `GET /api/v2/property-type`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Screenshots zeigen ungespeicherte Zustände: Auf der Instanz wurde nichts gespeichert, daher sind die Speicher-Benachrichtigungen, das Fehlerbanner und der Dialog „Save changes and delete attributes“ nur aus dem Code beschrieben. -->
-
 Der **Kategorie-Builder** ist der Editor für Kategorien in i-doit up.
 Mit ihm legen Sie eine [benutzerdefinierte Kategorie](custom-categories.md) an und ändern sie später.
 Diese Seite beschreibt die Oberfläche, die Attributtypen und die Attributeinstellungen.
@@ -78,8 +76,6 @@ Das neue Attribut ist sofort ausgewählt, sodass Sie rechts seinen Titel eingebe
 | Andere Attribute | **Wahr/Falsch** | Ja oder Nein | **Wert für Wahr**, **Wert für Falsch** (Standard _Ja_ und _Nein_) |
 | | **Farbe** | Eine Farbe | keine |
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Der Unterschied zwischen „Dialog+“ (Benutzer erweitern die Liste) und „Single select pulldown“ (feste Liste) ist aus den Namen und aus i-doit geschlossen; die Options-Komponenten `DialogPlusOptions` und `SingleSelectOptions` wurden nicht bis in die Objektansicht verfolgt. -->
-
 **Klassen für Objektbereich** beschränkt die auswählbaren Objekte auf die gewählten Klassen.
 Ist keine Klasse ausgewählt, können Benutzer jedes Objekt auswählen, für das sie Berechtigungen oder Rechte haben.
 
@@ -96,8 +92,6 @@ Welche Validierungen es gibt, hängt vom Typ ab, siehe [Attributvalidierung](att
 | **Attribut ausblenden** | Blendet das Attribut aus. In der Kategorienliste stehen ausgeblendete Attribute unter **Verborgene Attribute**. |
 | **Attribut deaktivieren** | Deaktiviert das Attribut. |
 | **Validierungen** | Regeln, die ein Wert erfüllen muss, siehe [Attributvalidierung](attribute-validation.md). |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Was „Hide attribute“ und „Disable attribute“ für Benutzer am Objekt ändern (im Kategorieformular ausgeblendet, in Reports und API erhalten oder nicht, vorhandene Werte), wurde auf der Instanz nicht geprüft, weil dafür gespeichert werden müsste. Code: `GeneralSettings.tsx` setzt `hidden` und `status` (`STATUS_INACTIVE`). -->
 
 Im mittleren Bereich zeigt ein ausgeblendetes Attribut ein Augensymbol und ein deaktiviertes Attribut einen durchgestrichenen Kreis.
 

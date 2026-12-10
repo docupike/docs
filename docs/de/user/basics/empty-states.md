@@ -6,8 +6,6 @@ Die meisten leeren Zustände erklären, warum der Bereich leer ist, und bieten e
 Diese Seite listet die leeren Zustände auf, die Ihnen bei der normalen Arbeit begegnen.
 Die Texte folgen der deutschen Oberfläche.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`components/EmptyObjectsTable`, `modules/Errors`, `pages/Network/components/MissingNetworkBanner`, `modules/ObjectDetails/containers/Multivalue/CreateNewOnboarding.js`, `modules/TenantsSelect`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Entfernt, weil im Code und in den Übersetzungen nicht vorhanden: „No saved searches yet“, „No reports yet“ und „You do not have access to this page“ samt Texten. Die Texte der 404-Seite wurden korrigiert. -->
-
 ## No objects found (Finder und andere Objekttabellen)
 
 Erscheint im [Finder](../finder/finder.md), in den [Standorten](locations.md) und in anderen Objekttabellen, wenn Suche oder Filter kein Objekt liefern.

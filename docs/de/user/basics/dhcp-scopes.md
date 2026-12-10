@@ -3,8 +3,6 @@
 Die Kategorie **DHCP-Bereiche** erfasst die Adressbereiche eines Netzwerks, die per DHCP verwaltet werden: Bereiche, die ein DHCP-Server vergibt, reserviert oder nicht verwenden darf.
 i-doit up nutzt die Bereiche an drei Stellen: in der Spalte **Konfiguration** der IP-Adresstabelle, bei der Wahl der nächsten freien Adresse und bei den Werten *In DHCP-Bereichen / Nicht in DHCP-Bereichen* der Auslastungsstatistik.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`Entity/Category/Network/DhcpConfiguration.php`, `DhcpStatusEnumType.php`, `Repository/IpNetworkingRepository.php`, Übersetzungen `network.dhcp-range.*`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Musterdaten enthalten keinen DHCP-Bereich; ein Bild einer gefüllten Tabelle und der gruppierten Bereichszeilen in der IP-Adresstabelle setzt einen angelegten Bereich voraus und fehlt noch. -->
-
 ## Wo Sie die Kategorie finden
 
 DHCP-Bereiche sind eine Kategorie der Klasse **Netzwerk**.

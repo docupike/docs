@@ -24,7 +24,7 @@ Before you delete by tag, keep in mind:
 
 ## The JDisc widget
 
-On the object page, open **Widgets** and expand **JDisc**, see [Object details page](../../user/basics/object-details.md#right-pane-widgets).
+On the object page, open **Widgets** and expand **JDisc**, see [Object details page](../../user/basics/object-details.md#widget-area).
 The widget shows:
 
 -   **Managed by JDisc** or **Not linked to JDisc** in the header, also while the widget is collapsed.

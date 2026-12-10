@@ -6,8 +6,6 @@ lang: en
 
 # CSV import
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/pages/Import`, `src/Bundles/ImportBundle`, translations `src/Bundles/ImportBundle/Resources/translations/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; the dialog was opened up to the file selection, nothing was imported). The former fixed limits (128 MB, 250 rows) are not fixed in 4.0: the size comes from the server configuration. -->
-
 The CSV import creates or updates objects of one class from a CSV file ("comma-separated values").
 A dialog with six steps guides you from the upload to the start of the import.
 

@@ -1,7 +1,5 @@
 # Finder
 
-<!-- REVIEW (`cpm358`, 2026-12-10): checked against i-doit up 4.0.0-rc.5 (code: `js/src/modules/ObjectsView`, `js/src/modules/Finder`, `l10n/static/messages.en.json`) and the documentation instance (4.0.0-rc.4 with sample data, 2026-12-10). Screenshots from the documentation instance. -->
-
 The **Finder** is the central object browser of i-doit up.
 It lists the objects of your tenant in a table, lets you narrow them down by class, search term, and filter, and is the starting point for creating, editing, archiving, and importing objects.
 

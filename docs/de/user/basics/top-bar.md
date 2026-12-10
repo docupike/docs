@@ -3,8 +3,6 @@
 Die dunkle Leiste am oberen Rand jeder Seite enthält die Hauptnavigation, den Mandantenwechsler und die Menüs für Verlauf, Hilfe, Sprache, Darstellungsdichte und Ihr Benutzerkonto.
 Diese Seite beschreibt jedes Element von links nach rechts.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`js/src/containers/NavigationTop.js` und die dort verwendeten Komponenten, Routen in `src/App/config/routes/spa.yaml`, `AddonBundle`, `WorldsAndIslandsBundle`, `ReportBundle`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). -->
-
 ![Die obere Leiste von i-doit up von links nach rechts: das i-doit-up-Logo, der Mandantenwechsler mit „Default“ und „Tenant“, die Menüs Inventory, Reporting, Worlds und Add-ons, rechts History mit Uhr-Symbol, das Hilfe-Symbol (Fragezeichen), die Sprachauswahl EN, das Symbol des View Mode Menu und der runde Avatar mit dem Buchstaben A.](../../img/user/basics/top-bar.png)
 
 Die Beschriftungen auf dieser Seite folgen der deutschen Oberfläche; das Bild zeigt die englische Oberfläche.

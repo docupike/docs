@@ -1,7 +1,5 @@
 # Report Manager
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von 4.0.0-rc.5 (`js/src/modules/Reports`, `src/Bundles/ReportBundle/config/routes/spa.yaml`, `src/Bundles/AdvancedSecurityBundle/config/default/rights.yaml`, `modules.reports.*` und `data-export.share.csv.*` in den Übersetzungsdateien) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die Instanz enthält keinen Bericht und es darf keiner angelegt werden, deshalb sind „Bericht ausführen“, „Teilen und exportieren“, „Bearbeiten“ und „Löschen“ nur aus dem Code geschrieben. -->
-
 Der **Berichtsmanager** ist der Ort, an dem Sie Objektberichte speichern, durchsuchen und ausführen.
 Ein Bericht speichert, welche Objekte enthalten sind (Filter) und was über sie angezeigt wird (Spalten), sodass Sie dieselbe Frage jederzeit erneut stellen können.
 Wie Filter, Operatoren und Spalten funktionieren, beschreibt die [Übersicht über Berichte](../reporting.md).

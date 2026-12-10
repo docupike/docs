@@ -1,7 +1,5 @@
 # Rights and permissions
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (right definitions in `AdvancedSecurityBundle/config/default/rights.yaml` and the `rights.yaml` of the other bundles, route requirements `_rights`/`_license`, `Permissions/Acl/AclEntry.php`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10): the list of rights per method was read from the dialog "Create new right" of every method. Corrected: rights are not tenant-specific (the right entity has no tenant); the example rights "Manage Users" and "Edit configuration" do not exist. -->
-
 i-doit up uses two complementary concepts to control what users can do:
 
 - **Rights** decide which functions and settings pages a user can use, for example creating users, managing classes, or exporting data.
@@ -103,8 +101,6 @@ The following rights exist in i-doit up 4.0, grouped by topic and method as on t
 | **Islands** | **Access all Islands** | See [Rights for Worlds and Islands](#rights-for-worlds-and-islands). |
 
 Add-ons add their own rights under **Add-on rights**, for example **DMS Add-on** with the right **Access DMS**, see [Add-on management](addons.md#add-on-rights).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): The short descriptions of Automation, CMDB collections/classes, Reports, Import, and Relations are derived from the route requirements, not checked in the UI one by one. -->
 
 ## Tenant scope
 

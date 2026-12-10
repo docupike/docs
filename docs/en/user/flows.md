@@ -84,7 +84,6 @@ To act on several flows at once, select them with the check boxes and click **De
 The check box in the table header selects all flows on the current page.
 You activate, deactivate, or switch flows to test mode one at a time.
 
-
 **Add flow** creates a new flow.
 **Import** loads flows from a file, see [Export and import](flows/export-import.md).
 

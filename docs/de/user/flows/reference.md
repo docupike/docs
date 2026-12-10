@@ -7,8 +7,6 @@ render_macros: false
 
 # Auslöser, Bedingungen und Aktionen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit dem Flows-Add-on (10.12.2026, dort gibt es keine Flows): Auslöser, Bedingungen, Aktionen und Platzhalter stimmen. Die serverseitigen SMTP- und Proxy-Einstellungen lassen sich auf der Instanz nicht prüfen. -->
-
 Die folgenden Tabellen listen alle verfügbaren Auslöser, Bedingungen und Aktionen mit einer Kurzbeschreibung.
 Ausführliche Anwendungsfälle mit Screenshots folgen unter [Anwendungsfälle für Auslöser](use-cases/triggers.md),
 [Anwendungsfälle für Bedingungen](use-cases/conditions.md) und [Anwendungsfälle für Aktionen](use-cases/actions.md).

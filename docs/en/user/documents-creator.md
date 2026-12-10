@@ -7,8 +7,6 @@ render_macros: false
 
 # Documents Creator
 
-<!-- REVIEW (`cpm358`, 2026-12-10): written from the code of addon-documents v2.0.1-rc.1 (manifest `public/addon.json`, `frontend/src/pages/*`, `frontend/src/locales/en.json`, `src/`) and the i-doit up core 4.0.0-rc.5 (`AutomationBundle`). Images follow when the add-on is installed on the documentation instance. -->
-
 The Documents Creator turns the data of your CMDB into PDF documents, for example an inventory report for an audit, an overview of your services for management, or a data sheet per server.
 A document is a template: it defines chapters and sections and which objects and attributes they show.
 Each time you generate the PDF, the Documents Creator fills the template with the current data.

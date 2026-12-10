@@ -4,8 +4,6 @@ Die Kategorie **IP-Netzwerk** erfasst die IP-Adressen eines Objekts, zum Beispie
 Jeder Eintrag ist eine Adresse mit ihrer Subnetzmaske und dem **Netzwerk**-Objekt, zu dem sie gehört.
 Das Netzwerk selbst beschreibt die Kategorie **Netzwerkdefinition** an einem Netzwerk-Objekt, siehe [IP-Adressverwaltung](ipam.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 neu geschrieben aus dem Code von `4.0.0-rc.5` (`categoryConfiguration/cmdb.ip_networking.json`, `cmdb.network_definition.json`, `cmdb.object_ip.json`, `Entity/Category/Network/IpNetworking.php`, `js/src/modules/Network`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Die frühere Aussage, die Kategorie **IP addresses** heiße „früher IP List“ und sei eine mehrwertige Variante mit einem Attribut **Host**, ist durch den Code nicht gedeckt: **IP addresses** ist die Adresstabelle eines Netzwerk-Objekts. -->
-
 ## Wo Sie die Kategorie finden
 
 **IP-Netzwerk** ist eine mehrwertige Kategorie: Ein Objekt kann beliebig viele Adressen haben.
@@ -22,7 +20,7 @@ Jede Zeile hat eine Aktion zum Öffnen des Eintrags und eine zum Duplizieren.
 
 Für IP-Adressen gibt es kein eigenes Recht.
 Zum Anlegen und Ändern von Einträgen brauchen Sie die Schreibberechtigung für die Kategorie **IP-Netzwerk** am Objekt.
-Muss i-doit up für die Adresse ein neues Netzwerk-Objekt anlegen (siehe [IP-Adresse hinzufügen](#ip-adresse-hinzufügen)), brauchen Sie zusätzlich die Berechtigung, Objekte der Klasse **Netzwerk** anzulegen.
+Muss i-doit up für die Adresse ein neues Netzwerk-Objekt anlegen (siehe [IP-Adresse hinzufügen](#ip-adresse-hinzufugen)), brauchen Sie zusätzlich die Berechtigung, Objekte der Klasse **Netzwerk** anzulegen.
 Siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
 
 ## Attribute

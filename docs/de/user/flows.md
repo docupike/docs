@@ -84,7 +84,6 @@ Um mehrere Flows auf einmal zu bearbeiten, markieren Sie sie über die Kontrollk
 Das Kontrollkästchen im Tabellenkopf markiert alle Flows der aktuellen Seite.
 Aktivieren, Deaktivieren und den Wechsel in den Testmodus erledigen Sie für jeden Flow einzeln.
 
-
 **Flow hinzufügen** legt einen neuen Flow an.
 **Importieren** lädt Flows aus einer Datei, siehe [Export und Import](flows/export-import.md).
 

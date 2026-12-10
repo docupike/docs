@@ -1,7 +1,5 @@
 # Whitelabeling
 
-<!-- REVIEW (`cpm358`, 2026-12-09): neu in i-doit up 4.0, aus dem Code von `4.0.0-rc.5` geschrieben (`WhitelabelBundle`, `pages/Settings/Whitelabeling`, `routes/settings/index.yaml`). Screenshot von der Doku-Instanz (4.0.0-rc.4, 09.12.2026). -->
-
 Mit dem Whitelabeling passen Sie i-doit up an Ihre Marke an: das Logo in der Kopfzeile der Anwendung, die Anmeldeseite und den Feedback-Link im Benutzermenü.
 Diese Seite erklärt, welche Einstellungen es gibt und wer sie ändern darf.
 

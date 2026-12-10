@@ -3,8 +3,6 @@
 The dark bar at the top of every page holds the main navigation, the tenant switcher, and the menus for history, help, language, display density, and your account.
 This page describes each element from left to right.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`js/src/containers/NavigationTop.js` and the components it uses, `src/App/config/routes/spa.yaml`, `AddonBundle`, `WorldsAndIslandsBundle`, `ReportBundle` routes) and the documentation instance (4.0.0-rc.4, 10.12.2026). -->
-
 ![The i-doit up top bar from left to right: the i-doit up logo, the tenant switcher with "Default" and "Tenant", the menus Inventory, Reporting, Worlds and Add-ons, then on the right History with a clock icon, the help icon (question mark), the language selection EN, the View Mode Menu icon and the round avatar with the letter A.](../../img/user/basics/top-bar.png)
 
 ## Logo

@@ -6,8 +6,6 @@ lang: en
 
 # Documents Creator with AI
 
-<!-- REVIEW (`cpm358`, 2026-12-10): written from the code of addon-documents v2.0.1-rc.1 (`frontend/src/pages/Documents/*`, `frontend/src/api/useAiAction.ts`, `src/agent/*`, `frontend/src/locales/en.json`). The images were taken with an earlier version of the add-on; new images follow when the add-on is installed on the documentation instance. -->
-
 The [Documents Creator](documents-creator.md) can use an AI model to draft a whole document from a short description, to add a chapter to an existing document, and to improve a text you already wrote.
 The generated chapters are regular chapters with Markdown sections, so you edit, reorder, and export them like any other content.
 Everything the AI wrote stays marked as such, in the document overview, in the editor, and in the PDF.

@@ -8,8 +8,6 @@ lang: en
 
 This page explains how you log in to i-doit up for the first time, how you reset a forgotten password, and how the login with a second factor works.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/User/containers/LoginForm.js`, `SsoLogin.js`, `providers.ts`, `pages/Login/ForgotPassword`, `pages/Login/Activation`, translations `modules.settings.forgot-password.*`, `mails.login-activation.*`, `mails.forgot-password.*`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; screenshot of the login page without login, no login with Google or Microsoft configured). -->
-
 ## Open i-doit up
 
 You reach your i-doit up cloud instance with this address:

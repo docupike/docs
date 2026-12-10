@@ -6,8 +6,6 @@ lang: de
 
 # Daten exportieren
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`ExportBundle`: `Message/Handler/StartExportMessageHandler.php`, `Archive/ZipHelper.php`, `Domain/Export/Domain.php`; `pages/Settings/Export`) und auf der Doku-Instanz geprüft (4.0.0-rc.4, 10.12.2026, Dialog geöffnet und abgebrochen, kein Export gestartet). Korrigiert: Der Dateiname verwendet Unterstriche (`i-doit_up_export_…`). Nicht geprüft: wie ein fertiger Export auf der Seite aussieht, weil das Starten eines Exports in die Instanz schreibt. -->
-
 Mit **Daten exportieren** laden Sie alle Daten Ihrer Instanz als eine maschinenlesbare Datei herunter.
 i-doit up speichert jede Änderung als Ereignis; der Export enthält alle Ereignisse vom Anfang bis jetzt.
 
@@ -48,8 +46,6 @@ Sie enthält:
 
 Die Datei enthält alle Daten der Instanz.
 Bewahren Sie sie sicher auf.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Aufbau aus `ZipHelper::createArchive` (meta.json mit `version`, `date`, `events`) und `StartExportMessageHandler` (`LIMIT = 2000`, `events/events-{offset}-{end}.json`). Ob die Ereignisse Passwort- oder App-Token-Hashes enthalten, ist nicht geprüft; Martin/Entwicklung: Gibt es eine Beschreibung des Ereignisformats für Kunden, und lässt sich ein Export irgendwo importieren? -->
 
 ## Exportdatei löschen
 

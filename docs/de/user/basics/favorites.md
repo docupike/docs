@@ -8,8 +8,6 @@ i-doit up kennt zwei Arten von Favoriten:
 
 Diese Seite erklärt, wie Sie beide Arten setzen und wieder entfernen.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`modules/Favorite/containers/FavoriteIcon.js`, `modules/ObjectDetails/containers/ObjectDetailsContent.js` mit dem Favoritentyp `classification-<Klassen-ID>`, `modules/ObjectsView/containers/SelectedClassificationsHeading.js`, `FavoriteBundle` mit einer Favoritenliste je Benutzer und Typ) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Auf der Instanz wurde kein Favorit gesetzt; die Dialoge wurden mit Cancel geschlossen. -->
-
 ## Wer Ihre Favoriten sieht
 
 Favoriten sind persönlich.

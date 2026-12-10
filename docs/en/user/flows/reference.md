@@ -7,8 +7,6 @@ render_macros: false
 
 # Triggers, conditions, and actions
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): triggers, conditions, actions, and placeholders match. The server-side SMTP and proxy settings cannot be checked on the instance. -->
-
 The tables below list every available trigger, condition, and action with a short description. Detailed use
 cases with screenshots follow in [Trigger use cases](use-cases/triggers.md), [Condition use cases](use-cases/conditions.md), and
 [Action use cases](use-cases/actions.md).

@@ -1,7 +1,5 @@
 # Relations
 
-<!-- REVIEW (`cpm358`, 2026-12-10): written from the code of `v4.0.0-rc.5` (`RelationBundle`, `js/src/modules/Relations`, `l10n/static/messages.*.json`) and the core documentation `docs/framework/relations.md` and ADR-0012 at the same tag; checked on the documentation instance (4.0.0-rc.4, same Relations code as rc.5, 2026-12-10). Fact sheet with sources: `fakten-up/relations.md`. -->
-
 Starting with i-doit up 4.0, objects can be connected by **relations**.
 A relation links two objects and has a **relation type**, for example _Location_ or _Software assignment_.
 One object is the **source** of the relation, the other one the **target**.

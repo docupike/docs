@@ -1,7 +1,5 @@
 # Klassenliste
 
-<!-- REVIEW (`cpm358`, 2026-12-10): geprüft gegen i-doit up 4.0.0-rc.5 (`modules.objects-view.sidebar.*` in `l10n/static/messages.en.json`) und die Doku-Instanz (4.0.0-rc.4, 10.12.2026); Inhalt unverändert, Bildschirmfotos ergänzt, UI-Bezeichnungen auf die englische Oberfläche umgestellt. -->
-
 Die **Klassenliste** ist die linke Seitenleiste des Finders.
 Sie zeigt alle Klassen der gewählten Kollektion mit der Anzahl der Objekte in jeder Klasse und ist der wichtigste Weg, die Finder-Tabelle nach Klassen zu filtern.
 

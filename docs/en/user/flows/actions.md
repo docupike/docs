@@ -4,8 +4,6 @@ render_macros: false
 
 # Actions and placeholders
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with the Flows add-on (2026-12-10, no flows exist there): the five action forms, the attribute picker, and Insert variable match. Not verified: how a run writes single-value and multi-value categories, the placeholders in text values of Update object, and file and image fields. -->
-
 Actions are what a flow does.
 A flow needs at least one action.
 This page describes the five action types and the placeholders you can use in their fields.

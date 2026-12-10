@@ -5,8 +5,6 @@ Every object belongs to exactly one class.
 The class decides which categories the object has and with which icon it is shown.
 This page explains where you meet classes and how you work with them as a user; creating and changing classes is an administrator task.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/ObjectsView/containers/FinderSidebar`, `SelectedClassificationsHeading.js`, `modules/Finder/containers/Actions`, translations `modules.objects-view.sidebar.*`, `modules.edit-class.*`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; 89 classes, 86 of them in a collection). -->
-
 The [class reference](class-reference/index.md) describes every default class with its collections and categories.
 
 ## Classes in the Finder

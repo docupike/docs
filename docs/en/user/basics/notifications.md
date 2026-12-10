@@ -5,8 +5,6 @@ This page explains how notifications behave and lists the most common ones.
 
 For the record of changes see the *History* section in the [Top bar reference](top-bar.md#history) and [Object Tools](object-tools.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`js/src/modules/NotificationPopups`, `components/NotificationPopup.js`, `scss/modules/NotificationPopup.scss`, the sagas that create the notifications) and the translation files. Corrected: notifications do not close automatically after a few seconds. No screenshot: every notification on this page is the result of a write operation, which is not allowed on the documentation instance. A screenshot (for example "New object has been created." with Filter and Open) should be taken on a test instance. -->
-
 ## Structure of a notification
 
 A notification has:

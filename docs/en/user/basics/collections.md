@@ -4,8 +4,6 @@ A **collection** groups [classes](classes.md) by topic, for example _Hardware_, 
 Collections give the Finder its structure: choose a collection, and the class list shows only the classes of this collection.
 This page explains how you use collections in the Finder and on the mobile UI and how you choose which collections you see.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/Finder/components/PersonalCollectionPopup.js` with `setUserSetting`, translations `docu.topNavigation.tabs.Finder.*`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). The dialog "Collection view settings" was closed with Cancel. -->
-
 ## Default collections
 
 i-doit up comes with 13 collections:

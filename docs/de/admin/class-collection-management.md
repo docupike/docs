@@ -1,7 +1,5 @@
 # Klassen und Kollektionen verwalten
 
-<!-- REVIEW (`cpm358`, 2026-12-10): neu geschrieben aus dem Code von `4.0.0-rc.5` (`js/src/modules/CmdbConfiguration`, `routes/settings/cmdb.yaml`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Gegenüber der vorigen Fassung korrigiert: Die Klassenliste hat die Gruppen „In collection“ und „Without collection“ (nicht drei Gruppen), die Listeneinträge zeigen keine Kollektions-Tags, die Texte der Löschdialoge, und das Symbol einer Klasse lässt sich nur bei benutzerdefinierten Klassen ändern. Dialoge wurden geöffnet und mit Cancel oder Close geschlossen; nichts wurde gespeichert oder gelöscht, daher stammen die Erfolgsmeldungen aus den Übersetzungsschlüsseln. -->
-
 Der Abschnitt **CMDB-Konfiguration** der Einstellungen legt die Struktur Ihrer CMDB fest: **Kollektionen** gruppieren Klassen, **Klassen** sind die Objekttypen, und **Kategorien** enthalten die Attribute.
 Diese Seite beschreibt die drei Listenseiten und die alltäglichen Aufgaben darauf: Kollektionen anlegen und umbenennen, Klassen Kollektionen zuordnen, Kollektionen, benutzerdefinierte Klassen und benutzerdefinierte Kategorien löschen.
 Wie Sie Klassen und Kategorien anlegen, steht unter [Benutzerdefinierte Klassen erstellen](custom-classes.md) und [Benutzerdefinierte Kategorien erstellen](custom-categories.md).
@@ -79,8 +77,6 @@ Eine Klasse kann mehreren Kollektionen angehören; ihre Kollektionen können Sie
 
 Das Löschen einer Kollektion löscht ihre Klassen nicht.
 Klassen, die keiner anderen Kollektion angehören, wandern in die Gruppe **Ohne Kollektion** der Klassenliste und sind für Benutzer verborgen.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): „für Benutzer verborgen“ folgt dem Bannertext des Klassendialogs („Classes without any collections remain hidden in the system“); die Auswirkung des Löschens einer Kollektion auf Objekte und den Finder wurde nicht geprüft (dafür müsste gelöscht werden). -->
 
 ## Klassen
 

@@ -4,8 +4,6 @@ render_macros: false
 
 # n8n-Integration
 
-<!-- REVIEW (`cpm358`, 2026-12-10): der Webhook-Teil wurde gegen `4.0.0-rc.5` geprüft (`WebhookBundle`: Auslösertypen, Routen, `X-Signature` mit `hash_hmac('sha256', …)`); die Ereignistypen `cmdb.entry.deleted`, `system.user.login` und `system.user.login-failed` fehlten und sind ergänzt. Die n8n-Nodes selbst (Release-Zip, Aktionen, n8n-Version 2.43.4) sind hier nicht prüfbar. Die Einrückung des Docker-Compose-Beispiels wurde korrigiert. -->
-
 [n8n](https://n8n.io) ist ein Werkzeug zur Workflow-Automatisierung, das Anwendungen über visuelle Workflows verbindet.
 Diese Seite beschreibt, wie Sie n8n an i-doit up anbinden: die i-doit-up-Nodes in n8n installieren, ein App-Token erstellen und das Credential in n8n einrichten.
 Danach beschreibt sie die Aktionen des Nodes und wie Sie einen Workflow über einen Webhook aus i-doit up starten.

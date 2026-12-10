@@ -1,7 +1,5 @@
 # Model Context Protocol (MCP)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): checked against the source of the MCP add-on 1.0.1 (`public/addon.json`, `src/mcp/tools`, `src/config/config.service.ts`); the add-on is not installed on the documentation instance, so the screenshots were not retaken. Corrected: the write tools include creating reports, and there is no duplicate tool. -->
-
 The **MCP add-on** lets an AI client such as Claude read and work with your i-doit up CMDB over the [Model Context Protocol](https://modelcontextprotocol.io), the open standard for connecting AI clients to external data.
 Once it is connected, the client can search objects, inspect categories and classes, and, when write access is enabled, create and update CMDB content on your behalf.
 The add-on runs as a separate service alongside i-doit up and is reached through your own i-doit up URL and an app token, so every call is authenticated as a real i-doit up user.

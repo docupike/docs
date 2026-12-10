@@ -1,7 +1,5 @@
 # Bulk actions
 
-<!-- REVIEW (`cpm358`, 2026-12-10): corrected for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/Finder/containers/Actions/Actions.js`, `js/src/shared/modules/Ranking`, `modules.finder.*` and `modules.ranking.*` in `l10n/static/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10; menus and dialogs opened and cancelled, nothing executed). -->
-
 The button **Edit** above the Finder table and the caret next to it are the entry point for actions on the selected objects: edit, duplicate, change the class, and change the state (archive, delete, restore).
 Both are disabled until at least one row is selected.
 

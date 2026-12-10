@@ -86,8 +86,6 @@ Das Administratorkonto einer neuen Installation hat alle Rechte.
 Der Benutzer sieht nur Objekte der Mandanten, denen er zugewiesen ist.
 Prüfen Sie die Mandantenzuweisung wie unter [Mandanten](../../admin/tenants.md#mandanten-einem-benutzer-zuweisen) beschrieben.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Nicht geprüft, ob ein über New user angelegter Benutzer automatisch dem Standardmandanten zugewiesen wird. Der Dialog hat kein Mandantenfeld (Instanz, Settings > Users > New user); ein Benutzer ohne Mandant sieht „No tenant assigned“ (Übersetzung modules.settings.permissions.no-tenants-page.title). Die Prüfung würde das Anlegen eines Benutzers erfordern. -->
-
 ### Berechtigungen anlegen
 
 Berechtigungen legen Sie unter **Einstellungen > Benutzerverwaltung > Berechtigungen** mit **Neue Berechtigung** an.
@@ -139,8 +137,6 @@ Sie können auch alle drei in einem Dialog anlegen: Klicken Sie nach dem ersten 
 
 [![Dialog Create new permission: Scope All Objects, Tenant All tenants, Category Location, alle Attribute, Permission Read; das Feld User / Role / Group ist unscharf](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)](../../img/screenshots/user/usecases/rights-assignment/c1-create-new-permission-location.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Alle Screenshots von Berechtigungen und Dialogen entstanden auf der nur lesend genutzten Doku-Instanz (4.0.0-rc.4) ohne Speichern (mit Cancel geschlossen, keine schreibende Anfrage). Die Gruppen Accounting, External und Application admin gibt es dort nicht, und die Felder Scope, Category und Permission bleiben gesperrt, bis ein Subjekt gewählt ist; deshalb wurde die vorhandene Rolle „user“ als Platzhalter gewählt und das Feld User / Role / Group in den Berechtigungs-Screenshots unscharf gemacht. -->
-
 Die neuen Berechtigungen wirken ab der nächsten Anfrage der betroffenen Benutzer.
 Eine neue Anmeldung ist nicht nötig.
 
@@ -159,8 +155,6 @@ Kategorien ohne Berechtigung zeigen statt ihres Inhalts **Keine Berechtigung**.
 
 [![Objektansicht mit Kategorien, die No permission anzeigen](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)](../../img/screenshots/user/usecases/rights-assignment/c1-display-with-no-permission.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Die vier Test-Screenshots (c1-test-permissions, c1-table-limited-permissions, c1-table-no-permissions, c1-display-with-no-permission) zeigen eine ältere Version (vor 4.0). Zum Neuaufnehmen braucht es einen eingeschränkten Benutzer auf einer beschreibbaren Instanz. Die Texte stimmen mit 4.0 überein: „No permission“ (modules.settings.permissions.denied), „Limited permissions“ / „Permissions denied“ (modules.object-creation.errors.object-no-permissions, modules.notifications.permission-denied). -->
-
 ## Ergänzung: Reports erlauben
 
 Der neue Benutzer kann den Report Manager noch nicht öffnen.
@@ -177,8 +171,6 @@ Der Report Manager braucht das Recht **Berichte verwalten** (Rechtethema **Beric
 [![Settings > Rights mit dem gewählten Rechtethema Reports und dem Dialog Create new right: das Feld User / Role / Group, die Option All available Rights (Including future updates) und das Kontrollkästchen Manage reports](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)](../../img/screenshots/user/usecases/rights-assignment/c1-rights-reports.png)
 
 Mit **Berichte verwalten** kann die Gruppe **Berichte > Berichtsmanager** öffnen, Reports ausführen und eigene anlegen.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Nicht geprüft, ob Report-Ergebnisse nach den Berechtigungen des lesenden Benutzers gefiltert werden. Der Ergebnis-Endpunkt GET /api/v2/report/{id}/result hat keine _rights-Anforderung (ReportBundle/config/routes/v2.yaml); ein Test braucht einen eingeschränkten Benutzer. -->
 
 ## Fall 2: Externe Dienstleister sehen einen Standort
 

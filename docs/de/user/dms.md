@@ -78,7 +78,6 @@ Die Werkzeugleiste über der Tabelle bietet **Hochladen**, **Link**, **Ordner** 
 
 ![Die Insel "Documents" (Dokumente) des Objekts "Server" mit zwei zugeordneten Dokumenten und rechts dem Widget "Documents" (Dokumente).](../img/user/dms/up-island-documents.png)
 
-
 -   Um vorhandene Dokumente zuzuordnen, klicken Sie auf **Dokumente zuordnen**.
     Der Dialog **Dokumente zu diesem Objekt** öffnet sich.
     Wählen Sie die Dokumente aus und klicken Sie auf **Speichern** oder zum Abbrechen auf **Schließen**.

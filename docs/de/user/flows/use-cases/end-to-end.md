@@ -7,8 +7,6 @@ render_macros: false
 
 # Durchgängiges Beispiel
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Auf der Doku-Instanz mit dem Beispiel-Flow „Stadtwerke Musterstadt – Wartungshinweis Server“ durchgespielt (10.12.2026): Schritte 1 bis 6 und beide Bilder. Nicht geprüft: die scharfe Ausführung in Schritt 6, weil der Flow-Benutzer „Flows“ auf der Instanz keine Rechte auf Objekte hat. -->
-
 Dieses Kapitel führt einen vollständigen Flow von der Anlage über einen Testlauf bis zur Aktivierung durch.
 
 **Szenario:** Die IT der Stadtwerke Musterstadt kündigt Wartungsfenster für ihre Server an.

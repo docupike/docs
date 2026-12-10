@@ -5,8 +5,6 @@ Jedes Objekt gehört zu genau einer Klasse.
 Die Klasse bestimmt, welche Kategorien das Objekt hat und mit welchem Symbol es angezeigt wird.
 Diese Seite erklärt, wo Ihnen Klassen begegnen und wie Sie als Benutzer mit ihnen arbeiten; Klassen anlegen und ändern ist Aufgabe eines Administrators.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`modules/ObjectsView/containers/FinderSidebar`, `SelectedClassificationsHeading.js`, `modules/Finder/containers/Actions`, Übersetzungen `modules.objects-view.sidebar.*`, `modules.edit-class.*`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026; 89 Klassen, davon 86 in einer Kollektion). -->
-
 Die [Klassenreferenz](class-reference/index.md) beschreibt jede Standardklasse mit ihren Kollektionen und Kategorien.
 
 ## Klassen im Finder

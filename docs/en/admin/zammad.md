@@ -1,7 +1,5 @@
 # Zammad integration
 
-<!-- REVIEW (`cpm358`, 2026-12-10): written from the add-on repository `i-doit-up-zammad` at tag `v1.0.0-rc.1` (commit `3ba09f2`, manifest reports `1.0.0`), its user guide, and a read-only look at the QA instance (i-doit up 4.0.0-rc.3, 2026-12-09). Fact sheet with sources: `fakten-up/zammad.md`. -->
-
 The add-on **Zammad Interface** connects i-doit up with the Zammad help desk.
 With it, you create Zammad tickets directly from an object, see on every object which tickets concern it, and see in Zammad which objects a ticket concerns.
 This page explains the setup for administrators and the daily work with tickets.
@@ -17,8 +15,6 @@ The add-on's own screens are in English, also when i-doit up is set to another l
 - **Zammad administrator:** Someone with administrator access to Zammad creates the API token.
 - **Same e-mail address:** A person needs the same e-mail address in i-doit up and in Zammad.
     The add-on matches users by e-mail address, both for tickets created on their behalf and for single sign-on.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): open: which Zammad variants are supported and under which public name the i-doit up integration of Zammad is offered. The add-on README names the Zammad fork `docupike/zammad`; whether that name is public is not known, so the page does not mention it. -->
 
 ## What the add-on sets up in i-doit up
 
@@ -63,8 +59,6 @@ Create the token for a dedicated Zammad account with the **Admin** role, so the 
     - **Integrations** (`admin.integration`): connects and switches on the i-doit up integration of Zammad.
 6. Click **Create** and copy the token.
     Zammad shows it only once.
-
-<!-- REVIEW (`cpm358`, 2026-12-09): the Zammad labels come from the user guide of the add-on (`docs/user/USER_GUIDE.en.md`, `v1.0.0-rc.1`) and its screenshot of the token dialog; the Zammad UI was not re-checked for this page. -->
 
 ## Connect Zammad in i-doit up
 
@@ -122,8 +116,6 @@ Permissions belong to the token: if one is missing, create a new token in Zammad
 The **Zammad** widget then appears only on objects of these classes.
 Without a selection, the field shows _All classes (no filter)_ and all classes are included.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): open: besides the default linking through the i-doit up integration of Zammad (`native`), the add-on knows the link modes `tag`, `field`, and `both`, which can only be set through the settings API (README). In `field`/`both` this tab also shows **Register / update i-doit up search field**. Decide whether these modes are documented. -->
-
 ## Work with tickets
 
 ### Create a ticket from an object
@@ -151,10 +143,6 @@ New tickets can take a few seconds to appear.
 The search field filters the list by title, and the line below the list shows the number of tickets, for example _3 tickets_ or, while searching, _1 of 3 tickets_.
 The button next to a ticket opens it in Zammad, and you are signed in to Zammad automatically.
 
-![The Widgets pane of a server object with the Zammad widget. The widget shows a search field, the button "Create ticket", one ticket "#46002" with the state "new" and an open-in-new-tab button, and the line "1 ticket". At the bottom left is the notification "Ticket created: Zammad ticket #46002 has been created successfully."](../img/admin/zammad-widget.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Bild mit neutralen Testdaten neu aufnehmen: the screenshot comes from the QA instance and shows a QA ticket title. The Zammad add-on is not installed on the documentation instance. -->
-
 ### All tickets at a glance
 
 Open **Add-ons > Zammad** in the top bar.
@@ -169,10 +157,6 @@ The page **Zammad tickets** lists all tickets that are linked to i-doit up objec
     An object that no longer exists in i-doit up is shown as _Deleted object_.
 - **Create ticket** creates a ticket for objects of your choice.
 - If nothing matches the search or the filter, the page shows _No tickets found_; **Clear search and filters** shows all tickets again.
-
-![The page "Zammad tickets" with the button "Create ticket", the status filter "All statuses", and the field "Search tickets". The table has the columns "ID", "Title", "Affected objects", "Status", and "Updated" and shows one ticket. Below the table are the ticket count and the page navigation.](../img/admin/zammad-ticket-overview.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Bild mit neutralen Testdaten neu aufnehmen: the screenshot comes from the QA instance and shows a QA ticket title. The Zammad add-on is not installed on the documentation instance. -->
 
 ### In Zammad
 

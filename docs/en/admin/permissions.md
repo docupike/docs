@@ -1,7 +1,5 @@
 # Permissions
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/PermissionsSettings`, `AdvancedSecurityBundle/config/default/permissions.yaml`, `Permissions/Definition/Scope/*.php`, `Permissions/Acl/AclEntry.php`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). Corrected: the scope list, the two permission types of the dialog, the field Tenant, and the statement that permissions belong to the active tenant. The lifecycle variant of the dialog was not opened on the instance (the radio button did not react to the automated click); it is described from `NewPermissionsPopup.js` and `CreationParameterType.php`. -->
-
 Permissions decide what a user may do with objects: read, create, edit, or delete category entries, and create, archive, delete, or restore objects.
 [Rights](rights-and-permissions.md) decide which functions a user can use; permissions decide on which objects.
 This page explains the **Permissions** page, the scopes, and how to grant and remove permissions.
@@ -44,8 +42,6 @@ The dialog **Create new permission** offers two kinds:
 | **Object lifecycle: create, archive, restore and delete** | Creating objects and changing their status, optionally limited to one class. | **Create**, **Archive / Delete / Restore** |
 
 A user needs both: to create a server and fill in its categories, the user needs **Create** in **Object lifecycle** for the class and **Create** or **Edit** on category entries.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): the combination is derived from the code (`CreationScope::createAcl` grants on the category `cmdb.general` per class, category scopes on category entries); not tested with a restricted user, because the documentation instance has only the user admin. -->
 
 ## Scopes
 

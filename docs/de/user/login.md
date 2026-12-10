@@ -8,8 +8,6 @@ lang: de
 
 Diese Seite erklärt, wie Sie sich zum ersten Mal bei i-doit up anmelden, wie Sie ein vergessenes Passwort zurücksetzen und wie die Anmeldung mit einem zweiten Faktor funktioniert.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`modules/User/containers/LoginForm.js`, `SsoLogin.js`, `providers.ts`, `pages/Login/ForgotPassword`, `pages/Login/Activation`, Übersetzungen `modules.settings.forgot-password.*`, `mails.login-activation.*`, `mails.forgot-password.*`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026; Screenshot der Anmeldeseite ohne Anmeldung, keine Anmeldung mit Google oder Microsoft eingerichtet). -->
-
 ## i-doit up öffnen
 
 Ihre i-doit-up-Cloud-Instanz erreichen Sie unter dieser Adresse:

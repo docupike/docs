@@ -1,7 +1,5 @@
 # Preset configuration
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/ObjectsView/containers/Presets`, `js/src/modules/CmdbConfiguration/components/Classifications/Presets`, `src/Bundles/PresetBundle/config/routes/v2.yaml`, `presets.*` and `modules.presets.*` in `l10n/static/messages.en.json`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). The settings page "Views and Theming > View presets" described before no longer exists in 4.0. -->
-
 A **preset** defines which attributes the Finder table shows as columns and in which order.
 Every class has a **Class default** preset; in addition, you can save your own **custom presets**.
 The active preset is shown in the dropdown above the table, for example **Class default**.

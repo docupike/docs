@@ -6,8 +6,6 @@ lang: en
 
 # servereye integration
 
-<!-- REVIEW (`cpm358`, 2026-12-10): not verifiable in round 2. The servereye add-on is not installed on the documentation instance (`GET /api/v2/addon` lists only the DMS add-on), and its source is not available. Content unchanged; it needs a check on an instance with the add-on, in particular the class name **servereye import**, the list of synchronized categories, the menu entry **Add-ons > servereye settings**, and the login with servereye. -->
-
 The servereye Add-on is designed to synchronize data from servereye to i-doit up. The Add-on configuration will happen automatically during registration procedure.
 
 ## Overview

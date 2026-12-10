@@ -4,8 +4,6 @@ An **object** is the basic unit of documentation in i-doit up.
 Every server, person, room, network, license, or contract is an object.
 This page explains what an object consists of, which states it can have, and where you work with objects.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`shared/modules/Ranking/consts`, translations `modules.ranking.*`, `modules.object-creation.*`) and checked on the documentation instance (4.0.0-rc.4, 256 objects, 2026-12-10). The earlier version mixed up the documentation state (Active, Archived, Deleted) and the lifecycle stage (In operation, …); corrected. -->
-
 ![The Finder with all 256 objects of the documentation instance. On the left the class list with the number of objects per class, on the right the table with the columns Name, Documentation state, Description, Last change, Class, and Purpose, for example the supernetwork 10.0.0.0/8 SWM Corporate, several person groups, the person Anna Müller, and wireless access points, all Active.](../../img/user/basics/objects-finder.png)
 
 ## What an object consists of
@@ -20,8 +18,6 @@ This page explains what an object consists of, which states it can have, and whe
 | **Lifecycle stage** | Attribute in _General_ that describes the real item, for example _In operation_ or _Stored_. |
 
 Through its class, an object also belongs to one or more [collections](collections.md).
-
-<!-- REVIEW (`cpm358`, 2026-12-10): "Names do not have to be unique" is concluded from the object creation dialog, which gives several objects the same name with the setting "None" (`ObjectsCreationStrategies.js`, preview on the documentation instance). Whether a uniqueness check can be switched on per class was not examined. -->
 
 ## Documentation state
 

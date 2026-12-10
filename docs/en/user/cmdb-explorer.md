@@ -1,7 +1,5 @@
 # CMDB Explorer
 
-<!-- REVIEW (`cpm358`, 2026-12-10): new, written from the add-on repository `addon-cmdb-explorer` (branch `milestone/no-ref/release/v1.0.0`, commit `b9fef6b` of 2026-12-08): user documentation `docs/user/USER_DOCUMENTATION.md` and `docs/visio/user/USER_DOCUMENTATION.md`, manifest `apps/addon-backend/src/manifest/manifest.ts`, host bundle `apps/addon-frontend/src`, UI texts `apps/visio-web/src/i18n/en.ts`, e2e tests `e2e/standalone.spec.ts`, and `deep-relations-handover.md`. Not checked on an instance: the add-on is not installed on the documentation instance, so the page has no screenshots. Take screenshots of the dialog "Choose what to load", the graph with the sidebar, the Filter panel, and the widget Explorer once the add-on runs on the documentation instance with sample data. Bilder folgen: The add-on comes to the documentation instance next week; screenshots will be added then. -->
-
 The CMDB Explorer shows the objects of your CMDB and their [relations](basics/relations.md) as an interactive graph.
 You start from one object and see what it depends on and what depends on it, across several levels.
 In edit mode you can also create objects and relations, change objects, and plan changes before you write them to i-doit up.

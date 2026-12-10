@@ -1,7 +1,5 @@
 # Logs and history
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Checked on the documentation instance with two sample flows, their runs, and their changes (2026-12-10): lists, filters, the log entry panel, and the details of a change match. Not checked: the status Skipped, a deleted flow in a log entry, and delayed runs. -->
-
 Flows records every run of a flow in the **Logs** and every change to a flow in the **History**.
 This page describes both views.
 

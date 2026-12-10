@@ -1,7 +1,5 @@
 # Manage classes and collections
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten from the code of `4.0.0-rc.5` (`js/src/modules/CmdbConfiguration`, `routes/settings/cmdb.yaml`) and the documentation instance (4.0.0-rc.4, 2026-12-10). Corrected against the previous version: the class list has the groups "In collection" and "Without collection" (not three groups), list items show no collection tags, the texts of the delete dialogs, and the icon of a class can only be changed for custom classes. Dialogs were opened and closed with Cancel or Close; nothing was saved or deleted, so the success notifications are taken from the translation keys. -->
-
 The **CMDB Configuration** section of the settings defines the structure of your CMDB: **Collections** group classes, **Classes** are the object types, and **Categories** hold the attributes.
 This page describes the three list pages and the day-to-day actions on them: create and rename collections, assign classes to collections, delete collections, custom classes, and custom categories.
 For creating classes and categories, see [Create custom classes](custom-classes.md) and [Creating custom categories](custom-categories.md).
@@ -79,8 +77,6 @@ A class can belong to several collections; you can also change its collections o
 
 Deleting a collection does not delete its classes.
 Classes that belong to no other collection move to the group **Without collection** of the class list and are hidden from users.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): "hidden from users" follows the banner text of the class dialog ("Classes without any collections remain hidden in the system"); the effect of deleting a collection on objects and on the Finder was not checked (needs a delete). -->
 
 ## Classes
 

@@ -8,8 +8,6 @@ lang: en
 
 In this use case, we create a building, assign rooms to it, and fully document an employee's workplace: the person, the workplace, the client with its technical data, a monitor, and a docking station in a class of its own.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 and checked on the documentation instance with its sample data (building Hauptverwaltung Hamburg, client PC-GF-001, person Anna Müller, workplace WP-EK-01). New screenshots were taken read-only: dialogs were opened and closed with Cancel, nothing was saved. Images that need saved data or an uploaded file (bulk edit, CSV import, Purpose list, Invoices, Accounting and Display of a monitor; the sample monitors have no display data) could not be reproduced and still show the predecessor version (product name "docupike"); they are marked in the text. -->
-
 ## Step 1: Create buildings and rooms
 
 To add devices, contracts, people, and other assets to buildings and rooms later, create the buildings and rooms first.
@@ -166,8 +164,6 @@ In **Inventory > Locations**, the same objects are listed when you select the ro
     In the default configuration, **Workplace** is not a location class: a workplace can be placed in a room, but devices cannot be placed _in_ a workplace.
     To assign client, monitor, and docking station to the workplace via the category **Location**, an administrator first sets **Location Class** of the class Workplace to **Is used as location** (**Settings > CMDB Configuration > Classes > Workplace**), see [Locations](locations.md#use-another-class-as-a-location).
     Without this setting, place the devices in the room and link the person in the category **Contacts** of each device.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): on the 4.0 instance the class Workplace has Location Class "Disable" and only the categories General and Location, so the previous text (devices placed in the workplace, category "Location (linked objects)" of the workplace) does not work without changing the class. Please decide whether Workplace should be a location class by default. -->
 
 ### Create workplace devices
 

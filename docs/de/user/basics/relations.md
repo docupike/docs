@@ -1,7 +1,5 @@
 # Beziehungen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): geschrieben aus dem Code von `v4.0.0-rc.5` (`RelationBundle`, `js/src/modules/Relations`, `l10n/static/messages.*.json`) und der Kern-Doku `docs/framework/relations.md` sowie ADR-0012 im selben Tag; geprüft auf der Doku-Instanz (4.0.0-rc.4, gleicher Relations-Code wie rc.5, 10.12.2026). Faktenblatt mit Quellen: `fakten-up/relations.md`. -->
-
 Ab i-doit up 4.0 lassen sich Objekte über **Beziehungen** miteinander verbinden.
 Eine Beziehung verknüpft zwei Objekte und hat einen **Beziehungstyp**, zum Beispiel _Location_ oder _Software assignment_.
 Ein Objekt ist die **Quelle** der Beziehung, das andere das **Ziel**.
@@ -49,8 +47,6 @@ Alle vordefinierten Typen haben die Richtung **Normal**, keine der Regeln ist um
 
 Die Titel der Beziehungstypen werden so gespeichert, wie sie angelegt wurden, und nicht übersetzt.
 Auch in der deutschen Oberfläche erscheinen die vordefinierten Typen deshalb mit englischem Titel.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): deutsche Attribut- und Kategoriebezeichnungen aus `BasicCategoriesBundle/Resources/translations/messages.de.json`; in der deutschen Oberfläche nicht gesehen (die Sprache des Admin-Kontos auf der Doku-Instanz bleibt Englisch, weil nur lesend gearbeitet wird). Englische Typ-Titel in der deutschen Oberfläche auf der Instanz bestätigt (10.12.2026). -->
 
 ## Beziehungen eines Objekts ansehen
 

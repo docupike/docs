@@ -5,8 +5,6 @@ Most empty states explain why the area is empty and offer a button that gets you
 
 This page lists the empty states you meet in normal use.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`components/EmptyObjectsTable`, `modules/Errors`, `pages/Network/components/MissingNetworkBanner`, `modules/ObjectDetails/containers/Multivalue/CreateNewOnboarding.js`, `modules/TenantsSelect`) and the documentation instance (4.0.0-rc.4, 10.12.2026). Removed because they do not exist in the code or the translations: "No saved searches yet", "No reports yet" and "You do not have access to this page" with their texts. The texts of the 404 page were corrected. -->
-
 ## No objects found (Finder and other object tables)
 
 Shown in the [Finder](../finder/finder.md), in [Locations](locations.md) and in other object tables when the search or the filters return no object.

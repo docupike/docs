@@ -7,8 +7,6 @@ render_macros: false
 
 # Documents Creator
 
-<!-- REVIEW (`cpm358`, 2026-12-10): aus dem Code von addon-documents v2.0.1-rc.1 geschrieben (Manifest `public/addon.json`, `frontend/src/pages/*`, `frontend/src/locales/{en,de}.json`, `src/`) und aus dem i-doit-up-Kern 4.0.0-rc.5 (`AutomationBundle`). Bilder folgen, wenn das Add-on auf der Doku-Instanz installiert ist. -->
-
 Der Documents Creator macht aus den Daten Ihrer CMDB PDF-Dokumente, zum Beispiel einen Inventarbericht für ein Audit, eine Übersicht Ihrer Services für die Geschäftsführung oder ein Datenblatt je Server.
 Ein Dokument ist eine Vorlage: Es legt Kapitel und Abschnitte fest und bestimmt, welche Objekte und Attribute sie zeigen.
 Jedes Mal, wenn Sie das PDF generieren, füllt der Documents Creator die Vorlage mit den aktuellen Daten.

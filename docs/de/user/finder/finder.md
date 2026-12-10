@@ -1,7 +1,5 @@
 # Finder
 
-<!-- REVIEW (`cpm358`, 2026-12-10): geprüft gegen i-doit up 4.0.0-rc.5 (Code: `js/src/modules/ObjectsView`, `js/src/modules/Finder`, `l10n/static/messages.en.json`) und auf der Doku-Instanz (4.0.0-rc.4 mit Musterdaten, 10.12.2026). Screenshots von der Doku-Instanz. -->
-
 Der **Finder** ist der zentrale Objektbrowser von i-doit up.
 Er listet die Objekte Ihres Mandanten in einer Tabelle auf und grenzt sie nach Klasse, Suchbegriff und Filter ein.
 Von hier aus legen Sie Objekte an, bearbeiten, archivieren und importieren sie.
@@ -25,7 +23,7 @@ Das Menü **Inventar** enthält außerdem **Standorte** und **Netzwerke**, die d
 
 - **Klasse wählen**: Klicken Sie in der Seitenleiste auf eine Klasse.
     Die Tabelle zeigt nur noch Objekte dieser Klasse, und die Überschrift wechselt zum Klassennamen.
-    Um die Seitenleiste vorher auf die Klassen einer [Kollektion](../basics/collections.md) einzuschränken, wählen Sie die Kollektion im Kollektions-Dropdown, siehe [Klassenliste](class-list.md#dropdown-menü-für-kollektionen).
+    Um die Seitenleiste vorher auf die Klassen einer [Kollektion](../basics/collections.md) einzuschränken, wählen Sie die Kollektion im Kollektions-Dropdown, siehe [Klassenliste](class-list.md#dropdown-menu-fur-kollektionen).
 - **Suchen**: Geben Sie einen Begriff in das Suchfeld ein und drücken Sie **Enter**, siehe [Suche, Filter und Berichte](search-filters-and-reports.md#suche).
 - **Filtern**: Klicken Sie auf **Filter** und legen Sie Attributfilter fest, siehe [Finder filtern](set-filter.md).
 - **Suche speichern**: Klicken Sie nach einer Suche oder einem Filter im Suchfeld auf **Speichern**, siehe [Suche speichern](saved-views.md).

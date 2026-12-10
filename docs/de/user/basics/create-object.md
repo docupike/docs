@@ -4,8 +4,6 @@ Mit **Neues Objekt** legen Sie Objekte in Ihrer CMDB an.
 Ein Dialog erstellt ein einzelnes Objekt oder bis zu 100 Objekte derselben Klasse auf einmal, auf Wunsch automatisch nummeriert.
 Diese Seite erklärt die Felder des Dialogs, die Nummerierung und was nach dem Speichern passiert.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`modules/ObjectCreation`: `CreateButton.js`, `CreateObjectDialog.js`, `ObjectsCreationStrategies.js`, `AffixOptions.js`, `constants/validation.js`, `objectCreation.sagas.js`; `library/permissions.js` `checkCanCreate`) und geprüft auf der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Der Dialog wurde nur geöffnet und mit Cancel geschlossen; das Speichern wurde auf der Instanz nicht getestet. -->
-
 ## Voraussetzungen
 
 Sie brauchen die Berechtigung, Objekte der Klasse anzulegen: eine Berechtigung mit dem Geltungsbereich **Objektlebenszyklus** und der Operation **Erstellen**, für die Klasse oder für alle Klassen.

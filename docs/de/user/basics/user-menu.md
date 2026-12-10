@@ -3,8 +3,6 @@
 Das **Benutzermenü** öffnet sich, wenn Sie in der [oberen Leiste](top-bar.md) ganz rechts auf den runden Avatar klicken.
 Es führt zu den Einstellungen, zum Feedback-Formular und zur Abmeldung.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet aus dem Code von `4.0.0-rc.5` (`js/src/modules/User/containers/UserMenu.js`, `modules/Whitelabel/useBranding.ts`, `components/Avatar`) und der Doku-Instanz (4.0.0-rc.4, 10.12.2026). Entfernt: die Aussage, die Farbe des Avatars werde je Konto erzeugt (der Avatar hat immer die Markenfarbe), und dass es Logout nirgends sonst gebe (für die mobile Ansicht nicht geprüft). -->
-
 ![Das geöffnete Benutzermenü unter dem Avatar mit den Einträgen Give feedback (Stern-Symbol), Settings (Zahnrad-Symbol) und, durch eine Linie getrennt, Logout.](../../img/user/basics/user-menu.png)
 
 ## Der Avatar
@@ -33,8 +31,6 @@ Welche Einträge Sie sehen, hängt von Ihren Rechten ab; ein Benutzer ohne admin
 | **CMDB-Konfiguration** | **Kollektionen**, **Klassen**, **Kategorien**, **Beziehungen** | [Klassen und Kollektionen verwalten](../../admin/class-collection-management.md), [Benutzerdefinierte Kategorien erstellen](../../admin/custom-categories.md), [Beziehungen](relations.md) |
 | **Benutzerverwaltung** | **Benutzer**, **Benutzergruppen**, **Rollen**, **Rechte**, **Berechtigungen** | [Benutzerverwaltung](../../admin/user-management.md), [Rechte und Berechtigungen](../../admin/rights-and-permissions.md), [Berechtigungen](../../admin/permissions.md) |
 | **Administration** | **Exportieren**, **Mandanten**, **Zwei-Faktor-Authentifizierung**, **Whitelabeling**, **Add-on-Verwaltung**, **Lizenzen** | [Daten exportieren](../../admin/export-data.md), [Mandanten](../../admin/tenants.md), [Zwei-Faktor-Authentifizierung](../../admin/two-factor-authentication.md), [Whitelabeling](../../admin/whitelabeling.md), [Add-on-Verwaltung](../../admin/addons.md), [Lizenzen](../../admin/licenses.md) |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Die Seitenleiste wurde für den Benutzer admin auf der Doku-Instanz abgelesen. Dass ein Benutzer ohne administrative Rechte nur Overview und Profile sieht, folgt aus den Routenrechten im Code (die Profil-Route hat kein Recht, die übrigen Einstellungsrouten haben eines); mit einem zweiten Benutzer nicht geprüft, weil das Anlegen ein Schreibvorgang wäre. -->
 
 ## Menü bedienen
 

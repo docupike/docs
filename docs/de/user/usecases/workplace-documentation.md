@@ -8,8 +8,6 @@ lang: de
 
 In diesem Anwendungsfall legen wir ein Gebäude an, ordnen ihm Räume zu und dokumentieren den Arbeitsplatz eines Mitarbeiters vollständig: die Person, den Arbeitsplatz, den Client mit seinen technischen Daten, einen Monitor und eine Dockingstation in einer eigenen Klasse.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 überarbeitet und geprüft auf der Doku-Instanz mit ihren Musterdaten (Gebäude Hauptverwaltung Hamburg, Client PC-GF-001, Person Anna Müller, Arbeitsplatz WP-EK-01). Neue Screenshots entstanden rein lesend: Dialoge wurden geöffnet und mit Cancel geschlossen, nichts wurde gespeichert. Bilder, die gespeicherte Daten oder eine hochgeladene Datei brauchen (Massenbearbeitung, CSV-Import, Liste Purpose, Invoices, Accounting und Display eines Monitors; die Muster-Monitore haben keine Display-Daten), ließen sich nicht nachstellen und zeigen weiter die Vorgängerversion (Produktname „docupike“); sie sind im Text gekennzeichnet. -->
-
 ## Schritt 1: Gebäude und Räume anlegen
 
 Damit Sie Geräte, Verträge, Personen und andere Assets später Gebäuden und Räumen zuordnen können, legen Sie zuerst die Gebäude und Räume an.
@@ -166,8 +164,6 @@ Unter **Inventar > Standorte** sehen Sie dieselben Objekte, wenn Sie den Raum w�
     In der Standardkonfiguration ist **Arbeitsplatz** keine Standortklasse: Ein Arbeitsplatz lässt sich in einem Raum platzieren, Geräte lassen sich aber nicht _in_ einem Arbeitsplatz platzieren.
     Um Client, Monitor und Dockingstation über die Kategorie **Standort** dem Arbeitsplatz zuzuordnen, setzt ein Administrator zuerst **Standortklasse** der Klasse Workplace auf **Wird als Standort verwendet** (**Einstellungen > CMDB-Konfiguration > Klassen > Arbeitsplatz**), siehe [Standorte](locations.md#eine-andere-klasse-als-standort-verwenden).
     Ohne diese Einstellung platzieren Sie die Geräte im Raum und verknüpfen die Person in der Kategorie **Kontakte** jedes Geräts.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Auf der 4.0-Instanz hat die Klasse Workplace Location Class „Disable“ und nur die Kategorien General und Location; der bisherige Text (Geräte im Arbeitsplatz platziert, Kategorie „Location (linked objects)“ des Arbeitsplatzes) funktioniert daher nicht ohne Änderung der Klasse. Bitte entscheiden, ob Workplace standardmäßig eine Standortklasse sein soll. -->
 
 ### Arbeitsplatzgeräte anlegen
 

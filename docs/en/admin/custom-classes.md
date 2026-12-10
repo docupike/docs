@@ -1,7 +1,5 @@
 # Create custom classes
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten from the code of `4.0.0-rc.5` (`js/src/modules/CmdbConfiguration`, `routes/settings/cmdb.yaml`, `AdvancedSecurityBundle/config/default/rights.yaml`) and the documentation instance (4.0.0-rc.4, 2026-12-10). The documentation instance has no custom class, so the fields Title and Icon of a custom class are described from `ClassificationForm.js` only. Dialogs were opened and closed with Cancel; nothing was saved. Correction: the right "Manage Classes" belongs to the CMDB rights, not to the Administration rights. -->
-
 The classes shipped with i-doit up cover most IT documentation needs.
 When the standard model is missing a concept, an administrator can define a **custom class**: a new object type with its own icon, its own categories, and its own collection memberships.
 This page describes how to create a class and which settings a class has.
@@ -40,8 +38,6 @@ Select a class in the list to see its details.
 The tab **Details** contains the settings of the class, the tab **Statistics** shows how many objects use it.
 
 ![The class Server in the settings. The list on the left shows the classes with their icon and the number of categories; Server is selected. The details show the button Delete, the tabs Details and Statistics, the fields Location Class ("Disable") and Collections ("Hardware"), the section "Table columns" with the buttons Edit and Reset default and a preview table, and the list "Containing categories (19)" with the button Add category. The preview table is covered by a loading indicator.](../img/admin/cmdb-classes.png)
-
-<!-- REVIEW (`cpm358`, 2026-12-10): retake the screenshot: its preview table is covered by a loading indicator (see the findings). -->
 
 | Field | Description |
 |---|---|
@@ -102,8 +98,6 @@ The category is removed from this class immediately, the category itself is not 
 The category **General** cannot be removed this way.
 
 You can also assign a category to classes in the [Category Builder](category-builder.md#category-settings), field **Classes**.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): whether the values of a category stay in the objects when the category is removed from their class, and reappear when it is added again, was not checked (needs a save). -->
 
 ## Statistics
 

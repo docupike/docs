@@ -16,8 +16,6 @@ Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Administration > Lizenzen**.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Die beiden Screenshots unten stammen von der Doku-Instanz mit Lizenz-Attrappe (4.0.0-rc.4, englische Oberfläche). Der Lizenzname ist unkenntlich gemacht, und jedes Limit zeigt „–/∞“, weil die Attrappe keine Nutzung meldet. Beide Screenshots vor der Veröffentlichung mit einer echten Lizenz neu aufnehmen. -->
-
 ![Die Seite Licenses in den Einstellungen von i-doit up. Neben der Überschrift „Licenses“ stehen die Buttons „Open shop“, „Refresh now“ und „Push usage now“. Der Abschnitt „Licenses“ listet eine Lizenz mit „Active from“ und „Active to“ (open-ended); ihr Name ist unkenntlich gemacht. Darunter folgen der Abschnitt „Purchased products“ mit dem Text „No products purchased under this subscription yet.“ und der Abschnitt „Metrics“ mit einem Suchfeld und den Spalten „Metric“ und „Status“.](../img/admin/licenses.png)
 
 Die Seite enthält die folgenden Abschnitte:
@@ -77,8 +75,6 @@ Die folgende Tabelle erklärt jede Metrik von i-doit up: ihren Schlüssel, den N
 | `white-labeling` | Whitelabeling | Funktion | Die Seite [Whitelabeling](whitelabeling.md). |
 
 Metriken von Add-ons erscheinen unter **Weitere Metriken**.
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Tabelle aus dem Code von 4.0.0-rc.5 abgeleitet (`IdoitGroupLicenseBundle/Usage/UsageChecker/*.php`, `IdoitGroupLicenseBundle/README.md`, `AnalyticsBundle/MetricType/LicensedType.php`). Ob `csv` auch den CSV-Export abdeckt, ist im Code nicht erkennbar (nur der Import-Button prüft `i-doit:csv`, `pages/Import/components/Trigger.js:46`). -->
 
 ## Weiterführende Informationen
 

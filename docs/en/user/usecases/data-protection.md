@@ -7,8 +7,6 @@ lang: en
 
 # :bootstrap-data-protection: Data protection use case
 
-<!-- REVIEW (`cpm358`, 2026-12-10): checked against the code of addon-gdpr v1.2.0-rc.0 (manifest `public/addon.json`, `frontend/src/pages/*`): menu, collection, classes, categories, attributes, and buttons. Images follow when the add-on is installed on the documentation instance. -->
-
 This use case walks through the [Data protection](../gdpr.md) add-on with two examples: a newsletter as a processing activity and a building insurance as a measure.
 
 The **Data protection** add-on can be found in the main menu at **Inventory > Data protection**.

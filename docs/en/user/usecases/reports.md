@@ -11,8 +11,6 @@ It stores a filter (which objects) and a list of columns (which attributes), so 
 This use case builds such a report step by step with the sample data of a municipal utility.
 The reference for all fields is [Report Manager](../reporting.md) and [Report Manager overview](../reporting/report-manager.md).
 
-<!-- REVIEW (`cpm358`, 2026-12-10): rewritten for i-doit up 4.0 from the code of 4.0.0-rc.5 (`js/src/modules/Reports`, routes `ReportBundle/config/routes/spa.yaml` and `v2.yaml`, translations `modules.reports.*`) and checked on the documentation instance (4.0.0-rc.4). The report was built in the editor but not saved: the documentation instance must not be changed (no write request recorded). -->
-
 ## Requirements
 
 - The right **Manage reports** (**Settings > User management > Rights > Reports**).
@@ -94,8 +92,6 @@ The preview only shows a few rows; the full result is available after saving.
 
 [![A saved report with the details and the result table](../../img/screenshots/user/usecases/reports/report-view.png)](../../img/screenshots/user/usecases/reports/report-view.png)
 
-<!-- REVIEW (`cpm358`, 2026-12-10): report-view.png shows the version before 4.0 (October 2025, example "Contracts ending 2025"); retaking it needs a saved report, which is not possible on the read-only documentation instance. Share menu entries from DataExportBundle translations (data-export.share.csv.*), not opened on the instance. -->
-
 ## More examples with the sample data
 
 | Question | Filter | Columns |
@@ -103,8 +99,6 @@ The preview only shows a few rows; the full result is available after saving.
 | Which clients belong to whom? | **Class (General)** in list **Client** | **Contacts → Name**, **Model → Model** |
 | What is in a building? | **Location (Location)** with the building or floor | **General → Class**, **Location → Location** |
 | Which devices have their warranty ending? | **Class (General)** in list of the device classes, plus a date filter on the warranty end | **Warranty** attributes, **Model → Vendor** |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): The three additional examples were not built on the instance; attribute names were taken from the attribute dialog of the report editor (categories Contacts, Location, Model, Warranty). Operators for location and date filters not checked. -->
 
 ## Further readings
 

@@ -4,8 +4,6 @@ With **New object** you add objects to your CMDB.
 One dialog creates a single object or up to 100 objects of the same class at once, numbered automatically if you like.
 This page explains the fields of the dialog, the numbering, and what happens after saving.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): revised for i-doit up 4.0 from the code of `4.0.0-rc.5` (`modules/ObjectCreation`: `CreateButton.js`, `CreateObjectDialog.js`, `ObjectsCreationStrategies.js`, `AffixOptions.js`, `constants/validation.js`, `objectCreation.sagas.js`; `library/permissions.js` `checkCanCreate`) and checked on the documentation instance (4.0.0-rc.4, 2026-12-10). The dialog was only opened and closed with Cancel; saving was not tested on the instance. -->
-
 ## Requirements
 
 You need the permission to create objects of the class: a permission with the scope **Object lifecycle** and the operation **Create**, for the class or for all classes.

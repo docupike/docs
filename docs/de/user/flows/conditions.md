@@ -1,7 +1,5 @@
 # Bedingungen
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Geprüft auf der Doku-Instanz mit einem Beispiel-Flow (10.12.2026): Eine nicht erfüllte zeitbasierte Bedingung deaktiviert den Button, der Tooltip lautet in der englischen Oberfläche "Time based condition is not met to run this flow.". Nicht geprüft: das Ausblenden bei Benutzer / Benutzergruppe, der objektbasierte Fall und der deutsche Tooltip-Text. -->
-
 Bedingungen schränken ein, wann ein Flow läuft.
 Sie sind optional.
 Diese Seite beschreibt die drei Bedingungstypen und wie Bedingungen Buttons an Objekten beeinflussen.

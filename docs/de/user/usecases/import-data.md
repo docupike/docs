@@ -9,8 +9,6 @@ lang: de
 Um vorhandene Daten in i-doit up zu übernehmen, zum Beispiel aus einer Tabellenkalkulation, einem Inventarisierungswerkzeug oder einer anderen CMDB, verwenden Sie den **CSV-Import**.
 Der Import legt neue Objekte einer Klasse an oder aktualisiert vorhandene Objekte und füllt die Attribute, die Sie den Spalten der Datei zuordnen.
 
-<!-- REVIEW (`cpm358`, 2026-12-10): für i-doit up 4.0 geprüft gegen den Code von `4.0.0-rc.5` (`app/js/src/pages/Import`, Übersetzungen `import.*` in `src/Bundles/ImportBundle/Resources/translations/messages.en.json`) und auf der Doku-Instanz. Nur Schritt 1 konnte fotografiert werden: Schon das Hochladen einer Datei legt sie auf dem Server ab, deshalb wurden die Schritte nach dem Upload nicht nachgestellt. Die Bilder der Schritte 2 bis 6 zeigen die Vorgängerversion (Produktname „docupike“); die Feldbezeichnungen im Text stammen aus dem 4.0-Code. -->
-
 ## Voraussetzungen
 
 | Voraussetzung | Details |
@@ -20,8 +18,6 @@ Der Import legt neue Objekte einer Klasse an oder aktualisiert vorhandene Objekt
 | Anzahl der Zeilen | Die Zahl der Zeilen je Datei ist begrenzt. Hat die Datei mehr Zeilen als erlaubt, schlägt der Upload mit _Hochladen fehlgeschlagen: Die ausgewählte Datei enthält zu viele Zeilen_ fehl. |
 | Eine Klasse pro Datei | Alle Zeilen einer Datei werden in dieselbe Klasse importiert. Teilen Sie gemischte Daten in eine Datei pro Klasse auf. |
 | Rechte | **Einstellungen > Rechte > Importieren**: **Importieren** (Import öffnen) und **Verarbeiten** (Import ausführen). Außerdem brauchen Sie die Berechtigung, Objekte der Zielklasse anzulegen oder zu bearbeiten, siehe [Rechtezuweisung](rights-assignment.md). |
-
-<!-- REVIEW (`cpm358`, 2026-12-10): Die genaue Bedeutung der beiden Rechte Import und Process wurde im Code nicht geprüft. -->
 
 !!! tip "Datei vorbereiten"
     - Ein Objekt pro Zeile, ein Attribut pro Spalte.

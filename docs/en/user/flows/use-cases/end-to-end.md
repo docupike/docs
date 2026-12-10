@@ -7,8 +7,6 @@ render_macros: false
 
 # End-to-end example
 
-<!-- REVIEW (`cpm358`, 2026-12-10): Walked through on the documentation instance with the sample flow "Stadtwerke Musterstadt – Wartungshinweis Server" (2026-12-10): steps 1 to 6 and both screenshots. Not checked: the live run in step 6, because the flow user "Flows" has no rights on objects on the instance. -->
-
 This chapter walks through a complete flow, from creation through a test run to activation.
 
 **Scenario:** the IT department of Stadtwerke Musterstadt announces maintenance windows for its servers.

@@ -22,7 +22,7 @@ Bevor Sie nach Tag löschen, beachten Sie:
 
 ## Das JDisc-Widget
 
-Öffnen Sie auf der Objektseite **Widgets** und klappen Sie **JDisc** auf, siehe [Objektdetailseite](../../user/basics/object-details.md#rechter-bereich-widgets).
+Öffnen Sie auf der Objektseite **Widgets** und klappen Sie **JDisc** auf, siehe [Objektdetailseite](../../user/basics/object-details.md#widget-bereich).
 Das Widget zeigt:
 
 -   **Von JDisc verwaltet** oder **Nicht mit JDisc verknüpft** im Kopf, auch solange das Widget zugeklappt ist.
