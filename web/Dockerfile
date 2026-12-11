@@ -3,7 +3,7 @@ LABEL org.opencontainers.image.vendor="i-doit GmbH"
 LABEL org.opencontainers.image.version="0.0.0-dev"
 LABEL org.opencontainers.image.title="docs web"
 LABEL org.opencontainers.image.description="Web server for pre-generated static site"
-LABEL org.opencontainers.image.documentation="https://docs.docupike.com/"
+LABEL org.opencontainers.image.documentation="https://docs.up.i-doit.com/"
 COPY default.conf /etc/nginx/conf.d/
 COPY nginx.conf /etc/nginx/
 RUN nginx -t && \
