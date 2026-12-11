@@ -24,12 +24,12 @@ Wenn Sie das Dokument ändern, zeigt die Kopfzeile **nicht gespeichert**.
     Wenn es nicht gespeicherte Änderungen gibt, fragt DMS **Es gibt nicht gespeicherte Änderungen. Verwerfen?**
 
 Jedes Speichern erzeugt eine neue Version des Dokuments, siehe [Versionsverlauf](files.md#versionsverlauf).
-War das Dokument im Status **Freigegeben**, wechselt der Status zurück auf **Entwurf**.
+War das Dokument im Status **Freigegeben**, zeigt es nach dem Speichern keinen Status mehr an.
 
 ## Gesperrte Dokumente im Editor
 
 Während eine Freigabe läuft, ist das Dokument gesperrt.
-Der Editor zeigt das Dokument schreibgeschützt an, mit einem Hinweis, der die Sperre erklärt.
+Der Editor zeigt das Dokument schreibgeschützt im Ansichtsmodus an, mit einem Hinweis, der die Sperre erklärt.
 Sie können das Dokument wieder bearbeiten, wenn die Freigabe erteilt, abgelehnt oder abgebrochen wurde.
 Siehe [Freigaben](approvals.md#gesperrte-dokumente).
 

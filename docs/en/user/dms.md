@@ -85,7 +85,9 @@ If you may write in the current folder, it also offers **Upload**, **Link**, and
 
 -   To assign existing documents, click **Assign documents**.
     The dialog **Documents for this object** opens.
+    It lists the documents of all folders in one list and shows the folder of each document.
     Select the documents and click **Save**, or click **Close** to cancel.
+    i-doit up confirms with **Saved**.
 
     ![The dialog "Documents for this object" with the list of documents and the buttons "Close" and "Save".](../img/user/dms/up-assign-documents-dialog.png)
 

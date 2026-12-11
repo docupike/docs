@@ -24,12 +24,12 @@ When you change the document, the header shows **unsaved**.
     If you have unsaved changes, DMS asks **You have unsaved changes. Discard them?**
 
 Every save creates a new version of the document, see [Version history](files.md#version-history).
-If the document was **Approved**, its status changes back to **Draft**.
+If the document was **Approved**, it no longer shows a status after you save it.
 
 ## Locked documents in the editor
 
 While an approval is running, the document is locked.
-The editor shows the document read-only, with a banner that explains the lock.
+The editor shows the document in **View mode**, with the banner **This document is locked while an approval workflow is in progress. The editor is read-only until the approval is approved, rejected, or cancelled.**
 You can edit the document again when the approval has been approved, rejected, or canceled.
 See [Approvals](approvals.md#locked-documents).
 

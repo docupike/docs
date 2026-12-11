@@ -84,7 +84,9 @@ Wenn Sie im aktuellen Ordner schreiben dürfen, bietet sie zusätzlich **Hochlad
 
 -   Um vorhandene Dokumente zuzuordnen, klicken Sie auf **Dokumente zuordnen**.
     Der Dialog **Dokumente zu diesem Objekt** öffnet sich.
+    Er führt die Dokumente aller Ordner in einer Liste und zeigt zu jedem Dokument seinen Ordner.
     Wählen Sie die Dokumente aus und klicken Sie auf **Speichern** oder zum Abbrechen auf **Schließen**.
+    i-doit up bestätigt das Speichern mit einer Meldung.
 
     ![Der Dialog "Dokumente zu diesem Objekt" mit der Liste der Dokumente und den Schaltflächen "Schließen" und "Speichern".](../img/user/dms/up-assign-documents-dialog.png)
 
