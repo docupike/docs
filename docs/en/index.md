@@ -14,7 +14,7 @@ It starts with what is new in the current release, then shows where to begin and
 - **Whitelabeling** adapts the logo, the login page, and the feedback link in the user menu to your brand, see [Whitelabeling](admin/whitelabeling.md).
 - **Drag and drop for locations** moves objects in the location tree with the mouse, after a confirmation, see [Locations](user/basics/locations.md#move-objects-by-drag-and-drop).
 - **Widgets per user**: each user chooses which widgets appear on the object page and in which order, see [Object details page](user/basics/object-details.md#widgets).
-- **CMDB Explorer add-on**: the new add-on shows an object and its relations as an interactive graph, see [CMDB Explorer](user/cmdb-explorer.md).
+- **CMDB Explorer add-on (beta)**: the new add-on shows an object and its relations as an interactive graph, see [CMDB Explorer](user/cmdb-explorer.md).
 - **DMS add-on**: the new add-on brings the document management system DMS into i-doit up, so you store, share, and approve documents and assign them to objects, see [DMS add-on](user/dms.md).
 - **Documents Creator add-on**: the new add-on creates PDF documents from your CMDB data, reuses them as templates, and sends them by e-mail on a schedule, see [Documents Creator](user/documents-creator.md).
 - **Flows add-on**: the new add-on automates repetitive tasks: a flow reacts to a trigger, such as a button on an object, a schedule, or a change in the CMDB, and runs actions, see [Flows](user/flows.md).
