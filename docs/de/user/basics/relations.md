@@ -79,6 +79,10 @@ Mit **Löschen** neben den Filtern entfernen Sie alle Filter.
 Hat das Objekt keine Beziehungen, zeigt die Seite _Keine Beziehungen für dieses Objekt._
 Passt keine Beziehung zu den Filtern, zeigt sie _Keine Beziehungen entsprechen den gewählten Filtern._
 
+Dürfen Sie das Zielobjekt nicht lesen, zeigt die Spalte **Ziel** statt des Titels ein Verbotssymbol und **Keine Berechtigung**.
+Ein Knopf zum Öffnen des Objekts fehlt dann.
+Typ, Richtung und Herkunft der Beziehung bleiben sichtbar.
+
 ## Beziehung anlegen
 
 1. Öffnen Sie wie oben beschrieben die Seite **Beziehungen** des Objekts.
@@ -125,6 +129,10 @@ Siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
 
 Benutzer ohne **Beziehungen verwalten** sehen die Seite **Beziehungen** eines Objekts weiterhin.
 Der Button **Neue Beziehung** und die Löschen-Knöpfe werden ihnen nicht angezeigt.
+
+Der Zugriff auf die Beziehungseinträge von Objekten wird über Berechtigungen gesteuert.
+Wählen Sie dazu im Dialog **Neue Berechtigung erstellen** im Feld **Kategorie** die Kategorie **Beziehungen**.
+Siehe [Berechtigungen](../../admin/permissions.md).
 
 ## Objekte nach Beziehungen filtern
 

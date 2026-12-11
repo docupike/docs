@@ -68,6 +68,8 @@ Ohne Klasse gilt die Berechtigung für alle Klassen.
 4. Wählen Sie den **Bereich** und, falls der Bereich es verlangt, die Klasse, das Objekt oder den Standort.
 5. Prüfen Sie den **Mandanten**, siehe [Mandanten](#mandanten).
 6. Beschränken Sie unter **1. Berechtigung** die Berechtigung optional auf eine **Kategorie** und auf **Attribute** und wählen Sie unter **Berechtigung** die Aktionen.
+    Das Feld **Kategorie** wird erst aktiv, wenn ein Bereich gewählt ist.
+    Die Liste enthält auch die Kategorie **Beziehungen**, siehe [Beziehungen](../user/basics/relations.md#rechte).
 7. Um im selben Schritt weitere Kombinationen zu vergeben, klicken Sie auf **Hinzufügen** (**Zusätzliche Berechtigung hinzufügen**); jeder Block wird nummeriert (**2. Berechtigung**, …).
 8. Klicken Sie auf **Speichern**.
 

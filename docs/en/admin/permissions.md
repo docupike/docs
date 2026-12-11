@@ -68,6 +68,8 @@ Without a class, the permission applies to all classes.
 4. Select the **Scope** and, if the scope requires it, the class, object, or location.
 5. Check the **Tenant**, see [Tenants](#tenants).
 6. Under **1. Permission**, optionally limit the permission to a **Category** and to **Attribute**s, and select the actions under **Permission**.
+    The field **Category** becomes active only after a scope is selected.
+    The list also contains the category **Relations**, see [Relations](../user/basics/relations.md#rights).
 7. To grant further combinations in the same step, click **Add** (**Add additional permission**); each block is numbered (**2. Permission**, …).
 8. Click **Save**.
 

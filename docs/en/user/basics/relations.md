@@ -78,6 +78,10 @@ Click **Clear** to remove all filters.
 If the object has no relations, the page shows _No relations for this object._
 If no relation matches the filters, it shows _No relations match the selected filters._
 
+If you are not permitted to read the target object, the **Target** column shows a prohibition icon and **No permission** instead of the title.
+There is no button to open the object.
+Type, direction, and origin of the relation remain visible.
+
 ## Create a relation
 
 1. Open the **Relations** page of the object as described above.
@@ -124,6 +128,10 @@ See [Rights and permissions](../../admin/rights-and-permissions.md).
 
 Users without **Manage relations** can still view the **Relations** page of an object.
 For them, the button **New relation** and the delete buttons are not shown.
+
+Access to the relation entries of objects is controlled by permissions.
+In the dialog **Create new permission**, select the category **Relations** in the field **Category**.
+See [Permissions](../../admin/permissions.md).
 
 ## Filter objects by relation
 
