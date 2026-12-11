@@ -37,7 +37,8 @@ The add-on brings one right of its own: **Access DMS**.
 You find it under **Settings > User management > Rights** in the section **Add-on rights**, in the entry of the DMS add-on.
 
 -   Users without this right do not see the menu item **DMS**, the widget **Documents**, or the Island **Documents**.
--   The administrator role holds the right **Access DMS** automatically.
+-   The administrator role does not get the right **Access DMS** automatically.
+    After installing the add-on, grant it to the administrator role first.
 -   Grant the right to all other users, groups, or roles that work with documents, see [Rights and permissions](rights-and-permissions.md).
 
 ## Sign-in and roles

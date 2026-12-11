@@ -45,6 +45,9 @@ Die Änderung ist ohne Neuladen der Seite sichtbar.
 Add-ons steuern den Zugriff auf ihre Funktionen mit dem normalen Rechtesystem.
 Nach der Installation erscheinen die Rechte eines Add-ons auf der Seite **Rechte** in der Gruppe **Add-on-Rechte**, mit einem Eintrag je Add-on, zum Beispiel **DMS Add-on** mit dem Recht **Access DMS**, **Flows** mit **Manage Flows** und **Select Flow Operator** oder **suite plus Add-on** mit **Manage settings**.
 Vergeben Sie sie an Benutzer, Gruppen oder Rollen wie andere Rechte.
+Manche Add-ons vergeben ihre Rechte nicht automatisch an die Administratorrolle, zum Beispiel DMS, MCP und Time Machine.
+Vergeben Sie die Rechte eines solchen Add-ons nach der Installation auch an die Administratorrolle.
+Bis dahin bleiben seine Menüpunkte, Seiten oder Widgets auch für Administratoren verborgen oder lassen sich nicht öffnen.
 Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 ## Verfügbare Add-ons

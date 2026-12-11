@@ -37,7 +37,8 @@ Das Add-on bringt ein eigenes Recht mit: **Access DMS**.
 Sie finden es unter **Einstellungen > Benutzerverwaltung > Rechte** im Bereich **Add-on-Rechte**, im Eintrag des DMS-Add-ons.
 
 -   Benutzer ohne dieses Recht sehen weder den Menüpunkt **DMS** noch das Widget **Dokumente** oder die Insel **Dokumente**.
--   Die Administratorrolle hat das Recht **Access DMS** automatisch.
+-   Die Administratorrolle erhält das Recht **Access DMS** nicht automatisch.
+    Vergeben Sie es nach der Installation des Add-ons zuerst an die Administratorrolle.
 -   Vergeben Sie das Recht an alle weiteren Benutzer, Gruppen oder Rollen, die mit Dokumenten arbeiten, siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 ## Anmeldung und Rollen
