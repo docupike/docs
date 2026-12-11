@@ -40,7 +40,7 @@ anlegen.
 werden.
 
 - Wählen Sie den Auslöser **Objektereignis** und das Ereignis **Erstellt** (weitere: aktualisiert, gelöscht, archiviert, wiederhergestellt).
-  Objekte, die ein Import oder die API erstellt, starten den Flow nicht.
+    Objekte, die ein Import oder die API erstellt, starten den Flow nicht.
 - Legen Sie unter **Ereignis hinzufügen zu** den Geltungsbereich fest: alle Objekte, ausgewählte Objekttypen oder ausgewählte Objekte (Letzteres nicht bei **Erstellt**).
 
 [![Der Objektereignis-Auslöser mit Ereignistyp und Objektumfang](../../../img/screenshots/flows/trigger-object.png)](../../../img/screenshots/flows/trigger-object.png)

@@ -34,7 +34,7 @@ The tree always starts with **All networks**.
 Below it you see sections and networks:
 
 - A **network** appears in the tree as soon as it has a [network definition](ip-networking.md#network-definition).
-    Networks that lie inside another network appear below it as subnetworks.
+    Networks inside another network appear below it as subnetworks.
 - A **section** is a folder for networks, for example per site or per purpose.
     Every network belongs to exactly one section; the default is **All networks**.
 
@@ -102,7 +102,7 @@ Use **Hide** and **Show** to collapse and expand the panel.
 3. Click **Save**.
 
 The notification *Network created* offers **Show** to open the new network.
-i-doit up places the network in the tree by its address range: if it lies inside another network of the section, it becomes its subnetwork, and the attribute **Supernet** is set automatically.
+i-doit up places the network in the tree by its address range: if it is inside another network of the section, it becomes its subnetwork, and the attribute **Supernet** is set automatically.
 When you start from a networks table, **Section** and **Version** are preset from where you started.
 On a page with the button **New network +**, the key `n` opens the same dialog.
 

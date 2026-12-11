@@ -17,7 +17,7 @@ It contains:
 | Tenant list | Every tenant assigned to your user account, sorted by name. The active tenant has a check mark. Your default tenant is marked **Default**. The number on the right is the number of objects in the tenant. |
 | **Tenants settings** | Opens **Settings > Administration > Tenants**. Shown only if you have the right **Tenants > Manage**. See [Tenants](../../admin/tenants.md). |
 
-The menu is shown even if you are assigned to only one tenant; it then lists just this tenant.
+The menu is shown even if you are assigned to only one tenant; it then lists only this tenant.
 
 ## Switch tenant
 

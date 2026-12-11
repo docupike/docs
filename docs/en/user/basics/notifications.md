@@ -36,7 +36,7 @@ A notification has:
 | Objects deleted in the Finder or the location view | for example *2 objects were deleted* | — | — |
 | Networks archived, deleted, or restored on the Networks page | for example *Clients 10.0.20.0/24 was archived* (one network) or *2 objects were archived* | for archive and restore: *See your archived entries by setting the filter for attribute "state".* | — |
 
-**Filter** sets a temporary filter *Recent* in the Finder that shows only the objects you just created.
+**Filter** sets a temporary filter *Recent* in the Finder that shows only the objects you created recently.
 **Open** opens the details page of the object.
 **Show** sets a filter on the state, so that the table shows the archived or restored objects.
 See [Create an object](create-object.md) and [Bulk actions](../finder/bulk-actions.md).

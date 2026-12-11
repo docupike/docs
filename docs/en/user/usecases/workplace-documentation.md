@@ -180,10 +180,10 @@ In addition to the name, you can assign tags or add a description.
 **Customize visible fields**
 
 With the gear icon next to the category name, you open the dialog **Edit attributes** and choose which attributes are shown in the category.
-Tick or untick the attributes and click **Confirm**.
+Select or clear the attributes and click **Confirm**.
 This way the view can be limited to the necessary minimum.
 
-![The dialog "Edit attributes" of the category General with a search field, the ticked Attributes (6) Name, System ID, Lifecycle stage, Purpose, Tags, and Description, and the unticked Hidden Attributes (8) Object ID, Documentation state, Class, Created by, Created, Changed by, Last change, and Tenant. At the bottom Confirm and Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image022.png)
+![The dialog "Edit attributes" of the category General with a search field, the ticked Attributes (6) Name, System ID, Lifecycle stage, Purpose, Tags, and Description, and the cleared Hidden Attributes (8) Object ID, Documentation state, Class, Created by, Created, Changed by, Last change, and Tenant. At the bottom Confirm and Cancel.](../../img/screenshots/create-buildings-rooms-and-workplaces/image022.png)
 
 Attributes that are not shown are collected below the visible ones (_… more attributes_, **Show**).
 For example, you can show the attributes **Object ID**, **Created by**, and **Changed by**:

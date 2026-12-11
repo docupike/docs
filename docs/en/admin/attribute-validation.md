@@ -7,7 +7,7 @@ lang: en
 # Attribute validation
 
 A CMDB is only useful if its data has a known quality.
-Validations make sure that values entered in an attribute follow your rules, for example a naming scheme for host names, a mandatory contract number, or a date that must not lie in the past.
+Validations make sure that values entered in an attribute follow your rules, for example a naming scheme for host names, a mandatory contract number, or a date that must not be in the past.
 Ideally, these rules come from your Configuration Management Plan (CMP).
 
 This page describes which validations exist, for which attribute types, and how they behave.

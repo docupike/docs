@@ -32,7 +32,7 @@ By following these best practices and creating comprehensive IT documentation, y
 
 Before you start in your IT documentation project there are several aspects you have to consider, one of them is a naming convention for all assets that should be part of your IT documentation. A clear standard will help you not only in the documentation process it will also support yourself when you try to find or identify an asset. And it is urgently needed when you start to inventory all your assets.
 
-Naming conventions are an important aspect of managing IT assets, as they help to ensure that all devices and resources are clearly identifiable and properly organized. A well-defined naming convention can also improve communication within a team and facilitate the tracking and management of assets.
+Naming conventions are an important aspect of managing IT assets, as they help to ensure that all devices and resources are uniquely identifiable and properly organized. A well-defined naming convention can also improve communication within a team and facilitate the tracking and management of assets.
 
 There are several factors to consider when developing a naming convention for IT assets, including the type of asset, the purpose of the asset, and the size and structure of the organization. Here are some general guidelines to follow when creating a naming convention for IT assets:
 

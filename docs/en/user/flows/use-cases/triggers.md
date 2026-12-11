@@ -38,7 +38,7 @@ single click.
 **Scenario:** whenever an object is created anywhere, an external compliance system should be notified.
 
 - Choose the **Object event** trigger and select the **Created** event (others: updated, deleted, archived, restored).
-  Objects created by an import or through the API do not start the flow.
+    Objects created by an import or through the API do not start the flow.
 - Under **Add event to**, set the scope: all objects, selected object classes, or selected objects (the last option is not offered for **Created**).
 
 [![The Object event trigger with event type and object scope](../../../img/screenshots/flows/trigger-object.png)](../../../img/screenshots/flows/trigger-object.png)

@@ -123,7 +123,7 @@ The gear icon **Configure attributes** next to the category name opens the dialo
 ![The dialog "Edit attributes" with a search field, the checked attributes Name, System ID, Lifecycle stage, Purpose, Tags, and Description under "Attributes (6)", the unchecked attributes Object ID, Documentation state, Class, Created by, Created, Changed by, Last change, and Tenant under "Hidden Attributes (8)", and the buttons Confirm and Cancel.](../../img/user/basics/object-details-edit-attributes.png)
 
 1. Click the gear icon next to the category name.
-2. Tick the attributes you want to see in the form; untick the ones you want to move behind **Show**.
+2. Tick the attributes you want to see in the form; clear the ones you want to move behind **Show**.
 3. Click **Confirm**.
 
 i-doit up saves the choice for your user account, for this category in all objects of the same class.
@@ -155,7 +155,7 @@ You decide which categories the sidebar shows:
 ![The dialog "Edit categories" with a search field and the list "Categories (19)", in which every category of the server is checked, for example Access, Accounting, Assigned licenses, Contacts, CPU, and General, and the buttons Confirm and Cancel.](../../img/user/basics/object-details-edit-categories.png)
 
 1. Click the gear icon **Edit categories** next to **Overview** in the sidebar.
-2. Untick the categories you do not need. Use the search field to find a category quickly.
+2. Clear the categories you do not need. Use the search field to find a category quickly.
 3. Click **Confirm**.
 
 i-doit up saves the choice for your user account and applies it to all objects of the same class.

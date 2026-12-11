@@ -33,7 +33,7 @@ The heading of the class list shows the name of the collection.
 If you never use some collections, hide them from the selector:
 
 1. Open the collection selector and click **Configure**.
-2. In **Collection view settings**, untick the collections you do not need.
+2. In **Collection view settings**, clear the collections you do not need.
     Use the search field to find a collection.
 3. Click **Save**.
 

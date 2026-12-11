@@ -40,8 +40,8 @@ All settings below are saved for your user account and apply to all objects of t
 
 | What | Where | How |
 |---|---|---|
-| Categories in the sidebar | Gear icon **Edit categories** next to **Overview** | Untick categories, **Confirm**. See [Show and hide categories](object-details.md#show-and-hide-categories). |
-| Attributes in a single-value category | Gear icon **Configure attributes** next to the category name | Untick attributes to move them behind **Show**, **Confirm**. See [Choose which attributes are shown](object-details.md#choose-which-attributes-are-shown). |
+| Categories in the sidebar | Gear icon **Edit categories** next to **Overview** | Clear categories, **Confirm**. See [Show and hide categories](object-details.md#show-and-hide-categories). |
+| Attributes in a single-value category | Gear icon **Configure attributes** next to the category name | Clear attributes to move them behind **Show**, **Confirm**. See [Choose which attributes are shown](object-details.md#choose-which-attributes-are-shown). |
 | Columns of a multi-value category | **Columns** above the table | See [Preset configuration](../finder/preset-configuration.md). |
 | Favorite attributes | Star next to the attribute | See [Favorites](favorites.md#favorite-attributes). |
 | Columns in the Finder | Column preset of the Finder | See [Preset configuration](../finder/preset-configuration.md). |

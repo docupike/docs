@@ -12,7 +12,7 @@ This page describes them.
 | Area | Content |
 |---|---|
 | **Header** | Back arrow, title _Edit {category} of {objects}_, **Save**, **Save and close** |
-| **Objects** | The selected objects with checkboxes and **Select all**. Untick objects to leave them out of the table. |
+| **Objects** | The selected objects with checkboxes and **Select all**. Clear objects to leave them out of the table. |
 | **Categories** | The categories of the class. Click a category to edit it. |
 | **Table** | One row per object, one column per attribute of the category. Edit the values directly in the cells. |
 
