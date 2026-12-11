@@ -36,6 +36,8 @@ Die Zurück-Schaltfläche Ihres Browsers führt zum vorherigen Startobjekt.
 1. Suchen Sie das Objekt: nach Klasse blättern, suchen oder filtern, wie überall in i-doit up.
 2. Wählen Sie das Objekt aus und klicken Sie auf **Show relations**.
 
+![Der Objektbrowser "Select a starting object" mit dem Suchfeld, den Klassen mit der Zahl ihrer Objekte links, der Liste aller Objekte mit einem Optionsfeld je Zeile und der Schaltfläche "Show relations".](../img/user/cmdb-explorer-start.png)
+
 Ein Startobjekt ist Pflicht.
 Haben Sie den Objektbrowser geschlossen, öffnet **Select object** ihn erneut.
 Um später bei einem anderen Objekt zu beginnen, klicken Sie in der Werkzeugleiste des Explorers auf **Startobjekt…**.
@@ -51,6 +53,8 @@ Links stehen die Einstellungen, rechts die Vorschau:
 | **Ebenen** | Wie weit Beziehungen verfolgt werden: 1 bis 4 Ebenen oder **Alle**. Jede Option zeigt, wie viele Objekte sie lädt, zum Beispiel _2 Ebene — 10 Objekte_. Vorausgewählt ist Ebene 1. |
 | **Klasse** | Ein Kontrollkästchen je Klasse der gewählten Ebenen, mit der Zahl der Objekte. |
 | **Beziehung** | Ein Kontrollkästchen je Beziehungstyp, mit der Zahl der Objekte. |
+
+![Der Dialog "Choose what to load" für das Startobjekt "SW-DIST-01" mit der gewählten Ebene, der Zahl der Objekte je Ebene, den Klassen und den Beziehungstypen mit Kontrollkästchen.](../img/user/cmdb-explorer-choose-what-to-load.png)
 
 - Wählen Sie eine Klasse oder einen Beziehungstyp ab, fallen ihre Objekte weg und auch jedes Objekt, das nur über sie erreichbar ist.
     Ist Objekt B zum Beispiel nur über eine Beziehung _Standort_ mit dem Startobjekt verbunden, fällt B weg, wenn Sie _Standort_ abwählen.

@@ -148,6 +148,8 @@ Durchsuchen Sie die Liste mit **Suche**, sortieren Sie sie über einen Spaltenko
 Die Symbole am Anfang jeder Zeile öffnen die Bridge, starten einen Sync, planen einen Sync, zeigen die Geräteliste der Bridge oder löschen die Bridge.
 **Neue i-doit up jdisc bridge** öffnet die Einrichtungsschritte für eine weitere Bridge.
 
+![Die Seite JDisc mit der Schaltfläche "Neue i-doit up jdisc bridge", dem Suchfeld und einer Bridge in der Liste mit den Aktionssymbolen, dem Status, der Version und der letzten Synchronisierung.](../../img/admin/jdisc/jdisc-bridge-list.png)
+
 Die Seite der Bridge zeigt den Namen und den Status der Bridge, die Schaltflächen **Synchronisierung starten** und **Discovery starten** sowie die Schaltflächen **Synchronisierungsprofile** und **Matching-Profile**, die diese Einstellungen in einem neuen Tab öffnen.
 Die Seitenleiste wechselt zwischen diesen Bereichen:
 
@@ -182,6 +184,8 @@ Verbindet sie sich erneut, wird sie wieder als online angezeigt und muss nicht e
     **Verbindung prüfen** im Kopf des Abschnitts testet die gespeicherte Verbindung.
 -   **Registrierungsdatei**, siehe [Registrierungsdatei](#registrierungsdatei).
 
+![Die "Einstellungen der i-doit up jdisc bridge" mit dem Bereich "Allgemein", dem Namen der Bridge, dem Bereich "JDisc-Server" mit "Verbindung prüfen", "Hostadresse", "Benutzername", "Port", "Passwort" und "CA-Zertifikat" sowie dem Bereich "Registrierungsdatei".](../../img/admin/jdisc/jdisc-bridge-settings.png)
+
 Jeder Wert wird einzeln bearbeitet, wie ein Feld einer Kategorie: Doppelklicken Sie darauf oder klicken Sie auf den Stift, ändern Sie ihn und bestätigen Sie mit dem Häkchen oder **Enter**.
 Der Wert wird gespeichert, sobald Sie ihn bestätigen.
 Das gespeicherte Passwort wird nie angezeigt oder an Ihren Browser gesendet.
@@ -201,6 +205,8 @@ Dafür ist das Recht **JDisc-Discovery-Info anzeigen** nötig.
 -   Vier Karten: **Erkannte Geräte**, **Prozessstatus**, **Durchschn. Scandauer** und **Letzter Discovery-Scan**.
 -   **Geräte-Warteschlange**: ein Banner, solange ein Discovery-Job läuft, mit seiner Laufzeit, einem Fortschrittsbalken und **Stoppen**, danach **Wird gescannt**, **Geplante Warteschlange** und **Warteschlange auf Anforderung**.
 -   **Eingerichtete Discovery-Jobs**: jeder Job von JDisc mit **Job**, **Status**, **Letzte Ausführung**, **Dauer** sowie den Geräten **Erkannt** und **Gesehen** seines letzten Laufs.
+
+![Die "Discovery-Info" einer Bridge mit "Erkannte Geräte", "Prozessstatus", "Durchschn. Scandauer" und "Letzter Discovery-Scan", der "Geräte-Warteschlange" und den "Eingerichteten Discovery-Jobs" mit der Schaltfläche "Jetzt ausführen".](../../img/admin/jdisc/jdisc-discovery-info.png)
 
 Mit dem Recht **JDisc-Discovery-Jobs starten** bietet die Spalte **Aktionen** die Einträge **Jetzt ausführen** und **Stoppen**.
 JDisc führt immer nur einen Discovery-Job gleichzeitig aus.

@@ -57,6 +57,8 @@ Lassen Sie den Download in diesem Fall in Ihrem Browser zu.
     Sobald die Bridge läuft, registriert das Add-on sie von selbst.
     Sie geben kein Registrierungstoken ein.
 
+![Schritt 2 "Einrichten & Verbinden" der Einrichtung mit dem Teil "Bridge einrichten", dem Betriebssystem "Linux x64", den Downloads, den Befehlen mit "Befehl kopieren" und dem Teil "Bridge verbinden".](../../img/admin/jdisc/jdisc-setup-step2.png)
+
 Wenn Sie die Einrichtung geschlossen haben, bevor die Bridge lief, erscheint eine laufende, noch nicht registrierte Bridge oben in der Bridge-Liste als _i-doit up jdisc bridge … läuft und wartet auf die Registrierung_, mit **i-doit up jdisc bridge registrieren**.
 
 ### Schritt 3: JDisc-Server
@@ -67,6 +69,8 @@ Wenn Sie die Einrichtung geschlossen haben, bevor die Bridge lief, erscheint ein
 2.  **Verbindungsparameter prüfen**: Klicken Sie auf **Verbindung prüfen**, um die Werte mit der Bridge zu testen.
     **Weiter** speichert die geprüfte Verbindung.
     Nachdem Sie ein Feld geändert haben, prüfen Sie erneut.
+
+![Schritt 3 "JDisc-Server" der Einrichtung mit den Feldern "Hostadresse", "Benutzername", "Passwort", "Port" und "CA-Zertifikat" und der Schaltfläche "Verbindung prüfen".](../../img/admin/jdisc/jdisc-setup-step3.png)
 
 Fügen Sie das CA-Zertifikat von JDisc hinzu, damit die Bridge das Zertifikat von JDisc überprüft.
 Ohne das Zertifikat ist die Verbindung verschlüsselt, aber nicht überprüft.
@@ -80,6 +84,8 @@ Wählen Sie unter **Wie geht es weiter?** eine von vier Karten und klicken Sie d
 -   **JDisc-Geräte durchsuchen** öffnet die **Geräteliste** der Bridge.
 -   **Daten synchronisieren** öffnet den Dialog **Synchronisierung starten** mit den Vorgabeprofilen.
 -   **Discovery ausführen** öffnet **Discovery-Info** mit dem Dialog **Discovery starten**.
+
+![Schritt 4 "Abschluss" der Einrichtung mit "Wie geht es weiter?", den Karten "Zur Bridge", "JDisc-Geräte durchsuchen", "Daten synchronisieren" und "Discovery ausführen" sowie den Schaltflächen "Zurück" und "Abschließen".](../../img/admin/jdisc/jdisc-setup-step4.png)
 
 Eine Karte ist grau, wenn Ihnen die Rechte dafür fehlen.
 Die Einrichtung braucht keine Klassenzuordnungen: Die Vorgabeprofile ordnen die JDisc-Gerätetypen den Klassen von i-doit up zu, und das Add-on legt die Klassen und Kategorien an, die es braucht.

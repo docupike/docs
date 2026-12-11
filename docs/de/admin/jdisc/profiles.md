@@ -105,6 +105,8 @@ Einige Bereiche tun mehr, als Geräte zuzuordnen:
 i-doit up hat für viele kleine Geräte und Zubehörteile keine Klasse, daher erhalten mehrere von ihnen die allgemeine Klasse **Appliance**.
 Ändern Sie die Klasse einer solchen Zuordnung, wenn Sie eine bessere haben, oder wählen Sie den Bereich ab, wenn Sie diese Geräte nicht in i-doit up haben möchten.
 
+![Der Reiter "Informationsbereiche" des Vorgabe-Sync-Profils mit einer Karte je Bereich, jeweils mit der Zahl der Zuordnungen, der Zahl der Geräte in JDisc, "Zuordnungen anzeigen" und einem Häkchen für einen gewählten Bereich.](../../img/admin/jdisc/jdisc-sync-profile-info-domains-counts.png)
+
 ### Gerätezuordnung
 
 Für jeden Gerätetyp eines ausgewählten Bereichs erscheint eine Zuordnung zur am besten passenden Klasse von i-doit up, zum Beispiel Server zu Server oder Printer zu Printer.
@@ -306,6 +308,8 @@ Ohne Online-Bridge meldet der Dialog, dass keine Bridge online ist.
 **Erkannt über** und **Abgleichswert** nennen das Merkmal und den Wert, die das Objekt gefunden haben.
 **Nur was Aufmerksamkeit braucht** behält die Geräte, deren Klasse abweicht (**Klasse weicht ab**), und die mehrdeutigen, und **Grund** nennt, was zu ändern ist.
 Bei einem mehrdeutigen Gerät öffnet **… im Finder zeigen** die passenden Objekte im Finder.
+
+![Der Dialog "Abgleich prüfen" mit dem Sync-Profil, den Filtern "Suche", "Ergebnis" und "Typ" und einer Tabelle der JDisc-Geräte mit dem Ergebnis "Aktualisieren", dem Merkmal und Wert, über die sie abgeglichen wurden, und dem Objekt und der Klasse in i-doit up.](../../img/admin/jdisc/jdisc-matching-preview-result.png)
 
 ## Weiterführende Informationen
 

@@ -21,16 +21,18 @@ Einen Sync zu starten, erfordert das Recht **JDisc-Synchronisierungen starten**.
 ## JDisc durchsuchen und eine Auswahl synchronisieren
 
 Öffnen Sie **Geräteliste** in der Seitenleiste der Bridge-Seite oder **Geräteliste anzeigen** in der Bridge-Liste, um alle Geräte zu durchsuchen, die JDisc erkannt hat.
-Die Liste zeigt Name, Gerätetyp, Domäne, Betriebssystem, den Support-Status des Betriebssystems (**OS-Support**), IP-Adresse, Seriennummer, das Objekt in i-doit up (**i-doit up-Objekt**) und wann JDisc das Gerät zuletzt gesehen hat.
+Die Liste zeigt Name, Gerätetyp, Domäne, Betriebssystem, den Support-Status des Betriebssystems (**Betriebssystem-Support**), IP-Adresse, Seriennummer, das Objekt in i-doit up (**i-doit up-Objekt**) und wann JDisc das Gerät zuletzt gesehen hat.
 
 -   **Filter** durchsucht Name, Typ, Betriebssystem, Hersteller, Modell, Seriennummer, IP-Adresse, Objekttitel und JDisc-ID.
 -   **Bereiche** zeigt nur die gewählten Domänen, und **Synchronisierungsstatus** zeigt nur Geräte, die **Nicht synchronisiert** oder **Synchronisiert** sind.
--   **OS-Support** zeigt nur Geräte, deren Betriebssystem einen der gewählten Support-Status hat.
+-   **Betriebssystem-Support** zeigt nur Geräte, deren Betriebssystem einen der gewählten Support-Status hat.
 -   Zeigen Sie auf einen Namen und klicken Sie auf das Tab-Symbol, um das Gerät im JDisc-Webclient zu öffnen.
     Dafür müssen Sie in JDisc angemeldet sein.
 -   Zeigen Sie auf ein Objekt und klicken Sie auf das Tab-Symbol, um das Objekt in i-doit up zu öffnen.
 -   **Daten neu laden** liest die Liste erneut aus JDisc.
     Das Add-on hält die Liste eine Minute lang vor.
+
+![Die "Geräteliste" einer Bridge mit den Filtern "Bereiche", "Betriebssystem-Support" und "Synchronisierungsstatus", der Schaltfläche "Daten neu laden" und den Geräten mit Kontrollkästchen, Play-Symbol, Name, Gerätetyp, Bereich, Betriebssystem, IP-Adresse, Seriennummer und Objekt in i-doit up.](../../img/admin/jdisc/jdisc-device-list.png)
 
 Mit dem Recht **JDisc-Synchronisierungen starten** wählen Sie Geräte über die Kontrollkästchen in der ersten Spalte aus.
 Die Auswahl bleibt erhalten, während Sie blättern, sortieren oder filtern.
@@ -145,6 +147,8 @@ Unveränderte Geräte werden nicht mitgezählt.
 Die Symbole am Anfang einer Zeile öffnen das Protokoll (**Protokoll öffnen**) oder speichern es als Textdatei (**Protokoll herunterladen**).
 Klicken Sie auf das Tab-Symbol neben einer Anzahl, um die Geräte mit diesem Ergebnis zu öffnen.
 
+![Der Bereich "Sync-Protokolle" einer Bridge mit den Protokollen in der Liste: Status "Erfolgreich", Start und Ende, Auslöser, der Benutzer, der den Sync gestartet hat, die Profile und die Zahlen der angelegten, aktualisierten, übersprungenen und fehlgeschlagenen Geräte.](../../img/admin/jdisc/jdisc-sync-logs.png)
+
 Öffnen Sie ein Protokoll, um den Lauf nachzulesen.
 Es hat drei Teile:
 
@@ -155,6 +159,8 @@ Es hat drei Teile:
     Je Seite erscheinen 50 Geräte, mit Filtern für Suche, Gerätetyp und Ergebnis.
 -   **Protokoll**: das vollständige Protokoll mit Datum und Uhrzeit, Schweregrad (**Fehler**, **Warnung**, **Info**) und Meldung, mit Filtern für Suche, Schweregrad und Zeitraum.
     **Protokoll herunterladen** speichert es als Textdatei.
+
+![Die "Übersicht" eines beendeten Sync-Protokolls mit dem Status "Erfolgreich", den Angaben zum Lauf, den Zahlen der angelegten, aktualisierten und übersprungenen Geräte mit "Geräte anzeigen" und dem Abschnitt "Leistung" mit den Teilen der Synchronisierung.](../../img/admin/jdisc/jdisc-sync-log-overview.png)
 
 Das Protokoll nennt das Ergebnis jedes Geräts und wie es abgeglichen wurde, zum Beispiel `Updated "srv01" (#00000000abc) from "srv01" (JDisc ID 130), matched by serial number`.
 Für jedes angelegte oder aktualisierte Gerät nennt die nächste Zeile, was der Sync in i-doit up geändert hat, Kategorie für Kategorie.

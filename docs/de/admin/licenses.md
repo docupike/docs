@@ -16,7 +16,7 @@ Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Administration > Lizenzen**.
 
-![Die Seite Licenses in den Einstellungen von i-doit up. Neben der Überschrift „Licenses“ stehen die Buttons „Open shop“, „Refresh now“ und „Push usage now“. Der Abschnitt „Licenses“ listet eine Lizenz mit „Active from“ und „Active to“ (open-ended); ihr Name ist unkenntlich gemacht. Darunter folgen der Abschnitt „Purchased products“ mit dem Text „No products purchased under this subscription yet.“ und der Abschnitt „Metrics“ mit einem Suchfeld und den Spalten „Metric“ und „Status“.](../img/admin/licenses.png)
+![Die Seite "Lizenzen" in den Einstellungen von i-doit up. Neben der Überschrift "Lizenzen" stehen die Schaltflächen "Shop öffnen", "Jetzt aktualisieren" und "Nutzung jetzt senden". Der Abschnitt "Lizenzen" listet eine Lizenz mit "Gültig ab" und "Gültig bis" (unbefristet); ihr Name ist unkenntlich gemacht. Darunter folgen der Abschnitt "Gekaufte Produkte" mit einem Produkt im Status "aktiv" und der Abschnitt "Metriken" mit den Spalten "Metrik" und "Status" und Metriken wie "i-doit API calls per day" mit "0/∞".](../img/admin/licenses.png)
 
 Die Seite enthält die folgenden Abschnitte:
 
@@ -38,7 +38,7 @@ Solange ein Limit überschritten oder die Lizenz ungültig ist, zeigt oben auf d
 
 ### Metrik-Tabelle lesen
 
-![Die Metrik-Tabelle auf der Seite Licenses. Jede Zeile zeigt den Schlüssel einer Metrik, zum Beispiel „api-calls-per-day“, „objects“, „users“ oder „white-labeling“. Limits zeigen ein grünes Status-Symbol und „–/∞“, Funktionen ein grünes Häkchen. Unter der Tabelle steht der zugeklappte Abschnitt „Reported usage“ mit dem Button „Hide“.](../img/admin/licenses-metrics.png)
+![Der aufgeklappte Abschnitt "Weitere Metriken (43)" auf der Seite "Lizenzen" mit der Schaltfläche "Verstecken" und den Spalten "Metrik" und "Status". Jede Zeile zeigt den Namen einer Metrik, zum Beispiel "AI Documents Creator documents per month" mit einem grünen Status-Symbol und "0/∞" sowie "CMDB Explorer" und "CMDB Explorer: Dynamic view" mit einem grünen Häkchen.](../img/admin/licenses-metrics.png)
 
 Die Spalte **Status** zeigt jede Metrik je nach Art:
 
