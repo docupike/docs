@@ -200,6 +200,10 @@ UPSCAN also creates the objects that these entries point to:
 - An object of the class **Application** for each installed software, with manufacturer and version.
 - An object of the class **Network** for each IP network, with the network definition and the assigned IP address.
 
+UPSCAN creates one application per software name.
+If the same name appears more than once in the software list of a computer, i-doit up shows it only once.
+The number of applications can therefore be lower than the number of software entries in UPSCAN.
+
 ![The object of the exported computer in i-doit up, class "Server", on the category "Installed software". The list shows the software from the scan, such as "vs_communityx64msi", "Microsoft SQL Server 2022", and "VMware Tools", with the installation date. In the category list on the left, "CPU", "General", "IP networking", "Model", and "Devices" have entries. Object name and user names are hidden.](../img/admin/upscan-export-object.png)
 
 ### Export a computer again
