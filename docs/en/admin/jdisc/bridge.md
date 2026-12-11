@@ -148,6 +148,8 @@ Search the list with **Search**, sort it by a column header, and page through lo
 The icons at the front of each row open the bridge, start a sync, schedule a sync, show the device list of the bridge, or delete the bridge.
 **New i-doit up jdisc bridge** opens the setup steps for another bridge.
 
+![The JDisc page with the button "New i-doit up jdisc bridge", the search field, and one bridge in the list with the action icons, the status "Online", and the version.](../../img/admin/jdisc/jdisc-bridge-list.png)
+
 The bridge page shows the name and status of the bridge, the buttons **Start sync** and **Start discovery**, and the buttons **Sync profiles** and **Matching profiles**, which open those settings in a new tab.
 The sidebar switches between these areas:
 
@@ -182,6 +184,8 @@ If it connects again, it is shown as online again and does not have to be regist
     **Check connection** in the header of the section tests the saved connection.
 -   **Registration file**, see [Registration file](#registration-file).
 
+![The area "i-doit up jdisc bridge settings" of a bridge with the button "Delete i-doit up jdisc bridge", the section "General" with the bridge name, the section "JDisc server" with host address, user name, port, the hidden password, and an empty CA certificate, the button "Check connection", and the start of the section "Registration file".](../../img/admin/jdisc/jdisc-bridge-settings.png)
+
 Each value is edited on its own, like a field of a category: double-click it or click the pencil, change it, and confirm with the check mark or **Enter**.
 The value is saved as soon as you confirm it.
 The saved password is never shown or sent to your browser.
@@ -201,6 +205,8 @@ It needs the right **View JDisc discovery info**.
 -   Four cards: **Discovered devices**, **Process state**, **Avg scan speed**, and **Last discovery scan**.
 -   **Device processing queue**: a banner while a discovery job runs, with its runtime, a progress bar, and **Stop**, then **Scanning now**, **Scheduled queue**, and **On-demand queue**.
 -   **Configured discovery jobs**: every job of JDisc with **Job details**, **Status**, **Last execution**, **Duration**, and the **Discovered** and **Seen** devices of its last run.
+
+![The area "Discovery Info" of a bridge with the cards "Discovered devices", "Process state", "Avg scan speed", and "Last discovery scan", the idle "Device processing queue", and the table "Configured discovery jobs" with two jobs and the button "Run now" in each row.](../../img/admin/jdisc/jdisc-discovery-info.png)
 
 With the right **Start JDisc discovery jobs**, the column **Actions** offers **Run now** and **Stop**.
 JDisc runs only one discovery job at a time.

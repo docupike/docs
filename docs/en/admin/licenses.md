@@ -38,7 +38,7 @@ While a limit is exceeded or the license is not valid, a notice at the top of th
 
 ### Read the metrics table
 
-![The metrics table on the Licenses page. Every row shows the key of a metric, for example "api-calls-per-day", "objects", "users", or "white-labeling". Limits show a green status icon and "–/∞", features show a green check mark. Below the table is the collapsed section "Reported usage" with the button "Hide".](../img/admin/licenses-metrics.png)
+![The expanded section "Other metrics (43)" on the Licenses page with a search field and the columns "Metric" and "Status". Every row shows the name of a metric, for example "AI Documents Creator documents per month" with a green status icon and "0/∞", and "CMDB Explorer" and "CMDB Explorer: Dynamic view" with a green check mark. Above are the last rows of the object breakdown, for example "Suite+ scopes count".](../img/admin/licenses-metrics.png)
 
 The **Status** column shows each metric depending on its type:
 

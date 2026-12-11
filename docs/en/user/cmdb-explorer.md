@@ -36,6 +36,8 @@ When you open the Explorer without a starting object, the screen **Select a star
 1. Find the object: browse by class, search, or filter, as elsewhere in i-doit up.
 2. Select the object and click **Show relations**.
 
+![The object browser "Select a starting object" with the search field, the classes with their numbers of objects on the left, the list "All objects" with a radio button in each row, and the buttons "Show relations" and "Cancel".](../img/user/cmdb-explorer-start.png)
+
 Choosing a starting object is required.
 If you close the object browser, click **Select object** to open it again.
 To start from another object later, click **Starting object…** in the toolbar of the Explorer.
@@ -48,9 +50,11 @@ The settings are on the left, the preview on the right:
 | Setting | Content |
 |---|---|
 | **Starting object** | The chosen object. **Change…** picks another one. |
-| **Levels** | How far relations are followed: 1 to 4 levels or **All**. Each option shows how many objects it loads, for example _2 Level — 10 objects_. Level 1 is preselected. |
+| **Levels** | How far relations are followed: 1 to 4 levels or **All**. Each option shows how many objects it loads, for example _2 Level_ with _74 objects_. Level 1 is preselected. |
 | **Class** | One checkbox per class of the chosen levels, with the number of objects. |
 | **Relation** | One checkbox per relation type, with the number of objects. |
+
+![The dialog "Choose what to load" for the starting object "SW-DIST-01" with "1 Level" selected, the numbers of objects per level, the classes "Network" and "Switch", the relation "IP network assignment", the preview with the switch and its network, the buttons "All", "Parents", "Children", and the orientation arrows, "Select all", the line "2 objects, 1 relations selected for loading", and the button "Load selected".](../img/user/cmdb-explorer-choose-what-to-load.png)
 
 - Clearing a class or relation type leaves out its objects, and also every object that can only be reached through them.
     For example, if object B is connected to the starting object only by a _Location_ relation, clearing _Location_ leaves out B.

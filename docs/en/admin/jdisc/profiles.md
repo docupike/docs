@@ -107,6 +107,8 @@ Some domains do more than map devices:
 i-doit up has no class for many small devices and accessories, so several of them get the general class **Appliance**.
 Change the class of such a mapping if you have a better one, or clear the domain if you do not want these devices in i-doit up.
 
+![The tab "Information domains" of the preset sync profile with one card per domain, each showing the number of mappings, the number of devices in JDisc, "Show mappings", and a check mark for a selected domain.](../../img/admin/jdisc/jdisc-sync-profile-info-domains-counts.png)
+
 ### Device mapping
 
 For every device type of a selected domain, a mapping to the best-fitting i-doit up class appears, for example Server to Server or Printer to Printer.
@@ -308,6 +310,8 @@ Without an online bridge, the dialog says "No i-doit up jdisc bridge is online".
 **Matched by** and **Matching value** name the attribute and the value that found the object.
 **Only what needs attention** keeps the devices whose class differs (**Class differs**) and the ambiguous ones, and **Reason** says what to change.
 For an ambiguous device, **Show … in Finder** opens the matching objects in the Finder.
+
+![The dialog "Preview matching" with the sync profile, the filters "Search", "Outcome", and "Type", and a table of JDisc devices with the outcome "Update", the attribute and value they were matched by, and the i-doit up object and class they match.](../../img/admin/jdisc/jdisc-matching-preview-result.png)
 
 ## Further readings
 

@@ -59,6 +59,8 @@ Allow the download in your browser in that case.
     As soon as the bridge runs, the add-on registers it by itself.
     You do not enter a registration token.
 
+![Step 2 "Setup & Connect" of the setup with the part "1. Set up the bridge" marked "Done", the operating system "Linux x64", and the commands to put both files into one folder and to make the program executable, each with a copy button.](../../img/admin/jdisc/jdisc-setup-step2.png)
+
 If you closed the setup before the bridge ran, a running bridge that is not registered yet is listed at the top of the bridge list as _i-doit up jdisc bridge … is running and waits for registration_, with **Register i-doit up jdisc bridge**.
 
 ### Step 3: JDisc Server
@@ -69,6 +71,8 @@ If you closed the setup before the bridge ran, a running bridge that is not regi
 2.  **Check the connection parameters**: click **Check connection** to test the values with the bridge.
     **Next** saves the checked connection.
     After you change a field, check again.
+
+![Step 3 "JDisc Server" of the setup with the part "1. Configure the connection" marked "Done", the note on the required JDisc version and permissions, and the fields "Host address", "User name", "Password" with a saved password, and "Port".](../../img/admin/jdisc/jdisc-setup-step3.png)
 
 Add the CA certificate of JDisc so that the bridge verifies the certificate of JDisc.
 Without it, the connection is encrypted but not verified.
@@ -82,6 +86,8 @@ Under **What's next?**, choose one of four cards, then click **Finish**:
 -   **Browse JDisc devices** opens the **Device list** of the bridge.
 -   **Synchronize data** opens the **Start sync** dialog with the preset profiles.
 -   **Run discovery** opens **Discovery Info** with the **Start discovery** dialog.
+
+![Step 4 "Finish" of the setup with the message that the bridge is connected, the part "1. What's next?" with the cards "Go to the bridge", "Browse JDisc devices", "Synchronize data", and "Run discovery", and the buttons "Back" and "Finish".](../../img/admin/jdisc/jdisc-setup-step4.png)
 
 A card is grey when you do not have the rights for it.
 The setup needs no class mappings: the preset profiles map the JDisc device types to i-doit up classes, and the add-on creates the classes and categories it needs.

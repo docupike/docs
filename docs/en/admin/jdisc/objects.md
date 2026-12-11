@@ -36,6 +36,8 @@ The widget shows:
 -   **Bridge**: the bridge that reaches the device, with its status.
 -   **OS support**: the support status of the operating system, once a sync with the category Operating system has run and JDisc has end-of-life data.
 
+![The widget "JDisc" of the object "SW-DIST-01" with the badge "Managed by JDisc", the icons to open the device in JDisc and to open the sync log, the button "Sync now" with "More sync options", the last sync, the result "Successful" and "Unchanged", and the bridge with the status "Online".](../../img/admin/jdisc/jdisc-widget-linked.png)
+
 The widget has these actions:
 
 -   **Open in JDisc** opens the device in the JDisc web client in a new tab.

@@ -34,6 +34,8 @@ The list shows the name, device type, domain, operating system, the support stat
 -   **Reload data** reads the list from JDisc again.
     The add-on keeps the list for a minute.
 
+![The "Device list" of a bridge with the filters "Filter", "Domains", "OS support", and "Sync status", the button "Reload data", and the devices with checkbox, play icon, name, device type, domain, operating system, IP address, and the time JDisc last saw them.](../../img/admin/jdisc/jdisc-device-list.png)
+
 With the right **Start JDisc syncs**, select devices with the checkboxes in the first column.
 The selection is kept while you page, sort, or filter.
 **Sync selection** opens the same dialog as **Start sync**, without the estimate.
@@ -113,6 +115,8 @@ The **Overview** of a running sync shows the time since the start, a progress ba
 
 ![The "Overview" of a running sync log with the status "Running", the progress bar, the step "Syncing the applications", the buttons "Pause" and "Stop", the latest log lines, and the facts of the run.](../../img/admin/jdisc/jdisc-sync-running.png)
 
+![The "Overview" of a paused sync log with the status "Paused", the progress bar with "Paused while syncing the applications", the buttons "Resume" and "Stop", the latest log lines starting with "Sync paused by Admin", and the facts of the run.](../../img/admin/jdisc/jdisc-sync-paused.png)
+
 Leaving the page does not stop the sync.
 When it ends, a notification reports the result.
 
@@ -151,6 +155,8 @@ Unchanged devices are not counted.
 The icons at the start of a row open the log (**Open log**) or save it as a text file (**Download log**).
 Click the tab icon next to a number to open the devices with that result.
 
+![The area "Sync logs" of a bridge with one log in the list: status "Success", start and end, trigger "Manual", the user who started it, the profiles, and the numbers of created, updated, and skipped devices.](../../img/admin/jdisc/jdisc-sync-logs.png)
+
 Open a log to read the run.
 It has three parts:
 
@@ -161,6 +167,8 @@ It has three parts:
     50 devices are shown per page, with filters for search, device type, and result.
 -   **Log**: the complete log with date and time, severity (**Error**, **Warning**, **Info**), and message, with filters for search, severity, and time.
     **Download log** saves it as a text file.
+
+![The "Overview" of a finished sync log with the status "Success", the facts of the run, the numbers of created, updated, and skipped devices with "Show devices", and the section "Performance" with a ring chart and the table "Parts of the sync".](../../img/admin/jdisc/jdisc-sync-log-overview.png)
 
 The log names the result of each device and how it was matched, for example `Updated "srv01" (#00000000abc) from "srv01" (JDisc ID 130), matched by serial number`.
 For each created or updated device, the next line says what the sync changed in i-doit up, category by category.
