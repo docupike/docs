@@ -20,11 +20,11 @@ Help us [making the docs a better place for everyone][docs-contribution].
 
 ### I found a bug in i-doit up. Who will resolve it?
 
-Write us an [e-mail](mailto:help@docupike.com).
+Write us an [e-mail](mailto:help@i-doit.com).
 
 ### Where can I get commercial support for i-doit up?
 
-Write us an [e-mail](mailto:help@docupike.com).
+Write us an [e-mail](mailto:help@i-doit.com).
 
 ### Where can I get more information about i-doit up?
 
