@@ -5,7 +5,7 @@ This page describes how to open, edit, and save a document in the editor and wha
 
 ## Open a document in the editor
 
-1.  In the actions menu of a Word document (.docx), select **Open in Editor**.
+1.  In the actions menu of a Word document (.docx), select **Open File > Open in Editor**.
 2.  The editor opens with the header **Editing**.
 
 **Open in Editor** appears only for .docx files and only if you have the role **Edit** or **Owner**, see [Share documents](sharing.md#access-roles).

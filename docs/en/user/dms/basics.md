@@ -57,10 +57,10 @@ A breadcrumb at the top shows the path, click a part of it to go back to that fo
 
 The toolbar offers:
 
--   **Upload**, **Add link**, and **Folder** to add content, see [Files and folders](files.md).
+-   **Upload**, **Link**, and **Folder** to add content, see [Files and folders](files.md).
     These buttons appear only if you may write in the current folder.
-    Users who sign in from i-doit up cannot create documents in the top folder **Files & Folders**.
-    A DMS administrator or the owner of a folder must share a folder with them first.
+    Whether you may add content in the top folder **Files & Folders** depends on your access in DMS.
+    If the buttons are missing there, open a folder that a DMS administrator or the owner of the folder has shared with you.
 -   **Manage Access** for the current folder, if you own it, see [Share documents](sharing.md).
 -   The field **Filter…** to filter the list by name.
 -   The panel **Filter** to filter by **Status**, **Type**, and **Modified**.

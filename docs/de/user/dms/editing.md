@@ -5,7 +5,7 @@ Diese Seite beschreibt, wie Sie ein Dokument im Editor öffnen, bearbeiten und s
 
 ## Ein Dokument im Editor öffnen
 
-1.  Wählen Sie im Aktionsmenü eines Word-Dokuments (.docx) **Im Editor öffnen**.
+1.  Wählen Sie im Aktionsmenü eines Word-Dokuments (.docx) **Datei öffnen > Im Editor öffnen**.
 2.  Der Editor öffnet sich mit der Kopfzeile **Bearbeiten**.
 
 **Im Editor öffnen** erscheint nur bei .docx-Dateien und nur, wenn Sie die Rolle **Bearbeiten** oder **Besitzer** haben, siehe [Dokumente teilen](sharing.md#zugriffsrollen).

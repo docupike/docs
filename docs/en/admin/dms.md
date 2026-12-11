@@ -68,7 +68,7 @@ The first time, DMS creates a DMS account with the name and e-mail address of th
 | The widget **Documents** shows **Documents could not be loaded.** | The add-on could not read the documents from DMS. Reload the page. If the problem persists, contact support at [help@i-doit.com](mailto:help@i-doit.com). |
 | A document in the widget shows **No access**. | The user has no access to the document in DMS. The owner of the document can grant access in DMS. |
 | An administrator cannot open the administration of DMS. | i-doit up users always receive the DMS role **user**. Administration through i-doit up is not available. |
-| The menu item **DMS**, the widget **Documents**, and the Island **Documents** are missing. A DMS page shows **You have no access to DMS. Ask an administrator for the "Access DMS" right.** | The user lacks the right **Access DMS**, see [Right Access DMS](#right-access-dms). |
+| The menu item **DMS**, the widget **Documents**, and the Island **Documents** are missing. A direct link to a DMS page shows an error page with the code 403. | The user lacks the right **Access DMS**, see [Right Access DMS](#right-access-dms). |
 | Island **Documents** is missing on objects, but the widget **Documents** is shown. | The user lacks the right **Access all Islands**. |
 
 ## Further readings

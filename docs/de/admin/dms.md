@@ -68,7 +68,7 @@ Beim ersten Mal legt DMS ein DMS-Konto mit dem Namen und der E-Mail-Adresse des 
 | Das Widget **Dokumente** meldet, dass die Dokumente nicht geladen werden konnten. | Das Add-on konnte die Dokumente nicht aus DMS lesen. Laden Sie die Seite neu. Besteht das Problem weiter, wenden Sie sich an den Support unter [help@i-doit.com](mailto:help@i-doit.com). |
 | Ein Dokument im Widget erscheint grau und ohne Größe. | Der Benutzer hat in DMS keinen Zugriff auf das Dokument. Der Besitzer des Dokuments kann in DMS Zugriff gewähren. |
 | Ein Administrator kann die Administration von DMS nicht öffnen. | Benutzer von i-doit up erhalten in DMS immer die Rolle **user**. Eine Administration über i-doit up ist nicht möglich. |
-| Menüpunkt **DMS**, Widget **Dokumente** und Insel **Dokumente** fehlen. Eine DMS-Seite zeigt **Sie haben keinen Zugriff auf DMS. Bitten Sie einen Administrator um das Recht „Access DMS“.** | Dem Benutzer fehlt das Recht **Access DMS**, siehe [Recht Access DMS](#recht-access-dms). |
+| Menüpunkt **DMS**, Widget **Dokumente** und Insel **Dokumente** fehlen. Ein direkter Link auf eine DMS-Seite zeigt eine Fehlerseite mit dem Code 403. | Dem Benutzer fehlt das Recht **Access DMS**, siehe [Recht Access DMS](#recht-access-dms). |
 | Die Insel **Dokumente** fehlt auf Objekten, das Widget **Dokumente** erscheint aber. | Dem Benutzer fehlt das Recht **Zugriff auf alle Inseln**. |
 
 ## Weiterführende Informationen

@@ -24,7 +24,7 @@ Die eingebettete DMS-Ansicht folgt der Sprache Ihres DMS-Kontos, siehe [Wer was 
 -   i-doit up 4.0 arbeitet mit Version 2.0 des DMS-Add-ons.
 -   Sie brauchen das Recht **Access DMS**.
     Ohne dieses Recht blendet i-doit up den Menüpunkt **DMS**, das Widget **Dokumente** und die Insel **Dokumente** aus.
-    Öffnen Sie eine DMS-Seite ohne dieses Recht über einen direkten Link, zeigt sie **Sie haben keinen Zugriff auf DMS. Bitten Sie einen Administrator um das Recht „Access DMS“.**
+    Öffnen Sie eine DMS-Seite ohne dieses Recht über einen direkten Link, zeigt i-doit up eine Fehlerseite mit dem Code 403.
 -   Für die Insel **Dokumente** brauchen Sie zusätzlich das Recht **Zugriff auf alle Inseln**, siehe [Welten und Inseln](worlds-and-islands.md).
 -   Ihr Benutzerkonto in i-doit up braucht eine E-Mail-Adresse, siehe [Wer was sieht](#wer-was-sieht).
 
@@ -38,8 +38,8 @@ Die Seite zeigt DMS eingebettet in i-doit up, mit Ihren Dateien und Ordnern.
 ![Die Seite "DMS" in i-doit up mit der eingebetteten Liste der Dateien und Ordner.](../img/user/dms/up-dms-page.png)
 
 Wenn Sie im aktuellen Ordner schreiben dürfen, bietet die Werkzeugleiste **Hochladen** für eine oder mehrere Dateien, **Link** für einen Link auf eine Webseite oder ein Online-Dokument und **Ordner** für einen neuen Ordner.
-Nutzer, die sich aus i-doit up anmelden, können im obersten Ordner **Dateien & Ordner** keine Dokumente anlegen.
-Ein DMS-Administrator oder der Eigentümer eines Ordners muss zuerst einen Ordner mit ihnen teilen.
+Ob Sie im obersten Ordner **Dateien & Ordner** Inhalte anlegen dürfen, hängt von Ihrem Zugriff in DMS ab.
+Fehlen die Schaltflächen dort, öffnen Sie einen Ordner, den ein DMS-Administrator oder der Eigentümer des Ordners mit Ihnen geteilt hat.
 Über der Liste filtern das Feld **Filter…** und die Schaltfläche **Filter** die Dokumente.
 Innerhalb von i-doit up läuft DMS ohne eigene Navigation und Kopfzeile.
 Für Vorlagen, Freigaben und die weiteren Funktionen von DMS nutzen Sie [In DMS verwalten](#das-vollstandige-dms-offnen).

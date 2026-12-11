@@ -22,17 +22,18 @@ Files that exceed it are marked with **Exceeds {limit} limit** and are skipped.
 You can also drag files from your computer directly onto the list.
 The message **Drop files to upload** appears, and the files are uploaded to the current folder.
 
-**Upload**, **Add link**, and **Folder** only appear if you may write in the current folder.
-Users who sign in from i-doit up cannot create documents in the top folder **Files & Folders**.
-A DMS administrator or the owner of a folder must share a folder with them first.
+**Upload**, **Link**, and **Folder** only appear if you may write in the current folder.
+Whether you may add content in the top folder **Files & Folders** depends on your access in DMS.
+If the buttons are missing there, open a folder that a DMS administrator or the owner of the folder has shared with you.
 
 ## Add links
 
 A link saves a reference to a web page or online document in the file list.
 
-1.  Click **Add link**.
-2.  Enter a **Title**, the name shown in the file list.
-3.  Enter the **URL**, for example `https://example.com`.
+1.  Click **Link**.
+    The dialog **Add Link** opens.
+2.  Enter the **URL**, for example `https://example.com`.
+3.  Enter a **Title**, the name shown in the file list.
 4.  Click **Add link**.
 
 The actions menu of a link offers **Open Link**, **Copy URL**, **Edit Link**, and **Link Info**.
@@ -52,9 +53,9 @@ People you add to a folder also get access to everything inside it, now and in t
 
 The actions menu of a document offers:
 
--   **Open File**: opens the file.
--   **Preview**: shows a preview of the file in DMS.
--   **Open in Editor**: opens a Word document (.docx) in the editor, see [Edit documents](editing.md).
+-   **Open File**: opens a submenu with these entries:
+    -   **Preview**: shows a preview of the file in DMS.
+    -   **Open in Editor**: opens a Word document (.docx) in the editor, see [Edit documents](editing.md). Only Word documents offer this entry.
 -   **Download**: downloads the file.
 
 ## Rename, copy, and move
@@ -74,9 +75,11 @@ See [Share documents](sharing.md#access-roles).
 
 1.  Select **Replace File** in the actions menu.
 2.  Choose the replacement:
-    -   Under **Select replacement**, select a previous version of the document.
-    -   Under **Upload Replacement**, drag a new file into the dialog or click **browse**.
+    -   Under **Select Replacement**, select a previous version of the document.
+    -   Under **or Upload Replacement**, drag a new file into the dialog or click **browse**.
 3.  Click **Replace File**.
+
+The document takes over the name of the replacement file.
 
 Metadata, version history, and access permissions are kept.
 The previous file stays available in the version history.

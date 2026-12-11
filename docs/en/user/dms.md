@@ -24,7 +24,7 @@ The embedded DMS view follows the language of your DMS account, see [Who sees wh
 -   i-doit up 4.0 works with version 2.0 of the DMS add-on.
 -   You need the right **Access DMS**.
     Without it, i-doit up hides the menu item **DMS**, the widget **Documents**, and the Island **Documents**.
-    If you open a DMS page through a direct link without this right, it shows **You have no access to DMS. Ask an administrator for the "Access DMS" right.**
+    If you open a DMS page through a direct link without this right, i-doit up shows an error page with the code 403.
 -   For the Island **Documents**, you also need the right **Access all Islands**, see [Worlds and Islands](worlds-and-islands.md).
 -   Your i-doit up user account needs an e-mail address, see [Who sees what](#who-sees-what).
 
@@ -38,8 +38,8 @@ The page shows DMS embedded in i-doit up, with your files and folders.
 ![The page "DMS" in i-doit up with the empty embedded list "Files & Folders", the field "Filter…", and the button "Manage in DMS".](../img/user/dms/up-dms-page.png)
 
 If you may write in the current folder, the toolbar offers **Upload** to upload one or more files, **Link** to save a link to a web page or an online document, and **Folder** to create a folder.
-Users who sign in from i-doit up cannot create documents in the top folder **Files & Folders**.
-A DMS administrator or the owner of a folder must share a folder with them first.
+Whether you may add content in the top folder **Files & Folders** depends on your access in DMS.
+If the buttons are missing there, open a folder that a DMS administrator or the owner of the folder has shared with you.
 Above the list, the field **Filter…** and the button **Filter** filter the documents.
 Inside i-doit up, DMS runs without its own navigation and header.
 For templates, approvals, and the other functions of DMS, use [Manage in DMS](#open-the-full-dms).

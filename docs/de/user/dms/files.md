@@ -22,17 +22,18 @@ Dateien, die sie überschreiten, werden mit **Überschreitet das Limit von {limi
 Sie können Dateien auch direkt von Ihrem Computer auf die Liste ziehen.
 Die Meldung **Dateien zum Hochladen ablegen** erscheint, und die Dateien werden in den aktuellen Ordner hochgeladen.
 
-**Hochladen**, **Link hinzufügen** und **Ordner** erscheinen nur, wenn Sie im aktuellen Ordner schreiben dürfen.
-Nutzer, die sich aus i-doit up anmelden, können im obersten Ordner **Dateien & Ordner** keine Dokumente anlegen.
-Ein DMS-Administrator oder der Eigentümer eines Ordners muss zuerst einen Ordner mit ihnen teilen.
+**Hochladen**, **Link** und **Ordner** erscheinen nur, wenn Sie im aktuellen Ordner schreiben dürfen.
+Ob Sie im obersten Ordner **Dateien & Ordner** Inhalte anlegen dürfen, hängt von Ihrem Zugriff in DMS ab.
+Fehlen die Schaltflächen dort, öffnen Sie einen Ordner, den ein DMS-Administrator oder der Eigentümer des Ordners mit Ihnen geteilt hat.
 
 ## Links hinzufügen
 
 Ein Link speichert einen Verweis auf eine Webseite oder ein Online-Dokument in der Dateiliste.
 
-1.  Klicken Sie auf **Link hinzufügen**.
-2.  Geben Sie einen **Titel** ein, den Namen in der Dateiliste.
-3.  Geben Sie die **URL** ein, zum Beispiel `https://beispiel.de`.
+1.  Klicken Sie auf **Link**.
+    Der Dialog **Link hinzufügen** öffnet sich.
+2.  Geben Sie die **URL** ein, zum Beispiel `https://beispiel.de`.
+3.  Geben Sie einen **Titel** ein, den Namen in der Dateiliste.
 4.  Klicken Sie auf **Link hinzufügen**.
 
 Das Aktionsmenü eines Links bietet **Link öffnen**, **URL kopieren**, **Link bearbeiten** und **Link-Info**.
@@ -52,9 +53,9 @@ Personen, die Sie einem Ordner hinzufügen, erhalten auch Zugriff auf alles dari
 
 Das Aktionsmenü eines Dokuments bietet:
 
--   **Datei öffnen**: öffnet die Datei.
--   **Vorschau**: zeigt eine Vorschau der Datei in DMS.
--   **Im Editor öffnen**: öffnet ein Word-Dokument (.docx) im Editor, siehe [Dokumente bearbeiten](editing.md).
+-   **Datei öffnen**: öffnet ein Untermenü mit diesen Einträgen:
+    -   **Vorschau**: zeigt eine Vorschau der Datei in DMS.
+    -   **Im Editor öffnen**: öffnet ein Word-Dokument (.docx) im Editor, siehe [Dokumente bearbeiten](editing.md). Nur Word-Dokumente bieten diesen Eintrag.
 -   **Herunterladen**: lädt die Datei herunter.
 
 ## Umbenennen, kopieren und verschieben
@@ -77,6 +78,8 @@ Siehe [Dokumente teilen](sharing.md#zugriffsrollen).
     -   Unter **Ersatz auswählen** wählen Sie eine frühere Version des Dokuments.
     -   Unter **Ersatzdatei hochladen** ziehen Sie eine neue Datei in den Dialog oder klicken auf **durchsuchen**.
 3.  Klicken Sie auf **Datei ersetzen**.
+
+Das Dokument übernimmt den Namen der Ersatzdatei.
 
 Metadaten, Versionsverlauf und Zugriffsberechtigungen bleiben erhalten.
 Die vorherige Datei bleibt im Versionsverlauf verfügbar.
