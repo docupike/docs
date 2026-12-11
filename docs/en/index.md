@@ -11,17 +11,19 @@ It starts with what is new in the current release, then shows where to begin and
     The list of add-ons in the user menu is removed.
 - **Mobile UI**: i-doit up has its own interface for phones and tablets to search, browse locations and networks, edit, and create objects, see [Mobile UI](user/mobile.md).
 - **Relations** connect objects; relation rules create them from attributes, and users add their own, see [Relations](user/basics/relations.md).
-- **CMDB Explorer (beta)** shows an object and its relations as an interactive graph, see [CMDB Explorer](user/cmdb-explorer.md).
-- **Zammad integration**: create Zammad tickets from an object and see on every object which tickets concern it, see [Zammad integration](admin/zammad.md).
 - **Whitelabeling** adapts the logo, the login page, and the feedback link in the user menu to your brand, see [Whitelabeling](admin/whitelabeling.md).
 - **Drag and drop for locations** moves objects in the location tree with the mouse, after a confirmation, see [Locations](user/basics/locations.md#move-objects-by-drag-and-drop).
 - **Widgets per user**: each user chooses which widgets appear on the object page and in which order, see [Object details page](user/basics/object-details.md#widgets).
+- **CMDB Explorer add-on**: the new add-on shows an object and its relations as an interactive graph, see [CMDB Explorer](user/cmdb-explorer.md).
 - **DMS add-on**: the new add-on brings the document management system DMS into i-doit up, so you store, share, and approve documents and assign them to objects, see [DMS add-on](user/dms.md).
+- **Documents Creator add-on**: the new add-on creates PDF documents from your CMDB data, reuses them as templates, and sends them by e-mail on a schedule, see [Documents Creator](user/documents-creator.md).
 - **Flows add-on**: the new add-on automates repetitive tasks: a flow reacts to a trigger, such as a button on an object, a schedule, or a change in the CMDB, and runs actions, see [Flows](user/flows.md).
 - **JDisc add-on**: the new add-on brings the devices discovered by JDisc Discovery into your CMDB through a JDisc Bridge, see [JDisc add-on](admin/jdisc.md).
+- **MCP add-on**: the new add-on lets an AI client such as Claude read and work with your CMDB over the Model Context Protocol, see [Model Context Protocol (MCP)](admin/mcp.md).
 - **UPSCAN add-on**: the new Windows inventory scanner scans computers in your network and exports them to i-doit up, see [UPSCAN](admin/upscan.md).
+- **Zammad add-on**: the new add-on creates Zammad tickets from an object and shows on every object which tickets concern it, see [Zammad integration](admin/zammad.md).
 
-The documentation now also covers the [Documents Creator](user/documents-creator.md) and [Data protection](user/gdpr.md).
+The documentation now also covers [Data protection](user/gdpr.md).
 
 For all changes of a release, see the [Version history](ref/version-history.md).
 

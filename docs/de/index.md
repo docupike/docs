@@ -11,17 +11,19 @@ Sie beginnt mit den Neuerungen des aktuellen Release und zeigt dann, wo Sie anfa
     Die Liste der Add-ons im Benutzermenü entfällt.
 - **Mobile Oberfläche**: i-doit up hat eine eigene Oberfläche für Smartphones und Tablets, mit der Sie Objekte suchen, bearbeiten und anlegen sowie in Standorten und Netzen navigieren, siehe [Mobile Oberfläche](user/mobile.md).
 - **Beziehungen** verbinden Objekte; Beziehungsregeln legen sie aus Attributen an, und Benutzer ergänzen eigene, siehe [Beziehungen](user/basics/relations.md).
-- **CMDB-Explorer (Beta)** zeigt ein Objekt und seine Beziehungen als interaktiven Graphen, siehe [CMDB-Explorer](user/cmdb-explorer.md).
-- **Zammad-Integration**: Sie legen Zammad-Tickets direkt an einem Objekt an und sehen an jedem Objekt, welche Tickets es betreffen, siehe [Zammad-Integration](admin/zammad.md).
 - **Whitelabeling** passt das Logo, die Anmeldeseite und den Feedback-Link im Benutzermenü an Ihre Marke an, siehe [Whitelabeling](admin/whitelabeling.md).
 - **Drag & Drop für Standorte** verschiebt Objekte im Standortbaum mit der Maus, nach einer Bestätigung, siehe [Standorte](user/basics/locations.md#objekte-per-drag-drop-verschieben).
 - **Widgets pro Benutzer**: Jeder Benutzer wählt, welche Widgets auf der Objektseite erscheinen und in welcher Reihenfolge, siehe [Objektdetailseite](user/basics/object-details.md#widgets).
+- **CMDB-Explorer-Add-on**: Das neue Add-on zeigt ein Objekt und seine Beziehungen als interaktiven Graphen, siehe [CMDB-Explorer](user/cmdb-explorer.md).
 - **DMS-Add-on**: Das neue Add-on bringt das Dokumentenmanagementsystem DMS in i-doit up, damit Sie Dokumente ablegen, teilen, freigeben und Objekten zuordnen, siehe [DMS-Add-on](user/dms.md).
+- **Documents-Creator-Add-on**: Das neue Add-on erstellt PDF-Dokumente aus Ihren CMDB-Daten, verwendet sie als Vorlage wieder und versendet sie per E-Mail nach Zeitplan, siehe [Documents Creator](user/documents-creator.md).
 - **Flows-Add-on**: Das neue Add-on automatisiert wiederkehrende Aufgaben: Ein Flow reagiert auf einen Auslöser, etwa einen Button an einem Objekt, einen Zeitplan oder eine Änderung in der CMDB, und führt Aktionen aus, siehe [Flows](user/flows.md).
 - **JDisc-Add-on**: Das neue Add-on übernimmt die von JDisc Discovery gefundenen Geräte über eine JDisc Bridge in Ihre CMDB, siehe [JDisc-Add-on](admin/jdisc.md).
+- **MCP-Add-on**: Mit dem neuen Add-on liest und bearbeitet ein KI-Client wie Claude Ihre CMDB über das Model Context Protocol, siehe [Model Context Protocol (MCP)](admin/mcp.md).
 - **UPSCAN-Add-on**: Der neue Inventarscanner für Windows scannt Computer in Ihrem Netz und exportiert sie nach i-doit up, siehe [UPSCAN](admin/upscan.md).
+- **Zammad-Add-on**: Mit dem neuen Add-on legen Sie Zammad-Tickets direkt an einem Objekt an und sehen an jedem Objekt, welche Tickets es betreffen, siehe [Zammad-Integration](admin/zammad.md).
 
-Neu beschrieben sind außerdem der [Documents Creator](user/documents-creator.md) und [Data Protection](user/gdpr.md).
+Neu beschrieben ist außerdem [Data Protection](user/gdpr.md).
 
 ## Erste Schritte
 
