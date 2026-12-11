@@ -29,7 +29,7 @@ War das Dokument im Status **Freigabe**, zeigt es nach dem Speichern keinen Stat
 ## Gesperrte Dokumente im Editor
 
 Während eine Freigabe läuft, ist das Dokument gesperrt.
-Der Editor zeigt das Dokument schreibgeschützt im Ansichtsmodus an, mit einem Hinweis, der die Sperre erklärt.
+Der Editor zeigt das Dokument im **Ansichtsmodus** mit dem Hinweis **Dieses Dokument ist während eines laufenden Freigabeprozesses gesperrt. Der Editor ist schreibgeschützt, bis die Freigabe genehmigt, abgelehnt oder abgebrochen wurde.**
 Sie können das Dokument wieder bearbeiten, wenn die Freigabe erteilt, abgelehnt oder abgebrochen wurde.
 Siehe [Freigaben](approvals.md#gesperrte-dokumente).
 

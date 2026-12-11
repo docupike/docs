@@ -11,11 +11,11 @@ Links und Ordner können nicht zur Freigabe gesendet werden.
 1.  Wählen Sie im Aktionsmenü des Dokuments **Zur Freigabe senden**.
     Der Dialog **Zur Freigabe senden** öffnet sich.
 2.  Geben Sie unter **Freigeber** in **Person suchen und hinzufügen…** einen Namen ein und wählen Sie die Person aus.
-3.  Klicken Sie neben dem Feld auf das Plus-Symbol.
+3.  Klicken Sie neben dem Feld auf **Hinzufügen** (Plus-Symbol).
     Wiederholen Sie das für jeden Freigeber.
     Sich selbst können Sie nicht als Freigeber hinzufügen.
 4.  Bringen Sie die Freigeber mit **Nach oben** und **Nach unten** in die richtige Reihenfolge.
-    Über das Entfernen-Symbol nehmen Sie einen Freigeber wieder aus der Liste.
+    **Entfernen** (Papierkorb-Symbol) nimmt einen Freigeber wieder aus der Liste.
 5.  Geben Sie optional unter **Nachricht hinzufügen** eine Nachricht ein.
 6.  Klicken Sie auf **Senden**.
 
@@ -53,8 +53,8 @@ Die Zahl neben **Freigaben** zeigt, wie viele Freigaben auf Ihre Entscheidung wa
 -   **Nach Dokument oder Antragsteller suchen…** filtert nach dem Namen des Dokuments oder nach der Person, die die Freigabe gestartet hat.
 
 Jede Karte zeigt das Dokument mit seinem Status, **Angefordert von** und die Freigeber.
-Für jeden Freigeber zeigt die Karte, ob seine Entscheidung aussteht oder ob er freigegeben oder abgelehnt hat.
-Hat der Absender eine Nachricht eingegeben, zeigt die Karte sie als Kommentar an.
+Für jeden Freigeber zeigt die Karte **Ausstehend**, **Freigegeben** oder **Abgelehnt**.
+Hat der Absender eine Nachricht eingegeben, zeigt die Karte sie unter **Kommentar:** an.
 
 ## Freigeben oder ablehnen
 

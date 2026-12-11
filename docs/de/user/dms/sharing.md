@@ -50,7 +50,7 @@ Im Dialog **Teilen** heißen diese Optionen **Kein Zugriff**, **Ansehen** und **
 Benutzer anderer Organisationen sehen das Dokument nie.
 Bei einem Ordner gilt die Einstellung für alles in diesem Ordner, jetzt und in Zukunft.
 
-![Der Dialog "Manage Access" (Zugriff verwalten) für "Files & Folders" (Dateien & Ordner) mit der Einstellung für alle in dieser Organisation auf "No access" (Kein Zugriff), dem Feld "Search and add user" (Benutzer suchen und hinzufügen) und den Schaltflächen "Save" (Speichern) und "Cancel" (Abbrechen).](../../img/user/dms/dms-manage-access-root.png)
+![Der Dialog "Zugriff verwalten" für "Dateien & Ordner" mit der Einstellung "Alle in dieser Organisation" auf "Kein Zugriff", dem Feld "Benutzer suchen und hinzufügen" und den Schaltflächen "Speichern" und "Abbrechen".](../../img/user/dms/dms-manage-access-root.png)
 
 ## Geerbter Zugriff
 
