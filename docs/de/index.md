@@ -17,6 +17,7 @@ Sie beginnt mit den Neuerungen des aktuellen Release und zeigt dann, wo Sie anfa
 - **Drag & Drop für Standorte** verschiebt Objekte im Standortbaum mit der Maus, nach einer Bestätigung, siehe [Standorte](user/basics/locations.md#objekte-per-drag-drop-verschieben).
 - **Widgets pro Benutzer**: Jeder Benutzer wählt, welche Widgets auf der Objektseite erscheinen und in welcher Reihenfolge, siehe [Objektdetailseite](user/basics/object-details.md#widgets).
 - **DMS-Add-on**: Das neue Add-on bringt das Dokumentenmanagementsystem DMS in i-doit up, damit Sie Dokumente ablegen, teilen, freigeben und Objekten zuordnen, siehe [DMS-Add-on](user/dms.md).
+- **Flows-Add-on**: Das neue Add-on automatisiert wiederkehrende Aufgaben: Ein Flow reagiert auf einen Auslöser, etwa einen Button an einem Objekt, einen Zeitplan oder eine Änderung in der CMDB, und führt Aktionen aus, siehe [Flows](user/flows.md).
 - **JDisc-Add-on**: Das neue Add-on übernimmt die von JDisc Discovery gefundenen Geräte über eine JDisc Bridge in Ihre CMDB, siehe [JDisc-Add-on](admin/jdisc.md).
 - **UPSCAN-Add-on**: Der neue Inventarscanner für Windows scannt Computer in Ihrem Netz und exportiert sie nach i-doit up, siehe [UPSCAN](admin/upscan.md).
 
