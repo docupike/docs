@@ -3,10 +3,22 @@
 This documentation explains how to install, use, and administer i-doit up.
 It starts with what is new in the current release, then shows where to begin and how the guides are organized.
 
-## What's new in i-doit up 3.4.0
+## What's new in i-doit up 4.0.0
 
-- **Two-factor authentication** adds a second factor to the login, configured by administrators, see [Two-factor authentication](admin/two-factor-authentication.md).
-- **License World and License Island** keep costs in different currencies separate and include batches without a type or team, see [License World and License Island](user/license-world-and-island.md).
+- **Licenses**: the new page **Licenses** shows your licenses, purchased products, and metrics with their current usage, see [Licenses](admin/licenses.md).
+    It replaces the page _Subscription, billing, and upgrade_.
+- **Add-on management**: administrators switch the add-ons of the instance on and off on one page, see [Add-on management](admin/addons.md).
+    The list of add-ons in the user menu is removed.
+- **Mobile UI**: i-doit up has its own interface for phones and tablets to search, browse locations and networks, edit, and create objects, see [Mobile UI](user/mobile.md).
+- **Relations** connect objects; relation rules create them from attributes, and users add their own, see [Relations](user/basics/relations.md).
+- **CMDB Explorer (beta)** shows an object and its relations as an interactive graph, see [CMDB Explorer](user/cmdb-explorer.md).
+- **Zammad integration**: create Zammad tickets from an object and see on every object which tickets concern it, see [Zammad integration](admin/zammad.md).
+- **JDisc integration** brings the devices discovered by JDisc Discovery into your CMDB through a JDisc Bridge, see [JDisc add-on](admin/jdisc.md).
+- **Whitelabeling** adapts the logo, the login page, and the feedback link in the user menu to your brand, see [Whitelabeling](admin/whitelabeling.md).
+- **Drag and drop for locations** moves objects in the location tree with the mouse, after a confirmation, see [Locations](user/basics/locations.md#move-objects-by-drag-and-drop).
+- **Widgets per user**: each user chooses which widgets appear on the object page and in which order, see [Object details page](user/basics/object-details.md#widgets).
+
+The documentation now also covers the [DMS add-on](user/dms.md), the [UPSCAN](admin/upscan.md) inventory scanner, the [Documents Creator](user/documents-creator.md), and [Data protection](user/gdpr.md).
 
 For all changes of a release, see the [Version history](ref/version-history.md).
 
