@@ -85,7 +85,7 @@ Der Status des Dokuments wechselt auf **Abgelehnt**, und die Sperre wird aufgeho
 
 ## Nach der Freigabe
 
-Wenn der letzte Freigeber das Dokument freigibt, wechselt sein Status auf **Freigegeben**.
+Wenn der letzte Freigeber das Dokument freigibt, wechselt sein Status auf **Freigabe**.
 DMS veröffentlicht das Dokument und speichert es als neue Version im [Versionsverlauf](files.md#versionsverlauf).
 
 Wenn Sie ein freigegebenes Dokument später im Editor speichern, zeigt das Dokument keinen Status mehr an.

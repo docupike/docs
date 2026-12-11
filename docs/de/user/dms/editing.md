@@ -24,7 +24,7 @@ Wenn Sie das Dokument ändern, zeigt die Kopfzeile **nicht gespeichert**.
     Wenn es nicht gespeicherte Änderungen gibt, fragt DMS **Es gibt nicht gespeicherte Änderungen. Verwerfen?**
 
 Jedes Speichern erzeugt eine neue Version des Dokuments, siehe [Versionsverlauf](files.md#versionsverlauf).
-War das Dokument im Status **Freigegeben**, zeigt es nach dem Speichern keinen Status mehr an.
+War das Dokument im Status **Freigabe**, zeigt es nach dem Speichern keinen Status mehr an.
 
 ## Gesperrte Dokumente im Editor
 

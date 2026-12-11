@@ -9,7 +9,7 @@ Welten und Inseln (Worlds and Islands) sind Dashboards mit Widgets, die Ihre Dok
 
 i-doit up bringt eine Welt und eine Insel mit, beide zum Thema Lizenzen (seit i-doit up 3.3.0).
 Ihre Widgets und die Daten, die sie brauchen, beschreibt [Lizenz-Welt und Lizenz-Insel](license-world-and-island.md).
-Add-ons können weitere Inseln hinzufügen, zum Beispiel die Insel **Dokumente** des DMS-Add-ons, siehe [Dokumente (DMS)](dms.md).
+Add-ons können weitere Inseln hinzufügen, zum Beispiel die Insel **Documents** des DMS-Add-ons, siehe [Dokumente (DMS)](dms.md).
 
 ## Voraussetzungen
 

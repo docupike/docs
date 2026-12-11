@@ -72,7 +72,7 @@ Hier können Sie:
 Speichern Sie anschließend die Änderungen.
 Die verantwortliche Person steht nicht in der Liste und lässt sich in diesem Dialog nicht ändern.
 
-![Der Dialog "Manage Access" (Zugriff verwalten) für das Dokument "Doc test policy.docx" mit "Last modified" (Zuletzt geändert), "Responsible Person" (Verantwortliche Person) und "Status", der Einstellung für alle in dieser Organisation auf "No access" (Kein Zugriff) und einer Person mit der Rolle "Can view" (Kann ansehen).](../../img/user/dms/dms-manage-access-document.png)
+![Der Dialog "Zugriff verwalten" für das Dokument "Doc test policy.docx" mit "Zuletzt geändert", "Verantwortliche Person" und "Status", der Einstellung für alle in dieser Organisation auf "Kein Zugriff" und einer Person mit der Rolle "Kann ansehen".](../../img/user/dms/dms-manage-access-document.png)
 
 Um den Zugriff auf den aktuellen Ordner zu verwalten, klicken Sie in der Werkzeugleiste auf **Zugriff verwalten**.
 Dafür brauchen Sie die Rolle **Besitzer** für den Ordner.

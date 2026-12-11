@@ -13,9 +13,9 @@ Das DMS-Add-on bettet DMS in i-doit up ein, sodass Sie mit Dokumenten arbeiten, 
 Das DMS-Add-on ergänzt i-doit up um vier Dinge:
 
 -   Den Menüpunkt **DMS** unter **Add-ons**, der Ihre Dokumente zeigt.
--   Das Widget **Dokumente** auf Objekten, das die Dokumente des Objekts auflistet.
--   Die Insel **Dokumente**, in der Sie einem Objekt Dokumente zuordnen.
--   Die Schaltfläche **In DMS verwalten**, die das vollständige DMS in einem neuen Browser-Tab öffnet.
+-   Das Widget **Documents** auf Objekten, das die Dokumente des Objekts auflistet.
+-   Die Insel **Documents**, in der Sie einem Objekt Dokumente zuordnen.
+-   Die Schaltfläche **Manage in DMS**, die das vollständige DMS in einem neuen Browser-Tab öffnet.
 
 Die eingebettete DMS-Ansicht folgt der Sprache Ihres DMS-Kontos, siehe [Wer was sieht](#wer-was-sieht).
 
@@ -23,9 +23,9 @@ Die eingebettete DMS-Ansicht folgt der Sprache Ihres DMS-Kontos, siehe [Wer was 
 
 -   i-doit up 4.0 arbeitet mit Version 2.0 des DMS-Add-ons.
 -   Sie brauchen das Recht **Access DMS**.
-    Ohne dieses Recht blendet i-doit up den Menüpunkt **DMS**, das Widget **Dokumente** und die Insel **Dokumente** aus.
+    Ohne dieses Recht blendet i-doit up den Menüpunkt **DMS**, das Widget **Documents** und die Insel **Documents** aus.
     Öffnen Sie eine DMS-Seite ohne dieses Recht über einen direkten Link, zeigt i-doit up eine Fehlerseite mit dem Code 403.
--   Für die Insel **Dokumente** brauchen Sie zusätzlich das Recht **Zugriff auf alle Inseln**, siehe [Welten und Inseln](worlds-and-islands.md).
+-   Für die Insel **Documents** brauchen Sie zusätzlich das Recht **Zugriff auf alle Inseln**, siehe [Welten und Inseln](worlds-and-islands.md).
 
 ## DMS über das Menü öffnen
 
@@ -41,17 +41,17 @@ Ob Sie im obersten Ordner **Dateien & Ordner** Inhalte anlegen dürfen, hängt v
 Fehlen die Schaltflächen dort, öffnen Sie einen Ordner, den ein DMS-Administrator oder der Besitzer des Ordners mit Ihnen geteilt hat.
 Über der Liste filtern das Feld **Filter…** und die Schaltfläche **Filter** die Dokumente.
 Innerhalb von i-doit up läuft DMS ohne eigene Navigation und Kopfzeile.
-Für Vorlagen, Freigaben und die weiteren Funktionen von DMS nutzen Sie [In DMS verwalten](#das-vollstandige-dms-offnen).
+Für Vorlagen, Freigaben und die weiteren Funktionen von DMS nutzen Sie [Manage in DMS](#das-vollstandige-dms-offnen).
 
 Wenn Sie die Seite neu laden, öffnet DMS wieder den Ordner, in dem Sie zuletzt waren.
 
 ## Das Widget Dokumente auf Objekten
 
-Das Widget **Dokumente** steht auf Objekten aller Klassen zur Verfügung.
+Das Widget **Documents** steht auf Objekten aller Klassen zur Verfügung.
 Es listet die Dokumente auf, die dem Objekt zugeordnet sind, bis zu 25 Dokumente.
 Archivierte Dokumente listet es nicht auf.
 
-![Das Widget "Documents" (Dokumente) im Widget-Bereich eines Objekts mit zwei PDF-Dateien, ihrer Größe und der Schaltfläche "Manage in DMS" (In DMS verwalten).](../img/user/dms/up-widget-documents.png)
+![Das Widget "Documents" im Widget-Bereich eines Objekts mit zwei Dateien, ihrer Größe und der Schaltfläche "Manage in DMS".](../img/user/dms/up-widget-documents.png)
 
 -   Klicken Sie auf den Titel eines Dokuments, um die Datei in einem neuen Browser-Tab zu öffnen.
 -   Neben jedem Dokument zeigt das Widget die Dateigröße.
@@ -59,28 +59,28 @@ Archivierte Dokumente listet es nicht auf.
     Der Tooltip weist darauf hin, dass Sie keinen Zugriff auf dieses Dokument haben.
 -   Sind keine Dokumente zugeordnet, zeigt das Widget einen Hinweis, dass dem Objekt keine Dokumente zugeordnet sind.
 
-Unten im Widget öffnet die Schaltfläche **In DMS verwalten** das vollständige DMS.
+Unten im Widget öffnet die Schaltfläche **Manage in DMS** das vollständige DMS.
 
 Wie Sie das Widget ein- oder ausblenden, steht unter [Objektdetailseite](basics/object-details.md).
 
 ## Einem Objekt Dokumente zuordnen
 
-Die Insel **Dokumente** steht für Objekte aller Klassen zur Verfügung.
+Die Insel **Documents** steht für Objekte aller Klassen zur Verfügung.
 
 1.  Öffnen Sie das Objekt.
-2.  Klappen Sie in der linken Seitenleiste des Objekts die Gruppe **Inseln** auf.
+2.  Klappen Sie in der linken Seitenleiste des Objekts die Gruppe **Islands** auf.
     Ist die Gruppe zugeklappt, klappen Sie sie auf.
-3.  Klicken Sie auf **Dokumente**.
+3.  Klicken Sie auf **Documents**.
 
-    ![Die linke Seitenleiste des Objekts "Server" mit der aufgeklappten Gruppe "Islands" (Inseln) und ihrem Eintrag "Documents" (Dokumente).](../img/user/dms/up-object-islands-group.png)
+    ![Die linke Seitenleiste des Objekts "ACME GmbH" mit der aufgeklappten Gruppe "Islands" und ihrem Eintrag "Documents".](../img/user/dms/up-object-islands-group.png)
 
-Die Seite **Dokumente** zeigt die Dokumente des Objekts in einer Tabelle mit den Spalten **Name**, **KI**, **Geändert**, **Typ**, **Größe**, **Autoren**, **Zugriff** und **Aktionen**.
+Die Seite **Documents** zeigt die Dokumente des Objekts in einer Tabelle mit den Spalten **Name**, **KI**, **Geändert**, **Typ**, **Größe**, **Autoren**, **Zugriff** und **Aktionen**.
 Archivierte Dokumente erscheinen hier nicht.
 In der Spalte **Aktionen** zeigt das Augen-Symbol die Details eines Dokuments, das Pfeil-Symbol öffnet es im vollständigen DMS.
 Die Werkzeugleiste über der Tabelle bietet **Dokumente zuordnen** und einen Filter.
 Wenn Sie im aktuellen Ordner schreiben dürfen, bietet sie zusätzlich **Hochladen**, **Link** und **Ordner**.
 
-![Die Insel "Documents" (Dokumente) des Objekts "Server" mit zwei zugeordneten Dokumenten und rechts dem Widget "Documents" (Dokumente).](../img/user/dms/up-island-documents.png)
+![Die Insel "Documents" eines Objekts mit den zugeordneten Dokumenten und der Schaltfläche "Dokumente zuordnen".](../img/user/dms/up-island-documents.png)
 
 -   Um vorhandene Dokumente zuzuordnen, klicken Sie auf **Dokumente zuordnen**.
     Der Dialog **Dokumente zu diesem Objekt** öffnet sich.
@@ -97,15 +97,15 @@ Wenn Sie im aktuellen Ordner schreiben dürfen, bietet sie zusätzlich **Hochlad
 Lassen sich einige Dokumente nicht zuordnen, zeigt eine Meldung, wie viele gespeichert und wie viele übersprungen wurden.
 Auf die übersprungenen Dokumente fehlt Ihnen möglicherweise der Zugriff.
 
-Die Gruppe **Inseln** erscheint nur für Benutzer mit dem Recht **Zugriff auf alle Inseln**, siehe [Welten und Inseln](worlds-and-islands.md).
+Die Gruppe **Islands** erscheint nur für Benutzer mit dem Recht **Zugriff auf alle Inseln**, siehe [Welten und Inseln](worlds-and-islands.md).
 
 ## Das vollständige DMS öffnen
 
-Die Schaltfläche **In DMS verwalten** öffnet das vollständige DMS in einem neuen Browser-Tab.
-Sie finden sie auf der Seite **DMS** und im Widget **Dokumente**.
-Der Tooltip lautet **Öffnen Sie DMS, um auf weitere Funktionen zur Organisation und Verwaltung Ihrer Dokumente zuzugreifen.**
+Die Schaltfläche **Manage in DMS** öffnet das vollständige DMS in einem neuen Browser-Tab.
+Sie finden sie auf der Seite **DMS** und im Widget **Documents**.
+Der Tooltip lautet **Open DMS to access additional tools for organizing and managing your documents**
 
-Während DMS öffnet, zeigt die Schaltfläche **DMS wird geöffnet…**.
+Während DMS öffnet, zeigt die Schaltfläche einen Ladehinweis.
 Sie werden mit Ihrem Konto von i-doit up automatisch bei DMS angemeldet, ohne eigene Anmeldung.
 Das vollständige DMS bietet alle Funktionen, zum Beispiel Teilen, Freigaben, Versionsverlauf und das Bearbeiten von Dokumenten.
 

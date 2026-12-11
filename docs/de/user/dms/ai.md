@@ -16,7 +16,7 @@ Eine Vorlage hat den Status **Entwurf** oder **Abgeschlossen** und ist **Privat*
 Eine öffentliche Vorlage kann jeder ändern.
 Eine private Vorlage kann nur ihr Besitzer ändern.
 
-![Die Seite "Templates" (Vorlagen) mit den Karten "Create a template" (Vorlage erstellen) und "Generate template with AI" (Vorlage mit KI erzeugen), den Reitern "System templates" (Systemvorlagen) und "My templates" (Meine Vorlagen) und Systemvorlagen mit der Markierung "Read only" (schreibgeschützt) und der Schaltfläche "Create a document" (Dokument erstellen).](../../img/user/dms/dms-templates.png)
+![Die Seite "Vorlagen" mit den Karten "Vorlage erstellen" und "Vorlage mit KI erzeugen", den Reitern "Systemvorlagen" und "Meine Vorlagen" und der Liste der Systemvorlagen mit den Schaltflächen "Dokument erstellen".](../../img/user/dms/dms-templates.png)
 
 Um Vorlagen hinzuzufügen, haben Sie diese Möglichkeiten:
 
@@ -27,7 +27,7 @@ Um Vorlagen hinzuzufügen, haben Sie diese Möglichkeiten:
 
 Unter **Meine Vorlagen** legen Sie außerdem Ordner für Ihre Vorlagen an.
 
-![Der Dialog "Import templates" (Vorlagen importieren) mit der Schaltfläche "Choose .docx files" (DOCX-Dateien auswählen) und den Schaltflächen "Cancel" (Abbrechen) und "Import 0" (0 importieren).](../../img/user/dms/dms-import-templates-dialog.png)
+![Der Dialog "Vorlagen importieren" mit der Schaltfläche ".docx-Dateien auswählen" und den Schaltflächen "Abbrechen" und "0 importieren".](../../img/user/dms/dms-import-templates-dialog.png)
 
 ## Eine Vorlage mit KI erzeugen
 
@@ -36,7 +36,7 @@ Unter **Meine Vorlagen** legen Sie außerdem Ordner für Ihre Vorlagen an.
 1.  **Parameter definieren**
     -   Geben Sie den **Vorlagenname** ein und wählen Sie die **Dokumentsprache**.
     -   Wählen Sie den **Zugriff**: **Privat** oder **Öffentlich**.
-    -   Wählen Sie den **Funktionsbereich**: **ISMS**, **BCM**, **DSGVO** oder **Allgemein**.
+    -   Wählen Sie den **Funktionsbereich**: **ISMS**, **BCM**, **GDPR** oder **Allgemein**.
     -   Wählen Sie den **Vorlagenstil**: **Richtlinie**, **Verfahren**, **Konzept**, **Leitlinie** oder **Bericht**.
     -   Beschreiben Sie optional Ihre Situation unter **Kontextparameter**: **Branche oder Sektor**, **Unternehmensgröße**, **Zuständige Abteilung** und **Spezifische Anforderungen**.
     -   Ergänzen Sie optional eigene Anweisungen unter **KI-Prompt-Anweisungen**.
@@ -55,7 +55,7 @@ Ihre Eingaben werden nur von dem KI-Anbieter verarbeitet, der für Ihre Organisa
 Ist kein KI-Anbieter konfiguriert, zeigt DMS **Die KI-Erzeugung wird verfügbar, sobald ein Administrator einen KI-Anbieter konfiguriert hat.**, und Sie können keine Vorlagen erzeugen.
 Den KI-Anbieter konfiguriert ein DMS-Administrator.
 
-![Der Dialog "Generate template with AI" (Vorlage mit KI erzeugen) im Schritt "Define Parameters" (Parameter definieren) mit dem Hinweis "AI generation becomes available once an administrator configures an AI provider." (Die KI-Erzeugung wird verfügbar, sobald ein Administrator einen KI-Anbieter konfiguriert hat) und der deaktivierten Schaltfläche "Generate preview" (Vorschau erzeugen).](../../img/user/dms/dms-generate-template-ai.png)
+![Der Dialog "Vorlage mit KI erzeugen" im Schritt "Parameter definieren" mit den Feldern "Vorlagenname", "Funktionsbereich", "Dokumentsprache" und "Zugriff" und den Kontextparametern.](../../img/user/dms/dms-generate-template-ai.png)
 
 ## Ein Dokument aus einer Vorlage erstellen
 
@@ -65,7 +65,7 @@ Den KI-Anbieter konfiguriert ein DMS-Administrator.
 3.  Geben Sie den **Dokumentname** ein und wählen Sie den **Speicherort**.
 4.  Klicken Sie auf **Als Dokument speichern**.
 
-![Der Dialog "Create document from Template" (Dokument aus Vorlage erstellen) mit den Feldern "Document name" (Dokumentname) und "Location" (Ablageort) und der Schaltfläche "Save as Document" (Als Dokument speichern).](../../img/user/dms/dms-create-document-from-template.png)
+![Der Dialog "Dokument aus Vorlage erstellen" mit den Feldern "Dokumentname" und "Speicherort" und der Schaltfläche "Als Dokument speichern".](../../img/user/dms/dms-create-document-from-template.png)
 
 Das neue Dokument erscheint im gewählten Ordner.
 Sie können es im Editor bearbeiten, siehe [Dokumente bearbeiten](editing.md).

@@ -8,11 +8,11 @@ Wie Sie DMS aus i-doit up öffnen, ist unter [Dokumente (DMS)](../dms.md) beschr
 
 Sie arbeiten an zwei Stellen mit DMS:
 
--   **Eingebettet in i-doit up**: Die Seite **DMS** unter **Add-ons** und die Insel **Dokumente** eines Objekts zeigen DMS innerhalb von i-doit up.
+-   **Eingebettet in i-doit up**: Die Seite **DMS** unter **Add-ons** und die Insel **Documents** eines Objekts zeigen DMS innerhalb von i-doit up.
     Hier durchsuchen Sie Ordner, öffnen eine Vorschau eines Dokuments, laden Dateien hoch, fügen Links hinzu und legen Ordner an.
     Die eingebettete Ansicht hat keine Auswahl, keine Favoriten und keine Statusspalte.
     In der Spalte **Aktionen** zeigt das Augen-Symbol die Details eines Dokuments, das Pfeil-Symbol öffnet es im vollständigen DMS.
--   **Vollständiges DMS**: Die Schaltfläche **In DMS verwalten** öffnet DMS in einem neuen Browser-Tab.
+-   **Vollständiges DMS**: Die Schaltfläche **Manage in DMS** öffnet DMS in einem neuen Browser-Tab.
     Das vollständige DMS bietet alle in diesem Abschnitt beschriebenen Funktionen, zum Beispiel Teilen, Freigaben, Versionsverlauf und den Editor.
 
 Die Überschrift des vollständigen DMS lautet **Dokumentenmanagementsystem**.
@@ -42,7 +42,7 @@ Unten zeigt **Speicher**, wie viel Speicherplatz belegt ist.
 Ihr Avatar oben rechts öffnet ein Menü mit **Einstellungen**.
 Unter **Einstellungen** ändern Sie Ihr **Profil**, die **Sprache** von DMS (**English** oder **Deutsch**) und Ihre Einstellungen unter **Passwort & Sicherheit**.
 
-![Die DMS-Seite "Settings" (Einstellungen) mit den Reitern "Profile" (Profil), "Language" (Sprache) und "Password & Security" (Passwort und Sicherheit) und dem geöffneten Reiter "Profile" mit "Full Name" (vollständiger Name), "Email Address" (E-Mail-Adresse) und "Role" (Rolle).](../../img/user/dms/dms-settings-profile.png)
+![Die DMS-Seite "Einstellungen" mit den Reitern "Profil", "Sprache" und "Passwort & Sicherheit" und dem geöffneten Reiter "Profil" mit "Vollständiger Name", "E-Mail-Adresse", "Rolle" und der Schaltfläche "Änderungen speichern".](../../img/user/dms/dms-settings-profile.png)
 
 DMS-Administratoren sehen zusätzlich den Bereich **Administration**.
 Benutzer, die DMS aus i-doit up öffnen, haben die DMS-Rolle **user** und sehen diesen Bereich nicht.
@@ -51,7 +51,7 @@ Benutzer, die DMS aus i-doit up öffnen, haben die DMS-Rolle **user** und sehen 
 
 **Dateien & Ordner** listet die Ordner und Dokumente des aktuellen Ordners.
 
-![Das vollständige DMS mit der Überschrift "Document Management System", den Bereichen "Home", "Quick Access", "Action Required" und "Tools" in der Seitenleiste und der leeren Liste "Files & Folders" (Dateien & Ordner) mit dem Feld "Filter…".](../../img/user/dms/dms-files-root.png)
+![Das vollständige DMS mit der Überschrift "Dokumentenmanagementsystem", den Bereichen "Start", "Schnellzugriff", "Aktion erforderlich" und "Werkzeuge" in der Seitenleiste und der Liste "Dateien & Ordner" mit einem Ordner.](../../img/user/dms/dms-files-root.png)
 
 Eine Pfadleiste oben zeigt den Pfad, klicken Sie auf einen Teil davon, um zu diesem Ordner zurückzukehren.
 
@@ -92,7 +92,7 @@ Ein Dokument kann einen dieser Status zeigen:
 | ------ | --------- |
 | (keiner) | Ein neues Dokument, das noch nicht zur Freigabe gesendet wurde. |
 | **In Bearbeitung** | Eine Freigabe läuft. Das Dokument ist gesperrt, siehe [Freigaben](approvals.md#gesperrte-dokumente). |
-| **Freigegeben** | Alle Freigeber haben das Dokument freigegeben. |
+| **Freigabe** | Alle Freigeber haben das Dokument freigegeben. |
 | **Abgelehnt** | Ein Freigeber hat das Dokument abgelehnt. |
 | **Entwurf** | Eine Freigabe wurde abgebrochen, oder die Datei eines freigegebenen Dokuments wurde nachträglich geändert. |
 
