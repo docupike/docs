@@ -26,7 +26,6 @@ The embedded DMS view follows the language of your DMS account, see [Who sees wh
     Without it, i-doit up hides the menu item **DMS**, the widget **Documents**, and the Island **Documents**.
     If you open a DMS page through a direct link without this right, i-doit up shows an error page with the code 403.
 -   For the Island **Documents**, you also need the right **Access all Islands**, see [Worlds and Islands](worlds-and-islands.md).
--   Your i-doit up user account needs an e-mail address, see [Who sees what](#who-sees-what).
 
 ## Open DMS from the menu
 
@@ -119,8 +118,6 @@ The full DMS offers all functions, for example sharing, approvals, version histo
 -   DMS creates your DMS account the first time you open DMS from i-doit up, with your name and e-mail address.
 -   The language of DMS is at first the default language that a DMS administrator sets.
     You can change it in DMS under **Settings**.
--   You need an e-mail address in your i-doit up user account.
-    Without an e-mail address, you cannot sign in to DMS.
 
 If DMS does not open or shows an error, contact your administrator, see [DMS add-on](../admin/dms.md#troubleshooting).
 

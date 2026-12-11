@@ -26,7 +26,6 @@ Die eingebettete DMS-Ansicht folgt der Sprache Ihres DMS-Kontos, siehe [Wer was 
     Ohne dieses Recht blendet i-doit up den Menüpunkt **DMS**, das Widget **Dokumente** und die Insel **Dokumente** aus.
     Öffnen Sie eine DMS-Seite ohne dieses Recht über einen direkten Link, zeigt i-doit up eine Fehlerseite mit dem Code 403.
 -   Für die Insel **Dokumente** brauchen Sie zusätzlich das Recht **Zugriff auf alle Inseln**, siehe [Welten und Inseln](worlds-and-islands.md).
--   Ihr Benutzerkonto in i-doit up braucht eine E-Mail-Adresse, siehe [Wer was sieht](#wer-was-sieht).
 
 ## DMS über das Menü öffnen
 
@@ -121,8 +120,6 @@ Das vollständige DMS bietet alle Funktionen, zum Beispiel Teilen, Freigaben, Ve
 -   DMS legt Ihr DMS-Konto an, wenn Sie DMS zum ersten Mal aus i-doit up öffnen, mit Ihrem Namen und Ihrer E-Mail-Adresse.
 -   Die Sprache von DMS ist zunächst die Standardsprache, die ein DMS-Administrator festlegt.
     Sie können sie in DMS unter **Einstellungen** ändern.
--   Ihr Benutzerkonto in i-doit up braucht eine E-Mail-Adresse.
-    Ohne E-Mail-Adresse können Sie sich nicht bei DMS anmelden.
 
 Öffnet sich DMS nicht oder zeigt einen Fehler, wenden Sie sich an Ihren Administrator, siehe [DMS-Add-on](../admin/dms.md#fehlerbehebung).
 

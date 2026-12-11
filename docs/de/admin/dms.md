@@ -21,8 +21,9 @@ Ist das Add-on aktiv, erscheint **DMS** unter **Add-ons**.
 
 ### Voraussetzungen für Benutzer
 
--   Jeder Benutzer, der mit DMS arbeitet, braucht in seinem Benutzerkonto von i-doit up eine E-Mail-Adresse.
-    Ohne E-Mail-Adresse schlägt die Anmeldung bei DMS fehl.
+-   DMS legt das DMS-Konto eines Benutzers mit der E-Mail-Adresse aus dem Benutzerkonto von i-doit up an.
+    In i-doit up ist die E-Mail-Adresse bei jedem Benutzer ein Pflichtfeld.
+    Leeren Sie das Feld, meldet i-doit up, dass das Feld erforderlich ist, und behält die bisherige Adresse.
 -   Jeder Benutzer, der mit DMS arbeitet, braucht das Recht **Access DMS**, siehe [Recht Access DMS](#recht-access-dms).
 -   Um die Insel **Dokumente** zu öffnen, brauchen Benutzer zusätzlich das Recht **Zugriff auf alle Inseln**, siehe [Rechte für Welten und Inseln](rights-and-permissions.md#rechte-fur-welten-und-inseln).
     Ohne dieses Recht erscheint die Gruppe **Inseln** auf Objekten nicht.
@@ -34,7 +35,17 @@ Ist das Add-on aktiv, erscheint **DMS** unter **Add-ons**.
 ## Recht Access DMS
 
 Das Add-on bringt ein eigenes Recht mit: **Access DMS**.
-Sie finden es unter **Einstellungen > Benutzerverwaltung > Rechte** im Bereich **Add-on-Rechte**, im Eintrag des DMS-Add-ons.
+Sie finden es unter **Einstellungen > Benutzerverwaltung > Rechte** im Bereich **Add-on-Rechte**, im Eintrag **DMS Add-on**.
+Die Tabelle zeigt, wer das Recht hat, mit Spalten für Benutzer, Rolle oder Gruppe, das Recht und die Aktionen.
+
+So vergeben Sie das Recht:
+
+1.  Klicken Sie im Eintrag **DMS Add-on** auf die Schaltfläche für ein neues Recht.
+2.  Wählen Sie im Dialog einen Benutzer, eine Rolle oder eine Gruppe aus.
+3.  Wählen Sie unter den Rechten **Access DMS** aus.
+4.  Speichern Sie das Recht.
+
+![Der Dialog "Create new right" (Neues Recht erstellen) des "DMS Add-on" mit dem Feld "User / Role / Group" (Benutzer, Rolle oder Gruppe) und den Optionen "All available Rights (Including future updates)" (Alle verfügbaren Rechte, einschließlich künftiger Updates) und "Access DMS".](../img/admin/dms/up-rights-dms-new-right-dialog.png)
 
 -   Benutzer ohne dieses Recht sehen weder den Menüpunkt **DMS** noch das Widget **Dokumente** oder die Insel **Dokumente**.
 -   Die Administratorrolle erhält das Recht **Access DMS** nicht automatisch.
@@ -60,7 +71,6 @@ Beim ersten Mal legt DMS ein DMS-Konto mit dem Namen und der E-Mail-Adresse des 
 
 | Problem | Ursache und Lösung |
 | --- | --- |
-| Ein Benutzer kann sich nicht bei DMS anmelden. | Das Benutzerkonto in i-doit up hat keine E-Mail-Adresse. Tragen Sie beim Benutzer eine E-Mail-Adresse ein, siehe [Benutzerverwaltung](user-management.md). |
 | Die Anmeldung bei DMS schlägt fehl, weil die E-Mail-Adresse bereits von einem lokalen DMS-Konto verwendet wird. Die eingebettete DMS-Ansicht kann auch melden, dass die eingebettete Sitzung abgelaufen ist. | In DMS gibt es bereits ein lokales Konto mit der E-Mail-Adresse des Benutzers. Das Add-on übernimmt keine lokalen DMS-Konten. Bitten Sie einen DMS-Administrator, den Konflikt zu lösen, oder verwenden Sie in i-doit up eine andere E-Mail-Adresse. |
 | Die eingebettete DMS-Ansicht meldet, dass die eingebettete Sitzung abgelaufen ist, und bittet, die Ansicht erneut aus der Anwendung zu öffnen. | Die Sitzung der eingebetteten Ansicht ist abgelaufen. Versuchen Sie es mit der Schaltfläche unter der Meldung erneut, oder öffnen Sie die Seite in i-doit up erneut. |
 | Nach einem Klick auf **In DMS verwalten** öffnet sich das vollständige DMS nicht. | Der Anmeldelink ist etwa 2 Minuten gültig und wird bei jedem Klick neu erzeugt. Klicken Sie erneut auf die Schaltfläche. Blockiert der Browser Pop-ups, erlauben Sie sie für i-doit up. |

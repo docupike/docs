@@ -21,8 +21,9 @@ When the add-on is active, **DMS** appears under **Add-ons**.
 
 ### Requirements for users
 
--   Every user who works with DMS needs an e-mail address in the i-doit up user account.
-    Without an e-mail address, the sign-in to DMS fails.
+-   DMS creates the DMS account of a user with the e-mail address of the i-doit up user account.
+    In i-doit up, **Email address** is a required field for every user.
+    If you clear it, i-doit up shows **The field is required** and keeps the previous address.
 -   Every user who works with DMS needs the right **Access DMS**, see [Right Access DMS](#right-access-dms).
 -   To open the Island **Documents**, users also need the right **Access all Islands**, see [Rights for Worlds and Islands](rights-and-permissions.md#rights-for-worlds-and-islands).
     Without this right, the group **Islands** does not appear on objects.
@@ -34,7 +35,17 @@ When the add-on is active, **DMS** appears under **Add-ons**.
 ## Right Access DMS
 
 The add-on brings one right of its own: **Access DMS**.
-You find it under **Settings > User management > Rights** in the section **Add-on rights**, in the entry of the DMS add-on.
+You find it under **Settings > User management > Rights** in the section **Add-on rights**, in the entry **DMS Add-on**.
+The table lists who has the right, with the columns **User / Role / Group**, **Right**, and **Actions**.
+
+To grant the right:
+
+1.  Click **New right**.
+2.  In the dialog **Create new right**, select a user, role, or group under **User / Role / Group**.
+3.  Under **Rights**, select **Access DMS**.
+4.  Click **Save**.
+
+![The "Create new right" dialog of the "DMS Add-on" with the field "User / Role / Group" and the options "All available Rights (Including future updates)" and "Access DMS".](../img/admin/dms/up-rights-dms-new-right-dialog.png)
 
 -   Users without this right do not see the menu item **DMS**, the widget **Documents**, or the Island **Documents**.
 -   The administrator role does not get the right **Access DMS** automatically.
@@ -60,7 +71,6 @@ The first time, DMS creates a DMS account with the name and e-mail address of th
 
 | Problem | Cause and solution |
 | --- | --- |
-| A user cannot sign in to DMS. | The i-doit up user account has no e-mail address. Add an e-mail address to the user, see [User management](user-management.md). |
 | The sign-in to DMS fails with **Email ... is already used by a local account; SSO cannot take it over.** The embedded DMS can also show **This embedded session has expired.** | DMS already has a local account with the e-mail address of the user. The add-on does not take over local DMS accounts. Ask a DMS administrator to resolve the conflict, or use another e-mail address in i-doit up. |
 | The embedded DMS shows **This embedded session has expired. Please reopen this panel from the host application.** | The session of the embedded view has ended. Click **Try again**, or open the page again in i-doit up. |
 | The full DMS does not open after a click on **Manage in DMS**. | The sign-in link is valid for about 2 minutes and is created with each click. Click the button again. If the browser blocks pop-ups, allow them for i-doit up. |

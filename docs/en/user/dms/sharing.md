@@ -24,6 +24,7 @@ If you have access to a folder, you have the same access to its subfolders and d
 2.  Under **Enter a name or email address**, search for a person and select them.
 3.  Click **Share**.
 
+At the top, the dialog shows the link to the document with the button **Copy Link**.
 Under **People with Access**, you see everyone who has access, with their role.
 Select **View**, **Edit**, or **Owner** to change the role of a person.
 **Remove Access** removes the person from the list.
@@ -44,7 +45,7 @@ Under **Everyone in this organisation**, you choose the access for all users of 
 -   **Can view**: every user of the organization can find and open the document.
 -   **Can edit**: every user of the organization can also change the document.
 
-The dialog **Share** offers the same options as **View** and **Edit**.
+In the dialog **Share**, these options are called **No access**, **View**, and **Edit**.
 
 Users of other organizations never see the document.
 For a folder, the setting applies to everything inside this folder, now and in the future.
@@ -59,15 +60,19 @@ To change it, open the access of the parent folder.
 
 ## Manage access
 
-**Manage Access** in the actions menu shows the people with access in a compact list.
+**Manage Access** in the actions menu shows the document or folder with **Last modified**, **Responsible Person**, and **Status**.
+Below, under **Access**, it lists the people with access in a compact list.
 Here you can:
 
--   Set **Can view** or **Can edit** for each person.
--   Remove a person.
+-   Set **Can view**, **Can edit**, or **Owner** for each person.
+-   Remove a person with the delete button next to the person.
 -   Add people with **Search and add user**.
 -   Change the setting for **Everyone in this organisation**.
 
-The owner cannot be changed in this dialog.
+Click **Save** to apply the changes.
+The responsible person is not listed under **Access** and cannot be changed in this dialog.
+
+![The "Manage Access" dialog for the document "Doc test policy.docx" with "Last modified", "Responsible Person" and "Status", the setting "Everyone in this organisation" set to "No access", and one person with the role "Can view".](../../img/user/dms/dms-manage-access-document.png)
 
 To manage the access of the current folder, click **Manage Access** in the toolbar.
 You need the role **Owner** for the folder.
@@ -77,6 +82,7 @@ You need the role **Owner** for the folder.
 **Copy Link** in the actions menu copies a link to the document.
 The link does not grant access.
 Only people who already have access can open the document with it.
+If a person without access opens the link, DMS shows **Files & Folders** without the document.
 
 ## Further readings
 
