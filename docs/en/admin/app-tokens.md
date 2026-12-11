@@ -1,7 +1,7 @@
 # App tokens
 
 An app token lets a program authenticate against i-doit up without a username and password.
-Clients such as scripts using the [API](../dev/api.md), UPSCAN, and the [MCP add-on](mcp.md) use an app token.
+Clients such as scripts using the [API](../dev/api.md), [UPSCAN](upscan.md), and the [MCP add-on](mcp.md) use an app token.
 This page describes how to create, copy, rename, and delete app tokens.
 
 ## How app tokens work
@@ -82,7 +82,7 @@ Clients that still use the token need a new one.
 | Client | How it uses the app token |
 |---|---|
 | [API](../dev/api.md) | Send the token in the HTTP header `X-API-TOKEN` of each request. |
-| UPSCAN | Enter the token in the UPSCAN configuration for the export to i-doit up. |
+| [UPSCAN](upscan.md) | Paste the token into the field **Token** of the UPSCAN configuration, see [Connect UPSCAN to i-doit up](upscan.md#connect-upscan-to-i-doit-up). |
 | [Model Context Protocol (MCP)](mcp.md) | Paste the token into the **How to connect** tab, which builds the connection setup for your AI client. |
 
 ## Further readings
@@ -91,3 +91,4 @@ Clients that still use the token need a new one.
 - [Rights and permissions](rights-and-permissions.md), control what a client may do with its app token.
 - [API](../dev/api.md), the i-doit up REST API.
 - [Model Context Protocol (MCP)](mcp.md), connect an AI client with an app token.
+- [UPSCAN](upscan.md), connect the Windows scanner with an app token.

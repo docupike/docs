@@ -1,7 +1,7 @@
 # App-Tokens
 
 Mit einem App-Token meldet sich ein Programm ohne Benutzername und Passwort an i-doit up an.
-Clients wie Skripte für die [API](../dev/api.md), UPSCAN und das [MCP-Add-on](mcp.md) verwenden ein App-Token.
+Clients wie Skripte für die [API](../dev/api.md), [UPSCAN](upscan.md) und das [MCP-Add-on](mcp.md) verwenden ein App-Token.
 Diese Seite beschreibt, wie Sie App-Tokens erstellen, kopieren, umbenennen und löschen.
 
 ## So funktionieren App-Tokens
@@ -82,7 +82,7 @@ Clients, die das Token noch verwenden, benötigen ein neues.
 | Client | So verwendet er das App-Token |
 |---|---|
 | [API](../dev/api.md) | Senden Sie das Token bei jeder Anfrage im HTTP-Header `X-API-TOKEN`. |
-| UPSCAN | Tragen Sie das Token in der UPSCAN-Konfiguration für den Export nach i-doit up ein. |
+| [UPSCAN](upscan.md) | Fügen Sie das Token in das Feld **Token** der UPSCAN-Konfiguration ein, siehe [UPSCAN mit i-doit up verbinden](upscan.md#upscan-mit-i-doit-up-verbinden). |
 | [Model Context Protocol (MCP)](mcp.md) | Fügen Sie das Token im Reiter **How to connect** ein, der daraus das Verbindungssetup für Ihren KI-Client baut. |
 
 ## Siehe auch
@@ -91,3 +91,4 @@ Clients, die das Token noch verwenden, benötigen ein neues.
 - [Rechte und Berechtigungen](rights-and-permissions.md): steuern, was ein Client mit seinem App-Token tun darf.
 - [API](../dev/api.md): die REST-API von i-doit up.
 - [Model Context Protocol (MCP)](mcp.md): einen KI-Client mit einem App-Token verbinden.
+- [UPSCAN](upscan.md): den Windows-Scanner mit einem App-Token verbinden.

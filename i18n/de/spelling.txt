@@ -68,6 +68,7 @@ IPv4
 IPv6
 ITAM
 ITSM
+Infrastrukturip
 Integrationen
 Intervenability
 Intervenierbarkeit
@@ -179,6 +180,7 @@ Validierungsregeln
 Verifizierungsstatus
 Verknüpfungsgraph
 Verlaufsansicht
+Verlaufsbericht
 Verlaufsseite
 Versionierung
 Vorgabeprofil
@@ -193,10 +195,12 @@ amd
 angehakt
 angehaktem
 angehakten
+angepingt
 anhaken
 attributauswahl
 attributumfang
 ausblendbaren
+ausgegraut
 auslösertyp
 backend
 begrenzbar

@@ -227,6 +227,7 @@ nav:
               - Rechte und Flow-Benutzer: admin/flows/rights.md
               - Flows selbst betreiben: admin/flows/self-hosting.md
           - n8n-Integration: admin/n8n.md
+          - UPSCAN: admin/upscan.md
           - JDisc:
               - JDisc-Add-on: admin/jdisc.md
               - Einrichtung: admin/jdisc/setup.md
