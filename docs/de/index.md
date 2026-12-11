@@ -13,11 +13,11 @@ Sie beginnt mit den Neuerungen des aktuellen Release und zeigt dann, wo Sie anfa
 - **Beziehungen** verbinden Objekte; Beziehungsregeln legen sie aus Attributen an, und Benutzer ergänzen eigene, siehe [Beziehungen](user/basics/relations.md).
 - **CMDB-Explorer (Beta)** zeigt ein Objekt und seine Beziehungen als interaktiven Graphen, siehe [CMDB-Explorer](user/cmdb-explorer.md).
 - **Zammad-Integration**: Sie legen Zammad-Tickets direkt an einem Objekt an und sehen an jedem Objekt, welche Tickets es betreffen, siehe [Zammad-Integration](admin/zammad.md).
-- **JDisc-Integration** übernimmt die von JDisc Discovery gefundenen Geräte über eine JDisc Bridge in Ihre CMDB, siehe [JDisc-Add-on](admin/jdisc.md).
 - **Whitelabeling** passt das Logo, die Anmeldeseite und den Feedback-Link im Benutzermenü an Ihre Marke an, siehe [Whitelabeling](admin/whitelabeling.md).
 - **Drag & Drop für Standorte** verschiebt Objekte im Standortbaum mit der Maus, nach einer Bestätigung, siehe [Standorte](user/basics/locations.md#objekte-per-drag-drop-verschieben).
 - **Widgets pro Benutzer**: Jeder Benutzer wählt, welche Widgets auf der Objektseite erscheinen und in welcher Reihenfolge, siehe [Objektdetailseite](user/basics/object-details.md#widgets).
 - **DMS-Add-on**: Das neue Add-on bringt das Dokumentenmanagementsystem DMS in i-doit up, damit Sie Dokumente ablegen, teilen, freigeben und Objekten zuordnen, siehe [DMS-Add-on](user/dms.md).
+- **JDisc-Add-on**: Das neue Add-on übernimmt die von JDisc Discovery gefundenen Geräte über eine JDisc Bridge in Ihre CMDB, siehe [JDisc-Add-on](admin/jdisc.md).
 - **UPSCAN-Add-on**: Der neue Inventarscanner für Windows scannt Computer in Ihrem Netz und exportiert sie nach i-doit up, siehe [UPSCAN](admin/upscan.md).
 
 Neu beschrieben sind außerdem der [Documents Creator](user/documents-creator.md) und [Data Protection](user/gdpr.md).
