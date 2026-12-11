@@ -1,8 +1,10 @@
 # UPSCAN
 
+<!--alex disable die-->
+
 UPSCAN is a Windows desktop application that scans computers in your network and collects their inventory data.
 It connects to i-doit up with an [app token](app-tokens.md).
-This page explains how to start UPSCAN, connect it to i-doit up, scan computers, and view and export the results.
+This page explains how to start UPSCAN, connect it to i-doit up, scan computers, view the results, and export them to i-doit up or as text.
 
 The user interface of UPSCAN is in German.
 This page quotes its labels in German and explains them in English on first use.
@@ -137,6 +139,75 @@ Each scan of a computer has its own row.
 
 ![The sub-tab "Historie" in UPSCAN. The list contains four rows for earlier scans with status icons, host names, NetBIOS names, and IP addresses are hidden.](../img/admin/upscan-history.png)
 
+## Export to i-doit up
+
+UPSCAN creates objects in i-doit up from the scanned computers.
+It needs a working connection with app token and tenant, see [Connect UPSCAN to i-doit up](#connect-upscan-to-i-doit-up).
+UPSCAN creates the objects in the tenant that you selected in **Mandant**.
+
+### Map UPSCAN types to classes
+
+UPSCAN uses the model of a computer as its type, for example `VMware20,1`.
+Before UPSCAN can export a computer, its type needs a class in i-doit up.
+You map each UPSCAN type to a class once, and UPSCAN saves the mapping.
+
+If a type has no class yet, UPSCAN asks for it during the export.
+The dialog **Zuordnung UPSCAN <--> i-doit up** (mapping UPSCAN to i-doit up) shows the message **Der Typ &lt;VMware20,1&gt; in UPSCAN hat keinen Typ in i-doit up.** (the type in UPSCAN has no type in i-doit up).
+Select the class in the column **Typ i-doit up** (i-doit up type) and click **OK**.
+The list contains the classes of your i-doit up instance.
+
+![The dialog "Zuordnung UPSCAN <--> i-doit up" in front of the UPSCAN inventory. The message reads "Der Typ <VMware20,1> in UPSCAN hat keinen Typ in i-doit up.". The row "VMware20,1" in the column "Typ UPSCAN" has an open list in the column "Typ i-doit up" with classes such as "UPS", "VLAN", and "Workplace". At the bottom are the buttons "Lesen von i-doit up", "OK", and "Abbrechen". The computer in the list is hidden.](../img/admin/upscan-export-type-prompt.png)
+
+To view or change the saved mappings, open the tab **Administration** and click **Zuordnung öffnen** (open mapping).
+The dialog lists every UPSCAN type with its class.
+Click the class of a type to select another class, then click **OK**.
+
+UPSCAN reads the list of classes from i-doit up once and keeps it until you close UPSCAN.
+If you add or rename classes in i-doit up, click **Lesen von i-doit up** (read from i-doit up) in this dialog.
+UPSCAN then reads the list of classes again.
+The saved mappings stay.
+
+![The dialog "Zuordnung UPSCAN <--> i-doit up" opened from the tab "Administration". The type "VMware20,1" is mapped to the class "Server", and the list of classes is open with entries such as "Rack mount", "Router", "SaaS", and "Server".](../img/admin/upscan-export-mapping.png)
+
+### Export computers
+
+1. On the tab **Inventar**, select the scanned computers in the list.
+2. Click **Ausgewählte exportieren** (export selected) and select **nach i-doit up** (to i-doit up).
+    If the type of a computer has no class yet, UPSCAN asks for it first, see [Map UPSCAN types to classes](#map-upscan-types-to-classes).
+3. When the export is complete, UPSCAN shows the message **Die ausgewählten Objekte konnten nach i-doit up importiert werden.** (the selected objects were imported into i-doit up).
+
+![The tab "Inventar" in UPSCAN with the message "Die ausgewählten Objekte konnten nach i-doit up importiert werden." and an "OK" button. Host names, NetBIOS names, and IP addresses in the list are hidden, as well as computer name and domain in the detail area.](../img/admin/upscan-export-success.png)
+
+### What UPSCAN creates in i-doit up
+
+For each exported computer, UPSCAN creates an object of the mapped class.
+The object name is the computer name without the domain.
+UPSCAN fills these categories of the object:
+
+- **CPU**: manufacturer, model, clock speed, cores, and threads.
+- **Model**: manufacturer and model.
+- **Devices**: the physical disks with size, connection type, manufacturer, and model.
+- **Volumes**: the drives with drive letter, size, file system, and volume name.
+- **IP networking**: the IPv4 and IPv6 addresses with their networks.
+- **Installed OS**: the operating system with its installation date.
+- **Installed software**: the installed software.
+
+The categories **Host name** and **Memory** stay empty.
+
+UPSCAN also creates the objects that these entries point to:
+
+- An object of the class **Operating system** for the operating system, with OS type, edition, and version.
+- An object of the class **Application** for each installed software, with manufacturer and version.
+- An object of the class **Network** for each IP network, with the network definition and the assigned IP address.
+
+![The object of the exported computer in i-doit up, class "Server", on the category "Installed software". The list shows the software from the scan, such as "vs_communityx64msi", "Microsoft SQL Server 2022", and "VMware Tools", with the installation date. In the category list on the left, "CPU", "General", "IP networking", "Model", and "Devices" have entries. Object name and user names are hidden.](../img/admin/upscan-export-object.png)
+
+### Export a computer again
+
+If you export a computer again, UPSCAN updates the existing object in i-doit up.
+It does not create a second object.
+The objects for operating system, software, and networks are not created again either.
+
 ## Export the inventory as text
 
 1. On the tab **Inventar**, select the computers in the list.
@@ -170,4 +241,4 @@ The dialog **Bitte wählen Sie einen Bericht** (please select a report) offers f
 - [Rights and permissions](rights-and-permissions.md), control what UPSCAN may do with its app token.
 - [Tenants](tenants.md)
 
-<!-- cspell:ignore Abbrechen Abfragen Abgeschlossen Adresse Als Anzahl Ausgewählte Benutzer Bericht Berichte EINSTELLUNGEN Einstellung Einstellungen Hersteller Historie INVENTAR Importieren Informationen Infrastruktur Infrastrukturip Inventar Inventarnummer Konfiguration Lieferant Liste Mandant Mandanten Maske Netbios Netz Notiz Objektname Seriennummer Sie Statistik Systeme Verbindung Verlaufsbericht aktualisiert allgemeiner ausführlicher einen erfolgreich ermitteln exportieren für gescannt ist lesen letzten neu nicht seit starten testen wählen zum Änderungen öffnen -->
+<!-- cspell:ignore Abbrechen Abfragen Abgeschlossen Adresse Als Anzahl Ausgewählte Benutzer Bericht Berichte EINSTELLUNGEN Einstellung Einstellungen Hersteller Historie INVENTAR Importieren Informationen Infrastruktur Infrastrukturip Inventar Inventarnummer Konfiguration Lieferant Liste Mandant Mandanten Maske Netbios Netz Notiz Objekte Objektname Seriennummer Sie Statistik Systeme Verbindung Verlaufsbericht Zuordnung aktualisiert allgemeiner ausführlicher ausgewählten communityx einen erfolgreich ermitteln exportieren für gescannt importiert ist keinen konnten lesen letzten nach neu nicht seit starten testen werden wählen zum Änderungen öffnen -->

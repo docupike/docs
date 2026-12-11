@@ -2,7 +2,7 @@
 
 UPSCAN ist eine Windows-Desktop-Anwendung, die Computer in Ihrem Netzwerk scannt und deren Inventardaten sammelt.
 Mit i-doit up verbindet sich UPSCAN über ein [App-Token](app-tokens.md).
-Diese Seite beschreibt, wie Sie UPSCAN starten, mit i-doit up verbinden, Computer scannen und die Ergebnisse ansehen und exportieren.
+Diese Seite beschreibt, wie Sie UPSCAN starten, mit i-doit up verbinden, Computer scannen, die Ergebnisse ansehen und sie nach i-doit up oder als Text exportieren.
 
 ## Voraussetzungen
 
@@ -133,6 +133,75 @@ Der Unterreiter **Historie** unter dem Menüband listet die früheren Scans.
 Jeder Scan eines Computers hat eine eigene Zeile.
 
 ![Der Unterreiter "Historie" in UPSCAN. Die Liste enthält vier Zeilen zu früheren Scans mit Statussymbolen, Hostnamen, NetBIOS-Namen und IP-Adressen sind ausgeblendet.](../img/admin/upscan-history.png)
+
+## Export nach i-doit up
+
+UPSCAN legt aus den gescannten Computern Objekte in i-doit up an.
+Dafür braucht UPSCAN eine funktionierende Verbindung mit App-Token und Mandant, siehe [UPSCAN mit i-doit up verbinden](#upscan-mit-i-doit-up-verbinden).
+UPSCAN legt die Objekte in dem Mandanten an, den Sie unter **Mandant** ausgewählt haben.
+
+### UPSCAN-Typen Klassen zuordnen
+
+UPSCAN verwendet das Modell eines Computers als dessen Typ, zum Beispiel `VMware20,1`.
+Bevor UPSCAN einen Computer exportieren kann, braucht sein Typ eine Klasse in i-doit up.
+Sie ordnen jedem UPSCAN-Typ einmal eine Klasse zu, UPSCAN speichert die Zuordnung.
+
+Hat ein Typ noch keine Klasse, fragt UPSCAN beim Export danach.
+Der Dialog **Zuordnung UPSCAN <--> i-doit up** zeigt die Meldung **Der Typ &lt;VMware20,1&gt; in UPSCAN hat keinen Typ in i-doit up.**
+Wählen Sie in der Spalte **Typ i-doit up** die Klasse aus und klicken Sie auf **OK**.
+Die Liste enthält die Klassen Ihrer i-doit up Instanz.
+
+![Der Dialog "Zuordnung UPSCAN <--> i-doit up" vor dem Inventar von UPSCAN. Die Meldung lautet "Der Typ <VMware20,1> in UPSCAN hat keinen Typ in i-doit up.". In der Zeile "VMware20,1" der Spalte "Typ UPSCAN" ist in der Spalte "Typ i-doit up" eine Liste mit Klassen wie "UPS", "VLAN" und "Workplace" geöffnet. Unten stehen die Buttons "Lesen von i-doit up", "OK" und "Abbrechen". Der Computer in der Liste ist ausgeblendet.](../img/admin/upscan-export-type-prompt.png)
+
+Um die gespeicherten Zuordnungen anzusehen oder zu ändern, öffnen Sie den Reiter **Administration** und klicken Sie auf **Zuordnung öffnen**.
+Der Dialog listet jeden UPSCAN-Typ mit seiner Klasse auf.
+Klicken Sie auf die Klasse eines Typs, um eine andere Klasse auszuwählen, und klicken Sie dann auf **OK**.
+
+UPSCAN liest die Liste der Klassen einmal aus i-doit up und behält sie, bis Sie UPSCAN schließen.
+Wenn Sie in i-doit up Klassen hinzufügen oder umbenennen, klicken Sie in diesem Dialog auf **Lesen von i-doit up**.
+UPSCAN liest die Liste der Klassen dann neu.
+Die gespeicherten Zuordnungen bleiben erhalten.
+
+![Der Dialog "Zuordnung UPSCAN <--> i-doit up", geöffnet aus dem Reiter "Administration". Der Typ "VMware20,1" ist der Klasse "Server" zugeordnet, die Liste der Klassen ist mit Einträgen wie "Rack mount", "Router", "SaaS" und "Server" geöffnet.](../img/admin/upscan-export-mapping.png)
+
+### Computer exportieren
+
+1. Wählen Sie im Reiter **Inventar** die gescannten Computer in der Liste aus.
+2. Klicken Sie auf **Ausgewählte exportieren** und wählen Sie **nach i-doit up**.
+    Hat der Typ eines Computers noch keine Klasse, fragt UPSCAN zuerst danach, siehe [UPSCAN-Typen Klassen zuordnen](#upscan-typen-klassen-zuordnen).
+3. Ist der Export abgeschlossen, zeigt UPSCAN die Meldung **Die ausgewählten Objekte konnten nach i-doit up importiert werden.**
+
+![Der Reiter "Inventar" in UPSCAN mit der Meldung "Die ausgewählten Objekte konnten nach i-doit up importiert werden." und dem Button "OK". Hostnamen, NetBIOS-Namen und IP-Adressen in der Liste sind ausgeblendet, ebenso Computername und Domäne im Detailbereich.](../img/admin/upscan-export-success.png)
+
+### Was UPSCAN in i-doit up anlegt
+
+Für jeden exportierten Computer legt UPSCAN ein Objekt der zugeordneten Klasse an.
+Der Objektname ist der Computername ohne Domäne.
+UPSCAN füllt diese Kategorien des Objekts:
+
+- **CPU**: Hersteller, Modell, Taktfrequenz, Kerne und Threads.
+- **Model**: Hersteller und Modell.
+- **Devices**: die physischen Festplatten mit Größe, Anschlussart, Hersteller und Modell.
+- **Volumes**: die Laufwerke mit Laufwerksbuchstabe, Größe, Dateisystem und Datenträgername.
+- **IP networking**: die IPv4- und IPv6-Adressen mit ihren Netzen.
+- **Installed OS**: das Betriebssystem mit seinem Installationsdatum.
+- **Installed software**: die installierte Software.
+
+Die Kategorien **Host name** und **Memory** bleiben leer.
+
+Außerdem legt UPSCAN die Objekte an, auf die diese Einträge verweisen:
+
+- Ein Objekt der Klasse **Operating system** für das Betriebssystem, mit Betriebssystemtyp, Edition und Version.
+- Ein Objekt der Klasse **Application** für jede installierte Software, mit Hersteller und Version.
+- Ein Objekt der Klasse **Network** für jedes IP-Netz, mit der Netzdefinition und der zugewiesenen IP-Adresse.
+
+![Das Objekt des exportierten Computers in i-doit up, Klasse "Server", in der Kategorie "Installed software". Die Liste zeigt die Software aus dem Scan, etwa "vs_communityx64msi", "Microsoft SQL Server 2022" und "VMware Tools", mit dem Installationsdatum. In der Kategorienliste links haben "CPU", "General", "IP networking", "Model" und "Devices" Einträge. Objektname und Benutzernamen sind ausgeblendet.](../img/admin/upscan-export-object.png)
+
+### Computer erneut exportieren
+
+Wenn Sie einen Computer erneut exportieren, aktualisiert UPSCAN das vorhandene Objekt in i-doit up.
+UPSCAN legt kein zweites Objekt an.
+Auch die Objekte für Betriebssystem, Software und Netze legt UPSCAN nicht noch einmal an.
 
 ## Inventar als Text exportieren
 

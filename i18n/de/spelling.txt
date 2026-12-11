@@ -214,6 +214,7 @@ cloudbasierte
 cmdb
 combobox
 comboboxes
+communityx
 compliance
 cpu
 desk
