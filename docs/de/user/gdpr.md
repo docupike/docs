@@ -7,7 +7,9 @@ lang: de
 
 # :bootstrap-data-protection: Data Protection
 
-Die **Datenschutz-Grundverordnung (DSGVO)** legt detaillierte Anforderungen für Unternehmen und Organisationen zur Erhebung, Speicherung und Verwaltung personenbezogener Daten fest. Sie gilt für europäische Organisationen, die personenbezogene Daten von Personen in der EU verarbeiten, sowie für Organisationen außerhalb der EU, die sich an Personen mit Wohnsitz in der EU richten. Weitere Informationen finden Sie auf der [offiziellen Website](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm) der EU.
+Die **Datenschutz-Grundverordnung (DSGVO)** legt detaillierte Anforderungen für Unternehmen und Organisationen zur Erhebung, Speicherung und Verwaltung personenbezogener Daten fest.
+Sie gilt für europäische Organisationen, die personenbezogene Daten von Personen in der EU verarbeiten, sowie für Organisationen außerhalb der EU, die sich an Personen mit Wohnsitz in der EU richten.
+Weitere Informationen finden Sie auf der [offiziellen Website](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm) der EU.
 
 Das Add-on **Data protection** dokumentiert in i-doit up, was die DSGVO verlangt:
 
@@ -25,14 +27,15 @@ Ist das Add-on installiert, siehe [Add-on-Verwaltung](../admin/addons.md), finde
 
 - **Inventar > Data protection** öffnet die Seite des Add-ons, siehe [Die Seite Data protection](#die-seite-data-protection).
 - Im [Finder](finder/finder.md) enthält die [Kollektion](basics/collections.md) **Data protection** alle Klassen des Add-ons.
-    Das Symbol neben der Überschrift der Add-on-Seite öffnet den Finder mit dieser Kollektion in einem neuen Tab.
+    Das Symbol neben der Überschrift **Data protection** auf der Add-on-Seite öffnet den Finder in einem neuen Tab.
 
 Das Add-on hat keine eigenen Rechte.
 Was Sie sehen und ändern, richtet sich nach Ihren [Rechten und Berechtigungen](../admin/rights-and-permissions.md) für die Klassen und Kategorien der CMDB.
 Um auf der Add-on-Seite eine Organisation oder eine Informationssicherheitsdomäne anzulegen, brauchen Sie die Berechtigung, Objekte dieser Klasse anzulegen; sonst erscheint die Meldung _Limited permissions_.
 
-Die Texte des Add-ons sind englisch; auch die deutsche Oberfläche zeigt sie englisch.
+Die Texte der Add-on-Seite sind englisch, auch in der deutschen Oberfläche.
 Diese Seite nennt deshalb die englischen Bezeichnungen.
+Allgemeine Elemente wie Klassennamen, der Button **Neuer Eintrag** und die Buttons der Dialoge folgen der Sprache der Oberfläche.
 
 ## Organisationen und Informationssicherheitsdomänen
 
@@ -81,29 +84,47 @@ Die Kategorien und ihre Attribute:
 
 **Inventar > Data protection** öffnet die Seite des Add-ons.
 
-Links listet **Controllers** die Organisationen und unter jeder Organisation ihre Informationssicherheitsdomänen.
-**Add** legt eine neue **Organisation** oder **Information security domain** an: Geben Sie den **Name** ein und klicken Sie auf **Save**.
+Beim ersten Öffnen stellt der Dialog **Quick tour** das Add-on vor; **Done** schließt ihn.
+
+Links listet **Controllers** die Organisationen und Informationssicherheitsdomänen, jeweils mit der Klasse unter dem Namen.
+**Add** öffnet ein Menü mit **Organisation** und **Information security domain**.
+Der folgende Dialog fragt den **Name** ab; **Speichern** legt das Objekt an.
 Gibt es noch keinen Verantwortlichen, zeigt die Seite _No organization objects documented_ mit demselben Button **Add**.
+
+![Die Seite Data protection mit der ausgewählten Organisation "DOC-TEST Organization". Links zeigt die Liste "Controllers" mit dem Button "Add" eine Informationssicherheitsdomäne und die Organisation. Rechts stehen die Buttons "Export PDF" und "Preview", der Bereich "Processing activities" mit dem Button "Add process" und einem Prozess sowie der Bereich "Implemented measures (TOMs)" mit dem Button "Neuer Eintrag" und der Meldung "No measures implemented".](../img/user/gdpr-page.png)
 
 Wählen Sie einen Verantwortlichen, um seine Datenschutzdokumentation zu sehen:
 
 - Die Überschrift zeigt Name und Klasse; das Symbol daneben öffnet das Objekt.
+    Darunter erklärt **Data protection details**, dass Sie hier die Prozesse und Maßnahmen für das Datenschutzprotokoll zusammenstellen.
 - **Export PDF** lädt das Datenschutzprotokoll herunter, **Preview** zeigt es in i-doit up an, siehe [Datenschutzprotokoll](#datenschutzprotokoll).
-- **Processing activities** listet die Prozesse des Verantwortlichen mit den Spalten **Name**, **Purposes of the processing**, **Data categories**, **Affected persons**, **Who can access data?**, **External data processors** und **Has concluded DPA?**.
-    **Add** legt einen Eintrag in der Kategorie **Processing activities** an; im Dialog wählen Sie einen vorhandenen Prozess oder legen einen neuen an.
-- **Implemented measures (TOMs)** listet die Maßnahmen mit den Spalten **Measure**, **Implementation status**, **Threats**, **Risk assessment**, **Review date** und **Result of last review**.
-    **Add** legt einen Eintrag in der Kategorie **Measure implementation status** an.
+- **Processing activities** listet die Prozesse des Verantwortlichen mit den Spalten **Actions**, **Name**, **Purposes of the processing**, **Data categories**, **Affected persons**, **Who can access data?**, **External data processors** und **Has concluded DPA?**.
+    **Add process** legt einen Eintrag in der Kategorie **Processing activities** an.
+    Der Dialog **Add process** listet die Objekte der Klasse **Process**; wählen Sie eines über den Radio-Button vor der Zeile und klicken Sie auf **Speichern**.
+    **New object** im Dialog legt einen neuen Prozess an, den Sie dann auswählen.
+    Gibt es keine Prozesse, zeigt die Tabelle _No processing activities assigned_.
+- **Implemented measures (TOMs)** listet die Maßnahmen mit den Spalten **Actions**, **Measure**, **Implementation status**, **Threats**, **Risk assessment**, **Review date** und **Result of last review**.
+    **Neuer Eintrag** legt einen Eintrag in der Kategorie **Measure implementation status** an.
+    Der Dialog fragt **Measure** (erforderlich), **Implementation date**, **Implementation status** und **Implementation by** ab.
+    Gibt es keine Maßnahmen, zeigt die Tabelle _No measures implemented_.
 
-Das Info-Symbol in einer Zeile öffnet das Panel **Details of _Name_**.
+![Der Dialog "Neuer Eintrag" auf der Seite Data protection. Er hat das als erforderlich markierte Feld "Measure" sowie die Felder "Implementation date", "Implementation status" und "Implementation by". Unten stehen die Buttons "Speichern" und "Abbrechen".](../img/user/gdpr-new-entry.png)
+
+Das Symbol **Show info** in der Spalte **Actions** öffnet rechts das Panel **Details of _Name_**.
 Es zeigt die Kategorien des Prozesses oder der Maßnahme, deren Einträge Sie dort direkt hinzufügen oder bearbeiten:
 
-- bei einem Prozess: die allgemeinen Daten, **Processed data**, **Processing purpose and management** und **External processors** mit deren Adressen und Auftragsverarbeitungsverträgen;
+- bei einem Prozess: **Allgemein** (Name und Beschreibung), **Processed data**, **Processing purpose and management** und **External processors** mit den Spalten **Title**, **Address**, **Has concluded DPA?** und **Link to DPA**;
 - bei einer Maßnahme: die allgemeinen Daten, **Security measure**, **Risk management**, **Measure implementation status** und **Measure implementation review**.
+
+Jeder Abschnitt hat ein Symbol, das die Kategorie im Objekt öffnet, und **Edit** oder **Add**, um die Einträge direkt zu ändern.
+
+![Das Panel "Details of DOC-TEST Newsletter" rechts auf der Seite Data protection. Es zeigt die Abschnitte "Allgemein" mit Name und Beschreibung, "Processed data" mit der Meldung "No processed data defined" und "Processing purpose and management" mit den Zwecken der Verarbeitung und den Schutzbedarfen. Jeder Abschnitt hat ein Symbol zum Öffnen der Kategorie und einen Button "Edit" oder "Add".](../img/user/gdpr-process-details.png)
 
 ## Datenschutzprotokoll
 
-**Export PDF** lädt das Protokoll des gewählten Verantwortlichen als `Data_protection_protocol_for_<Name>.pdf` herunter.
-**Preview** zeigt dasselbe PDF auf einer eigenen Seite in i-doit up; der Zurück-Pfeil führt zur Add-on-Seite.
+**Export PDF** lädt das Protokoll des gewählten Verantwortlichen als `Data_protection_protocol_for_<Name>.pdf` herunter; Leerzeichen im Namen werden zu Unterstrichen.
+**Preview** zeigt dasselbe PDF auf der Seite **Export data protection protocol** in i-doit up.
+Dort lädt **Export PDF** es herunter, und **Back** führt zur Add-on-Seite.
 
 Das Protokoll enthält:
 
@@ -111,6 +132,8 @@ Das Protokoll enthält:
 2. Ein Inhaltsverzeichnis.
 3. **Processing activities**: ein Kapitel je Prozess mit den Zwecken der Verarbeitung, dem Löschkonzept, dem Verantwortlichen und den Auftragsverarbeitern im Sinne der DSGVO, den verarbeiteten Datenkategorien und betroffenen Personen, den Übermittlungen und den Rechtsgrundlagen der Verarbeitung.
 4. **Technical and organizational measures**: ein Kapitel je Maßnahme.
+
+Das Protokoll enthält nur Abschnitte mit Daten; ein leeres **Deletion strategy** erscheint zum Beispiel nicht.
 
 Das Protokoll ist englisch.
 
@@ -121,7 +144,7 @@ Die beiden Bereiche der Seite entsprechen den beiden Teilen der DSGVO-Dokumentat
 ### Verarbeitungstätigkeiten
 
 Dokumentieren Sie alle Verarbeitungstätigkeiten des Verantwortlichen.
-Legen Sie ein Objekt der Klasse **Process** an und füllen Sie die Kategorien **Processed data**, **Processing purpose and management** und, wenn externe Stellen beteiligt sind, **External processors** aus.
+Legen Sie ein Objekt der Klasse **Process** an, zum Beispiel mit **Add process** und **New object** auf der Add-on-Seite, und füllen Sie die Kategorien **Processed data**, **Processing purpose and management** und, wenn externe Stellen beteiligt sind, **External processors** aus.
 Der Abschnitt beantwortet diese Fragen:
 
 - Warum benötigen wir diesen Prozess?

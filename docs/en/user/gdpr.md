@@ -7,7 +7,9 @@ lang: en
 
 # :bootstrap-data-protection: Data protection
 
-The **General Data Protection Regulation (GDPR)** sets out detailed requirements for companies and organizations to collect, store and manage personal data. It applies to European organizations that process personal data of individuals in the EU, as well as organizations outside the EU that target individuals living in the EU. For more information visit [official Website](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm) of the EU.
+The **General Data Protection Regulation (GDPR)** sets out detailed requirements for companies and organizations to collect, store and manage personal data.
+It applies to European organizations that process personal data of individuals in the EU, as well as organizations outside the EU that target individuals living in the EU.
+For more information, visit the [official website](https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_en.htm) of the EU.
 
 The **Data protection** add-on documents in i-doit up what the GDPR asks for:
 
@@ -25,13 +27,14 @@ When the add-on is installed, see [Add-on management](../admin/addons.md), you f
 
 - **Inventory > Data protection** opens the page of the add-on, see [The Data protection page](#the-data-protection-page).
 - In the [Finder](finder/finder.md), the [collection](basics/collections.md) **Data protection** contains all classes of the add-on.
-    The icon next to the heading of the add-on page opens the Finder with this collection in a new tab.
+    The icon next to the heading **Data protection** on the add-on page opens the Finder in a new tab.
 
 The add-on has no own rights.
 What you see and change follows your [rights and permissions](../admin/rights-and-permissions.md) for the classes and categories of the CMDB.
 To create an organization or an information security domain on the add-on page, you need the permission to create objects of that class; otherwise the notification _Limited permissions_ appears.
 
-The texts of the add-on are in English; the German interface shows them in English as well.
+The texts of the add-on page are in English, also in the German interface.
+General elements such as class names, the **New entry** button, and the buttons of dialogs follow the interface language.
 
 ## Organizations and information security domains
 
@@ -80,29 +83,47 @@ The categories and their attributes:
 
 **Inventory > Data protection** opens the page of the add-on.
 
-On the left, **Controllers** lists the organizations and, below each organization, its information security domains.
-**Add** creates a new **Organization** or **Information security domain**: enter the **Name** and click **Save**.
+When you open the page for the first time, the dialog **Quick tour** introduces the add-on; **Done** closes it.
+
+On the left, **Controllers** lists the organizations and information security domains, each with its class below the name.
+**Add** opens a menu with **Organization** and **Information security domain**.
+The dialog **Create Organization** or **Create Information security domain** asks for the **Name**; **Save** creates the object.
 Without any controller, the page shows _No organization objects documented_ with the same **Add** button.
+
+![The Data protection page with the organization "DOC-TEST Organization" selected. On the left, the list "Controllers" with the button "Add" shows an information security domain and the organization. On the right are the buttons "Export PDF" and "Preview", the section "Processing activities" with the button "Add process" and one process, and the section "Implemented measures (TOMs)" with the button "New entry" and the message "No measures implemented".](../img/user/gdpr-page.png)
 
 Select a controller to see its data protection documentation:
 
 - The heading shows the name and the class; the icon next to it opens the object.
+    Below it, **Data protection details** explains that you add the processes and measures for the data protection protocol here.
 - **Export PDF** downloads the data protection protocol, **Preview** shows it in i-doit up, see [Data protection protocol](#data-protection-protocol).
-- **Processing activities** lists the processes assigned to the controller with the columns **Name**, **Purposes of the processing**, **Data categories**, **Affected persons**, **Who can access data?**, **External data processors**, and **Has concluded DPA?**.
-    **Add** creates an entry in the category **Processing activities**; in the dialog you select an existing process or create a new one.
-- **Implemented measures (TOMs)** lists the measures with the columns **Measure**, **Implementation status**, **Threats**, **Risk assessment**, **Review date**, and **Result of last review**.
-    **Add** creates an entry in the category **Measure implementation status**.
+- **Processing activities** lists the processes assigned to the controller with the columns **Actions**, **Name**, **Purposes of the processing**, **Data categories**, **Affected persons**, **Who can access data?**, **External data processors**, and **Has concluded DPA?**.
+    **Add process** creates an entry in the category **Processing activities**.
+    The dialog **Add process** lists the objects of the class **Process**; select one with the radio button in front of its row and click **Save**.
+    **New object** in the dialog creates a new process, which you then select.
+    If there are no processes, the table shows _No processing activities assigned_.
+- **Implemented measures (TOMs)** lists the measures with the columns **Actions**, **Measure**, **Implementation status**, **Threats**, **Risk assessment**, **Review date**, and **Result of last review**.
+    **New entry** creates an entry in the category **Measure implementation status**.
+    The dialog asks for the **Measure** (required), the **Implementation date**, the **Implementation status**, and **Implementation by**.
+    If there are no measures, the table shows _No measures implemented_.
 
-The info icon in a row opens the panel **Details of _name_**.
+![The dialog "New entry" on the Data protection page. It has the field "Measure", marked as required, and the fields "Implementation date", "Implementation status", and "Implementation by". At the bottom are the buttons "Save" and "Cancel".](../img/user/gdpr-new-entry.png)
+
+The icon **Show info** in the column **Actions** opens the panel **Details of _name_** on the right.
 It shows the categories of the process or the measure and lets you add or edit their entries directly:
 
-- for a process: the general data, **Processed data**, **Processing purpose and management**, and **External processors** with their addresses and data processing agreements;
+- for a process: **General** (name and description), **Processed data**, **Processing purpose and management**, and **External processors** with the columns **Title**, **Address**, **Has concluded DPA?**, and **Link to DPA**;
 - for a measure: the general data, **Security measure**, **Risk management**, **Measure implementation status**, and **Measure implementation review**.
+
+Each section has an icon that opens the category in the object, and **Edit** or **Add** to change the entries in place.
+
+![The panel "Details of DOC-TEST Newsletter" on the right of the Data protection page. It shows the sections "General" with name and description, "Processed data" with the message "No processed data defined", and "Processing purpose and management" with the purposes of the processing and the protection requirements. Each section has an icon to open the category and a button "Edit" or "Add".](../img/user/gdpr-process-details.png)
 
 ## Data protection protocol
 
-**Export PDF** downloads the protocol of the selected controller as `Data_protection_protocol_for_<name>.pdf`.
-**Preview** shows the same PDF on its own page in i-doit up; the back arrow returns to the add-on page.
+**Export PDF** downloads the protocol of the selected controller as `Data_protection_protocol_for_<name>.pdf`; spaces in the name become underscores.
+**Preview** shows the same PDF on the page **Export data protection protocol** in i-doit up.
+There, **Export PDF** downloads it, and **Back** returns to the add-on page.
 
 The protocol contains:
 
@@ -111,6 +132,8 @@ The protocol contains:
 3. **Processing activities**: one chapter per process with the purposes of processing, the deletion strategy, the data controller and data processors under the GDPR, the processed data categories and affected persons, the transfers, and the legal bases for processing.
 4. **Technical and organizational measures**: one chapter per measure.
 
+The protocol only contains the sections that have data; for example, an empty **Deletion strategy** does not appear.
+
 ## Quick guide
 
 The two areas of the page correspond to the two parts of the GDPR documentation.
@@ -118,7 +141,7 @@ The two areas of the page correspond to the two parts of the GDPR documentation.
 ### Processing activities
 
 Document all processing activities of the controller.
-Create an object of the class **Process** and fill in the categories **Processed data**, **Processing purpose and management** and, if external parties are involved, **External processors**.
+Create an object of the class **Process**, for example with **Add process** and **New object** on the add-on page, and fill in the categories **Processed data**, **Processing purpose and management** and, if external parties are involved, **External processors**.
 The section answers these questions:
 
 - Why do we need this process?
