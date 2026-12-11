@@ -17,8 +17,10 @@ Sie beginnt mit den Neuerungen des aktuellen Release und zeigt dann, wo Sie anfa
 - **Whitelabeling** passt das Logo, die Anmeldeseite und den Feedback-Link im Benutzermenü an Ihre Marke an, siehe [Whitelabeling](admin/whitelabeling.md).
 - **Drag & Drop für Standorte** verschiebt Objekte im Standortbaum mit der Maus, nach einer Bestätigung, siehe [Standorte](user/basics/locations.md#objekte-per-drag-drop-verschieben).
 - **Widgets pro Benutzer**: Jeder Benutzer wählt, welche Widgets auf der Objektseite erscheinen und in welcher Reihenfolge, siehe [Objektdetailseite](user/basics/object-details.md#widgets).
+- **DMS-Add-on**: Das neue Add-on bringt das Dokumentenmanagementsystem DMS in i-doit up, damit Sie Dokumente ablegen, teilen, freigeben und Objekten zuordnen, siehe [DMS-Add-on](user/dms.md).
+- **UPSCAN-Add-on**: Der neue Inventarscanner für Windows scannt Computer in Ihrem Netz und exportiert sie nach i-doit up, siehe [UPSCAN](admin/upscan.md).
 
-Neu beschrieben sind außerdem das [DMS-Add-on](user/dms.md), der Inventarscanner [UPSCAN](admin/upscan.md), der [Documents Creator](user/documents-creator.md) und [Data Protection](user/gdpr.md).
+Neu beschrieben sind außerdem der [Documents Creator](user/documents-creator.md) und [Data Protection](user/gdpr.md).
 
 ## Erste Schritte
 
