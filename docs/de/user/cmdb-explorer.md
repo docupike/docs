@@ -11,7 +11,7 @@ Er liest und schreibt CMDB-Daten über i-doit up, daher sehen und ändern Sie nu
 ## Voraussetzungen
 
 - Das Explorer-Add-on ist auf Ihrer Instanz verfügbar, siehe [Add-on-Verwaltung](../admin/addons.md).
-- Um Objekte und Beziehungen zu sehen, brauchen Sie die Berechtigung **Lesen** für die Objekte, siehe [Berechtigungen](../admin/permissions.md), und das Recht **Beziehungen lesen**, siehe [Beziehungen](basics/relations.md#rechte).
+- Um Objekte und Beziehungen zu sehen, brauchen Sie die Berechtigung **Lesen** für die Objekte, siehe [Berechtigungen](../admin/permissions.md).
 - Um im Explorer Objekte und Beziehungen anzulegen, zu ändern, zu archivieren oder zu löschen, brauchen Sie dieselben Berechtigungen wie in i-doit up.
 - Um die gemeinsamen Arbeitsbereich-Einstellungen und Formen zu ändern, brauchen Sie das Recht **Manage Explorer workspace settings and stencils**, siehe [Rechte](#rechte).
 

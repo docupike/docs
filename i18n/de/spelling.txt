@@ -269,6 +269,7 @@ servereye
 sexualized
 sichtbarkeitsoptionen
 sitzungsbeendende
+srv
 subdomain
 subnetmask
 subnetwork

@@ -95,7 +95,6 @@ Diese Rechte gibt es in i-doit up 4.0, gruppiert nach Thema und Methode wie auf 
 | **Exportieren** | **Daten exportieren** | [Daten exportieren](export-data.md) verwenden. |
 | **Importieren** | **Verarbeiten** | Importe ausführen. |
 | **Beziehungen** | **Beziehungen verwalten** | Beziehungstypen und Beziehungsregeln anlegen, bearbeiten und löschen, siehe [Beziehungen](../user/basics/relations.md#rechte). |
-| | **Beziehungen lesen** | Beziehungen ansehen. |
 | **Add-ons** | **Verwalten** | Die Seite [Add-on-Verwaltung](addons.md) öffnen. |
 | **Welten** | **Zugriff auf alle Welten** | Siehe [Rechte für Welten und Inseln](#rechte-fur-welten-und-inseln). |
 | **Inseln** | **Zugriff auf alle Inseln** | Siehe [Rechte für Welten und Inseln](#rechte-fur-welten-und-inseln). |
@@ -114,7 +113,7 @@ Ein Benutzer sieht nur Objekte der ihm zugewiesenen Mandanten, siehe [Mandanten]
 
 | Methode | Recht | Gewährt |
 |---|---|---|
-| Welten | Zugriff auf alle Welten | Den Menüpunkt **Welten** und jede Welt, zum Beispiel die Lizenz-Welt. |
+| Welten | Zugriff auf alle Welten | Die Einträge der Welten im Menü **Inventar** und jede Welt, zum Beispiel die Lizenz-Welt. |
 | Inseln | Zugriff auf alle Inseln | Die Gruppe **Inseln** in der Seitenleiste von Objekten und jede Insel, zum Beispiel die Lizenz-Insel. |
 
 Rechte für einzelne Welten oder einzelne Inseln gibt es nicht.
@@ -144,7 +143,7 @@ So vergeben Sie ein Recht:
 
 Vergeben und Entziehen dieser Rechte wirkt, sobald der Benutzer die Seite neu lädt.
 Eine neue Anmeldung ist nicht nötig.
-Ohne **Zugriff auf alle Welten** verschwindet der Menüpunkt **Welten**, und eine Welt-Seite zeigt eine Fehlerseite mit dem Code 403: Der Benutzer hat keine Berechtigung, diese URL aufzurufen.
+Ohne **Zugriff auf alle Welten** verschwinden die Einträge der Welten aus dem Menü **Inventar**, und eine Welt-Seite zeigt eine Fehlerseite mit dem Code 403: Der Benutzer hat keine Berechtigung, diese URL aufzurufen.
 Ohne **Zugriff auf alle Inseln** verschwindet die Gruppe **Inseln** aus der Seitenleiste von Objekten.
 
 ## Siehe auch

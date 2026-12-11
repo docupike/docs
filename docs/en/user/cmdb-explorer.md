@@ -11,7 +11,7 @@ It reads and writes CMDB data through i-doit up, so you only see and change obje
 ## Requirements
 
 - The Explorer add-on is available on your instance, see [Add-on management](../admin/addons.md).
-- To see objects and relations, you need the **Read** permission for the objects, see [Permissions](../admin/permissions.md), and the right **Read relations**, see [Relations](basics/relations.md#rights).
+- To see objects and relations, you need the **Read** permission for the objects, see [Permissions](../admin/permissions.md).
 - To create, change, archive, or delete objects and relations from the Explorer, you need the same permissions as in i-doit up.
 - To change the shared workspace settings and shapes, you need the right **Manage Explorer workspace settings and stencils**, see [Rights](#rights).
 

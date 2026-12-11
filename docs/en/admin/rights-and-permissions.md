@@ -95,7 +95,6 @@ The following rights exist in i-doit up 4.0, grouped by topic and method as on t
 | **Export** | **Export data** | Use [Export data](export-data.md). |
 | **Import** | **Process** | Run imports. |
 | **Relations** | **Manage relations** | Create, edit, and delete relation types and relation rules, see [Relations](../user/basics/relations.md#rights). |
-| | **Read relations** | View relations. |
 | **Addons** | **Manage** | Open the [Add-on management](addons.md) page. |
 | **Worlds** | **Access all Worlds** | See [Rights for Worlds and Islands](#rights-for-worlds-and-islands). |
 | **Islands** | **Access all Islands** | See [Rights for Worlds and Islands](#rights-for-worlds-and-islands). |
@@ -114,7 +113,7 @@ A user only sees objects of the tenants assigned to the user, see [Tenants](tena
 
 | Method | Right | Grants |
 |---|---|---|
-| Worlds | Access all Worlds | The menu item **Worlds** and every World, for example the License World. |
+| Worlds | Access all Worlds | The world entries in the **Inventory** menu and every World, for example the License World. |
 | Islands | Access all Islands | The group **Islands** in the object sidebar and every Island, for example the License Island. |
 
 There are no rights for single Worlds or single Islands.
@@ -144,7 +143,7 @@ To grant a right:
 
 Granting and removing these rights takes effect when the user reloads the page.
 A new login is not necessary.
-Without **Access all Worlds**, the menu item **Worlds** disappears and a World page shows an error page with the code 403: the user has no permission to access this URL.
+Without **Access all Worlds**, the world entries disappear from the **Inventory** menu and a World page shows an error page with the code 403: the user has no permission to access this URL.
 Without **Access all Islands**, the group **Islands** disappears from the object sidebar.
 
 ## Further readings

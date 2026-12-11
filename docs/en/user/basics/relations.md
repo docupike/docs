@@ -27,23 +27,24 @@ When an object is deleted, all of its relations are removed, system and manual r
 i-doit up comes with the following relation types.
 Each one comes with a relation rule that creates system relations from the attribute listed.
 
-| Relation type | Attribute of the rule |
-|---|---|
-| Software assignment | Software (Installed software) |
-| Operating system assignment | Operating system (Installed OS) |
-| Location | Location (Location) |
-| Contact assignment | Name (Contacts) |
-| Contract assignment | Name (Contracts) |
-| Person group membership | Name (Person groups) |
-| IP network assignment | Network (IP networking) |
-| Employer | Company (Employee) |
-| Supernet | Supernet (Network definition) |
-| Purchased from | Purchased at (Accounting) |
-| Invoice approval | Approved by (Invoices) |
-| Warranty contact | Vendor contact (Warranty) |
+| Relation type | Reverse title | Attribute of the rule |
+|---|---|---|
+| Software assignment | Installed on | Software (Installed software) |
+| Operating system assignment | Operating system of | Operating system (Installed OS) |
+| Location | Location of | Location (Location) |
+| Contact assignment | Contact for | Name (Contacts) |
+| Contract assignment | Contract for | Name (Contracts) |
+| Person group membership | Group member | Name (Person groups) |
+| IP network assignment | Network member | Network (IP networking) |
+| Employer | Employee | Company (Employee) |
+| Supernet | Subnet | Supernet (Network definition) |
+| Purchased from | Supplier of | Purchased at (Accounting) |
+| Invoice approval | Invoice approver for | Approved by (Invoices) |
+| Warranty contact | Warranty contact for | Vendor contact (Warranty) |
 
 The attributes are shown as _Attribute (Category)_, as in the **Relation rules** table.
-All predefined types have the direction **Normal**, and none of the rules is reversed.
+All predefined types have the direction **Directed** and a reverse title, for example **Installed on** for **Software assignment**.
+In none of the rules is the referenced object the source.
 
 The titles of the relation types are stored as entered and are not translated.
 
@@ -54,11 +55,11 @@ The titles of the relation types are stored as entered and are not translated.
 
 The table lists every relation in which the object is the source or the target:
 
-![The Relations page of a server, opened via Tools > Relations in the sidebar. Above the table are the filters Type, Target, Direction, and Origin and the button "New relation". The table lists three system relations of the types Location, Operating system assignment, and Contact assignment, each with the direction "Depends on", the origin System, and the attribute that created it; their delete buttons are disabled.](../../img/user/basics/relations-object.png)
+![The Relations page of the server srv-app-02. Above the table are the button "New relation" and the filters Type, Target, Direction, and Origin. The table lists three manual relations, each with a delete button: "Depends on" to srv-app-03 with the direction Outgoing, "Required by" to srv-app-04 with the direction Incoming, and "Connected to" to sw-access-02 with the direction Undirected.](../../img/user/basics/relations-object.png)
 
 | Column | Content |
 |---|---|
-| **Type** | The relation type. |
+| **Type** | The relation type. For incoming relations, the reverse title of the type, if it has one. |
 | **Target** | The object on the other side of the relation. Use the button next to it to open the object in a new browser tab. |
 | **Direction** | How the relation looks from the object you are viewing (see below). |
 | **Origin** | **System** or **Manual**. |
@@ -66,9 +67,9 @@ The table lists every relation in which the object is the source or the target:
 
 The **Direction** column shows one of the following values:
 
-- **Depends on**: the object you are viewing is the source of the relation.
-- **Required by**: the object you are viewing is the target of the relation.
-- **Related to**: the relation type has the direction **Related to**, so the relation has no direction.
+- **Outgoing**: the object you are viewing is the source of the relation.
+- **Incoming**: the object you are viewing is the target of the relation.
+- **Undirected**: the relation type has the direction **Undirected**, so the relation has no direction.
 
 Use the filters **Type**, **Target**, **Direction**, and **Origin** above the table to narrow the list.
 Each filter accepts several values.
@@ -82,14 +83,15 @@ If no relation matches the filters, it shows _No relations match the selected fi
 1. Open the **Relations** page of the object as described above.
 2. Click **New relation**.
 
-    ![The dialog "New relation" with the required fields Type, Direction (preset to "Depends on"), and Target, and the buttons Save and Cancel.](../../img/user/basics/relations-new.png)
+    ![The dialog "New relation" with the required fields Type (set to "Depends on"), Direction (preset to "Depends on" with an arrow pointing right), and Target with the object browser button next to it, and the buttons Save and Cancel.](../../img/user/basics/relations-new.png)
 
 3. Select the **Type**.
 4. Select the **Direction**:
-    - **Depends on** makes the current object the source.
-    - **Required by** makes the current object the target.
+    - The option with the title of the type (arrow pointing right) makes the current object the source.
+    - The option with the reverse title of the type (arrow pointing left) makes the current object the target.
 
-    If the relation type has the direction **Related to**, the **Direction** field is not shown.
+    Before you select a type, the field shows **Outgoing**.
+    If the relation type has the direction **Undirected**, the **Direction** field is not shown.
 5. Select the other object under **Target**.
     Type part of its name and pick it from the suggestions, or click the button next to the field to open the **Object browser**.
     In the object browser, select the object and click **Next**.
@@ -114,22 +116,26 @@ For system relations the delete button is disabled and shows the hint **Handled 
 
 | Right | What it allows |
 |---|---|
-| **Read relations** | View the **Relations** page of an object and read relations, also through the API. |
 | **Manage relations** | Open **Settings > CMDB Configuration > Relations** and create, change, and delete relation types and relation rules, also through the API. |
 
-Both rights belong to the **Relations** group on the rights page.
-The administrator role holds them from the start.
+The right belongs to the **Relations** group on the rights page.
+The administrator role holds it from the start.
 See [Rights and permissions](../../admin/rights-and-permissions.md).
 
-Creating and deleting manual relations needs no further right.
-Relations to objects that you are not permitted to read are not shown.
+Users without **Manage relations** can still view the **Relations** page of an object.
+For them, the button **New relation** and the delete buttons are not shown.
+
+## Filter objects by relation
+
+In the [Finder](../finder/finder.md), you can filter objects by their relations.
+In the dialog **Set filter**, select the category **Relations** and one of the attributes **Direction**, **Origin**, **Target**, or **Type**.
 
 ## Configure relation types and rules
 
 Administrators manage relation types and rules under **Settings > CMDB Configuration > Relations**.
 The page needs the **Manage relations** right.
 
-![The page Settings > CMDB Configuration > Relations with the sections "Relation types" (columns Title and Direction, button "New type") and "Relation rules" (columns Attribute, Type, and Reversed, button "New rule"), each listing the 12 predefined entries.](../../img/user/basics/relations-settings.png)
+![The page Settings > CMDB Configuration > Relations with the sections "Relation types" (columns Title and Direction, button "New type") and "Relation rules" (columns Attribute, Type, and Referenced object is source, button "New rule"). The types table lists the 12 predefined types with the direction Directed plus the custom types "Depends on" (Directed) and "Connected to" (Undirected); the rules table lists the 12 predefined rules with the value No.](../../img/user/basics/relations-settings.png)
 
 Each row has an edit button and a delete button.
 Deleting asks for confirmation with **Yes, delete**.
@@ -138,17 +144,19 @@ Deleting asks for confirmation with **Yes, delete**.
 
 The **Relation types** table lists all types with **Title** and **Direction**.
 
-To create a type, click **New type**, enter a **Title**, select a **Direction**, and save.
+To create a type, click **New type**, enter a **Title** and optionally a **Reverse title**, select a **Direction**, and save.
 To change a type, click its edit button.
 
-The **Direction** of a type can be **Normal**, **Reverse**, **Bidirectional**, or **Related to**:
+The **Reverse title** names the relation as seen from the target object, for example **Installed on** for **Software assignment**.
+Incoming relations show the reverse title.
+The reverse title is not shown in the **Relation types** table, only in the dialog of the type.
+
+The **Direction** of a type can be **Directed** or **Undirected**:
 
 | Direction | Effect |
 |---|---|
-| **Normal** | Default. Relations show **Depends on** or **Required by**. |
-| **Reverse** | Relations show **Depends on** or **Required by**, as with **Normal**. |
-| **Bidirectional** | The two objects depend on each other: the dependency applies in both directions. |
-| **Related to** | Relations of this type have no direction. They show **Related to**, and the **Direction** field is not offered when creating a relation. |
+| **Directed** | Default. Relations show **Outgoing** or **Incoming**. |
+| **Undirected** | Relations of this type have no direction. They show **Undirected**, and the **Direction** field is not offered when creating a relation. |
 
 A relation type that is still used by a relation rule or by a relation cannot be deleted.
 In that case the dialog **Can't delete relation type** shows how many rules and manual relations use the type, and in which tenants objects with relations of this type exist.
@@ -161,21 +169,21 @@ System relations disappear together with their rule.
 
 ### Relation rules
 
-The **Relation rules** table lists all rules with **Attribute**, **Type**, and **Reversed**.
+The **Relation rules** table lists all rules with **Attribute**, **Type**, and **Referenced object is source**.
 
 To create a rule, click **New rule** and fill in the following fields:
 
 - **Attribute**: the attribute that refers to another object.
     Only attributes that point to objects can be selected.
 - **Type**: the relation type of the relations the rule creates.
-- **Reversed**: **No** makes the object holding the attribute the source of the relation.
-    **Yes** makes it the target.
+- **Referenced object is source**: **No** makes the object holding the attribute the source of the relation.
+    **Yes** makes the referenced object the source.
 
 When you save a new rule, i-doit up also applies it to the data that already exists.
 When you change the type of a rule, all relations the rule created get the new type.
 When you delete a rule, all relations it created are removed.
 
-**Attribute** and **Reversed** cannot be changed after the rule has been created.
+**Attribute** and **Referenced object is source** cannot be changed after the rule has been created.
 To change them, delete the rule and create a new one.
 
 ## API
@@ -184,9 +192,10 @@ Relations, relation types, and relation rules are available in the REST API unde
 In addition, `GET /api/v2/relation/by-object/{object}` returns the relations of one object, and `GET /api/v2/relation/deep/{object}` follows relations across several objects (default depth 5).
 
 Through the API, a relation can also carry custom attributes, and `PUT /api/v2/relation/{id}` changes the type and the attributes of a manual relation.
-The object search accepts the filter field `relation.object.type` with the ID of a relation type.
+`GET /api/v2/relation/by-object/{object}` accepts `offset` and `limit` (default and maximum 10000) and returns the total number of relations of the object.
+The object search accepts the filter fields `relation.object.type` (relation type ID), `relation.object.target` (object ID), `relation.object.direction` (`outbound`, `inbound`, or `related`), and `relation.object.origin` (`system` or `manual`).
 
-Changing relation types and rules requires the **Manage relations** right.
+Listing all relations with `GET /api/v2/relation` and changing relation types and rules require the **Manage relations** right.
 System relations cannot be changed or deleted through the API.
 An unknown relation type is rejected.
 
