@@ -4,19 +4,20 @@ Die Seite **Lizenzen** zeigt die Lizenzen Ihrer Instanz, die gekauften Produkte 
 Diese Seite erklärt, was die Seite zeigt und welche Buttons sie bietet.
 
 Eine Lizenz besteht aus **Metriken**.
-Eine Metrik ist entweder ein Limit, zum Beispiel die Anzahl der Benutzer, oder eine Funktion, die enthalten ist oder nicht, zum Beispiel die [mobile Oberfläche](../user/mobile.md) oder das [Whitelabeling](whitelabeling.md).
+Eine Metrik ist entweder ein Limit, zum Beispiel die Anzahl der Benutzer, oder eine Funktion, die enthalten ist oder nicht, zum Beispiel der CSV-Import.
 
 ## Benötigte Rechte
 
 Um die Seite **Lizenzen** zu öffnen, brauchen Sie das Recht **Lizenzen verwalten** in den Rechten **Administration**.
 Die Administratorrolle hat dieses Recht von Anfang an.
+Für **Shop öffnen** brauchen Sie zusätzlich das Recht **Shop** in den Rechten **Administration**.
 Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
 ## Seite Lizenzen öffnen
 
 Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Administration > Lizenzen**.
 
-![Die Seite "Lizenzen" in den Einstellungen von i-doit up. Neben der Überschrift "Lizenzen" stehen die Schaltflächen "Shop öffnen", "Jetzt aktualisieren" und "Nutzung jetzt senden". Der Abschnitt "Lizenzen" listet eine Lizenz mit "Gültig ab" und "Gültig bis" (unbefristet); ihr Name ist unkenntlich gemacht. Darunter folgen der Abschnitt "Gekaufte Produkte" mit einem Produkt im Status "aktiv" und der Abschnitt "Metriken" mit den Spalten "Metrik" und "Status" und Metriken wie "i-doit API calls per day" mit "0/∞".](../img/admin/licenses.png)
+![Die Seite "Lizenzen" in den Einstellungen von i-doit up. Neben der Überschrift "Lizenzen" stehen die Schaltflächen "Shop öffnen", "Jetzt aktualisieren" und "Nutzung jetzt senden". Der Abschnitt "Lizenzen" listet eine Lizenz mit "Gültig ab" und "Gültig bis" (unbefristet); ihr Name ist unkenntlich gemacht. Darunter folgen der Abschnitt "Gekaufte Produkte" mit einem Produkt im Status "aktiv" und der Abschnitt "Metriken" mit dem Suchfeld "Metriken durchsuchen", den Spalten "Metrik" und "Status" und Metriken wie "i-doit API calls per day" mit "0/∞".](../img/admin/licenses.png)
 
 Die Seite enthält die folgenden Abschnitte:
 
@@ -31,8 +32,9 @@ Die Seite bietet diese Buttons:
 
 | Button | Was er tut |
 |---|---|
-| **Jetzt aktualisieren** | Holt die Lizenzdaten erneut ab. i-doit up bestätigt mit _Anfrage akzeptiert_; die Aktualisierung läuft wenige Augenblicke später. |
-| **Nutzung jetzt senden** | Meldet die aktuelle Nutzung. Auch das läuft wenige Augenblicke später. |
+| **Shop öffnen** | Öffnet den Shop in einem neuen Browser-Tab. Ohne das Recht **Shop** ist der Button deaktiviert, sein Tooltip zeigt _Sie benötigen das Recht "Shop", um den Shop zu öffnen._ |
+| **Jetzt aktualisieren** | Holt die Lizenzdaten erneut ab. i-doit up bestätigt mit _Anfrage akzeptiert_ und _Die Lizenzaktualisierung wurde akzeptiert und wird in Kürze ausgeführt._ |
+| **Nutzung jetzt senden** | Meldet die aktuelle Nutzung an den Lizenzdienst. i-doit up bestätigt mit _Anfrage akzeptiert_ und _Die Nutzungsmeldung wurde akzeptiert und wird in Kürze ausgeführt._ |
 
 Solange ein Limit überschritten oder die Lizenz ungültig ist, zeigt oben auf der Seite ein Hinweis den Status: **Lizenzlimit überschritten** bzw. **Lizenz ungültig**.
 
@@ -46,35 +48,40 @@ Die Spalte **Status** zeigt jede Metrik je nach Art:
 |---|---|
 | Grünes oder rotes Kreissymbol und `genutzt/Limit` | Ein Limit. Das Symbol bedeutet **Innerhalb des Limits** (grün) oder **Limit überschritten** (rot); fahren Sie mit der Maus darüber, um den Text zu sehen. `∞` steht für unbegrenzt. `–` statt der Nutzung bedeutet, dass (noch) keine Nutzung gemeldet wurde. |
 | Grünes Häkchen oder rotes Kreuz | Eine Funktion, die Ihre Lizenz enthält (_enthalten_) oder nicht enthält (_nicht enthalten_). |
-| Aufklapp-Button vor dem Namen | Eine Metrik, die aus mehreren Werten berechnet wird. Klicken Sie auf den Button, um die Werte zu sehen: Jede Zeile zeigt die Nutzung und, wenn ein Wert mehrfach zählt, `Nutzung × Gewicht = Ergebnis`. |
+| Aufklapp-Button vor dem Namen | Eine Metrik, die aus mehreren Werten berechnet wird. Klicken Sie auf den Button (**Aufschlüsselung von** und der Name der Metrik **anzeigen**), um die Werte zu sehen: Jede Zeile zeigt die Nutzung und, wenn ein Wert mehrfach zählt, `Nutzung × Gewicht = Ergebnis`. |
 
 Überschrittene Metriken stehen immer oben.
 Die Spalte **Metrik** zeigt den Namen der Metrik, siehe [Metriken von i-doit up](#metriken-von-i-doit-up).
 
 ## Metriken von i-doit up
 
-Die folgende Tabelle erklärt jede Metrik von i-doit up: ihren Schlüssel, den Namen, den i-doit up dafür anzeigt, und was gezählt oder abgedeckt wird.
+Die folgende Tabelle erklärt jede Metrik von i-doit up.
+Die Spalte **Name** zeigt den Namen genau so, wie ihn die Spalte **Metrik** anzeigt; die Namen sind in jeder Oberflächensprache englisch.
+Die Spalte **Schlüssel** zeigt den Schlüssel, unter dem der Abschnitt **Gemeldete Nutzung** den Wert auflistet.
+Funktionen haben dort keinen Wert.
 
-| Schlüssel | Name | Art | Bedeutung |
+| Name | Art | Schlüssel | Bedeutung |
 |---|---|---|---|
-| `objects` | Objekte | Limit | Die Anzahl der Objekte in dieser Instanz, über alle Mandanten. Archivierte und gelöschte Objekte zählen mit, solange sie existieren. |
-| `object-bucket` | Objekte | Berechnetes Limit | Die Objekte mehrerer Produkte zusammen, zum Beispiel mehrerer Instanzen. Klappen Sie die Zeile auf, um die Anteile zu sehen. |
-| `users` | Benutzer | Limit | Die Anzahl der Benutzerkonten, einschließlich System- und API-Benutzer. |
-| `tenants` | Mandanten | Limit | Die Anzahl der [Mandanten](tenants.md). |
-| `classes` | Benutzerdefinierte Klassen | Limit | Die Anzahl der aktiven Klassen, die Sie selbst angelegt haben. |
-| `categories` | Benutzerdefinierte Kategorien | Limit | Die Anzahl der aktiven benutzerdefinierten Kategorien. |
-| `properties` | Benutzerdefinierte Attribute | Limit | Die Anzahl der aktiven Attribute, ohne die internen Attributtypen für verknüpfte Einträge und dynamische Werte. |
-| `reports` | Berichte | Limit | Die Anzahl der aktiven Berichte. |
-| `api-tokens` | API-Tokens | Limit | Die Anzahl der [App-Tokens](app-tokens.md) aller Benutzer. |
-| `api-calls-per-day` | API-Aufrufe pro Tag | Limit | Die Anzahl der API-Aufrufe des laufenden Tages (Serverzeit); der Zähler beginnt um Mitternacht neu. |
-| `rights` | Rechteverwaltung | Funktion | Die Seiten **Benutzergruppen**, **Rollen**, **Rechte**, **Berechtigungen** und **Zwei-Faktor-Authentifizierung** sowie das Zuweisen von Rollen, Gruppen und Mandanten an Benutzer. |
-| `csv` | CSV-Import und -Export | Funktion | Der CSV-Import. |
-| `required-properties` | Pflichtattribute | Funktion | Attribute im [Kategorie-Generator](category-builder.md) als Pflicht markieren. |
-| `validation` | Validierung | Funktion | [Validierungsregeln](attribute-validation.md) für Attribute. |
-| `mobile-ui` | Mobile Oberfläche | Funktion | Die [mobile Oberfläche](../user/mobile.md). |
-| `white-labeling` | Whitelabeling | Funktion | Die Seite [Whitelabeling](whitelabeling.md). |
+| i-doit API calls per day | Limit | `i-doit:api-calls-per-day` | Die Anzahl der API-Aufrufe des laufenden Tages (Serverzeit); der Zähler beginnt um Mitternacht neu. |
+| i-doit API tokens count | Limit | `i-doit:api-tokens` | Die Anzahl der [App-Tokens](app-tokens.md) aller Benutzer. |
+| i-doit CSV import/export | Funktion | | Der CSV-Import. |
+| i-doit custom categories count | Limit | `i-doit:categories` | Die Anzahl der aktiven benutzerdefinierten Kategorien. |
+| i-doit custom classes count | Limit | `i-doit:classes` | Die Anzahl der aktiven Klassen, die Sie selbst angelegt haben. |
+| i-doit custom properties count | Limit | `i-doit:properties` | Die Anzahl der aktiven Attribute, ohne die internen Attributtypen für verknüpfte Einträge und dynamische Werte. |
+| i-doit full feature scope | Funktion | | Eine Funktion, die Ihre Lizenz enthält oder nicht enthält. |
+| i-doit objects count | Limit | `i-doit:objects` | Die Anzahl der Objekte in dieser Instanz, über alle Mandanten. Archivierte und gelöschte Objekte zählen mit, solange sie existieren. |
+| i-doit reports count | Limit | `i-doit:reports` | Die Anzahl der aktiven Berichte. |
+| i-doit required properties | Funktion | | Attribute im [Kategorie-Generator](category-builder.md) als Pflicht markieren. |
+| i-doit rights management | Funktion | | Die Seiten **Benutzergruppen**, **Rollen**, **Rechte**, **Berechtigungen** und **Zwei-Faktor-Authentifizierung** sowie das Zuweisen von Rollen, Gruppen und Mandanten an Benutzer. |
+| i-doit tenants count | Limit | `i-doit:tenants` | Die Anzahl der [Mandanten](tenants.md). |
+| i-doit users count | Limit | `i-doit:users` | Die Anzahl der Benutzerkonten, einschließlich System- und API-Benutzer. |
+| i-doit validation | Funktion | | [Validierungsregeln](attribute-validation.md) für Attribute. |
+| Objects | Berechnetes Limit | | Die Objekte von i-doit up und die Zählwerte anderer Produkte zusammen. Klicken Sie auf **Aufschlüsselung von Objects anzeigen**, um die Anteile zu sehen, zum Beispiel **i-doit objects count** und Suite+-Zählwerte wie **Suite+ risks count** mit ihrem Gewicht. |
 
-Metriken von Add-ons erscheinen unter **Weitere Metriken**.
+Auch die [mobile Oberfläche](../user/mobile.md) und das Bearbeiten auf der Seite [Whitelabeling](whitelabeling.md) hängen von Ihrer Lizenz ab.
+Ihre Metriken erscheinen nur in der Tabelle, wenn Ihre Lizenz sie enthält.
+
+Metriken von Add-ons und anderen Produkten, zum Beispiel Suite+, erscheinen unter **Weitere Metriken**.
 
 ## Weiterführende Informationen
 

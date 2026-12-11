@@ -4,19 +4,20 @@ The **Licenses** page shows the licenses of your instance, the purchased product
 This page explains what the page shows and which buttons it offers.
 
 A license consists of **metrics**.
-A metric is either a limit, for example the number of users, or a feature that is included or not, for example the [mobile UI](../user/mobile.md) or [whitelabeling](whitelabeling.md).
+A metric is either a limit, for example the number of users, or a feature that is included or not, for example the CSV import.
 
 ## Required rights
 
 To open the **Licenses** page you need the right **Manage Licenses** in the **Administration** rights.
 The administrator role holds this right from the start.
+To use **Open shop** you also need the right **Shop** in the **Administration** rights.
 See [Rights and permissions](rights-and-permissions.md).
 
 ## Open the Licenses page
 
 Open **Settings** from the user menu (top right) and go to **Administration > Licenses**.
 
-![The Licenses page in the settings of i-doit up. Next to the heading "Licenses" are the buttons "Open shop", "Refresh now", and "Push usage now". The section "Licenses" lists one license with "Active from" and "Active to" (open-ended); its name is blurred. Below are the section "Purchased products" with the text "No products purchased under this subscription yet." and the section "Metrics" with a search field and the columns "Metric" and "Status".](../img/admin/licenses.png)
+![The Licenses page in the settings of i-doit up. Next to the heading "Licenses" are the buttons "Open shop", "Refresh now", and "Push usage now". The section "Licenses" lists one license with "Active from" and "Active to" (open-ended); its name is blurred. Below are the section "Purchased products" with one product in the status "active" and the section "Metrics" with the search field "Search metrics", the columns "Metric" and "Status", and metrics such as "i-doit API calls per day" with "0/∞" and "i-doit CSV import/export" with a check mark.](../img/admin/licenses.png)
 
 The page contains the following sections:
 
@@ -31,8 +32,9 @@ The page offers the following buttons:
 
 | Button | What it does |
 |---|---|
-| **Refresh now** | Fetches the license data again. i-doit up confirms with _Request accepted_; the refresh runs a few moments later. |
-| **Push usage now** | Reports the current usage. It also runs a few moments later. |
+| **Open shop** | Opens the shop in a new browser tab. Without the right **Shop** the button is disabled, and its tooltip shows _You need the Shop right to open the shop._ |
+| **Refresh now** | Fetches the license data again. i-doit up confirms with _Request accepted_ and _The license refresh was accepted and will run shortly._ |
+| **Push usage now** | Reports the current usage to the license service. i-doit up confirms with _Request accepted_ and _The usage push was accepted and will run shortly._ |
 
 While a limit is exceeded or the license is not valid, a notice at the top of the page shows the status: **License limit exceeded** or **License invalid**.
 
@@ -46,35 +48,40 @@ The **Status** column shows each metric depending on its type:
 |---|---|
 | Green or red circle icon and `used/limit` | A limit. The icon means **Within limit** (green) or **Limit exceeded** (red), hover over it to see the text. `∞` means unlimited. `–` instead of the usage means that no usage was reported (yet). |
 | Green check mark or red cross | A feature that your license includes (_included_) or does not include (_not included_). |
-| Expand button in front of the name | A metric that is calculated from several values. Click the button to see the values: each line shows the usage, and if a value counts more than once, `usage × weight = result`. |
+| Expand button in front of the name | A metric that is calculated from several values. Click the button (**Show the breakdown of** and the name of the metric) to see the values: each line shows the usage, and if a value counts more than once, `usage × weight = result`. |
 
 Exceeded metrics are always listed first.
 The **Metric** column shows the name of the metric, see [Metrics of i-doit up](#metrics-of-i-doit-up).
 
 ## Metrics of i-doit up
 
-The following table explains every metric of i-doit up: its key, the name i-doit up shows for it, and what is counted or covered.
+The following table explains every metric of i-doit up.
+The **Name** column shows the name exactly as the **Metric** column shows it; the names are in English in every interface language.
+The **Key** column shows the key under which the section **Reported usage** lists the figure.
+Features have no figure there.
 
-| Key | Name | Type | What it means |
+| Name | Type | Key | What it means |
 |---|---|---|---|
-| `objects` | Objects | Limit | The number of objects in this instance, in all tenants. Archived and deleted objects that still exist count as well. |
-| `object-bucket` | Objects | Calculated limit | The objects of several products together, for example of several instances. Expand the row to see the parts. |
-| `users` | Users | Limit | The number of user accounts, including system and API users. |
-| `tenants` | Tenants | Limit | The number of [tenants](tenants.md). |
-| `classes` | Custom classes | Limit | The number of active classes that you created yourself. |
-| `categories` | Custom categories | Limit | The number of active custom categories. |
-| `properties` | Custom properties | Limit | The number of active attributes, without the internal attribute types for linked entries and dynamic values. |
-| `reports` | Reports | Limit | The number of active reports. |
-| `api-tokens` | API tokens | Limit | The number of [app tokens](app-tokens.md) of all users. |
-| `api-calls-per-day` | API calls per day | Limit | The number of API calls of the current day (server time); the counter starts again at midnight. |
-| `rights` | Rights management | Feature | The pages **User groups**, **Roles**, **Rights**, **Permissions**, and **Two-Factor Authentication**, and assigning roles, groups, and tenants to users. |
-| `csv` | CSV import and export | Feature | The CSV import. |
-| `required-properties` | Required properties | Feature | Marking attributes as required in the [Category Builder](category-builder.md). |
-| `validation` | Validation | Feature | [Validation rules](attribute-validation.md) for attributes. |
-| `mobile-ui` | Mobile UI | Feature | The [mobile UI](../user/mobile.md). |
-| `white-labeling` | Whitelabeling | Feature | The [Whitelabeling](whitelabeling.md) page. |
+| i-doit API calls per day | Limit | `i-doit:api-calls-per-day` | The number of API calls of the current day (server time); the counter starts again at midnight. |
+| i-doit API tokens count | Limit | `i-doit:api-tokens` | The number of [app tokens](app-tokens.md) of all users. |
+| i-doit CSV import/export | Feature | | The CSV import. |
+| i-doit custom categories count | Limit | `i-doit:categories` | The number of active custom categories. |
+| i-doit custom classes count | Limit | `i-doit:classes` | The number of active classes that you created yourself. |
+| i-doit custom properties count | Limit | `i-doit:properties` | The number of active attributes, without the internal attribute types for linked entries and dynamic values. |
+| i-doit full feature scope | Feature | | A feature that your license includes or does not include. |
+| i-doit objects count | Limit | `i-doit:objects` | The number of objects in this instance, in all tenants. Archived and deleted objects that still exist count as well. |
+| i-doit reports count | Limit | `i-doit:reports` | The number of active reports. |
+| i-doit required properties | Feature | | Marking attributes as required in the [Category Builder](category-builder.md). |
+| i-doit rights management | Feature | | The pages **User groups**, **Roles**, **Rights**, **Permissions**, and **Two-Factor Authentication**, and assigning roles, groups, and tenants to users. |
+| i-doit tenants count | Limit | `i-doit:tenants` | The number of [tenants](tenants.md). |
+| i-doit users count | Limit | `i-doit:users` | The number of user accounts, including system and API users. |
+| i-doit validation | Feature | | [Validation rules](attribute-validation.md) for attributes. |
+| Objects | Calculated limit | | The objects of i-doit up and the counts of other products together. Click **Show the breakdown of Objects** to see the parts, for example **i-doit objects count** and Suite+ counts such as **Suite+ risks count** with their weight. |
 
-Metrics of add-ons appear under **Other metrics**.
+The [mobile UI](../user/mobile.md) and editing on the [Whitelabeling](whitelabeling.md) page also depend on your license.
+Their metrics appear in the table only if your license contains them.
+
+Metrics of add-ons and of other products, for example Suite+, appear under **Other metrics**.
 
 ## Further readings
 
