@@ -118,7 +118,7 @@ Es zeigt die Kategorien des Prozesses oder der Maßnahme, deren Einträge Sie do
 
 Jeder Abschnitt hat ein Symbol, das die Kategorie im Objekt öffnet, und **Edit** oder **Add**, um die Einträge direkt zu ändern.
 
-![Das Panel "Details of DOC-TEST Newsletter" rechts auf der Seite Data protection. Es zeigt die Abschnitte "Allgemein" mit Name und Beschreibung, "Processed data" mit der Meldung "No processed data defined" und "Processing purpose and management" mit den Zwecken der Verarbeitung und den Schutzbedarfen. Jeder Abschnitt hat ein Symbol zum Öffnen der Kategorie und einen Button "Edit" oder "Add".](../img/user/gdpr-process-details.png)
+![Das Panel "Details of DOC-TEST Newsletter" rechts auf der Seite Data protection. Es zeigt die Abschnitte "Allgemein" mit Name und Beschreibung, "Processed data" mit der Meldung "No processed data defined" und "Processing purpose and management" mit den Zwecken der Verarbeitung, dem Löschkonzept und den Schutzbedarfen. Jeder Abschnitt hat ein Symbol zum Öffnen der Kategorie und einen Button "Edit" oder "Add".](../img/user/gdpr-process-details.png)
 
 ## Datenschutzprotokoll
 

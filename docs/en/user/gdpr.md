@@ -117,7 +117,7 @@ It shows the categories of the process or the measure and lets you add or edit t
 
 Each section has an icon that opens the category in the object, and **Edit** or **Add** to change the entries in place.
 
-![The panel "Details of DOC-TEST Newsletter" on the right of the Data protection page. It shows the sections "General" with name and description, "Processed data" with the message "No processed data defined", and "Processing purpose and management" with the purposes of the processing and the protection requirements. Each section has an icon to open the category and a button "Edit" or "Add".](../img/user/gdpr-process-details.png)
+![The panel "Details of DOC-TEST Newsletter" on the right of the Data protection page. It shows the sections "General" with name and description, "Processed data" with the message "No processed data defined", and "Processing purpose and management" with the purposes of the processing, the deletion strategy, and the protection requirements. Each section has an icon to open the category and a button "Edit" or "Add".](../img/user/gdpr-process-details.png)
 
 ## Data protection protocol
 
