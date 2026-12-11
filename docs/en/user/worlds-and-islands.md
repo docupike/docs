@@ -16,7 +16,7 @@ Add-ons can add further Islands, for example the Island **Documents** of the DMS
 Worlds and Islands are protected by two rights: **Access all Worlds** and **Access all Islands**.
 Since i-doit up 3.3.0, the admin role receives both rights automatically, on new installations and on updates.
 All other roles, groups, and users need the rights granted explicitly.
-Without the rights, the menu item **Worlds** and the group **Islands** do not appear at all.
+Without the rights, the world entries in the **Inventory** menu and the group **Islands** do not appear at all.
 
 Ask your administrator to grant the rights, or grant them yourself if you manage rights.
 See [Rights for Worlds and Islands](../admin/rights-and-permissions.md#rights-for-worlds-and-islands).
@@ -24,11 +24,12 @@ The change takes effect when you reload the page.
 
 ## Open a World
 
-1. Click **Worlds** in the top navigation.
-    i-doit up opens the first World you have access to.
-2. Pick a World in the left sidebar, for example **Licenses**.
+1. Open the **Inventory** menu in the top navigation.
+2. Click the entry of the World, for example **Licenses**.
+    i-doit up opens the World.
+    The left sidebar lists all Worlds you have access to.
 
-[![Top navigation with the item Worlds and the License world with the sidebar entry Licenses](../img/screenshots/user/worlds-and-islands/world_navigation.png)](../img/screenshots/user/worlds-and-islands/world_navigation.png)
+[![Top navigation with the menus Inventory, Reporting and Add-ons, below it the License world with the sidebar entry Licenses](../img/screenshots/user/worlds-and-islands/world_navigation.png)](../img/screenshots/user/worlds-and-islands/world_navigation.png)
 
 The address of a World starts with `/worlds/<world>`, for the License World `/worlds/license-world`.
 

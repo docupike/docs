@@ -16,7 +16,7 @@ Add-ons können weitere Inseln hinzufügen, zum Beispiel die Insel **Documents**
 Welten und Inseln sind durch zwei Rechte geschützt: **Zugriff auf alle Welten** und **Zugriff auf alle Inseln**.
 Seit i-doit up 3.3.0 erhält die Admin-Rolle beide Rechte automatisch, bei neuen Installationen und bei Updates.
 Allen anderen Rollen, Gruppen und Benutzern müssen Sie die Rechte ausdrücklich vergeben.
-Ohne die Rechte erscheinen der Menüpunkt **Welten** und die Gruppe **Inseln** überhaupt nicht.
+Ohne die Rechte erscheinen die Einträge der Welten im Menü **Inventar** und die Gruppe **Inseln** überhaupt nicht.
 
 Bitten Sie Ihren Administrator, Ihnen die Rechte zu geben, oder vergeben Sie sie selbst, wenn Sie Rechte verwalten.
 Siehe [Rechte für Welten und Inseln](../admin/rights-and-permissions.md#rechte-fur-welten-und-inseln).
@@ -24,11 +24,12 @@ Die Änderung wirkt, sobald Sie die Seite neu laden.
 
 ## Eine Welt öffnen
 
-1. Klicken Sie in der oberen Navigation auf **Welten**.
-    i-doit up öffnet die erste Welt, auf die Sie Zugriff haben.
-2. Wählen Sie in der linken Seitenleiste eine Welt, zum Beispiel **Lizenzen**.
+1. Öffnen Sie in der oberen Navigation das Menü **Inventar**.
+2. Klicken Sie auf den Eintrag der Welt, zum Beispiel **Lizenzen**.
+    i-doit up öffnet die Welt.
+    Die linke Seitenleiste listet alle Welten, auf die Sie Zugriff haben.
 
-[![Obere Navigation mit dem Menüpunkt Worlds und der Lizenz-Welt mit dem Eintrag Lizenzen in der Seitenleiste](../img/screenshots/user/worlds-and-islands/world_navigation.png)](../img/screenshots/user/worlds-and-islands/world_navigation.png)
+[![Obere Navigation mit den Menüs Inventar, Berichte und Add-ons, darunter die Lizenz-Welt mit dem Eintrag Lizenzen in der Seitenleiste](../img/screenshots/user/worlds-and-islands/world_navigation.png)](../img/screenshots/user/worlds-and-islands/world_navigation.png)
 
 Die Adresse einer Welt beginnt mit `/worlds/<welt>`, für die Lizenz-Welt `/worlds/license-world`.
 

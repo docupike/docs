@@ -3,7 +3,7 @@
 The dark bar at the top of every page holds the main navigation, the tenant switcher, and the menus for history, help, language, display density, and your account.
 This page describes each element from left to right.
 
-![The i-doit up top bar from left to right: the i-doit up logo, the tenant switcher with "Default" and "Tenant", the menus Inventory, Reporting, Worlds and Add-ons, then on the right History with a clock icon, the help icon (question mark), the language selection EN, the View Mode Menu icon and the round avatar with the letter A.](../../img/user/basics/top-bar.png)
+![The i-doit up top bar from left to right: the i-doit up logo, the tenant switcher with "Default" and "Tenant", the menus Inventory, Reporting and Add-ons, then on the right History with a clock icon, the help icon (question mark), the language selection EN, the View Mode Menu icon and the round avatar with the letter A.](../../img/user/basics/top-bar.png)
 
 ## Logo
 
@@ -24,8 +24,12 @@ Click it to search for and switch to another tenant.
 | **Finder** | Objects by class and collection, see [Finder](../finder/finder.md). |
 | **Locations** | Objects in the location tree, see [Locations](locations.md). |
 | **Networks** | Networks and IP addresses, see [IP address management](ipam.md). |
+| **Licenses** and other worlds | One entry per world you have access to, for example the [License world](../license-world-and-island.md), see [Worlds and islands](../worlds-and-islands.md). |
 
-![The opened Inventory menu with the entries Finder, Locations and Networks.](../../img/user/basics/top-bar-inventory.png)
+![The opened Inventory menu with the entries Finder, Locations, Networks and Licenses.](../../img/user/basics/top-bar-inventory.png)
+
+Each world you have access to has its own entry in the **Inventory** menu, shown with the icon of the world.
+The entries appear only if you have the right **Access all Worlds**.
 
 If the Data protection add-on is installed, the menu also contains **Data protection**, see [Data protection](../gdpr.md).
 
@@ -33,12 +37,6 @@ If the Data protection add-on is installed, the menu also contains **Data protec
 
 **Reporting** opens a menu with **Report Manager**, see [Report Manager](../reporting/report-manager.md).
 If the Documents Creator add-on is installed, the menu also contains **Documents Creator**, see [Documents Creator](../documents-creator.md).
-
-## Worlds
-
-**Worlds** opens the first world you have access to, for example the [License world](../license-world-and-island.md).
-See [Worlds and islands](../worlds-and-islands.md).
-The entry is shown only if at least one world is available to you; opening worlds requires the right **Access all Worlds**.
 
 ## Add-ons
 

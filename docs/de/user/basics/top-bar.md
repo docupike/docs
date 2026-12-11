@@ -3,9 +3,7 @@
 Die dunkle Leiste am oberen Rand jeder Seite enthält die Hauptnavigation, den Mandantenwechsler und die Menüs für Verlauf, Hilfe, Sprache, Darstellungsdichte und Ihr Benutzerkonto.
 Diese Seite beschreibt jedes Element von links nach rechts.
 
-![Die obere Leiste von i-doit up von links nach rechts: das i-doit-up-Logo, der Mandantenwechsler mit „Default“ und „Tenant“, die Menüs Inventory, Reporting, Worlds und Add-ons, rechts History mit Uhr-Symbol, das Hilfe-Symbol (Fragezeichen), die Sprachauswahl EN, das Symbol des View Mode Menu und der runde Avatar mit dem Buchstaben A.](../../img/user/basics/top-bar.png)
-
-Die Beschriftungen auf dieser Seite folgen der deutschen Oberfläche; das Bild zeigt die englische Oberfläche.
+![Die obere Leiste von i-doit up von links nach rechts: das i-doit-up-Logo, der Mandantenwechsler mit "Default" und "Mandant", die Menüs Inventar, Berichte und Add-ons, rechts Verlauf mit Uhr-Symbol, das Hilfe-Symbol (Fragezeichen), die Sprachauswahl DE, das Symbol des View Mode Menu und der runde Avatar mit dem Buchstaben A.](../../img/user/basics/top-bar.png)
 
 ## Logo
 
@@ -17,7 +15,7 @@ Mit dem [Whitelabeling](../../admin/whitelabeling.md) kann ein Administrator es 
 Neben dem Logo zeigt der [Mandantenwechsler](tenant-switcher.md) den Namen des aktiven Mandanten, darunter die Beschriftung *Mandant*.
 Klicken Sie darauf, um einen anderen Mandanten zu suchen und zu ihm zu wechseln.
 
-## Inventory
+## Inventar { #inventory }
 
 **Inventar** öffnet ein Menü mit den Ansichten auf Ihre Dokumentation:
 
@@ -26,21 +24,19 @@ Klicken Sie darauf, um einen anderen Mandanten zu suchen und zu ihm zu wechseln.
 | **Finder** | Objekte nach Klasse und Kollektion, siehe [Finder](../finder/finder.md). |
 | **Standorte** | Objekte im Standortbaum, siehe [Standorte](locations.md). |
 | **Netzwerke** | Netzwerke und IP-Adressen, siehe [IP-Adressverwaltung](ipam.md). |
+| **Lizenzen** und weitere Welten | Ein Eintrag je Welt, auf die Sie Zugriff haben, zum Beispiel die [Lizenz-Welt](../license-world-and-island.md), siehe [Welten und Inseln](../worlds-and-islands.md). |
 
-![Das geöffnete Menü Inventory mit den Einträgen Finder, Locations und Networks.](../../img/user/basics/top-bar-inventory.png)
+![Das geöffnete Menü Inventar mit den Einträgen Finder, Standorte, Netzwerke und Lizenzen.](../../img/user/basics/top-bar-inventory.png)
+
+Jede Welt, auf die Sie Zugriff haben, hat im Menü **Inventar** einen eigenen Eintrag mit dem Symbol der Welt.
+Die Einträge erscheinen nur, wenn Sie das Recht **Zugriff auf alle Welten** haben.
 
 Ist das Add-on Data protection installiert, enthält das Menü zusätzlich **Data protection**, siehe [Data Protection](../gdpr.md).
 
-## Reporting
+## Berichte { #reporting }
 
 **Berichte** öffnet ein Menü mit dem **Berichtsmanager**, siehe [Report Manager](../reporting/report-manager.md).
 Ist das Add-on Documents Creator installiert, enthält das Menü zusätzlich **Documents Creator**, siehe [Documents Creator](../documents-creator.md).
-
-## Welten
-
-**Welten** öffnet die erste Welt, auf die Sie Zugriff haben, zum Beispiel die [Lizenz-Welt](../license-world-and-island.md).
-Siehe [Welten und Inseln](../worlds-and-islands.md).
-Der Eintrag erscheint nur, wenn Ihnen mindestens eine Welt zur Verfügung steht; das Öffnen von Welten setzt das Recht **Zugriff auf alle Welten** voraus.
 
 ## Add-ons
 

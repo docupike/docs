@@ -50,7 +50,7 @@ Die Widgets **Kosten im Zeitverlauf** und **Kostenentwicklung** zeichnen ihre Ku
 
 ## Lizenz-Welt
 
-Öffnen Sie in der oberen Navigation **Welten** und klicken Sie in der linken Seitenleiste auf **Lizenzen**.
+Öffnen Sie in der oberen Navigation das Menü **Inventar** und klicken Sie auf **Lizenzen**.
 Die Seite trägt den Titel **Lizenz-Welt**.
 
 Die Lizenz-Welt nutzt alle Objekte aller Klassen, die die Kategorie **Lizenz-Batches** haben.
