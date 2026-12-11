@@ -55,7 +55,8 @@ The actions menu of a document offers:
 
 -   **Open File**: opens a submenu with these entries:
     -   **Preview**: shows a preview of the file in DMS.
-    -   **Open in Editor**: opens a Word document (.docx) in the editor, see [Edit documents](editing.md). Only Word documents offer this entry.
+    -   **Open in Editor**: opens a Word document (.docx) in the editor, see [Edit documents](editing.md).
+        Only Word documents offer this entry.
 -   **Download**: downloads the file.
 
 ## Rename, copy, and move

@@ -38,7 +38,7 @@ Die Seite zeigt DMS eingebettet in i-doit up, mit Ihren Dateien und Ordnern.
 
 Wenn Sie im aktuellen Ordner schreiben dürfen, bietet die Werkzeugleiste **Hochladen** für eine oder mehrere Dateien, **Link** für einen Link auf eine Webseite oder ein Online-Dokument und **Ordner** für einen neuen Ordner.
 Ob Sie im obersten Ordner **Dateien & Ordner** Inhalte anlegen dürfen, hängt von Ihrem Zugriff in DMS ab.
-Fehlen die Schaltflächen dort, öffnen Sie einen Ordner, den ein DMS-Administrator oder der Eigentümer des Ordners mit Ihnen geteilt hat.
+Fehlen die Schaltflächen dort, öffnen Sie einen Ordner, den ein DMS-Administrator oder der Besitzer des Ordners mit Ihnen geteilt hat.
 Über der Liste filtern das Feld **Filter…** und die Schaltfläche **Filter** die Dokumente.
 Innerhalb von i-doit up läuft DMS ohne eigene Navigation und Kopfzeile.
 Für Vorlagen, Freigaben und die weiteren Funktionen von DMS nutzen Sie [In DMS verwalten](#das-vollstandige-dms-offnen).
@@ -56,6 +56,7 @@ Archivierte Dokumente listet es nicht auf.
 -   Klicken Sie auf den Titel eines Dokuments, um die Datei in einem neuen Browser-Tab zu öffnen.
 -   Neben jedem Dokument zeigt das Widget die Dateigröße.
 -   Dokumente, die Sie nicht öffnen dürfen, erscheinen grau, und statt der Größe zeigt das Widget, dass Sie keinen Zugriff haben.
+    Der Tooltip weist darauf hin, dass Sie keinen Zugriff auf dieses Dokument haben.
 -   Sind keine Dokumente zugeordnet, zeigt das Widget einen Hinweis, dass dem Objekt keine Dokumente zugeordnet sind.
 
 Unten im Widget öffnet die Schaltfläche **In DMS verwalten** das vollständige DMS.
@@ -92,9 +93,6 @@ Wenn Sie im aktuellen Ordner schreiben dürfen, bietet sie zusätzlich **Hochlad
     Für das Zuordnen genügt der Lesezugriff auf ein Dokument.
 -   Um ein neues Dokument hinzuzufügen, klicken Sie auf **Hochladen**, sofern die Schaltfläche angezeigt wird.
     Dateien, Links und Ordner, die Sie hier mit **Hochladen**, **Link** oder **Ordner** anlegen, werden dem Objekt automatisch zugeordnet.
-
-Die Texte in der eingebetteten DMS-Ansicht folgen der Sprache Ihres DMS-Kontos, nicht der von i-doit up.
-Solange Ihr DMS-Konto auf Englisch steht, bietet die Werkzeugleiste **Assign documents** und, wenn Sie schreiben dürfen, **Upload**, **Link** und **Folder**, und der Dialog **Documents for this object** hat die Schaltflächen **Close** und **Save**.
 
 Lassen sich einige Dokumente nicht zuordnen, zeigt eine Meldung, wie viele gespeichert und wie viele übersprungen wurden.
 Auf die übersprungenen Dokumente fehlt Ihnen möglicherweise der Zugriff.

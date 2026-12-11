@@ -24,7 +24,7 @@ Die Meldung **Dateien zum Hochladen ablegen** erscheint, und die Dateien werden 
 
 **Hochladen**, **Link** und **Ordner** erscheinen nur, wenn Sie im aktuellen Ordner schreiben dürfen.
 Ob Sie im obersten Ordner **Dateien & Ordner** Inhalte anlegen dürfen, hängt von Ihrem Zugriff in DMS ab.
-Fehlen die Schaltflächen dort, öffnen Sie einen Ordner, den ein DMS-Administrator oder der Eigentümer des Ordners mit Ihnen geteilt hat.
+Fehlen die Schaltflächen dort, öffnen Sie einen Ordner, den ein DMS-Administrator oder der Besitzer des Ordners mit Ihnen geteilt hat.
 
 ## Links hinzufügen
 
@@ -55,7 +55,8 @@ Das Aktionsmenü eines Dokuments bietet:
 
 -   **Datei öffnen**: öffnet ein Untermenü mit diesen Einträgen:
     -   **Vorschau**: zeigt eine Vorschau der Datei in DMS.
-    -   **Im Editor öffnen**: öffnet ein Word-Dokument (.docx) im Editor, siehe [Dokumente bearbeiten](editing.md). Nur Word-Dokumente bieten diesen Eintrag.
+    -   **Im Editor öffnen**: öffnet ein Word-Dokument (.docx) im Editor, siehe [Dokumente bearbeiten](editing.md).
+        Nur Word-Dokumente bieten diesen Eintrag.
 -   **Herunterladen**: lädt die Datei herunter.
 
 ## Umbenennen, kopieren und verschieben

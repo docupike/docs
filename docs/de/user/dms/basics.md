@@ -60,7 +60,7 @@ Die Werkzeugleiste bietet:
 -   **Hochladen**, **Link** und **Ordner**, um Inhalte hinzuzufügen, siehe [Dateien und Ordner](files.md).
     Diese Schaltflächen erscheinen nur, wenn Sie im aktuellen Ordner schreiben dürfen.
     Ob Sie im obersten Ordner **Dateien & Ordner** Inhalte anlegen dürfen, hängt von Ihrem Zugriff in DMS ab.
-    Fehlen die Schaltflächen dort, öffnen Sie einen Ordner, den ein DMS-Administrator oder der Eigentümer des Ordners mit Ihnen geteilt hat.
+    Fehlen die Schaltflächen dort, öffnen Sie einen Ordner, den ein DMS-Administrator oder der Besitzer des Ordners mit Ihnen geteilt hat.
 -   **Zugriff verwalten** für den aktuellen Ordner, wenn er Ihnen gehört, siehe [Dokumente teilen](sharing.md).
 -   Das Feld **Filter…**, um die Liste nach Namen zu filtern.
 -   Das Panel **Filter**, um nach **Status**, **Typ** und **Geändert** zu filtern.
