@@ -1,89 +1,98 @@
 # Mandanten
 
-i-doit up unterstützt **Multi-Tenancy**: Eine einzelne Instanz kann in isolierte Mandanten unterteilt werden.
-Jeder Mandant verfügt über eine eigene Dokumentation, eigene Objekte und Kategorien; die Berechtigungen gelten mandantenintern und sind über Mandantengrenzen hinweg nicht sichtbar.
+i-doit up kann eine Instanz in mehrere **Mandanten** aufteilen.
+Jedes Objekt gehört zu genau einem Mandanten, und ein Benutzer sieht nur die Objekte der ihm zugewiesenen Mandanten.
+Diese Seite erklärt, wie Sie Mandanten anlegen, umbenennen und löschen, wie Sie Benutzer zuweisen und wie Mandanten Berechtigungen beeinflussen.
 
-Die Mandantenfähigkeit ist eine optionale Funktion.
-Wenn nur ein Mandant vorhanden ist, wird der Mandantenumschalter für normale Benutzer nicht angezeigt.
+## Benötigtes Recht
 
-## Rechte
+Zum Verwalten von Mandanten benötigen Sie das Recht **Verwalten** in der Methode **Mandanten** (Thema **i-doit up**), siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
-Um Mandant zu verwalten, benötigen Sie die Berechtigung **Rechte > Verwaltung > Mandant verwalten**.
+## Die Seite Mandanten
 
-Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **Benutzerverwaltung > Rechte**, um die Rechte zu konfigurieren.
-Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
+Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und gehen Sie zu **Administration > Mandanten**.
 
-## Mandant verwalten
+![Die Seite Tenants mit dem Button „New tenant“, dem Filter „Title“ und einer Tabelle mit den Spalten „Actions“, „Title“, „Number of objects“ und „Number of users“. Die einzige Zeile ist der Mandant Default mit 256 Objekten und 1 Benutzer.](../img/admin/tenants.png)
 
-Öffnen Sie im Benutzermenü die **Einstellungen** und navigieren Sie zu **Verwaltung > Mandanten**, um eine Liste aller Mandanten im System anzuzeigen.
-Die Tabelle enthält die Spalten **Bezeichnung**, **Anzahl der Objekte** und **Anzahl der Benutzer**.
+Die Tabelle hat die Spalten **Titel**, **Anzahl der Objekte** und **Anzahl der Benutzer**.
+In der Spalte **Aktionen** öffnet das Pfeilsymbol den Mandanten, das Papierkorbsymbol löscht ihn.
+Mit dem Filter **Titel** finden Sie einen Mandanten.
 
-### Einen Mandanten anlegen
+### Mandant anlegen
 
-1. Öffnen Sie im Benutzermenü die **Einstellungen** und navigieren Sie zu **Verwaltung > Mandanten**.
-2. Klicken Sie auf **Neuer Mandant**.
-3. Geben Sie einen Namen ein und bestätigen Sie.
+1. Klicken Sie auf **Neuer Mandant**.
+    Der Dialog **Neuen Mandanten erstellen** öffnet sich.
+2. Geben Sie einen **Titel** ein (Pflichtfeld).
+3. Wählen Sie optional die **Benutzer**, die Zugriff auf den Mandanten erhalten.
+4. Klicken Sie auf **Speichern**.
 
-### Einen Mandanten umbenennen
+![Der Dialog „Create new tenant“ mit dem Pflichtfeld „Title“, dem Auswahlfeld „Users“ und den Buttons „Save“ und „Cancel“.](../img/admin/tenants-new.png)
 
-Öffnen Sie die Seite mit den Mandantendaten und klicken Sie direkt in der Tabelle auf den Mandantennamen, um ihn zu bearbeiten.
+i-doit up bestätigt mit _Mandant {Titel} erstellt_.
+Der neue Mandant ist leer.
 
-### Einen Mandanten löschen
+### Mandant umbenennen und Benutzer verwalten
 
-1. Öffnen Sie die Seite mit den Mandantendaten.
-2. Klicken Sie auf **Mandanten löschen**.
-3. Bestätigen Sie die Dialogmeldung.
+Klicken Sie in der Zeile des Mandanten auf das Pfeilsymbol.
+Die Seite **{Titel} Details** zeigt das Feld **Name** und die Tabelle **Zugewiesene Benutzer** mit den Spalten **Name**, **Benutzername**, **E-Mail-Adresse**, **Rolle**, **Benutzergruppe** und **Status**.
 
-!!! Warnung
-    Durch das Löschen eines Mandanten werden alle Objekte und Dokumentationen innerhalb dieses Mandanten endgültig entfernt.
-    Dieser Vorgang kann nicht rückgängig gemacht werden.
+![Die Seite „Default details“ mit dem Feld Name (Default) und der Tabelle „Assigned users“ mit den Buttons „Assign“ und „Unassign“ und dem Benutzer Admin.](../img/admin/tenants-details.png)
 
-## Benutzer einem Mandanten zuweisen
+- Um den Mandanten umzubenennen, bearbeiten Sie das Feld **Name**: Fahren Sie mit der Maus darüber, klicken Sie auf das Stiftsymbol, geben Sie den neuen Namen ein und bestätigen Sie.
+- Um Benutzern Zugriff zu geben, klicken Sie auf **Zuweisen**, wählen Sie im Dialog **Benutzer zuweisen** die Benutzer aus (Suche über **Benutzername** oder **Alle auswählen**) und klicken Sie auf **Speichern**.
+- Um den Zugriff zu entziehen, markieren Sie die Benutzer in der Tabelle, klicken Sie auf **Zuweisung aufheben** und bestätigen Sie.
+    Benutzer ohne Zuweisung haben keinen Zugriff mehr auf den Mandanten.
 
-Benutzer müssen einem Mandanten ausdrücklich zugewiesen werden, bevor sie darauf zugreifen können.
+### Mandant löschen
 
-### Auf der Mandanten-Detailseite
+1. Klicken Sie auf der Seite **Mandanten** in der Zeile des Mandanten auf das Papierkorbsymbol.
+2. Bestätigen Sie die Frage _Möchten Sie den Mandanten {Titel} wirklich löschen?_.
+    Das Löschen lässt sich nicht rückgängig machen.
 
-1. Öffnen Sie im Benutzermenü die **Einstellungen**, gehen Sie zu **Verwaltung > Mandanten** und öffnen Sie einen Mandanten.
-2. Klicken Sie auf **Benutzer zuweisen**.
-3. Wählen Sie einen oder mehrere Benutzer aus und bestätigen Sie.
+Ein Mandant, der noch Objekte enthält, lässt sich nicht löschen.
+i-doit up zeigt dann _Mandant kann nicht gelöscht werden_: Löschen Sie zuerst alle Objekte des Mandanten und versuchen Sie es erneut.
 
-Um einen Benutzer aus einem Mandanten zu entfernen, wählen Sie den Benutzer in der Tabelle „Zugewiesene Benutzer“ aus und klicken Sie auf **Zuordnung aufheben**.
+## Mandanten einem Benutzer zuweisen
 
-### Auf der Seite mit den Benutzerdaten
+Mandanten können Sie auch auf der Seite des Benutzers zuweisen:
 
-1. Gehen Sie zu **Einstellungen > Benutzerverwaltung > Benutzer** und öffnen Sie einen Benutzer.
-2. Fügen Sie im Abschnitt **Mandanten** Mandantenzuordnungen hinzu oder entfernen Sie diese.
+1. Gehen Sie zu **Einstellungen > Benutzerverwaltung > Benutzer** und öffnen Sie den Benutzer.
+2. Gehen Sie zu **Mandanten**.
+3. Klicken Sie auf **Zuweisen**, wählen Sie im Dialog **Mandanten zuweisen** die Mandanten aus und speichern Sie.
 
-!!! Info
-    Wenn einem Benutzer kein Mandant zugewiesen ist, wird ihm eine Meldung angezeigt, dass er keinen Zugriff auf einen Mandanten hat.
-    Weisen Sie dem Benutzer mindestens einen Mandanten zu, bevor er mit dem System arbeiten kann.
+Siehe [Benutzerverwaltung](user-management.md#mandanten-eines-benutzers).
+
+Legen Sie einen Benutzer in einer Instanz mit nur einem Mandanten an, weist i-doit up ihn automatisch diesem Mandanten zu.
+Bei mehreren Mandanten hat der Dialog **Neuen Benutzer erstellen** das Feld **Mandanten**.
+
+!!! info "Benutzer ohne Mandant"
+    Ein Benutzer ohne Mandant kann sich anmelden, sieht aber _Ihr Benutzerkonto ist keinem Mandanten zugewiesen, daher können Sie auf keine Objekte zugreifen._
+    Weisen Sie dem Benutzer mindestens einen Mandanten zu.
 
 ## Standardmandant
 
-Jeder Benutzer hat einen **Standard-Mandanten**: den Mandanten, der bei der Anmeldung automatisch ausgewählt wird.
-
-Um den Standard-Mandanten eines Benutzers zu ändern, öffnen Sie die Seite mit den Benutzerdetails und legen Sie das Feld **Standard-Mandant** fest.
-
-Wenn der Standardmandant gelöscht wird, muss dem Benutzer ein neuer Standardmandant zugewiesen werden, bevor er sich anmelden kann.
+Der **Standardmandant** eines Benutzers ist der Mandant, der nach der Anmeldung aktiv ist.
+Sie legen ihn im Feld **Standardmandant** auf der Seite **Mandanten** des Benutzers fest; auswählbar sind nur zugewiesene Mandanten.
+Die Spalte **Als Standard festlegen** in der Tabelle **Zugewiesene Mandanten** zeigt den aktuellen Standardmandanten.
 
 ## Zwischen Mandanten wechseln
 
-Wenn ein Benutzer Zugriff auf mehrere Mandanten hat, erscheint in der oberen Navigationsleiste ein **Mandanten-Umschalter**.
-Klicken Sie darauf, um alle verfügbaren Mandanten anzuzeigen und einen auszuwählen.
-Die Anwendung wird neu geladen und zeigt nur noch die Daten des ausgewählten Mandanten an.
+Die obere Leiste zeigt neben dem Logo den aktiven Mandanten mit der Beschriftung **Mandant**.
+Ein Klick darauf öffnet die Liste der Mandanten des Benutzers mit der Anzahl der Objekte je Mandant; wählen Sie dort einen anderen Mandanten.
+i-doit up zeigt dann nur die Daten des gewählten Mandanten.
+Benutzer mit dem Mandanten-Recht finden in dieser Liste außerdem den Link **Mandanteneinstellungen**.
+Siehe [Zwischen Mandanten wechseln](../user/basics/tenant-switcher.md).
 
-Die Anzahl der Objekte in jedem Mandanten wird im Umschalter neben dem Mandantennamen angezeigt.
+## Mandanten und Berechtigungen
 
-## Berechtigungen und Geltungsbereich
+- **Objekte** gehören zu einem Mandanten. Benutzer sehen nur Objekte ihrer zugewiesenen Mandanten.
+- **Berechtigungen** gelten in allen Mandanten des Benutzers, sofern sie nicht mit dem Feld **Mandant** auf einen Mandanten beschränkt sind, siehe [Berechtigungen](permissions.md#mandanten).
+- **Rechte** gelten nicht je Mandant; ein Recht gilt in jedem Mandanten.
+- Netzwerkdaten, zum Beispiel die Prüfung auf doppelte IP-Adressen, werden je Mandant ausgewertet.
 
-Alle Berechtigungen, einschließlich Kategorieberechtigungen, Attributberechtigungen und Berechtigungen für den Objektlebenszyklus, werden im Rahmen des aktuell aktiven Mandanten ausgewertet.
-Ein Benutzer, der den Mandanten wechselt, übernimmt die für diesen Mandanten definierten Berechtigungen.
-
-Netzwerkdaten (Prüfungen auf IP-Adresskonflikte, DHCP-Konfigurationen) und Abschnitte werden ebenfalls mandantenbezogen bereitgestellt.
-
-## Siehe auch
+## Weiterführende Informationen
 
 - [Rechte und Berechtigungen](rights-and-permissions.md)
+- [Berechtigungen](permissions.md)
 - [Benutzerverwaltung](user-management.md)
-- [Mandanten-Umschalter](../user/basics/tenant-switcher.md)
+- [Zwischen Mandanten wechseln](../user/basics/tenant-switcher.md)

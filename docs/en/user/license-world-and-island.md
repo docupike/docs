@@ -50,7 +50,7 @@ The widgets **Cost over time** and **Cost Trend** draw their curves from this hi
 
 ## License World
 
-Open **Worlds** in the top navigation and click **Licenses** in the left sidebar.
+Open the **Inventory** menu in the top navigation and click **Licenses**.
 The page is titled **License world**.
 
 The License World uses all objects of every class that has the category **License batches**.

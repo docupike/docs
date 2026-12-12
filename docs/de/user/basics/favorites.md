@@ -1,44 +1,83 @@
 # Favoriten
 
-Über die Favoriten gelangen Sie schnell zu den Dingen, mit denen Sie am häufigsten arbeiten.
-i-doit up unterstützt zwei Arten von Favoriten:
+Über Favoriten erreichen Sie schnell, was Sie am häufigsten brauchen.
+i-doit up kennt zwei Arten von Favoriten:
 
-- **Attribut-Favoriten**: einzelne Attribute innerhalb eines Objekts markieren, damit sie im Eintrag **★ Favoriten** oben in der Sidebar der [Objektdetailseite](object-details.md) erscheinen.
-- **Klassen-Favoriten**: ganze Klassen markieren, damit ihre Objekte gemeinsam in einer persönlichen **Favoriten**-Kollektion im Finder erscheinen.
+- **Lieblingsattribute**: Attribute, die Sie an einem Objekt markieren, erscheinen gemeinsam auf der Seite **Favoriten** in der Seitenleiste der [Objektdetailseite](object-details.md).
+- **Lieblingsklassen**: Klassen, die Sie markieren, erscheinen in der Kollektion **Favoriten** im Finder.
 
-Favoriten sind persönlich; Ihre Auswahl beeinflusst andere Benutzer nicht.
+Diese Seite erklärt, wie Sie beide Arten setzen und wieder entfernen.
 
-## Rechte
+## Wer Ihre Favoriten sieht
 
-Es sind keine Administratorrechte erforderlich.
-Jeder Benutzer kann Klassen und Attribute, auf die er Zugriff hat, als Favoriten markieren.
+Favoriten sind persönlich.
+i-doit up speichert sie für Ihr Benutzerkonto; andere Benutzer sehen sie nicht und sind nicht betroffen.
 
-## Ein Attribut bevorzugen
+Sie brauchen kein besonderes Recht.
+Sie können jede Klasse und jedes Attribut markieren, das Sie lesen dürfen.
 
-1. Öffnen Sie das Objekt, das das Attribut enthält, und wählen Sie in der Seitenleiste die entsprechende Kategorie aus.
-2. Neben dem Bleistift-Symbol für die Bearbeitung befindet sich in jeder Attributzeile ein Stern mit der Aufschrift **★ Zu Favoriten hinzufügen**.
-3. Klicken Sie auf den Stern, um das Attribut zu Ihren Favoriten hinzuzufügen.
+## Lieblingsattribute
 
-Das Attribut wird dann im Eintrag **★ Favoriten** oben in der Seitenleiste der Objektkategorie angezeigt.
-Klicken Sie in der Seitenleiste auf **Favoriten**, um alle als Favoriten markierten Attribute dieses Objekts auf einer Seite anzuzeigen.
+Lieblingsattribute gelten für eine **Klasse**, nicht für ein einzelnes Objekt.
+Markieren Sie das Attribut **Seriennummer** an einem Server, zeigt die Seite **Favoriten** die Seriennummer bei jedem Server.
 
-Um ein Attribut aus Ihren Favoriten zu entfernen, klicken Sie erneut auf den ausgefüllten Stern.
+### Attribut markieren
 
-## Eine Klasse bevorzugen
+1. Öffnen Sie ein Objekt und wählen Sie in der Seitenleiste eine Kategorie.
+2. Zeigen Sie auf das Attribut.
+    Neben dem Feld erscheint der Stern **Zu Favoriten hinzufügen**.
+    In mehrwertigen Kategorien steht der Stern im Spaltenkopf.
+3. Klicken Sie auf den Stern.
 
-Das Steuerelement für den Klassenfavoriten wird **nachdem** Sie eine bestimmte Klasse ausgewählt haben neben dem Klassennamen in der Finder-Kopfzeile angezeigt; es ist nicht in der Klassenliste selbst zu sehen.
+Um das Attribut wieder zu entfernen, klicken Sie auf den gefüllten Stern (**Aus Favoriten entfernen**).
 
-Um eine Klasse zu bevorzugen:
+### Mehrere Favoriten auf einmal setzen
 
-1. Klicken Sie im Finder in der linken Seitenleiste auf die Klasse (z. B. **Server**).
-    Die URL wechselt zu `/finder?class=<class-id>`, und die Überschrift neben dem Button *New object* ändert sich von *All objects* auf den Klassennamen (zum Beispiel **Server**).
-2. Klicken Sie auf das umrandete Sternsymbol **★** neben der Überschrift.
+1. Öffnen Sie ein Objekt und klicken Sie oben in der Seitenleiste auf **Favoriten**.
+    Haben Sie für diese Klasse noch keine Lieblingsattribute, zeigt die Seite _Definieren Sie Ihre eigenen Favoriten_.
+2. Klicken Sie auf **Favorit hinzufügen**.
+    Der Dialog **Favoriten festlegen** öffnet sich.
+3. Wählen Sie links eine Kategorie und haken Sie rechts die Attribute an, oder **Alle auswählen** für alle Attribute der Kategorie.
+    Mit dem Suchfeld finden Sie ein Attribut.
+4. Klicken Sie auf **Bestätigen**.
 
-Der Stern wird ausgefüllt, sobald die Klasse zu den Favoriten hinzugefügt wurde.
-Klicken Sie erneut auf den ausgefüllten Stern, um die Klasse aus Ihren Favoriten zu entfernen.
+![Die Seite Favorites des Servers SRV-RZ01-U01, bevor ein Favorit gesetzt ist: die Überschrift Favorites mit dem Button „Add favorite“ und dem Hinweis „Define your own favorites. Keeping track of all attributes of an object is hard work. Simply choose attributes you often use and save them to this page. This will be stored for all objects in this class.“ mit dem Button „Get Started“.](../../img/user/basics/favorites-attributes-empty.png)
 
-## Siehe auch
+![Der Dialog „Set favorites“ mit einem Suchfeld, links der Liste der Kategorien mit der gewählten Kategorie Access und rechts den Attributen von Access mit Kontrollkästchen: Select All, Title, URL, Username, Password, Recovery information, Public key, Private key und Private key passphrase. Unten die Buttons Confirm und Cancel.](../../img/user/basics/favorites-set-favorites.png)
 
-- [Objekt-Detailseite](object-details.md)
+### Mit der Favoritenseite arbeiten
+
+Die Seite **Favoriten** zeigt die Werte Ihrer Lieblingsattribute für das geöffnete Objekt, nach Kategorien gruppiert und so dargestellt wie die Kategorien selbst.
+Das Menü jedes Kategorie-Blocks bietet **An erste Stelle schieben**, **Nach oben schieben**, **Nach unten schieben** und **An letzte Stelle schieben**, um die Reihenfolge der Blöcke zu ändern.
+Um ein Attribut zu entfernen, klicken Sie auf seinen gefüllten Stern (**Aus Favoriten entfernen**).
+
+## Lieblingsklassen
+
+### Klasse markieren
+
+1. Klicken Sie im [Finder](../finder/finder.md) in der Klassenliste links auf die Klasse, zum Beispiel **Raum**.
+    Die Adresse wechselt zu `/finder?class=<class-id>`, und die Überschrift über der Tabelle zeigt statt _Alle Objekte_ den Klassennamen.
+2. Klicken Sie auf den umrandeten Stern neben dem Klassennamen.
+
+Der Stern ist gefüllt, sobald die Klasse ein Favorit ist.
+Klicken Sie erneut auf den gefüllten Stern, um die Klasse aus Ihren Favoriten zu entfernen.
+
+![Der Finder mit der in der Klassenliste gewählten Klasse Room. Über der Tabelle die Überschrift Room mit dem umrandeten Stern, danach die Buttons New object und Edit.](../../img/user/basics/favorites-class-star.png)
+
+Sie können eine Klasse auch direkt in der Klassenliste markieren: Zeigen Sie auf die Klasse, und klicken Sie auf den Stern, der daneben erscheint.
+
+### Kollektion Favoriten nutzen
+
+Öffnen Sie die Kollektionsauswahl **Alle Klassen** neben **Finder** und wählen Sie **Favoriten**.
+Die Klassenliste zeigt dann nur Ihre Lieblingsklassen und die Tabelle nur deren Objekte.
+
+![Der Finder mit der gewählten Kollektion Favorites, noch ohne Lieblingsklasse: Die Klassenliste zeigt nur All objects (0), der Tabellenbereich den Hinweis „Define your own favorites“ mit den Schritten, um eine Klasse mit einem Stern zu markieren.](../../img/user/basics/favorites-finder-collection.png)
+
+Haben Sie noch keine Lieblingsklasse, ist die Kollektion leer, und **Neues Objekt** zeigt _Sie müssen mindestens eine Klasse favorisieren, um neue Objekte zu erstellen._
+
+## Weiterführende Informationen
+
+- [Objektdetailseite](object-details.md)
 - [Klassen](classes.md)
 - [Kollektionen](collections.md)
+- [Finder](../finder/finder.md)

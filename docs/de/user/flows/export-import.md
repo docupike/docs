@@ -8,7 +8,7 @@ Diese Seite beschreibt beide Schritte.
 1. Markieren Sie in der Übersicht die Flows über die Kontrollkästchen.
 2. Klicken Sie auf **Exportieren**.
 
-i-doit up lädt die markierten Flows als JSON-Datei herunter.
+i-doit up lädt die markierten Flows als JSON-Datei `flows.json` herunter.
 
 ## Flows importieren
 

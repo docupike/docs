@@ -7,45 +7,48 @@ lang: en
 
 # :bootstrap-data-protection: Data protection use case
 
-The **Data protection** add-on can be found in the Navigation at **Inventory**.
-The classes of the add-on can be found under `Finder → Data protection`. This is a collection that contains all the classes required for GDPR-compliant documentation.
+This use case walks through the [Data protection](../gdpr.md) add-on with two examples: a newsletter as a processing activity and a building insurance as a measure.
 
-The **Date protection** add-on provides two important areas, the **Processing activities** (data processing of information) and **Implemented measures** (implemented measures TOMS).
+The **Data protection** add-on can be found in the main menu at **Inventory > Data protection**.
+The classes of the add-on can be found in the [Finder](../finder/finder.md) in the collection **Data protection**, which contains all the classes required for GDPR-compliant documentation.
 
-Let's start with the overview of the add-on. Essentially, we distinguish between two organizational units that can be used to carry out the GDPR documentation. One is **Organization** and the other is **Information Security Domain**. **Organization** are usually the entire company or several companies for which you want to document information security, while **Information Security Domain** are sub-units, for example, if you have different information security requirements that are divided into different departments, such as `Administration` and `Production`, you want to make different documentation here.
+The **Data protection** add-on provides two important areas, the **Processing activities** (processing of personal data) and the **Implemented measures (TOMs)** (technical and organizational measures).
+
+Let's start with the overview of the add-on. Essentially, we distinguish between two organizational units that can be used to carry out the GDPR documentation. One is **Organization** and the other is **Information security domain**. An **Organization** is usually the entire company or several companies for which you want to document information security, while **Information security domains** are sub-units, for example if your departments such as `Administration` and `Production` have different information security requirements and you want to document them separately.
+In the list **Controllers** on the left, click **Add** to create an organization or an information security domain, and select it.
 
 ## Processing activities
 
-The aim of this section is to document all the necessary information about all processing activities. Here we will create **Process** class object and fill in the Categories **Processed data**, **Processing purpose and management** and if needed the **External processors**.
+The aim of this section is to document all the necessary information about all processing activities. Here we will create a **Process** class object and fill in the categories **Processed data**, **Processing purpose and management** and, if needed, **External processors**.
 We want to answer these questions in this section:
 
 - Why do we need this process?
 - What data is included?
-- Whose data we have used?
+- Whose data do we use?
 - Who can access this data?
 - Has a data processing agreement been signed?
 
-First we need to create a new entry for **Processing activities**, in the opened mask we need to create a **Process** class object called `Newsletter`. After the creation link the object and finish the entry creation.This object is now linked in the **Processing activity**. The next step is to open the **Actions** via the button in front of the `Newsletter`, where we can see **Detail of** the documented object. **Processes data** determines which information is processed. **Processing purpose** and management documents why this data is collected. **External processors** documents the transfer of data to external parties.
+First we create a new entry for **Processing activities** with **Add**. In the opened dialog, we create a **Process** class object called `Newsletter`, select it, and save the entry. The object is now linked as a processing activity of the organization. The next step is to click the info icon in the row of `Newsletter`, which opens **Details of Newsletter**. **Processed data** determines which information is processed. **Processing purpose and management** documents why this data is collected. **External processors** documents the transfer of data to external parties.
 
 ### Processed data category
 
-A new entry is created in the **Processed Data** category. There we specify what is being processed, for example `Sending emails`. Next, under **Data categories**, we enter the category of data to be processed, for example `Email addresses`. Also `First name` and `Last name`.
-These are examples of **Data categories**; a scope can also be used here, for example `General data`.
-We have now specified what is being processed. Under **Affected persons**, we now specify by whom the data is processed, for example by `Customers`.
+A new entry is created in the **Processed data** category. Under **Title**, we specify what is being processed, for example `Sending emails`. Next, under **Data categories**, we select the kinds of data to be processed, for example `Email addresses`, `First name` and `Last name`.
+These are objects of the class **Data category**; a broader scope can also be used here, for example `General data`.
+We have now specified what is being processed. Under **Affected persons**, we now specify whose data is processed, for example `Customers`.
 
-Next, we document who can view this data in the **Organization** or **Information Security Domain**, for example a group of people called `Team Marketing`.
-Now we define the **Legal basis** on which the data is processed, reasons must be given as to why personal data is processed.
-There are predefined **Legal basis**, in this example we have a contract that states that we are allowed to send emails and we have also received consent via the website.
+Next, under **Who can access the data?**, we document who can view this data, for example a group of people called `Team Marketing`.
+Now we define the **Legal basis** on which the data is processed; it states why personal data may be processed.
+The add-on offers the cases of Article 6 GDPR. In this example, we have a contract that states that we are allowed to send emails, and we have also received consent via the website.
 Further information can be stored under **Legal basis description**.
 
-Next, **Is the data collected directly from the data subject?** asks where the data was obtained from, for example from a `Partner` or was this data collected by us. In our case, we received the data directly from the customer.
-If the data was not collected by the customer, it must be explained under **Data origin** where the data comes from.
-The last point **Transfer to third countries or international organizations** refers to whether the data is transferred to non-EU countries or to external parties, and where the data is transferred to is documented here.
+Next, **Is the data collected directly from the data subject?** asks where the data was obtained from, for example from a `Partner`, or whether we collected it ourselves. In our case, we received the data directly from the customer.
+If the data was not collected from the data subject, **Data origin (if not collected from the data subject)** explains where the data comes from.
+The last point, **Transfer to third countries or international organisations**, refers to objects of the class **Data transfer**. Such an object documents in its category **Data transfer** the purpose of the transmission, whether the data goes to a third country, the recipients, and the guarantees under Article 49(1).
 
 ### Processing purpose and management category
 
-The reason is documented in the **Processing purpose and management** category, for example **I would like to send my customers a regular newsletter**.
-Under **Deletion strategy** it is documented whether the data that is processed is also deleted. for example **If a customer cancels, the e-mail address will be deleted after 2 years**.
+The reason is documented in the **Processing purpose and management** category under **Purposes of the processing**, for example `I would like to send my customers a regular newsletter`.
+Under **Deletion strategy** it is documented whether and when the processed data is deleted, for example `If a customer cancels, the e-mail address will be deleted after 2 years`.
 It is important to document when data is deleted if it is no longer used.
 
 At **Protection requirement confidentiality** it is documented how important it is that the data is kept confidential. We would declare e-mail addresses as `Normal`, as e-mail addresses, for example, are not highly sensitive data.
@@ -54,42 +57,41 @@ At **Protection requirement availability**, we document how important the availa
 
 ### External processors category
 
-An **External processor** can be an **Organization**, there is also an extra class for the link. We create an **External data processor** for example a service that sends the newsletter for us. We call this service for example **Ext Pro** and is a SaaS service that sends the e-mail and manages campaigns. In the object that has now been created, a data processing agreement is selected in the category under **Data processing agreement** and linked.
+A **Data processor** can be an **Organization** or an object of the class **External data processor**. We create an **External data processor**, for example a service that sends the newsletter for us. We call this service `Ext Pro`; it is a SaaS service that sends the e-mail and manages campaigns. In the new object, we document in the category **Data processing agreement** whether a data processing agreement has been concluded and store the **Link to DPA**.
 
 ## Implemented measures (TOMs)
 
-The aim of this section is to document all the necessary information about the Implemented measures. Here we will create **Threat**, **Measure (TOM)** class objects and fill in the Category **Security measure**.
+The aim of this section is to document all the necessary information about the implemented measures. Here we will create **Threat** and **Measure (TOM)** class objects and fill in the category **Security measure**.
 In this section, we want to answer these questions:
 
-- Which threads do we have?
+- Which threats do we have?
 - Which measures do we want to implement?
-- What is the probability of occurrence?
+- How high is the risk?
 
-First we need to create a new entry for **Implemented measures (TOMs)**, in the opened mask we need to create a new **Measure** class object called `Building insurance`. We do this because we want to manage risk, we assess what risks/threats we have, such as `Fire`, and what measures we take to counter them is a `Building insurance`. While creating the **Implemented measures (TOMs)** entry we also can specify the **Implementation date**, for example when we obtained the `Building insurance`. We also enter the **Implementation status**, for example **Implemented**.
-In addition, a responsible person can be documented under **Implementation by**, if the Person is not yet documented you can create a new **Person** class object.
+First we create a new entry for **Implemented measures (TOMs)** with **Add**. In the opened dialog, we create a new **Measure (TOM)** class object called `Building insurance`. We do this because we want to manage risk: we assess which threats we have, such as `Fire`, and the measure we take to counter it is a `Building insurance`. While creating the entry we can also specify the **Implementation date**, for example when we obtained the `Building insurance`. We also enter the **Implementation status**, for example **Implemented**.
+In addition, a responsible person can be documented under **Implementation by**; if the person is not yet documented, you can create a new **Person** class object.
 
-In the Action details, we can jump to all categories and document the necessary data.
+The info icon in the row of the measure opens **Details of Building insurance**, from where we can document all the necessary categories.
 
 ### Risk management
 
-The **Risk management** category is located in the **Information security domain** or **Organization** object class. Here we create and assign **Threat** class objects, like `Fire`. `Fire` is a **Threat** which we
-assign to the `Building insurance` via the **Measures for adequate protection (Article 32 EU GDPR)**. The risk that the assessment levels provided here are `Normal`, `High` and `Very high`. `Very high` is not such a big risk in our region, so I would rate it as `Normal`. In the **Security objectives** I define what is affected if my building burns down, that is certainly the `Availability`, the confidentiality is not affected, the integrity of the data is not affected, unlinkability, intervenability and transparency are also not affected in this case, it is actually only about the `Availability`.
+The **Risk management** category is located in the **Organization** and **Information security domain** classes. Here we create and assign **Threat** class objects, like `Fire`, and assign the `Building insurance` to it under **Measures for adequate protection (Article 32 EU GDPR)**. The **Risk assessment** offers the levels `Normal`, `High` and `Very high`. A fire is not a big risk in our region, so we rate it as `Normal`. Under **Security objectives** we define what is affected if the building burns down: that is the `Availability`. Confidentiality, integrity, unlinkability, intervenability and transparency are not affected in this case. **Detailed risk analysis** takes further explanations.
 
 ### Security measure
 
-The **Security measure** category is located in the **Measure (TOM)** Class. Here we can document the **Category** attribute, which for `Building insurance` would be `Insurance`. Also we can provide **Implementation details** and **Reasons** for this **Measure (TOM)**. Here you can provide more **Implementation details** on how it is to be carried out. With whom you have insured the Building, what specifications you have for your individual measures at the location and also the reason why you are carrying out the measure.
+The **Security measure** category is located in the **Measure (TOM)** class. Here we can document the **Category**, which for `Building insurance` would be `Insurance`; the values of this list are defined by you. Under **Implementation details** you describe how the measure is carried out, for example with whom you have insured the building and what specifications apply at the location, and under **Reasons** why you are carrying out the measure.
 
 ### Measure implementation status
 
-The **Measure implementation status** category is located in the **Information security domain** or **Organization** object class and can have multiple entries. Here you document information about the implementation status of the measure.
-Like what is the actual status of the implementation, when was or will the measure implemented and by whom.
+The **Measure implementation status** category is located in the **Organization** and **Information security domain** classes and can have multiple entries. Here you document the implementation of a measure: the **Implementation status**, the **Implementation date** and who implemented it (**Implementation by**).
 
 ### Measure implementation review
 
-The **Measure implementation review** category is located in the **Information security domain** or **Organization** object class and can have multiple entries. Here you document information when the implementation has been reviewed.
-We fill in the **Review date**, who has done the review and the result of the review.
+The **Measure implementation review** category is located in the **Organization** and **Information security domain** classes and can have multiple entries. Here you document when the implementation has been reviewed.
+We fill in the **Review date**, who has done the review (**Reviewed by**), the **Result of last review** and further **Details**.
 
-## Export or Preview the data protection protocol
+## Export or preview the data protection protocol
 
-You open the add-on via the `Inventory → Data protection` menu and click on the `Export PDF` or `Preview` button.
-The `Preview` button will open the PDF preview in i-doit up and the `Export PDF` button will download the PDF file.
+Open the add-on via **Inventory > Data protection**, select the organization or information security domain, and click **Export PDF** or **Preview**.
+**Preview** shows the data protection protocol in i-doit up, and **Export PDF** downloads the PDF file.
+The contents of the protocol are described in [Data protection protocol](../gdpr.md#data-protection-protocol).

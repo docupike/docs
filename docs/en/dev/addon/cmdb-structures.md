@@ -108,7 +108,6 @@ As result, you cannot alter the categories/attributes outside the add-on's scope
 * You cannot add custom properties to existing categories
 * You cannot update type of existing properties - this is a general constraint!
 
-
 ### Classifications
 
 Classifications are also manageable by `CMDB Structures`. You can define them in `classes` key:

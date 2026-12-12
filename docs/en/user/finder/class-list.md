@@ -11,6 +11,9 @@ Three controls sit below the header:
 - **Sort**: opens a menu with four sort orders.
     Under *Sort by number of objects* you find *Highest to lowest* (the default) and *Lowest to highest*, under *Sort by alphabetical order* you find *A-Z* and *Z-A*.
     The icon next to **Sort** shows the active order.
+
+    ![The menu of the button "Sort" in the class list with the groups "Sort by number of objects" (Highest to lowest, selected, and Lowest to highest) and "Sort by alphabetical order" (A-Z and Z-A).](../../img/user/finder/class-list-sort.png)
+
 - A **show/hide empty classes** toggle (eye icon).
     When the icon shows an open eye, classes with zero objects are visible.
     When the icon shows an eye with a strike-through, empty classes are hidden.
@@ -18,6 +21,7 @@ Three controls sit below the header:
 - A **Search** icon.
     Click it to open an inline search box and filter the class list by name.
     Click the **×** inside the box to clear the filter.
+    While the filter is active, **All objects** counts only the objects of the classes that are still listed.
 
 Below the controls comes the actual list:
 
@@ -34,11 +38,16 @@ The right-pane heading changes from *All objects* to the class name and a **★ 
 
 Click **All objects** to remove the filter and see every object again.
 
+After a search or a filter in the Finder, the class list shows only the classes that contain matching objects, with the number of matches per class.
+
 ## Collection dropdown
 
 The **All classes (n)** dropdown in the search bar does not list classes but [collections](../basics/collections.md).
 It offers *All classes*, *Favorites*, your collections, a *More* submenu with hidden collections, and *Configure* to choose which collections are shown or hidden.
 Picking a collection limits the class list to the classes of that collection, and the dropdown then shows the collection name.
+Each entry shows the number of objects in the collection.
+
+![The open collection dropdown of the Finder with the entries "All classes 256" (selected), "Favorites 0", the collections Contact, Display Device, End user system, Hardware, Information, Infrastructure, Input output device, Location, Network, and Network device with their object counts, and "Configure" at the bottom.](../../img/user/finder/collection-dropdown.png)
 
 ## Hide and show empty classes
 

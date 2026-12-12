@@ -1,6 +1,6 @@
 # i-doit up – The easy cloud based documentation
 
-[`docs.docupike.com`](https://docs.docupike.com/)
+[`docs.up.i-doit.com`](https://docs.up.i-doit.com/)
 
 **Note:** This repository is the source of the i-doit up docs.
 
@@ -9,7 +9,7 @@
 
 ## What is i-doit up?
 
-[i-doit up](https://docupike.com/) is the easy cloud based documentation that holds all technical and administrative information in your organization in one place.
+[i-doit up](https://www.i-doit.com/en/pwr/products/i-doit-up) is the easy cloud based documentation that holds all technical and administrative information in your organization in one place.
 It thus serves as the single source of truth when it comes to optimizing and automating your business processes.
 i-doit up is operated on secure cloud servers by i-doit GmbH, located in Düsseldorf/Germany.
 

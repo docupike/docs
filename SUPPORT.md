@@ -20,11 +20,11 @@ Help us [making the docs a better place for everyone][docs-contribution].
 
 ### I found a bug in i-doit up. Who will resolve it?
 
-Write us an [e-mail](mailto:help@docupike.com).
+Write us an [e-mail](mailto:help@i-doit.com).
 
 ### Where can I get commercial support for i-doit up?
 
-Write us an [e-mail](mailto:help@docupike.com).
+Write us an [e-mail](mailto:help@i-doit.com).
 
 ### Where can I get more information about i-doit up?
 
@@ -109,14 +109,14 @@ Find us on:
 [community]: https://community.i-doit.com/
 [comparison]: https://i-doit.org/en/features
 [demo]: https://demo.i-doit.com/
-[docs]: https://docs.docupike.com/
+[docs]: https://docs.up.i-doit.com/
 [docs-contribution]: https://github.com/docupike/docs/blob/main/CONTRIBUTING.md
 [help]: https://help.i-doit.com/
 [kb]: https://kb.i-doit.com/en/
 [kb-contribution]: https://github.com/i-doit/knowledge-base/blob/main/CONTRIBUTING.md
 [open]: https://i-doit.org/
 [i-doit-website]: https://www.i-doit.com/
-[docupike-website]: https://www.docupike.com/
+[docupike-website]: https://www.i-doit.com/en/pwr/products/i-doit-up
 [security]: SECURITY.md
 [facebook]: https://facebook.com/itdokumentation/
 [google]: https://g.page/synetics-gmbh/review

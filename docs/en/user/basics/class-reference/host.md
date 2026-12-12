@@ -43,6 +43,7 @@ The following categories are assigned to the class by default:
 -   Warranty
 -   Installed OS
 -   Installed software
+-   Assigned licenses
 
 ## Further readings
 

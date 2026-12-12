@@ -1,7 +1,7 @@
 ---
 INHERIT: ../mkdocs.yml
 site_name: i-doit up docs
-site_url: https://docs.docupike.com/en/
+site_url: https://docs.up.i-doit.com/en/
 site_description: The easy cloud based documentation
 edit_uri: edit/main/docs/en
 docs_dir: ../../docs/en
@@ -20,6 +20,7 @@ plugins:
       user/finder/inline-editing.md: user/finder/bulk-actions.md
       user/finder/multi-editing.md: user/finder/bulk-actions.md
       admin/users-groups-roles.md: admin/user-management.md
+      admin/subscription.md: admin/licenses.md
 extra:
   dc:
     language: en-US
@@ -29,10 +30,12 @@ nav:
       - Overview: installation/index.md
   - User guide:
       - Login: user/login.md
+      - Mobile UI: user/mobile.md
       - Documentation basics:
           - Objects: user/basics/objects.md
           - Object details page: user/basics/object-details.md
           - Object Tools: user/basics/object-tools.md
+          - Relations: user/basics/relations.md
           - Create an object: user/basics/create-object.md
           - Classes: user/basics/classes.md
           - Class reference:
@@ -155,9 +158,18 @@ nav:
       - Data protection: user/gdpr.md
       - Documents Creator: user/documents-creator.md
       - Documents Creator with AI: user/documents-creator-ai.md
+      - CMDB Explorer: user/cmdb-explorer.md
       - Worlds and Islands:
           - Worlds and Islands: user/worlds-and-islands.md
           - License World and License Island: user/license-world-and-island.md
+      - Documents (DMS):
+          - Documents (DMS): user/dms.md
+          - DMS basics: user/dms/basics.md
+          - Files and folders: user/dms/files.md
+          - Share documents: user/dms/sharing.md
+          - Approvals: user/dms/approvals.md
+          - Edit documents: user/dms/editing.md
+          - AI functions: user/dms/ai.md
       - Flows:
           - Flows: user/flows.md
           - Create and edit flows: user/flows/create.md
@@ -193,17 +205,21 @@ nav:
           - Attribute validation: admin/attribute-validation.md
       - Users and access:
           - User management: admin/user-management.md
+          - App tokens: admin/app-tokens.md
           - Rights and permissions: admin/rights-and-permissions.md
           - Permissions: admin/permissions.md
           - Two-factor authentication: admin/two-factor-authentication.md
-      - Tenant and subscription:
+      - Tenant and license:
           - Tenants: admin/tenants.md
-          - Subscription, billing, and upgrade: admin/subscription.md
-          - Add-ons: admin/addons.md
+          - Licenses: admin/licenses.md
+          - Add-on management: admin/addons.md
+          - Whitelabeling: admin/whitelabeling.md
       - Data:
           - Export Data: admin/export-data.md
       - Integrations:
           - Suite+ bridge: admin/suite-plus.md
+          - DMS add-on: admin/dms.md
+          - Zammad integration: admin/zammad.md
           - servereye integration: admin/servereye.md
           - Model Context Protocol (MCP): admin/mcp.md
           - Flows:
@@ -211,6 +227,16 @@ nav:
               - Rights and flow users: admin/flows/rights.md
               - Run Flows yourself: admin/flows/self-hosting.md
           - n8n integration: admin/n8n.md
+          - UPSCAN: admin/upscan.md
+          - JDisc:
+              - JDisc add-on: admin/jdisc.md
+              - Set up: admin/jdisc/setup.md
+              - i-doit up jdisc bridge: admin/jdisc/bridge.md
+              - Sync devices: admin/jdisc/syncs.md
+              - Sync and matching profiles: admin/jdisc/profiles.md
+              - JDisc objects and widget: admin/jdisc/objects.md
+              - Rights: admin/jdisc/rights.md
+              - Troubleshooting: admin/jdisc/troubleshooting.md
   - Developer guide:
       - API: dev/api.md
       - Add-ons:

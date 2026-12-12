@@ -11,6 +11,7 @@ Die generierten Kapitel sind gewöhnliche Kapitel mit Markdown-Abschnitten, Sie 
 Alles, was die KI geschrieben hat, bleibt als solches gekennzeichnet, in der Dokumentübersicht, im Editor und im PDF.
 
 Diese Seite beschreibt die drei KI-Funktionen, wie KI-generierte Inhalte gekennzeichnet werden, was Sie für die Funktionen benötigen und wie Nutzungslimits funktionieren.
+Alles Weitere zu Dokumenten, Kapiteln und Abschnitten beschreibt [Documents Creator](documents-creator.md).
 
 ## Was die KI-Funktionen leisten
 
@@ -23,14 +24,12 @@ Die KI ändert nie CMDB-Daten.
 
 ## Voraussetzungen
 
-Die KI-Funktionen erscheinen nur, wenn beide Bedingungen erfüllt sind:
-
-- **KI ist für Ihre Instanz verfügbar.**
-    In der i-doit up Cloud ist KI Teil Ihres Tarifs.
-    Auf einer selbst betriebenen Instanz ist der Dienst des Documents Creator mit einem OpenAI-kompatiblen Endpunkt konfiguriert, siehe [KI auf einer selbst betriebenen Instanz konfigurieren](#ki-auf-einer-selbst-betriebenen-instanz-konfigurieren).
-- **Sie besitzen das Recht _Use AI features_** des Documents Creator.
-
-Ohne KI legt die Schaltfläche **Hinzufügen** direkt ein leeres Dokument an, und die Schaltflächen **Mit KI generieren** und **Verbessern** werden nicht angezeigt.
+- **KI ist verfügbar.**
+    Der Documents Creator ist an ein KI-Modell angebunden.
+    Ist er es nicht, sind die KI-Funktionen ausgeblendet: **Hinzufügen** legt direkt ein leeres Dokument an, die Spalte **KI** fehlt in der Liste, und die Einträge **Mit KI generieren** und **Verbessern** erscheinen nicht.
+- **Sie haben das Recht _Use AI features_** des Documents Creator.
+    Ohne dieses Recht sind die KI-Funktionen sichtbar, ein Klick zeigt aber die Meldung _Eingeschränkte Berechtigung_.
+- Um Dokumente anzulegen oder zu ändern, brauchen Sie zusätzlich das Recht **Manage documents**, siehe [Rechte](documents-creator.md#rechte).
 
 ### Recht vergeben
 
@@ -39,29 +38,11 @@ Ohne KI legt die Schaltfläche **Hinzufügen** direkt ein leeres Dokument an, un
 3. Wählen Sie unter _Add-on-Rechte_ den Eintrag **Documents Creator** und klicken Sie auf **Neues Recht**.
 4. Wählen Sie den Benutzer, die Rolle oder die Gruppe, wählen Sie das Recht **Use AI features** und speichern Sie.
 
-![Die Rechteseite in i-doit up mit dem Eintrag „Documents Creator“ unter Add-on-Rechten. Der Dialog „New right“ ist geöffnet mit den Feldern „User / Role / Group“ und „Right“. Die Auswahlliste „Right“ zeigt die Rechte des Documents Creator, darunter „Use AI“.](../img/user/documents-creator/ai-right.png)
-
-Die Rechte _Herunterladen_, _Dokumente verwalten_ und _Mailing verwalten_ behalten ihre Bedeutung, siehe [Documents Creator](documents-creator.md#rechte).
-Wer KI nutzen, aber keine Dokumente verwalten darf, kann keine Dokumente anlegen oder ändern, vergeben Sie also auch _Dokumente verwalten_.
-
-### KI auf einer selbst betriebenen Instanz konfigurieren
-
-Auf einer selbst betriebenen Instanz läuft der Documents Creator als eigener Dienst neben i-doit up.
-Setzen Sie drei Umgebungsvariablen an diesem Dienst:
-
-| Variable | Wert |
-|---|---|
-| `AI_MODEL_BASE_URL` | Basis-URL einer OpenAI-kompatiblen Chat-Completions-API |
-| `AI_MODEL_KEY` | API-Schlüssel für diesen Endpunkt |
-| `AI_MODEL_NAME` | Name des zu verwendenden Modells |
-
-Alle drei sind erforderlich.
-Solange eine davon leer ist, meldet der Dienst KI als nicht verfügbar, und die KI-Funktionen bleiben ausgeblendet.
-Der Schlüssel gelangt nie in den Browser.
+![Die Rechteseite in i-doit up mit dem Eintrag „Documents Creator“ unter Add-on rights. Das Formular „New right“ zeigt die Felder „User / Role / Group“ und „Right“. Die Auswahlliste „Right“ zeigt die vier Rechte des Documents Creator: „Download documents“, „Manage documents“, „Manage mailings“ und „Use AI features“.](../img/user/documents-creator/ai-right.png)
 
 ## Dokument mit KI erstellen
 
-1. Öffnen Sie **Reporting > Documents Creator** und wählen Sie **Globale Dokumente** oder die Dokumente eines Mandanten.
+1. Öffnen Sie **Berichte > Documents Creator** und wählen Sie **Globale Dokumente** oder die Dokumente eines Mandanten.
 2. Klicken Sie auf **Hinzufügen**.
     Der Dialog **Dokument erstellen** bietet **Leere Vorlage** und **Mit KI erstellen** an.
 
@@ -94,11 +75,11 @@ Prüfen Sie die Kapitel, ändern Sie die Texte und entfernen Sie, was Sie nicht 
 
     ![Die Kapitelliste im Editor des Documents Creator von i-doit up. Das Menü „Add“ neben „Chapters“ ist geöffnet und bietet „Add manually“ und „Generate with AI“. Die vorhandenen Kapitel tragen das Abzeichen „AI generated“.](../img/user/documents-creator/ai-chapter-menu.png)
 
-3. Beschreiben Sie in bis zu 300 Zeichen, was das Kapitel abdecken soll.
+3. Beschreiben Sie, was das Kapitel abdecken soll.
 
     ![Der Dialog „Generate chapter with AI“ im Documents Creator von i-doit up mit einem Textfeld und dem Hinweis „Describe what the chapter should cover. AI will generate the content automatically.“ Unten stehen die Schaltflächen „Generate“ und „Cancel“.](../img/user/documents-creator/ai-chapter-dialog.png)
 
-4. Klicken Sie auf **Generieren**.
+4. Klicken Sie auf **Generieren** oder auf **Abbrechen**, um den Dialog zu schließen.
 
 Das Kapitel wird am Ende der Kapitelliste angefügt.
 Verschieben Sie es mit **Reihenfolge ändern** wie jedes andere Kapitel.
@@ -111,14 +92,20 @@ Verschieben Sie es mit **Reihenfolge ändern** wie jedes andere Kapitel.
 
     ![Der Dialog „Improve with AI“ im Documents Creator von i-doit up. Die linke Spalte „Original“ zeigt den aktuellen Markdown-Text, darunter Chips wie „Make it more concise“, „Improve grammar and spelling“ und „Make it more formal“, ein Textfeld für eine Anweisung und die Schaltfläche „Generate“. Die rechte Spalte „Result“ ist noch leer. Unten stehen die Schaltflächen „Save“ und „Close“.](../img/user/documents-creator/ai-improve.png)
 
-3. Klicken Sie auf einen der Chips, zum Beispiel **Präziser formulieren**, oder schreiben Sie eine eigene Anweisung mit bis zu 1.000 Zeichen.
+3. Klicken Sie auf einen der Chips, zum Beispiel **Präziser formulieren** oder **Sprache vereinfachen**, oder schreiben Sie eine eigene Anweisung mit bis zu 1.000 Zeichen.
 4. Klicken Sie auf **Generieren**.
-    Der umformulierte Text erscheint unter **Ergebnis**.
-5. Klicken Sie auf **Speichern**, um das Ergebnis zu übernehmen, oder auf **Schließen**, um das Original zu behalten.
+    Der umformulierte Text erscheint unter **Ergebnis**, die Änderungen gegenüber dem Original sind hervorgehoben.
+5. Entscheiden Sie über das Ergebnis:
+    - **Übernehmen** macht das Ergebnis zum neuen Arbeitstext, den Sie mit einer weiteren Anweisung verfeinern können; der Hinweis _Nicht gespeicherte Änderungen_ erscheint.
+    - **Übernehmen und speichern** übernimmt das Ergebnis in den Abschnitt und schließt den Dialog.
+    - **Verwerfen** verwirft das Ergebnis.
+6. **Speichern** übernimmt den Arbeitstext in den Abschnitt; **Schließen** lässt den Abschnitt unverändert.
+
+Speichern Sie das Dokument anschließend im Editor.
 
 **Verbessern** formuliert nur den Text um.
 Abfragen und Platzhalter im Markdown bleiben erhalten.
-Die Funktion steht für Markdown-Abschnitte zur Verfügung, nicht für Objektdetails oder benutzerdefinierte Tabellen.
+Die Funktion steht für Markdown- und Text-Abschnitte zur Verfügung, nicht für Objektdetails oder benutzerdefinierte Tabellen.
 
 ## So werden KI-generierte Inhalte gekennzeichnet
 
@@ -145,21 +132,20 @@ Neben Markdown versteht dieser Abschnitt eine Vorlagensyntax, mit der Sie beim E
 - Der Objektabfrage-Builder `object.find`, der Objekte nach Klasse oder Kategorie auswählt und die benötigten Felder liest.
 - Filterhelfer wie `f.eq` oder `f.and`, um das Ergebnis einzugrenzen.
 
-Klicken Sie in einem Markdown-Abschnitt auf **Syntax-Hilfe** für die vollständige Referenz mit Beispielen, etwa eine Tabelle aller Server mit ihren CPU-Details.
-Klicken Sie auf **Markdown-Editor**, um den Abschnitt mit Symbolleiste und Vorschau zu bearbeiten; dort öffnet **edit query** einen visuellen Editor für die Abfrage.
+Klicken Sie in einem Markdown-Abschnitt auf **Syntax-Hilfe** für die vollständige Referenz mit Beispielen, und auf **Markdown-Editor**, um den Abschnitt mit Symbolleiste und Vorschau zu bearbeiten; dort öffnet **✎ Abfrage bearbeiten** einen visuellen Editor für die Abfrage.
+Siehe [Markdown-Abschnitte und Vorlagen](documents-creator.md#markdown-abschnitte-und-vorlagen).
 
 ## Nutzungslimits
 
-In der i-doit up Cloud werden die KI-Funktionen nach Anfragen und Tokens pro Tag und pro Woche gemessen.
-Die Dokumentübersicht zeigt Ihre aktuelle Nutzung unter **KI-Nutzung**, sobald Limits gelten.
+Die KI-Funktionen können nach Anfragen und Tokens pro Tag und pro Woche begrenzt sein.
+Sind Limits gesetzt, zeigt die Liste der Dokumente oben rechts Ihre aktuelle Nutzung unter **KI-Nutzung**.
 
 Ist ein Limit erreicht, erscheint anstelle der KI-Funktion der Dialog **KI-Nutzungslimit erreicht**.
 Tägliche Limits werden um Mitternacht zurückgesetzt, wöchentliche Limits am Montag.
-Auf einer selbst betriebenen Instanz gelten die Limits Ihres KI-Anbieters.
 
 ## Weiterführende Themen
 
 - [Documents Creator](documents-creator.md), Kapitel, Abschnitte, Mailings und die Rechte des Add-ons.
 - [Rechte und Berechtigungen](../admin/rights-and-permissions.md), wo das Recht _Use AI features_ vergeben wird.
-- [Add-ons](../admin/addons.md), der Documents Creator ist ein Add-on Ihrer i-doit up Instanz.
+- [Add-on-Verwaltung](../admin/addons.md), der Documents Creator ist ein Add-on Ihrer i-doit up Instanz.
 - [Model Context Protocol (MCP)](../admin/mcp.md), einen KI-Client anbinden, der Ihre CMDB liest und schreibt.

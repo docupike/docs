@@ -81,6 +81,7 @@ Im Flow gibt es keine Mail-Einstellungen.
 **Attribute hinzufügen** öffnet die Attributauswahl:
 
 - Die Seitenleiste zeigt **Ausgewählte Attribute**, **Alle Attribute** und alle Kategorien mit der Zahl ihrer Attribute.
+- Das Feld **Attribute durchsuchen** findet Attribute über den Namen.
 - Der Typfilter oben beschränkt die Kategorien auf einen Objekttyp.
     Bei **Objekt erstellen** steht er zu Beginn auf dem Objekttyp der Aktion.
     Der Filter ändert nur die Anzeige, nicht die Aktion.
@@ -123,7 +124,7 @@ Platzhalter funktionieren in diesen Feldern:
 - **Betreff** und **Inhalt** von **E-Mail senden**
 - **Inhalt** von **API aufrufen**
 
-Unter jedem dieser Felder listet **Variable einfügen** die Platzhalter.
+Unter jedem dieser Felder listet **Variable einfügen** die Platzhalter als **Objektname**, **Objekt-ID**, **Objekt-Link**, **Name des Benutzers**, **E-Mail des Benutzers**, **Zähler**, **Datum**, **Uhrzeit** und **Datum & Uhrzeit**.
 Ein Klick auf einen Platzhalter fügt ihn an der Cursorposition ein.
 **Was bedeutet das?** erklärt jeden Platzhalter mit einem Beispiel.
 

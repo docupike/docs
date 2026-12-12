@@ -25,9 +25,9 @@ Danach fragt i-doit up bei jeder Anmeldung nach dem Passwort einen Code ab.
 Um die 2FA zu konfigurieren, benötigen Sie das Recht **Zwei-Faktor-Authentifizierung verwalten**.
 Um es zu vergeben, öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen**, navigieren Sie zu **Benutzerverwaltung > Rechte**, wählen Sie unter **i-doit up** den Eintrag **Administration** und klicken Sie auf **Neues Recht**.
 
-![Der Dialog "Create new right" (Neues Recht erstellen) für die Rechte "Administration" von i-doit up. Das Feld "User / Role / Group" ist leer, als Kontrollkästchen stehen die Rechte "Manage Permissions", "Manage Rights", "Manage Roles", "Manage two-factor authentication" und "Manage Licenses".](../img/admin/two-factor-authentication/right-manage-2fa-dialog.png)
+![Der Dialog "Create new right" (Neues Recht erstellen) für die Rechte "Administration" von i-doit up. Das Feld "User / Role / Group" ist leer. Darunter stehen die Option "All available Rights (Including future updates)" und die Kontrollkästchen "Manage Licenses", "Shop", "Manage Permissions", "Manage Rights", "Manage Roles", "Manage two-factor authentication" und "Manage whitelabeling".](../img/admin/two-factor-authentication/right-manage-2fa-dialog.png)
 
-Um die 2FA eines Benutzers zurückzusetzen, benötigen Sie das Recht, Benutzer zu bearbeiten, siehe [2FA eines Benutzers zurücksetzen](#2fa-eines-benutzers-zurucksetzen).
+Um die 2FA eines Benutzers zurückzusetzen, benötigen Sie das Recht **Benutzer bearbeiten**, siehe [2FA eines Benutzers zurücksetzen](#2fa-eines-benutzers-zurucksetzen).
 
 ## 2FA konfigurieren
 
@@ -127,17 +127,21 @@ Solange die 2FA aktiv ist, erfordert das Erstellen eines API-Tokens eine 2FA-Ver
 -   Beim Hinzufügen der App gibt der Benutzer einen aktuellen Code in **Zwei-Faktor-Code (2fa)** ein.
     Bei der Methode **E-Mail** sendet **Code senden** den Code an die registrierte E-Mail-Adresse.
 
-Die Liste der Apps zeigt für jedes Token die Spalte **2FA-Status**:
+Die Liste der Apps zeigt immer die Spalte **2FA-Status**, auch solange die 2FA inaktiv ist:
 
 | Status | Bedeutung |
 |---|---|
 | **In einer 2FA-verifizierten Sitzung erstellt** | Das Token wurde mit einer 2FA-Verifizierung erstellt. |
 | **Ohne 2FA-Verifizierung erstellt** | Das Token wurde erstellt, als keine 2FA erforderlich war. |
-| **Legacy** mit "Verifizierungsstatus unbekannt" | Das Token wurde erstellt, bevor i-doit up den 2FA-Status von Tokens gespeichert hat. |
+| **Legacy — Verifizierungsstatus unbekannt** | Das Token wurde erstellt, bevor i-doit up den 2FA-Status von Tokens gespeichert hat. |
 
 ![Die Seite "Apps" eines Benutzers in i-doit up mit den Spalten "Name" und "2FA status". Die App "Flows default actor" hat den Status "Legacy" mit "verification status unknown".](../img/admin/two-factor-authentication/apps-list-legacy-status.png)
 
 Anhand des Status finden Sie Tokens, die ohne 2FA erstellt wurden, und können sie ersetzen, wenn Ihre Sicherheitsrichtlinie das verlangt.
+
+Die Spalte gibt es nur auf der Seite **Apps** des jeweiligen Benutzers.
+i-doit up hat keine Liste, die den 2FA-Status aller Tokens auf einmal zeigt, und keine Liste, die zeigt, welche Benutzer ihren zweiten Faktor eingerichtet haben.
+Die Benutzerliste unter **Einstellungen > Benutzerverwaltung > Benutzer** hat keine 2FA-Spalte, auch nicht unter **Mehr**.
 
 ## Weiterführende Informationen
 

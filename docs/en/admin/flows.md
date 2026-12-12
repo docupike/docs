@@ -28,8 +28,7 @@ After the add-on is registered:
 - The rights **Manage Flows** and **Select Flow Operator** appear in the add-on rights.
 - The **Flows** widget appears on objects for flows with a button trigger.
 
-The names of the menu entries and rights are English, also on a German user interface.
-The add-on itself follows the i-doit up language.
+The add-on follows the i-doit up language.
 
 ## Before users start
 

@@ -1,74 +1,70 @@
 # Quick tours
 
-i-doit up ships **Quick tours** that fire automatically the first time a user lands on a major surface.
-Each tour is a short series of pop-overs that point at the most important controls.
-This page lists every tour and how to re-open one after you have dismissed it.
+i-doit up explains its main areas with **Quick tours**.
+A Quick tour is a dialog with a few pages, each with an animation or a picture and a short text.
+It opens automatically the first time you open an area that has one.
+All tours can be read again at any time in the **Explore guide**.
 
 ## How a tour behaves
 
-The first time you reach a surface that has a tour, a centred modal opens with:
+When you open an area with a tour that you have not seen yet, the dialog **Quick tour** opens over the page.
 
-- a heading,
-- a short paragraph,
-- a *Skip tour* link, and
-- a **Next** button.
+![The dialog "Quick tour" on the Report Manager page: a picture of the report editor, the heading "Create a report", the questions "Which IT assets were purchased last quarter? How many laptops are in repair?" and a text about filtering objects and choosing the columns. At the bottom "Step 1 / 2", the button Next and the link "Skip tour".](../../img/user/basics/quick-tours-modal.png)
 
-Clicking **Next** advances through the steps; the final step shows **Done** instead.
-Clicking **Skip tour** dismisses the whole tour without showing the remaining steps.
+The dialog shows one page of the tour at a time:
 
-Once a tour is finished or skipped, it does not auto-open again on the same account.
-You can replay any tour from the **Help (?)** popover in the top bar, see [Top bar](top-bar.md).
+- **Step x / y** shows where you are (only for tours with more than one page).
+- **Next** and **Back** move between the pages.
+- **Done** on the last page closes the tour.
+- **Skip tour** closes the tour before the last page.
+- **Esc** also closes the tour.
 
-## The three tours
+However you close it, the tour counts as seen and does not open again for your user account.
+This is saved per user and per tour, so every user sees each tour once, independent of the browser.
 
-i-doit up currently bundles three tours.
+### Your very first tour
 
-### Finder tour, 4 steps
+The first tour you ever see starts with a welcome page (*Congratulations!*) with the buttons **Start tour** and **Skip tour**.
+After the tour, or if you skip it, a final page *One last thing* points to the documentation and to the Explore guide; close it with **Confirm**.
+The welcome page is shown only once per user.
 
-Triggered the first time you open `/finder`.
-Walks through:
+## The tours
 
-1. The **All classes** dropdown and the class sidebar.
-2. The Finder table and how object rows are read.
-3. The **Add +** button for creating a new object.
-4. The **Edit ⌄** dropdown for bulk actions and saved searches.
+| Tour | Opens on | Pages |
+|---|---|---|
+| **Finder** | [Finder](../finder/finder.md) | *Group assets in collections*, *Document assets: Classes and Categories*, *Populate i-doit up: Import, API and new objects*, *Edit existing object* |
+| **Object details** | [Object details page](object-details.md) of any object (except the license category) | *Details of your assets*, *Favorites*, *Widgets and Tools* |
+| **License** | Category **License batches** of a license object | *Adjust license dates*, *Log license history* |
+| **Reports** | [Report Manager](../reporting/report-manager.md) and report pages | *Create a report*, *Run a report* |
+| **Settings** | Any page in **Settings** | *Customize i-doit up's data structure*, *Manage Users, Roles and User Groups*, *Assign Rights and Permissions* |
+| **Documents Creator** | Pages of the add-on Documents Creator | *Create user-friendly documents*, *Design your documents*, *Send documents to audience* |
+| **Data Protection** | Pages of the add-on Data Protection | *GDPR compliant data privacy management* |
 
-### Object detail tour, 3 steps
+The tours **Documents Creator** and **Data Protection** open on the pages of these add-ons, so they appear only if the add-on is installed.
+The Locations view, the Networks page and the worlds have no tour.
 
-Triggered the first time you open an [object detail page](object-details.md).
-Walks through:
+## Read a tour again: Explore guide
 
-1. The header (back arrow, class icon, **Edit**, status, search-in-object, widgets toggle).
-2. The categories sidebar with **All categories** as the default group.
-3. The right-pane **Widgets** with the History widget at the top.
+1. Click the question mark icon in the [top bar](top-bar.md#help).
+2. Choose **Explore guide**.
+    A panel opens on the right.
+3. Select a page in the list on the left.
+    The list is grouped by tour and contains every page of every tour.
+4. Close the panel with **Close** or the **×** at the top.
 
-### Report Manager tour, 2 steps
+![The panel "Explore guide" over the Finder: on the left the list of all tours, grouped under Finder, Object details, License, Reports, Settings and Documents Creator, with "Group assets in collections" selected; on the right the picture and the text of this page and the button Close.](../../img/user/basics/quick-tours-explore-guide.png)
 
-Triggered the first time you open `/report` (see [Report Manager](../reporting/report-manager.md)).
-Walks through:
+The Explore guide only shows the content.
+It does not move you to the page the tour belongs to, and it does not reset whether a tour counts as seen.
 
-1. What a report is and how saved reports are listed.
-2. The **Add +** button to create a new report.
+## Switch tours off
 
-## Replay a tour
-
-1. Click **?** in the top bar.
-2. Pick the tour name from the *Quick tours* section of the popover.
-3. The tour opens at step 1 of the selected surface.
-
-If you are not on the matching surface when you replay a tour, i-doit up navigates you there first.
-
-## Disable tours globally
-
-There is no per-tenant kill-switch.
-A user can either:
-
-- Click *Skip tour* on the first step the very first time they hit a surface, or
-- Replay and finish a tour once so the auto-open flag flips to *seen*.
+There is no setting to switch tours off for a tenant or for all users.
+Each user closes each tour once.
 
 ## Further readings
 
-- [Top bar](top-bar.md), the **?** menu where tours can be replayed.
+- [Top bar](top-bar.md#help), the help menu with the Explore guide
 - [Object details page](object-details.md)
 - [Finder overview](../finder/finder.md)
 - [Report Manager](../reporting/report-manager.md)

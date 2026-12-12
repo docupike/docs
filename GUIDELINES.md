@@ -64,7 +64,7 @@ You _must_ write one line per sentence in a Markdown file.
 
 Further requirements:
 
--   Stick to the **current stable releases** of each software product (docupike, add-ons, 3rd-party tools)
+-   Stick to the **current stable releases** of each software product (i-doit up, add-ons, 3rd-party tools)
 -   Resolution is **1920 x 1080** pixels:
     Web browser is in full screen mode on a Full HD display
 -   Supported Web browsers:
@@ -81,10 +81,10 @@ Further requirements:
 
 ### Automated screenshots
 
-We generate screenshots of docupike automatically at a regular basis.
+We generate screenshots of i-doit up automatically at a regular basis.
 This gives us the opportunity to provide always state-of-the-art screenshots.
 To realize this we use Selenium, Behat and Jenkins on internal systems.
-In short, we write so-called features with one or more scenarios to let Jenkins create screenshots of specific parts of docupike using a phantom Web browser.
+In short, we write so-called features with one or more scenarios to let Jenkins create screenshots of specific parts of i-doit up using a phantom Web browser.
 After each run Jenkins create a pull request to add new or update existing screenshots.
 
 If you are interested in using this auto-mechanism [get in touch with us](SUPPORT.md).
@@ -94,5 +94,5 @@ If you are interested in using this auto-mechanism [get in touch with us](SUPPOR
 Please try to avoid adding any other files than images.
 In most cases the website is not the right place for distributing files.
 
-[docs]: https://docs.docupike.com/
+[docs]: https://docs.up.i-doit.com/
 [issues]: https://github.com/docupike/docs/issues

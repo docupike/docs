@@ -1,39 +1,77 @@
 # Benutzerdefinierte Kategorien erstellen
 
-Mit benutzerdefinierten Kategorien können Sie Objekten Daten hinzufügen, die vom integrierten Modell nicht abgedeckt werden, zum Beispiel *Details zu Wartungsverträgen* oder *Konformitätsbescheinigungen*.
+Mit benutzerdefinierten Kategorien dokumentieren Sie Informationen, die die Kategorien von i-doit up nicht abdecken, zum Beispiel die Details eines Wartungsvertrags oder einen Compliance-Nachweis.
+Diese Seite führt an einem Beispiel durch den ganzen Ablauf: Kategorie anlegen, Attribute hinzufügen, Klassen zuordnen und das Ergebnis an einem Objekt prüfen.
+Die Oberfläche selbst ist unter [Kategorie-Builder](category-builder.md) beschrieben.
 
-Auf dieser Seite wird der allgemeine Arbeitsablauf beschrieben.
-Die eigentliche Benutzeroberfläche des Generators finden Sie unter [Kategorien-Generator](category-builder.md).
+## Voraussetzungen
 
-## Rechte
+- Das Recht **Kategorien verwalten** (_Manage Categories_) in den Rechten **CMDB**, siehe [Rechte und Berechtigungen](rights-and-permissions.md).
+- Um die Kategorie auf der Klassenseite statt im Kategorie-Builder Klassen zuzuordnen: das Recht **Klassen verwalten** (_Manage Classes_).
 
-Zum Erstellen oder Bearbeiten einer Kategorie ist die Berechtigung *Kategorien verwalten* unter *CMDB* erforderlich.
-Zum Zuweisen einer Kategorie zu einer Klasse ist die Berechtigung *Klassen verwalten* erforderlich.
-Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
+## Kategorie planen
 
-## Arbeitsablauf
+Klären Sie vor dem Start drei Punkte, denn der erste lässt sich später nicht mehr ändern:
 
-1. Öffnen Sie **Einstellungen ▸ CMDB-Konfiguration ▸ Kategorien**.
-2. Klicken Sie auf **Neue Kategorie +**, um den [Kategorien-Generator](category-builder.md) zu öffnen.
-3. Wählen Sie einen **Namen** und einen **Kategorietyp**: *Einzelwert* (ein Wertesatz pro Objekt) oder *Mehrfachwert* (eine Tabelle mit Einträgen).
-4. Fügen Sie Attribute hinzu.
-    Jedes Attribut hat einen **Namen** und einen **Typ** (Text, Zahl, Datum, Boolescher Wert, Einfachauswahl, Objektreferenz, …).
-5. Speichern Sie die Kategorie.
-6. Weisen Sie sie einer oder mehreren [Klassen](../user/basics/classes.md) zu.
-    Die Kategorie wird nur bei Objekten dieser Klassen angezeigt.
+1. **Einwertig oder mehrwertig:** Hat ein Objekt genau einen Satz dieser Werte (**Einwertig**) oder eine Liste von Einträgen (**Mehrwertig**)?
+    Ein Wartungsvertrag je Server ist einwertig, mehrere Ansprechpartner je Vertrag sind mehrwertig.
+    Siehe [Einwertige vs. mehrwertige Kategorien](../user/basics/categories-and-attributes.md#einwertige-vs-mehrwertige-kategorien).
+2. **Attribute und ihre Typen:** Welche Felder füllen Benutzer aus, und welcher [Attributtyp](category-builder.md#attributtypen) passt zu jedem Feld?
+3. **Klassen:** An welchen [Klassen](../user/basics/classes.md) soll die Kategorie erscheinen?
 
-## Eine benutzerdefinierte Kategorie bearbeiten
+## Kategorie anlegen
 
-Klicken Sie in der Liste auf den Namen der Kategorie, um den Kategoriedesigner dafür erneut zu öffnen.
-Die meisten Felder können jederzeit geändert werden; der Kategorietyp ist jedoch fest vorgegeben, sobald Daten für die Kategorie gespeichert wurden.
+Das Beispiel legt die Kategorie _Maintenance contract_ mit Vertragsnummer, Vertragsbeginn und jährlichen Kosten an.
 
-## Eine benutzerdefinierte Kategorie löschen
+1. Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **CMDB-Konfiguration > Kategorien**.
+2. Klicken Sie auf **Neue Kategorie +**.
+    Der Kategorie-Builder öffnet sich mit der Überschrift **Kategorie erstellen**.
+3. Geben Sie den **Name** ein, zum Beispiel _Maintenance contract_.
+4. Lassen Sie **Typ** auf **Einwertig**, oder wählen Sie **Mehrwertig**.
+    Der Typ ist gesperrt, sobald das erste Attribut existiert.
+5. Wählen Sie unter **Klassen** die Klassen aus, deren Objekte die Kategorie zeigen sollen, zum Beispiel _Server_.
+6. Klicken Sie unter **Attribut zur Kategorie hinzufügen** auf den Button eines Attributtyps, zum Beispiel **Kurzer Text**.
+7. Geben Sie rechts den **Attributtitel** ein, zum Beispiel _Contract number_.
+    Setzen Sie bei Bedarf Validierungen, zum Beispiel **Als erforderlich markieren. Feld darf nicht leer sein.**, siehe [Attributvalidierung](attribute-validation.md).
+8. Wiederholen Sie die Schritte 6 und 7 für die weiteren Attribute, zum Beispiel **Datum** für _Contract start_ und **Währung** für _Yearly costs_.
+9. Ziehen Sie die Attribute in die Reihenfolge, in der Benutzer sie sehen sollen.
+10. Klicken Sie auf **Speichern**.
 
-Benutzerdefinierte Kategorien können gelöscht werden, wenn keine Werte darin gespeichert sind.
-Informationen zum Verhalten beim Massenlöschen und zu den Warnmeldungen finden Sie unter [Klassen und Kollektionen verwalten](class-collection-management.md).
+![Der Kategorie-Builder beim Anlegen der Kategorie „Maintenance contract“. Der mittlere Bereich enthält ein Date-Attribut, ein Number-Attribut und ein Short-text-Attribut mit dem Titel „Contract number“; das Short-text-Attribut ist ausgewählt, rechts stehen seine Attribute Settings mit den Validierungen.](../img/admin/category-builder-attribute.png)
+
+Die Benachrichtigung **Kategorie erstellt** bestätigt das Speichern.
+
+## Ergebnis prüfen
+
+1. Wählen Sie in **Einstellungen > CMDB-Konfiguration > Kategorien** die neue Kategorie aus.
+    Sie steht unter **Klassen zugewiesen**, wenn Sie Klassen gewählt haben, sonst unter **Noch keiner Klasse zugewiesen**.
+    Die Zahl neben dem Namen ist die Anzahl der Attribute.
+2. Öffnen Sie ein Objekt einer der zugeordneten Klassen.
+    Die Kategorie erscheint unter den Kategorien des Objekts, siehe [Objektdetailseite](../user/basics/object-details.md).
+
+## Kategorie später ändern
+
+Wählen Sie die Kategorie in **Einstellungen > CMDB-Konfiguration > Kategorien** aus und klicken Sie auf **Kategorie bearbeiten**.
+Sie können sie umbenennen, Attribute hinzufügen, umsortieren, ausblenden oder entfernen und die Klassen ändern, siehe [Kategorie-Builder](category-builder.md).
+Der Typ bleibt, sobald die Kategorie Attribute hat.
+
+Wie Sie die Kategorie von der Klassenseite aus zuordnen, steht unter [Benutzerdefinierte Klassen erstellen](custom-classes.md#kategorien-zuordnen-oder-entfernen).
+
+## Benutzerdefinierte Kategorie entfernen
+
+Eine benutzerdefinierte Kategorie lässt sich nur löschen, wenn kein Objekt sie verwendet.
+
+1. Bewegen Sie in **Einstellungen > CMDB-Konfiguration > Kategorien** den Mauszeiger über die Kategorie und klicken Sie auf das Papierkorbsymbol, oder wählen Sie die Kategorie zuerst aus.
+2. Der Dialog **Kategorie löschen** zeigt, wie viele Objekte die Kategorie verwenden (_Die Kategorie, die Sie löschen möchten, wird in … Objekten verwendet._):
+    - Verwenden Objekte sie, ergänzt der Dialog _Sie können die Kategorie nur löschen, wenn sie in keinen Objekten verwendet wird._ und bietet nur **Abbrechen** an.
+    - Andernfalls fragt er _Möchten Sie diese Kategorie wirklich entfernen?_. Klicken Sie auf **Löschen**.
+
+Kategorien, die i-doit up mitbringt, zeigen kein Papierkorbsymbol.
+Siehe [Klassen und Kollektionen verwalten](class-collection-management.md#kategorien).
 
 ## Siehe auch
 
-- [Kategorien-Generator](category-builder.md)
+- [Kategorie-Builder](category-builder.md)
+- [Attributvalidierung](attribute-validation.md)
 - [Kategorien und Attribute](../user/basics/categories-and-attributes.md)
 - [Klassen und Kollektionen verwalten](class-collection-management.md)

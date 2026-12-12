@@ -6,18 +6,52 @@ lang: de
 
 # Daten exportieren
 
-Exportieren Sie alle Ihre Daten aus Ihren Events. Die maschinenlesbare Exportdatei enthält alle Daten vom letzten Snapshot (wahrscheinlich vom Beginn) bis zum aktuellen Zeitpunkt. Bitte bewahren Sie diese Datei sicher auf.
+Mit **Daten exportieren** laden Sie alle Daten Ihrer Instanz als eine maschinenlesbare Datei herunter.
+i-doit up speichert jede Änderung als Ereignis; der Export enthält alle Ereignisse vom Anfang bis jetzt.
 
-!!! Info "Hinweis"
-    Die Datei wird nach 24 Stunden automatisch gelöscht.
+## Benötigtes Recht
 
-## Voraussetzungen
+Sie benötigen das Recht **Daten exportieren** in der Methode **Exportieren** (Thema **i-doit up**), siehe [Rechte und Berechtigungen](rights-and-permissions.md).
 
-Sie müssen über die [Rechte zum Exportieren von Daten](rights-and-permissions.md) verfügen, um die Funktion nutzen zu können.
+## Seite Exportieren öffnen
 
-## Exportieren Ihrer Daten
+Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und gehen Sie zu **Administration > Exportieren**.
 
-Sie können Ihre Daten über "Einstellungen > Exportieren" exportieren. Nachdem Sie auf die Schaltfläche "Exportieren" geklickt haben, müssen Sie bestätigen, dass Sie den Export aller Ihrer Daten starten möchten.
-Nachdem die Exportdatei erstellt wurde, können Sie die Datei über die Schaltfläche "Datei herunterladen" herunterladen. Sie können die Datei löschen, indem Sie auf die Schaltfläche "Datei löschen" klicken.
+![Die Seite „Export data“ in den Einstellungen von i-doit up mit dem Text „Export all your data from events. The machine-readable export file will contain all data from the latest snapshot (probably from the beginning) until now. Please keep this file secure.“ und dem Button „Export“.](../img/admin/export-data.png)
 
-Die Datei wird als ZIP-Datei mit dem Namen "i-doit_up_export_<Datum+Uhrzeit>" gespeichert, z. B. "i-doit_up_export_2022-07-13_12-55-50_UTC.zip".
+## Daten exportieren
+
+1. Klicken Sie auf **Exportieren**.
+    Der Dialog **Export starten** fragt _Möchten Sie den Export aller Ihrer Daten wirklich starten? Dies kann einige Zeit dauern._
+2. Klicken Sie auf **Bestätigen**.
+    Wählen Sie vorher **Nicht mehr anzeigen**, wenn die Frage beim nächsten Mal nicht mehr erscheinen soll.
+3. Warten Sie, bis i-doit up meldet _Ihre Daten wurden erfolgreich exportiert. Ihre Exportdatei steht 24 Stunden lang zum Download bereit._
+    Solange die Datei vorbereitet wird, zeigt die Seite _Download wird vorbereitet_.
+4. Klicken Sie auf **Datei herunterladen**.
+
+![Der Dialog „Start export“ mit der Frage „Are you sure you want to start the export of all your data? This may take some time.“, dem Kontrollkästchen „Don't show again“ und den Buttons „Confirm“ und „Cancel“.](../img/admin/export-data-confirm.png)
+
+Nach dem Export zeigt die Seite die **Größe** der Datei und wann sie abläuft (**Läuft ab um**).
+Schlägt der Export fehl, zeigt i-doit up _Ihre Daten konnten nicht exportiert werden._
+
+## Die Exportdatei
+
+Die Datei ist ein ZIP-Archiv mit dem Namen `i-doit_up_export_<Datum>_<Uhrzeit>_UTC.zip`, zum Beispiel `i-doit_up_export_2026-12-10_14-30-00_UTC.zip`.
+Sie enthält:
+
+| Datei | Inhalt |
+|---|---|
+| `meta.json` | Die Formatversion, das Datum des Exports und die Anzahl der Ereignisse. |
+| `events/events-<von>-<bis>.json` | Die Ereignisse im JSON-Format, 2.000 Ereignisse je Datei. |
+
+Die Datei enthält alle Daten der Instanz.
+Bewahren Sie sie sicher auf.
+
+## Exportdatei löschen
+
+i-doit up löscht die Exportdatei automatisch nach 24 Stunden.
+Um sie früher zu löschen, klicken Sie auf **Datei löschen** und bestätigen Sie _Möchten Sie die Exportdatei wirklich löschen?_.
+
+## Weiterführende Informationen
+
+- [Rechte und Berechtigungen](rights-and-permissions.md)

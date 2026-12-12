@@ -1,89 +1,100 @@
 # Tenants
 
-i-doit up supports **multi-tenancy**: a single instance can be divided into isolated tenants.
-Each tenant has its own documentation, objects, categories, and permissions are scoped per tenant and are not visible across tenant boundaries.
+i-doit up can divide one instance into several **tenants**.
+Every object belongs to exactly one tenant, and a user sees only the objects of the tenants assigned to the user.
+This page explains how to create, rename, and delete tenants, how to assign users, and how tenants affect permissions.
 
-Multi-tenancy is an optional feature.
-If only one tenant exists, the tenant switcher is not shown to regular users.
+## Required right
 
-## Rights
+To manage tenants you need the right **Manage** in the method **Tenants** (topic **i-doit up**), see [Rights and permissions](rights-and-permissions.md).
 
-To manage tenants you need the **Rights > Administration > Manage Tenants** right.
+## The Tenants page
 
-Open **Settings** from the user menu (top right) and go to **User management > Rights** to configure rights.
-See [Rights and permissions](rights-and-permissions.md).
+Open **Settings** from the user menu (top right) and go to **Administration > Tenants**.
 
-## Manage tenants
+![The Tenants page with the button "New tenant", the filter "Title", and a table with the columns "Actions", "Title", "Number of objects", and "Number of users". The only row is the tenant Default with 256 objects and 1 user.](../img/admin/tenants.png)
 
-Open **Settings** from the user menu and go to **Administration > Tenants** to see a list of all tenants in the system.
 The table has the columns **Title**, **Number of objects**, and **Number of users**.
+In the column **Actions**, the arrow icon opens the tenant and the trash icon deletes it.
+Use the filter **Title** to find a tenant.
 
 ### Create a tenant
 
-1. Open **Settings** from the user menu and go to **Administration > Tenants**.
-2. Click **New tenant**.
-3. Enter a name and confirm.
+1. Click **New tenant**.
+    The dialog **Create new tenant** opens.
+2. Enter a **Title** (required).
+3. Optionally select the **Users** who get access to the tenant.
+4. Click **Save**.
 
-### Rename a tenant
+![The dialog "Create new tenant" with the required field "Title", the selection field "Users", and the buttons "Save" and "Cancel".](../img/admin/tenants-new.png)
 
-Open the tenant details page and click the tenant name inline to edit it directly in the table.
+i-doit up confirms with _Tenant {title} created_.
+The new tenant is empty.
+
+<a id="assign-users-to-a-tenant"></a>
+
+### Rename a tenant and manage its users
+
+Click the arrow icon in the row of the tenant.
+The page **{title} details** shows the field **Name** and the table **Assigned users** with the columns **Name**, **Username**, **Email address**, **Role**, **User Group**, and **Status**.
+
+![The page "Default details" with the field Name (Default) and the table "Assigned users" with the buttons "Assign" and "Unassign" and the user Admin.](../img/admin/tenants-details.png)
+
+- To rename the tenant, edit the field **Name**: hover over it, click the pencil icon, enter the new name, and confirm.
+- To give users access, click **Assign**, select the users in the dialog **Assign users** (search with **Username**, or **Select all**), and click **Save**.
+- To take access away, select the users in the table, click **Unassign**, and confirm.
+    Unassigned users no longer have access to the tenant.
 
 ### Delete a tenant
 
-1. Open the tenant details page.
-2. Click **Delete tenant**.
-3. Confirm the dialog.
+1. Click the trash icon in the row of the tenant on the **Tenants** page.
+2. Confirm the question _Are you sure you want to delete tenant {title}?_.
+    The deletion cannot be undone.
 
-!!! warning
-    Deleting a tenant permanently removes all objects and documentation within that tenant.
-    This action cannot be undone.
+A tenant that still contains objects cannot be deleted.
+i-doit up then shows _Tenant can't be deleted_: delete all objects of the tenant first and try again.
 
-## Assign users to a tenant
+## Assign tenants to a user
 
-Users must be explicitly assigned to a tenant before they can access it.
+You can also assign tenants on the user's page:
 
-### From the tenant details page
+1. Go to **Settings > User management > Users** and open the user.
+2. Go to **Tenants**.
+3. Click **Assign**, select the tenants in the dialog **Assign tenants**, and save.
 
-1. Open **Settings** from the user menu and go to **Administration > Tenants** and open a tenant.
-2. Click **Assign users**.
-3. Select one or more users and confirm.
+See [User management](user-management.md#tenants-of-a-user).
 
-To remove a user from a tenant, select the user in the assigned users table and click **Unassign**.
+When you create a user in an instance with only one tenant, i-doit up assigns the user to this tenant automatically.
+With several tenants, the dialog **Create new user** has the field **Tenants**.
 
-### From the user details page
-
-1. Go to **Settings > User management > Users** and open a user.
-2. In the **Tenants** section, add or remove tenant assignments.
-
-!!! info
-    If a user has no tenant assigned, they see a message that they have no access to any tenant.
-    Assign at least one tenant before the user can work with the system.
+!!! info "User without a tenant"
+    A user without a tenant can log in but sees _Your user account is not assigned to any tenant, so you can't access any objects._
+    Assign at least one tenant to the user.
 
 ## Default tenant
 
-Each user has a **default tenant**: the tenant that is automatically selected on login.
-
-To change a user's default tenant, open the user details page and set the **Default tenant** field.
-
-If the default tenant is deleted, the user needs a new default tenant assigned before they can log in.
+The **Default tenant** of a user is the tenant that is active after the login.
+Set it in the field **Default tenant** on the **Tenants** page of the user; only assigned tenants can be selected.
+The column **Set as default** in the table **Assigned tenants** shows the current default tenant.
 
 ## Switch between tenants
 
-When a user has access to more than one tenant, a **tenant switcher** appears in the top navigation bar.
-Click it to see all accessible tenants and select one.
-The application reloads and shows only data belonging to the selected tenant.
+The top bar shows the active tenant next to the logo, with the label **Tenant**.
+Click it to open the list of the user's tenants with the number of objects of each tenant, and select another tenant.
+i-doit up then shows only the data of the selected tenant.
+Users with the tenant right also find the link **Tenants settings** in this list.
+See [Switch between tenants](../user/basics/tenant-switcher.md).
 
-The number of objects in each tenant is shown next to the tenant name in the switcher.
+## Tenants and permissions
 
-## Permissions and scoping
-
-All permissions, category permissions, attribute permissions, and object lifecycle permissions, are evaluated within the scope of the currently active tenant.
-A user switching tenants inherits the permissions defined for that tenant.
-
-Network data (IP address collision checks, DHCP configurations) and sections are also scoped per tenant.
+- **Objects** belong to one tenant. Users see only objects of their assigned tenants.
+- **Permissions** apply in all tenants of the user unless they are limited to one tenant with the field **Tenant**, see [Permissions](permissions.md#tenants).
+- **Rights** are not tenant-specific; a right applies in every tenant.
+- Network data, for example the IP address collision check, is evaluated per tenant.
 
 ## Further readings
 
 - [Rights and permissions](rights-and-permissions.md)
+- [Permissions](permissions.md)
 - [User management](user-management.md)
-- [Tenant switcher](../user/basics/tenant-switcher.md)
+- [Switch between tenants](../user/basics/tenant-switcher.md)

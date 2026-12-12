@@ -19,7 +19,7 @@ Die Objekte enthalten Modell, kaufmännische Daten und Garantie sowie die zustä
 
 Standardmäßig gehört die Klasse zu den folgenden Kollektionen:
 
--   Anzeigegeräte
+-   Anzeigegerät
 -   Endanwendersystem
 
 ## Zugewiesene Kategorien

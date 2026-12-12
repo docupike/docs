@@ -1,161 +1,215 @@
 # IP-Adressverwaltung
 
-Ein **Netzwerk**-Objekt dokumentiert ein IP-Netzwerk, dessen Adressbereich, Standard-Router, DHCP-Bereiche sowie die darin zugewiesenen IP-Adressen.
-Die Kategorie **IP-Adressen** eines Netzwerk-Objekts listet alle Adressen im Netzwerk auf und ermöglicht es Ihnen, diese zuzuweisen oder die Zuweisung aufzuheben.
+i-doit up dokumentiert IP-Netze als **Netzwerk**-Objekte.
+Ein Netzwerk-Objekt enthält die Netzwerkdefinition (Adresse, Subnetzmaske, Standard-Router), seine [DHCP-Bereiche](dhcp-scopes.md), seine Subnetze und die Tabelle aller IP-Adressen im Netzwerk.
+Die Seite **Netzwerke** zeigt einen Baum aller Netzwerke des Mandanten, ihre Auslastung und die Werkzeuge, um Adressen zuzuordnen und Zuordnungen aufzuheben.
 
-Informationen zur Kategorie „pro Objekt“, bei der *eine* Adresse auf einem Server oder einem anderen Gerät erfasst wird, finden Sie unter [IP-Netzwerke](ip-networking.md).
+Die Kategorie je Objekt, die die Adressen eines Servers, Clients oder anderen Geräts erfasst, beschreibt [IP-Vernetzung](ip-networking.md).
 
-## Übersicht über alle Netzwerke
+## Seite Networks öffnen
 
-![Seite „Alle Netzwerke“: eine Seitenleiste mit der hierarchischen Baumstruktur „Alle Netzwerke“ auf der linken Seite und einer Tabelle mit allen Netzwerkobjekten auf der rechten Seite.](../../img/user/basics/ipam-overview.png)
+Öffnen Sie in der oberen Leiste **Inventar > Netzwerke**.
+Die Seite hat zwei Bereiche:
 
-Öffnen Sie oben auf der Seite **Bestand > Netzwerke**, um eine mandantenweite Übersicht über alle Netzwerke und deren IP-Nutzung anzuzeigen.
+- Links die Seitenleiste **Übersicht** mit dem Baum **Alle Netzwerke**, dem Button **Hinzufügen** und einer Suche (*In allen Netzwerken suchen*).
+- Rechts den Inhalt des im Baum gewählten Eintrags: für **Alle Netzwerke** oder einen Abschnitt die Übersicht aller Netzwerke, für ein Netzwerk seine Detailseite.
 
-Die Seite besteht aus zwei Teilen:
-
-### Tabelle „Netzwerke“
-
-Eine Tabelle aller Netzwerkobjekte mit folgenden Spalten:
-
-| Spalte | Anmerkungen |
-|---|---|
-| **Aktionen** | Zeilenbezogene Aktionen, einschließlich des Aufrufs der Netzwerkdetailseite. |
-| **Netzwerkdefinition** | Name und Adressbereich des Netzwerks. Klicken Sie auf die Spaltenüberschrift, um zu sortieren. |
-| **Beschreibung** | Freitextbeschreibung. |
-| **Adressbereich** | Beginn bis Ende des Netzwerks. |
-| **Gesamtnutzung** | Anzahl der derzeit innerhalb des Netzwerks genutzten Adressen. |
-| **Nutzung in %** | Genutzte Adressen als Prozentsatz des gesamten Bereichs. |
-
-Verwenden Sie **Neues Netzwerk +** oberhalb der Tabelle, um ein Netzwerk anzulegen, oder **Bearbeiten ⌄** für Sammelaktionen an ausgewählten Zeilen.
-Die linke Seitenleiste bildet die Tabelle als hierarchische Baumstruktur unter **Alle Netzwerke** ab; durch Klicken auf ein übergeordnetes Netzwerk gelangen Sie zu dessen Unternetzwerken.
-
-### Details zur Nutzung von IP-Adressen
-
-Unterhalb der Tabelle werden im ausblendbaren Abschnitt „**Details zur Nutzung von IP-Adressen**“ die gleichen Nutzungszahlen nach Adressversion in zwei nebeneinander angeordnete Bereiche unterteilt:
-
-- **Verwendung von IPv4-Adressen**
-- **Verwendung von IPv6-Adressen**
-
-Jedes Feld zeigt drei Zeilen an: **Gesamt**, **In DHCP-Bereichen**, **Nicht in DHCP-Bereichen**, mit den Spalten **Gesamt**, **Verwendet** und **Auslastung in %**.
-Verwenden Sie die Umschaltfläche **Ausblenden ⌄** / **Einblenden ⌄**, um den Abschnitt ein- oder auszublenden.
-
-## Netzwerk-Detailseite
-
-Klicken Sie in der Seitenleiste unter „Alle Netzwerke“ (oder auf den Zeilenpfeil in der Tabelle) auf ein Netzwerk, um dessen Detailseite zu öffnen.
-
-In der Kopfzeile der Seite werden der Netzwerkname, die Klassenbezeichnung und der Adressbereich (z. B. *Netzwerk (10.10.10.0 bis 10.10.10.255)*) sowie ein kleines Symbol **„In neuem Fenster öffnen“** angezeigt, das zur vollständigen, nach Kategorien geordneten Detailseite des Objekts führt.
-
-Unter der Kopfzeile befinden sich drei Registerkarten:
-
-- **IP-Adressen**: dieselbe Tabelle, die oben unter *Die Tabelle mit den IP-Adressen öffnen* beschrieben wurde.
-    Nachdem eine Netzwerkdefinition gespeichert wurde, wird die Tabelle automatisch mit reservierten Einträgen (der Netzwerkadresse selbst, dem Standard-Router und der Broadcast-Adresse) sowie allen von Ihnen zugewiesenen Adressen vorbelegt.
-    Jede Zeile verfügt über eine Bleistift-Schaltfläche zum **Bearbeiten**; die Spalte **Konfiguration** zeigt einen farbigen Indikator (z. B. einen schwarzen Balken für *Netzwerkadresse*) sowie einen Statustext an.
-- **DHCP-Bereiche**: Für dieses Netzwerk definierte, von DHCP verwaltete Adressbereiche.
-- **Netzwerke**: Die Subnetze des Netzwerks.
-
-### Registerkarte „Netzwerke“ (Subnetze)
-
-Auf der Registerkarte **Netzwerke** einer Netzwerkdetailseite werden alle Netzwerkobjekte aufgelistet, deren Adressbereich innerhalb des übergeordneten Netzwerks liegt.
-Ein Subnetzwerk ist ein ganz normales Netzwerkobjekt; es verfügt über eine eigene *Netzwerkdefinition*, eine IP-Adressentabelle und ein Donut-Diagramm.
-
-Die Registerkarte zeigt dieselben Spalten wie die Tabelle „Alle Netzwerke“:
-
-| Spalte | Anmerkungen |
-|---|---|
-| **Aktionen** | Zeilenbezogene Aktionen, einschließlich des Aufrufs der Detailseite des Teilnetzwerks. |
-| **Netzwerkdefinition** | Name und Adressbereich des Subnetzes. |
-| **Adressbereich** | Start- bis Endpunkt des Subnetzes. |
-| **Gesamtnutzung** | Anzahl der derzeit innerhalb des Subnetzes genutzten Adressen. |
-| **Nutzungsanteil** | Genutzte Adressen als Prozentsatz des Subnetzbereichs. |
-
-Über die Schaltfläche **Neues Netzwerk +** oberhalb der Tabelle können Sie ein untergeordnetes Netzwerk erstellen.
-Der Adressbereich des übergeordneten Netzwerks wird in der Definition des neuen Netzwerks bereits vorausgefüllt, sodass Sie ihn nur noch eingrenzen müssen.
-
-Die gleiche Hierarchie wird in der linken Seitenleiste „**Alle Netzwerke**“ in der Gesamtübersicht der Netzwerke angezeigt: Durch Klicken auf ein übergeordnetes Netzwerk werden dessen Unternetzwerke erweitert; durch Klicken auf ein Endelement wird dessen Detailseite geöffnet.
-
-### Nutzungsdetails (mit Donut-Chart)
-
-![Detailansicht zur Nutzung auf einer Netzwerkdetailseite: eine Tabelle mit den Zeilen „Gesamt“, „In DHCP-Bereichen“ und „Nicht in DHCP-Bereichen“ sowie den Spalten „IP-Adressen“, „Gesamt“, „Verwendet“ und „Nutzungsanteil“; rechts davon ein Donut-Chart, das dieselbe Aufschlüsselung veranschaulicht.](../../img/user/basics/ipam-donut.png)
-
-Unterhalb der Tabelle auf der Registerkarte *IP-Adressen* befindet sich der Abschnitt **Nutzungsdetails**, der als einziger Bereich in IPAM eine grafische Darstellung bietet:
-
-- Eine Tabelle **Verwendung von IP-Adressen** mit den Zeilen **Gesamt**, **In DHCP-Bereichen**, **Nicht in DHCP-Bereichen** und den Spalten **IP-Adressen** / **Gesamt** / **Verwendet** / **Verwendungsanteil**.
-- Ein **Donut-Chart** auf der rechten Seite, das dieselbe Aufschlüsselung visualisiert.
-    Die Legende des Diagramms entspricht den Zeilen der Tabelle; die Segmente füllen sich, sobald Adressen zugewiesen werden, sodass ein leeres Netzwerk im Diagramm in einer einzigen neutralen Farbe dargestellt wird, während ein belegtes Netzwerk für jede Zeile eigene Segmente anzeigt.
-- Ein Umschaltknopf **Ausblenden ⌄** / **Einblenden ⌄** in der Abschnittsüberschrift blendet das gesamte Fenster ein oder aus.
+![Die Seite Networks: links die Seitenleiste Overview mit Add, der Suche und dem Baum „All networks“ mit dem Netzwerk „Clients Arbeitsplätze (10.0.16.0/22)“. Rechts der Bereich „Networks“ mit den Buttons New network und Edit und einer Tabelle mit den Spalten Actions, Network definition, Description, Address range, Usage total und Usage %, darunter der Bereich „IP addresses usage details“ mit je einer Tabelle für IPv4 und IPv6.](../../img/user/basics/ipam-overview.png)
 
 ## Rechte
 
-Sie können IP-Adressen für jedes Netzwerkobjekt verwalten, auf das Sie Schreibzugriff haben.
-Siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
+Die Seite Netzwerke hat kein eigenes Recht.
+Was Sie sehen und ändern dürfen, hängt von Ihren Berechtigungen für die Netzwerk-Objekte und ihre Kategorien ab:
 
-## Die Tabelle mit den IP-Adressen öffnen
+- Um ein Netzwerk im Baum und seine Statistik zu sehen, brauchen Sie die Leseberechtigung für das Netzwerk-Objekt.
+    Ein Abschnitt zeigt seine Informationen und Statistiken nur, wenn Sie für **alle** Netzwerke darin die Leseberechtigung haben; sonst zeigt die Seite das Banner *Berechtigung erforderlich*.
+- Um Netzwerke anzulegen, brauchen Sie die Berechtigung, Objekte der Klasse **Netzwerk** anzulegen.
+- Um Adressen zuzuordnen, Zuordnungen aufzuheben oder DHCP-Bereiche anzulegen, brauchen Sie die Schreibberechtigung für das Netzwerk.
 
-1. Öffnen Sie ein Netzwerkobjekt, indem Sie beispielsweise im Finder die Kollektion **Netzwerk** aus der Dropdown-Liste *Alle Klassen* wählen, in der Klassenliste die Klasse **Netzwerk** auswählen und auf einen Eintrag klicken.
-2. Wählen Sie in der Seitenleiste „Kategorien“ des Objekts (unter **Alle Kategorien**) die Option **IP-Adressen** aus.
+Siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md) und [Berechtigungen](../../admin/permissions.md).
 
-## Die Definition des Netzwerks ist eine Voraussetzung
+## Der Baum: Abschnitte und Netzwerke
 
-Bevor IP-Adressen in einem Netzwerkobjekt vorhanden sein können, muss das Netzwerk selbst beschrieben werden.
-Wenn die Kategorie **Netzwerkdefinition** leer ist, wird in der IP-Adressentabelle folgende Eingabeaufforderung angezeigt:
+Der Baum beginnt immer mit **Alle Netzwerke**.
+Darunter stehen Abschnitte und Netzwerke:
 
-> *Netzwerkdefinition fehlt. Bitte geben Sie zunächst die Netzwerkdefinition ein, um IP-Adressen erstellen zu können.*
+- Ein **Netzwerk** erscheint im Baum, sobald es eine [Netzwerkdefinition](ip-networking.md#netzwerkdefinition) hat.
+    Netzwerke, die in einem anderen Netzwerk liegen, erscheinen darunter als Subnetze.
+- Ein **Abschnitt** ist ein Ordner für Netzwerke, zum Beispiel je Standort oder Zweck.
+    Jedes Netzwerk gehört zu genau einem Abschnitt; Vorgabe ist **Alle Netzwerke**.
 
-Die Schaltflächen **Hinzufügen +** und **Zuordnung aufheben** bleiben deaktiviert, bis eine Netzwerkdefinition gespeichert wurde.
-Klicken Sie in der Eingabeaufforderung auf **Hinzufügen** (oder öffnen Sie die Kategorie **Netzwerkdefinition** in der Seitenleiste), um folgende Angaben einzugeben:
+### Abschnitte
 
-- **Abschnitt**: Die Adressklasse oder Zone, zu der das Netzwerk gehört.
-- **Version**: IPv4 oder IPv6.
-- **Netzwerkadresse**: Die Basisadresse des Netzwerks.
-- **Subnetzmaske**: Die CIDR-Adresse des Netzwerks.
-- **Standard-Router**: Die als Standard-Gateway reservierte IP-Adresse.
+Mit **Hinzufügen > Abschnitt** legen Sie einen Abschnitt an.
+Der Dialog **Neuen Abschnitt erstellen** fragt nur nach einem **Name**.
+Einem Abschnitt ordnen Sie ein Netzwerk über das Attribut **Abschnitt** seiner Netzwerkdefinition zu.
 
-Nachdem die Definition gespeichert wurde, wird die IP-Adressentabelle aktiviert.
+Ein Abschnitt, der noch Netzwerke enthält, lässt sich nicht löschen: i-doit up meldet *Abschnitt kann nicht gelöscht werden, da er mindestens ein Netzwerk enthält.*
+Verschieben oder archivieren Sie die Netzwerke vorher.
 
-## Was die Tabelle zeigt
+![Das Menü Add der Seitenleiste Overview mit den Einträgen Section und Network.](../../img/user/basics/ipam-add-menu.png)
 
-Sobald die Netzwerkdefinition eingerichtet ist, enthält die Tabelle folgende Spalten:
+## Übersicht aller Netzwerke
 
-| Spalte | Anmerkungen |
+Wenn Sie **Alle Netzwerke** (oder einen Abschnitt) wählen, sehen Sie zwei Bereiche.
+
+### Networks
+
+Eine Tabelle aller Netzwerke im gewählten Eintrag:
+
+| Spalte | Beschreibung |
 |---|---|
-| (Kontrollkästchen) | Wählt Zeilen für die Aktion **Zuordnung aufheben** aus. |
-| **Aktionen** | Aktionen pro Zeile. |
-| **IP-Adresse** | Die Adresse. Klicken Sie auf die Spaltenüberschrift, um zu sortieren. |
-| **Konfiguration** | Wie die Adresse konfiguriert ist (z. B. *Statisch*). |
-| **Objekte** | Das Objekt oder die Objekte, denen die Adresse zugewiesen ist. |
+| **Aktionen** | Öffnet die Detailseite des Netzwerks; ein zweites Symbol öffnet sie in einem neuen Tab. |
+| **Netzwerkdefinition** | Netzwerkadresse und Präfix, zum Beispiel `10.0.16.0/22`. |
+| **Beschreibung** | Beschreibung des Netzwerk-Objekts. |
+| **Adressbereich** | Erste und letzte Adresse des Netzwerks. |
+| **Gesamtnutzung** | Belegte Adressen und Größe des Netzwerks, zum Beispiel `3/1K`. |
+| **Nutzung %** | Belegte Adressen in Prozent. |
 
-Die Tabelle ist am unteren Rand paginiert; ein Seitengrößen-Selektor steuert, wie viele Einträge pro Seite angezeigt werden.
+Über der Tabelle:
 
-Über dem rechten Rand der Tabelle befinden sich zwei Filtersteuerelemente:
+- **Neues Netzwerk +** öffnet den Dialog **Neues Netzwerk erstellen**, siehe [Netzwerk anlegen](#netzwerk-anlegen).
+- **Bearbeiten ⌄** wirkt auf die markierten Zeilen: **Bearbeiten**, **Klasse ändern** und unter *Status ändern* **Wiederherstellen**, **Archivieren** und **Löschen**.
+    Die Zahl in Klammern zeigt, für wie viele markierte Zeilen die Aktion gilt.
 
-- **Alle IP-Adressen ⌄**: Filtert die Tabellenansicht (beispielsweise, um nur zugewiesene, nicht zugewiesene oder gruppierte leere Bereiche anzuzeigen).
-- **Bereiche aufklappen ↕**: Legt fest, ob nicht zugewiesene Bereiche als eine Zeile pro Bereich oder als einzelne Adressen aufgeklappt angezeigt werden.
+![Das Menü Edit der Tabelle Networks mit einem markierten Netzwerk: unter „Edit“ die Einträge Edit (1) und Change class (1), unter „Change state“ Restore (0), Archive (1) und Delete (1).](../../img/user/basics/ipam-edit-menu.png)
 
-## Eine IP-Adresse zuweisen
+Wenn Sie ein Netzwerk archivieren, erklärt i-doit up vor dem Bestätigen die Folgen:
 
-1. Bewegen Sie den Mauszeiger über die Zeile einer nicht zugewiesenen Adresse (oder eines nicht zugewiesenen Bereichs).
-2. Klicken Sie in der Zelle **Aktionen** der Zeile auf **Bearbeiten**.
-3. Geben Sie im Modalfenster **IP-Adresse bearbeiten** das **Objekt** ein, zu dem die Adresse gehört, sowie die **Konfiguration** (z. B. *Statisch zugewiesen*).
+- das Netzwerk ist in der Netzwerkansicht nicht mehr sichtbar,
+- seine Subnetze werden Subnetze des übergeordneten Netzwerks oder von **Alle Netzwerke**,
+- sein Adressbereich ist wieder frei.
+
+Beim Wiederherstellen werden die Subnetze neu ermittelt und der Bereich wieder reserviert.
+Wird der Bereich inzwischen von einem anderen Netzwerk belegt, lässt sich das Netzwerk nicht wiederherstellen (*Netzwerk kann nicht wiederhergestellt werden*, mit **Konflikte anzeigen**).
+
+### IP addresses usage details
+
+Unter der Tabelle zeigt der Bereich **Details zur IP-Adressnutzung** die Auslastung aller Netzwerke der Auswahl in zwei Tabellen, **Nutzung von IPv4-Adressen** und **Nutzung von IPv6-Adressen**.
+Jede Tabelle hat die Zeilen **Gesamt**, **In DHCP-Bereichen** und **Nicht in DHCP-Bereichen** und die Spalten **IP-Adressen**, **Gesamt**, **Verwendet** und **Nutzung %**.
+Mit **Ausblenden** und **Anzeigen** klappen Sie den Bereich ein und aus.
+
+## Netzwerk anlegen
+
+1. Klicken Sie in der Seitenleiste auf **Hinzufügen > Netzwerk** oder über einer Netzwerktabelle auf **Neues Netzwerk +**.
+2. Füllen Sie im Dialog **Neues Netzwerk erstellen** aus:
+    - **Name**: der Objektname, zum Beispiel `Clients 10.0.20.0/24`.
+    - **Klasse**: vorbelegt mit **Netzwerk**.
+    - **Abschnitt**: vorbelegt mit **Alle Netzwerke**.
+    - **Version**: **IPv4** oder **IPv6**.
+    - **Netzwerkadresse** und **Subnetzmaske**.
+    - Optional den **Standard-Router** und unter **1 weiteres Attribut** das **Supernetz**.
+3. Klicken Sie auf **Speichern**.
+
+Die Benachrichtigung *Netzwerk erstellt* bietet **Anzeigen** an, um das neue Netzwerk zu öffnen.
+i-doit up ordnet das Netzwerk anhand seines Adressbereichs in den Baum ein: Liegt es in einem anderen Netzwerk des Abschnitts, wird es dessen Subnetz, und das Attribut **Supernetz** wird automatisch gesetzt.
+Starten Sie aus einer Netzwerktabelle, sind **Abschnitt** und **Version** passend vorbelegt.
+Auf einer Seite mit dem Button **Neues Netzwerk +** öffnet die Taste `n` denselben Dialog.
+
+![Der Dialog „Create new network“ mit den Feldern Name, Class (vorbelegt mit Network), Section (vorbelegt mit All networks), Version (IPv4), Network address, Subnetmask und Default router, dem eingeklappten Bereich „1 more attribute“ und den Buttons Save und Cancel.](../../img/user/basics/ipam-create-network.png)
+
+## Detailseite eines Netzwerks
+
+Klicken Sie im Baum auf ein Netzwerk oder in der Spalte **Aktionen** auf den Pfeil, um seine Detailseite zu öffnen.
+Die Kopfzeile zeigt Objektname, Klasse und Adressbereich, zum Beispiel *Netzwerk (10.10.10.0 - 10.10.10.255)*.
+Der Bereich reicht von der Netzwerkadresse bis zur letzten Adresse des Netzes, wie sie sich aus Netzwerkadresse und Subnetzmaske ergibt.
+Das Symbol neben dem Namen öffnet die [Objektdetailseite](object-details.md) mit allen Kategorien.
+
+Die Detailseite hat drei Tabs:
+
+- **IP-Adressen**: die Adresstabelle des Netzwerks, siehe unten.
+- **DHCP-Bereiche**: die [DHCP-Bereiche](dhcp-scopes.md) des Netzwerks.
+- **Netzwerke**: die Subnetze (Bereich **Subnetze**) mit denselben Spalten wie die Übersicht und den Buttons **Neues Netzwerk +** und **Bearbeiten ⌄**.
+
+Unter jedem Tab zeigt der Bereich **Nutzungsdetails** die Tabelle **Nutzung von IP-Adressen** (Zeilen **Gesamt**, **In DHCP-Bereichen**, **Nicht in DHCP-Bereichen**) neben einem Ringdiagramm mit denselben Werten.
+Mit **Ausblenden** und **Anzeigen** klappen Sie den Bereich ein und aus.
+
+![Der Bereich „Usage details“ eines Netzwerks: die Tabelle „Usage of IP addresses“ mit den Zeilen Total, In DHCP scopes und Not in DHCP scopes, jeweils mit Gesamtzahl, belegten Adressen und Nutzung in Prozent, daneben ein Ringdiagramm mit denselben Werten und der Legende „Not in DHCP scopes“.](../../img/user/basics/ipam-donut.png)
+
+![Die Detailseite des Netzwerks „Clients Arbeitsplätze (10.0.16.0/22)“ mit dem Tab IP addresses: die Buttons Add und Unassign, der Filter „All IP addresses“ und „Expand ranges“, eine Tabelle mit dem Standard-Router 10.0.16.1 (Router-Symbol), den Adressen 10.0.16.10 und 10.0.16.11, statisch zugeordnet zu PC-GF-001 und NB-MOBIL-001, und gruppierten freien Bereichen; darunter der Bereich „Usage details“ mit Tabelle und Ringdiagramm.](../../img/user/basics/ipam-network-detail.png)
+
+## Netzwerkdefinition ist Voraussetzung
+
+Die IP-Adressen eines Netzwerks lassen sich erst verwalten, wenn seine Netzwerkdefinition gespeichert ist.
+Solange die Kategorie **Netzwerkdefinition** leer ist, zeigen die Tabs *Fehlende Netzwerkdefinition* mit dem Text *Bitte geben Sie zuerst die Netzwerkdefinition ein, um IP-Adressen erstellen zu können.* und einen Button **Hinzufügen**, der die Netzwerkdefinition öffnet.
+Die Attribute der Netzwerkdefinition stehen in [IP-Vernetzung](ip-networking.md#netzwerkdefinition).
+
+## Die Tabelle IP-Adressen { #die-tabelle-ip-addresses }
+
+Dieselbe Tabelle erscheint im Tab **IP-Adressen** der Detailseite und in der Kategorie **IP-Adressen** des Netzwerk-Objekts.
+
+| Spalte | Beschreibung |
+|---|---|
+| (Kontrollkästchen) | Markiert Zeilen für **Zuweisung aufheben**. |
+| **Aktionen** | Der Stift öffnet den Dialog **IP-Zuweisung bearbeiten**. |
+| **IP-Adresse** | Die Adresse oder ein Bereich freier Adressen wie `10.0.16.12 - 10.0.19.254` mit der Anzahl der Adressen (`1011 IPs`). Der Standard-Router ist mit einem Router-Symbol markiert. |
+| **Konfiguration** | Ein farbiger Balken und der Status, zum Beispiel **Statisch zugewiesen**, ein DHCP-Eintragstyp oder **Nicht konfiguriert** für freie Adressen. |
+| **Objekte** | Das Objekt, dem die Adresse zugeordnet ist, mit Link dorthin. |
+
+Bedienelemente über der Tabelle:
+
+- **Hinzufügen +** öffnet den Dialog **IP-Adresse hinzufügen**.
+- **Zuweisung aufheben** hebt die Zuordnung der markierten Adressen auf. Der Button ist deaktiviert, bis Sie eine zugeordnete Adresse markieren.
+- **Alle IP-Adressen ⌄** filtert die Tabelle: **Alle IP-Adressen**, **Zugewiesene IP-Adressen**, **Nicht zugewiesene IP-Adressen**.
+- **Bereiche aufklappen** zeigt jede freie Adresse als eigene Zeile; **Bereiche gruppieren** fasst aufeinanderfolgende freie Adressen wieder zu einer Zeile zusammen.
+
+Die Tabelle ist numerisch nach IP-Adresse sortiert, zum Beispiel 10.0.16.2 vor 10.0.16.10.
+Sie umfasst das ganze Netz bis zur letzten nutzbaren Adresse.
+Unter der Tabelle stehen die Anzahl der Ergebnisse, die Blätterfunktion und die Auswahl der Seitengröße.
+
+### Adresse zuordnen
+
+1. Klicken Sie in der Zeile einer freien Adresse in der Spalte **Aktionen** auf den Stift.
+2. Wählen Sie im Dialog **IP-Zuweisung bearbeiten** das **Objekt**.
+    Der Button neben dem Feld öffnet einen Objekt-Browser.
+    **IP-Adresse** ist mit der Adresse der Zeile vorbelegt.
+3. Klicken Sie auf **Speichern**.
+
+Die Benachrichtigung *IP-Adresse … erfolgreich zugewiesen* bestätigt die Zuordnung.
+Die Adresse erscheint nun in der Kategorie [IP-Netzwerk](ip-networking.md) des Objekts.
+
+### Adresse für ein Objekt hinzufügen
+
+1. Klicken Sie über der Tabelle auf **Hinzufügen +**.
+2. Wählen Sie im Dialog **IP-Adresse hinzufügen** das **Objekt**.
+3. Geben Sie die **IP-Adresse** ein oder setzen Sie das Häkchen bei **Nächste freie IP-Adresse auswählen**.
 4. Klicken Sie auf **Speichern**.
 
-## Eine oder mehrere Adressen freigeben
+![Der Dialog „Add IP address“ mit den Pflichtfeldern Object (mit Button für den Objekt-Browser) und IP address, dem Kontrollkästchen „Select next free IP address“ und den Buttons Save und Cancel.](../../img/user/basics/ipam-add-ip.png)
 
-1. Markieren Sie die Adressen, deren Zuordnung Sie aufheben möchten, über die entsprechenden Kontrollkästchen.
-2. Klicken Sie oberhalb der Tabelle auf **Zuordnung aufheben**.
-3. Bestätigen Sie im Dialogfeld.
+### Zuordnung aufheben
 
-Die Schaltfläche ist deaktiviert, bis mindestens eine Zeile ausgewählt ist.
-Bereits nicht zugewiesene Zeilen in Ihrer Auswahl werden ignoriert.
+1. Markieren Sie die Adressen über ihre Kontrollkästchen.
+2. Klicken Sie auf **Zuweisung aufheben**.
+3. Bestätigen Sie den Dialog **IP-Zuweisung aufheben** mit **Bestätigen**.
+    Der Dialog erklärt, dass das verknüpfte Objekt entfernt und die Adresse auf „nicht zugeordnet“ gesetzt wird.
 
-## Verwandte Kategorien eines Netzwerkobjekts
+Bei archivierten Netzwerken ist **Zuweisung aufheben** deaktiviert (*Stellen Sie dieses Objekt wieder her, um Änderungen vornehmen zu können.*).
 
-Neben **IP-Adressen** und **Netzwerkdefinition** stellt ein Netzwerkobjekt Folgendes bereit:
+## Kategorien eines Netzwerk-Objekts
 
-- **DHCP-Bereiche**: Von DHCP verwaltete Adressbereiche.
-- **Subnetze**: Unternetze, die zu diesem Netzwerk gehören.
+Auf der Objektdetailseite hat ein Netzwerk-Objekt diese Kategorien:
 
-## Siehe auch
+| Kategorie | Inhalt |
+|---|---|
+| **Allgemein** | Name, Beschreibung und die übrigen allgemeinen Attribute. |
+| **Netzwerkdefinition** | Abschnitt, Version, Netzwerkadresse, Subnetzmaske, Standard-Router, Supernet. Siehe [IP-Vernetzung](ip-networking.md#netzwerkdefinition). |
+| **IP-Adressen** | Die oben beschriebene Adresstabelle. |
+| **DHCP-Bereiche** | Siehe [DHCP-Bereiche](dhcp-scopes.md). |
+| **Subnetze** | Die Netzwerke innerhalb dieses Netzwerks, mit **Neues Netzwerk** und **Bearbeiten**. |
 
-- [IP-Netzwerk](ip-networking.md), die objektbezogene Kategorie, in der eine individuelle Adresse auf einem Server oder einem anderen Gerät gespeichert wird.
+## Grenzen und Fallstricke
+
+- Ein Netzwerk erscheint erst mit gespeicherter Netzwerkdefinition im Baum.
+    Objekte anderer Klassen, zum Beispiel einer selbst angelegten Klasse *Supernetwork*, erscheinen nicht auf der Seite Netzwerke, auch wenn ihr Name wie ein Netzwerk aussieht.
+- Eine Adresse kann je Netzwerk nur einmal zugeordnet werden.
+- Die Statistik zählt belegte Adressen gegen die Größe des Netzwerks; Netzwerk- und Broadcast-Adresse zählen nicht als nutzbar.
+    Übersicht, Bereich **Nutzungsdetails** und Spalte **Gesamtnutzung** zeigen für ein Netzwerk dieselben Zahlen.
+
+## Weiterführende Informationen
+
+- [IP-Vernetzung](ip-networking.md), die Kategorie je Objekt und die Netzwerkdefinition
+- [DHCP-Bereiche](dhcp-scopes.md)
+- [Objektdetailseite](object-details.md)
 - [Objekte](objects.md)
 - [Kategorien und Attribute](categories-and-attributes.md)

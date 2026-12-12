@@ -1,75 +1,83 @@
 # Notifications
 
-i-doit up shows two kinds of notifications: short **toast** messages that appear in the bottom-left corner after actions, and the **History** feed that records changes per object and per tenant.
+After many actions, i-doit up shows a **notification** in the bottom-left corner of the page: a short message that confirms the action, offers a follow-up action, or reports an error.
+This page explains how notifications behave and lists the most common ones.
 
-This page covers toasts.
-For the History feed see the *History* section in [Top bar reference](top-bar.md) and [Object Tools](object-tools.md).
+For the record of changes see the *History* section in the [Top bar reference](top-bar.md#history) and [Object Tools](object-tools.md).
 
-## Toast anatomy
+## Structure of a notification
 
-Every toast appears in the **bottom-left** corner of the page.
-A toast has:
+A notification has:
 
-- a colored icon, usually a green check mark for success, a red triangle for errors;
+- an **icon**: usually a green check mark for success, a red warning sign for errors;
 - a **headline** in bold;
-- an optional **body** with details;
-- optional **action buttons** that perform a follow-up action;
-- a **×** close button to dismiss it.
+- an optional **text** with details;
+- optional **buttons** for a follow-up action, for example **Open** or **Show**;
+- a **×** button to close it.
 
-Toasts auto-dismiss after a few seconds; click the **×** to dismiss earlier.
+## Behavior
 
-## Catalogue
+- Notifications appear at the bottom left, one below the other, the newest at the bottom.
+- They stay on screen until you close them: either with **×**, or by clicking anywhere on the page outside the notifications.
+    Clicking outside closes all open notifications at once.
+- Buttons inside a notification can be clicked as long as it is open; many of them also close the notification.
+- Some notifications are shown only once, even if the cause repeats, for example *Connection error* during a network outage.
 
-The most common toasts you will see, with the action that triggers them.
+## Common notifications
 
-### Object created
+### Objects
 
-| Triggered by | Headline | Body |
-|---|---|---|
-| **New object +** in any Finder-style table | *New object has been created.* | *A new object has been created successfully.* |
+| Action | Headline | Text | Buttons |
+|---|---|---|---|
+| One object created with **New object +** | *New object has been created.* | *A new object has been created successfully.* | **Filter**, **Open** |
+| Several objects created | *New objects have been created.* | *… new objects have been created successfully.* | **Filter** |
+| Object duplicated | *An object has been duplicated.* | *A new object "…" has been created successfully.* | **Open** |
+| Objects archived or restored in the Finder or the location view | for example *2 objects were archived*, for a single object its name, for example *PC-GF-001 was archived* | *See your archived entries by setting the filter for attribute "state" or click on show.* | **Show** |
+| Objects deleted in the Finder or the location view | for example *2 objects were deleted* | — | — |
+| Networks archived, deleted, or restored on the Networks page | for example *Clients 10.0.20.0/24 was archived* (one network) or *2 objects were archived* | for archive and restore: *See your archived entries by setting the filter for attribute "state".* | — |
 
-The toast carries two follow-up buttons:
+**Filter** sets a temporary filter *Recent* in the Finder that shows only the objects you created recently.
+**Open** opens the details page of the object.
+**Show** sets a filter on the state, so that the table shows the archived or restored objects.
+See [Create an object](create-object.md) and [Bulk actions](../finder/bulk-actions.md).
 
-- **Filter**: applies a temporary filter to show only the just-created object(s).
-- **Open**: navigates straight to the object's detail page. (Only shown when one object was created.)
+### Category entries
 
-### Objects deleted
-
-| Triggered by | Headline |
+| Action | Headline |
 |---|---|
-| **Edit ▸ Delete (n)** in the Finder | *N objects were deleted.* |
+| New entry saved in a multi-value category | *Entry created* |
+| Entries deleted | *Entry successfully deleted.* or *… entries successfully deleted.* |
 
-The body is empty; the toast disappears automatically.
+### Networks and IP addresses
 
-### Entry created
+| Action | Headline | Text | Buttons |
+|---|---|---|---|
+| Address assigned in the IP address table | *IP address … assigned successfully* | *IP address … was assigned to object … successfully* | — |
+| Address added with **Add +** in the IP address table | *IPv4 address added successfully* | *IPv4 address … has been assigned to object …* | — |
+| Next free address assigned in **IP networking** | *New IPv4 address added successfully* | *The next free IPv4 address … has been assigned to this object.* | **Show** |
+| Network created automatically for a new address | *New IPv4 address added successfully* | *A suitable network … has been created* | **Show network** |
+| Addresses unassigned | *IP address unassigned successfully.* | — | — |
+| Network created | *Network created* | *Network "…" was created successfully.* | **Show** |
 
-| Triggered by | Headline |
-|---|---|
-| Saving a new entry in a multi-value category, for example *Network definition* on a Network object, or a new IP address on the IP addresses tab | *Entry created* |
+See [IP address management](ipam.md) and [IP networking](ip-networking.md).
 
-### IP address assigned
+### Errors
 
-| Triggered by | Headline | Body |
-|---|---|---|
-| Saving the *Edit IP address* dialog with an Object and a Configuration | *IP address {address} assigned successfully* | *IP address {address} was assigned to object {object name} successfully* |
+| Situation | Headline | Text | Buttons |
+|---|---|---|---|
+| Missing permission for an action | *Permissions denied* | *Sorry, but you don't have permission to perform this action on this object.* (or *… on this category.*) | — |
+| Server error | *Server error* | *The operation failed due to server errors. Please contact the Support-Team.* | **Contact support** |
+| Server not reachable | *Connection error* | *The server could not be reached. Please check your network connection and try again.* | — |
 
-### Validation error in a modal
+## Messages inside dialogs
 
-| Triggered by | Banner |
-|---|---|
-| Saving a modal with required fields blank | *An error occurred, please check the marked fields* |
-
-This message is shown as a red banner inside the modal rather than as a bottom-left toast.
-
-## Behavior notes
-
-- Multiple toasts stack vertically; older ones fade out first.
-- Action buttons inside a toast remain clickable until the toast is dismissed or auto-fades.
-- Errors and warnings stay on screen until you dismiss them with the **×**.
+Errors in a form are not shown as a notification but inside the dialog.
+For example, saving a dialog with missing or invalid values shows the banner *An error occurred, please check the marked fields*, and the affected fields are marked.
 
 ## Further readings
 
-- [Top bar reference](top-bar.md), global History feed.
-- [Object Tools](object-tools.md), per-object History.
+- [Top bar reference](top-bar.md), global History
+- [Object Tools](object-tools.md), History of an object
 - [Bulk actions](../finder/bulk-actions.md)
 - [Create an object](create-object.md)
+- [Empty states](empty-states.md)

@@ -2,16 +2,16 @@
 blank_issues_enabled: false
 contact_links:
   - name: Website
-    url: https://docupike.com/
+    url: https://www.i-doit.com/en/pwr/products/i-doit-up
     about: The easy cloud based documentation
   - name: Docs
-    url: https://docs.docupike.com/
+    url: https://docs.up.i-doit.com/
     about: The easy cloud based documentation
   - name: Status
-    url: https://status.docupike.com/
+    url: https://status.up.i-doit.com/
     about: Status page
   - name: Support
-    url: mailto:help@docupike.com
+    url: mailto:help@i-doit.com
     about: Customer support
   - name: Imprint
     url: https://docupike.com/legal/imprint
@@ -32,5 +32,5 @@ contact_links:
     url: https://docupike.com/legal/services
     about: Legal
   - name: Security Policy
-    url: https://docs.docupike.com/security.html
+    url: https://docs.up.i-doit.com/en/security.html
     about: Legal

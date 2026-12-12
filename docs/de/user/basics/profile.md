@@ -1,25 +1,38 @@
 # Ihr Profil
 
 Die Seite **Profil** enthält Ihre persönlichen Anzeigeeinstellungen: Zeitzone, Sprache und die Formate für Datum, Uhrzeit und Zahlen.
-Es handelt sich um die erste Unterseite in der Seitenleiste **Einstellungen** (unter der Gruppe *Einstellungen*).
+Ist die Zwei-Faktor-Authentifizierung eingeschaltet, richten Sie hier auch Ihren zweiten Faktor ein.
+Die Einstellungen gelten für Ihr Benutzerkonto in jedem Mandanten und auf jedem Gerät.
 
-Öffnen Sie die Seite über das Benutzermenü (Avatar oben rechts) → **Einstellungen** → **Profil**.
+## Seite öffnen
+
+Öffnen Sie das [Benutzermenü](user-menu.md) (Avatar oben rechts), wählen Sie **Einstellungen** und dann in der Seitenleiste in der Gruppe **Einstellungen** den Eintrag **Profil**.
+Jeder Benutzer kann die Seite öffnen und seine eigenen Einstellungen ändern; sie setzt kein Recht voraus.
 
 ## Sprache und Region
 
-Die Seite zeigt die Karte **Sprache und Region** mit diesen Einstellungen.
+Die Karte **Sprache und Region** zeigt diese Einstellungen:
 
-| Einstellung | Anmerkungen |
-| --- | --- |
-| **Zeitzone** | Die Zeitzone, in der i-doit up Datum und Uhrzeit anzeigt. |
-| **Sprache** | Die Sprache der Benutzeroberfläche: **Browserstandard**, **English** oder **Deutsch**. |
-| **Datumsformat** | Wie Datumsangaben angezeigt werden. |
-| **Zeitformat** | Wie Uhrzeiten angezeigt werden. |
-| **Nummernformat** | Wie Zahlen angezeigt werden. |
+| Einstellung | Optionen | Vorgabe |
+| --- | --- | --- |
+| **Zeitzone** | Alle Zeitzonen, zum Beispiel *Europe/Berlin*. Datum und Uhrzeit werden in dieser Zeitzone angezeigt. | Die Zeitzone des Servers, festgelegt mit `DOCU_DEFAULT_TIMEZONE` (Vorgabe *UTC*). |
+| **Sprache** | **Browserstandard**, **English**, **Deutsch**. Mit **Browserstandard** verwendet i-doit up die Sprache Ihres Browsers. | Die Standardsprache der Installation. |
+| **Datumsformat** | `dd.MM.yy`, `dd/MM/yyyy`, `d/M/yyyy`, `M/d/yyyy`, `dd.MM.yyyy`, `dd-MM-yyyy`, `yyyy/M/d`, `yyyy.MM.dd`, `yyyy-MM-dd`. Jede Option zeigt das heutige Datum als Beispiel, zum Beispiel *2026-12-10 - yyyy-MM-dd*. | `yyyy-MM-dd` |
+| **Zeitformat** | `HH:mm` (24 Stunden) oder `hh:mm a` (12 Stunden mit am/pm). | `HH:mm` |
+| **Zahlenformat** | *100.000,00*, *100,000.00*, *100 000.00*, *100 000,00* (Tausendertrennzeichen und Dezimaltrennzeichen). | *100.000,00* |
 
-Um eine Einstellung zu ändern, klicken Sie daneben auf **Bearbeiten**.
+![Die Seite Profile in den Einstellungen von i-doit up: links die Seitenleiste der Einstellungen mit ausgewähltem Eintrag Profile, rechts die Karte „Language and region“ mit Time zone UTC, Language English, Date format „2026-12-10 - yyyy-MM-dd“, Time format „09:36 - HH:mm“ und Number format „100.000,00“.](../../img/user/basics/profile-page.png)
 
-![Die Seite "Profile" (Profil) in den Einstellungen von i-doit up mit der Karte "Language and region" (Sprache und Region) und den Feldern "Time zone" (Zeitzone), "Language" (Sprache), "Date format" (Datumsformat), "Time format" (Zeitformat) und "Number format" (Nummernformat).](../../img/user/basics/profile-page.png)
+### Einstellung ändern
+
+1. Zeigen Sie mit der Maus auf die Einstellung; daneben erscheint der Button **Bearbeiten** (Stift).
+2. Klicken Sie auf **Bearbeiten**.
+3. Wählen Sie den neuen Wert in der Liste.
+4. Klicken Sie auf das Häkchen, um zu speichern, oder auf **×**, um die Änderung zu verwerfen.
+
+![Die Einstellung „Date format“ im Bearbeitungsmodus: die geöffnete Liste der Datumsformate, jedes mit dem heutigen Datum als Beispiel, der aktuelle Wert „2026-12-10 - yyyy-MM-dd“ hervorgehoben, neben dem Feld die Buttons Häkchen (speichern) und × (verwerfen).](../../img/user/basics/profile-edit.png)
+
+Die Sprache lässt sich auch mit der Sprachauswahl in der [oberen Leiste](top-bar.md#sprache) ändern; beide ändern dieselbe Einstellung.
 
 ## Name, E-Mail-Adresse und Passwort
 

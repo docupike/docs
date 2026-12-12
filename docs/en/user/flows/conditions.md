@@ -18,8 +18,16 @@ To add a condition, open the flow and click **Add condition**.
 
 **Object-based**
 
-The flow only runs when the trigger object matches the rules you build under **Restrict to objects matching:**, for example a certain CMDB status.
+The flow only runs when the trigger object matches the rules you build under **Restrict to objects matching:**, for example a certain lifecycle stage.
 i-doit up checks the rules against the trigger object.
+
+1. Click **Add filter**.
+2. Select the attribute, for example **General → Lifecycle stage**.
+    The list shows the categories with the number of their attributes; the search field finds attributes by name.
+3. Choose the **Operator**: **is**, **like**, **is not**, **in list**, or **not in list**.
+4. Choose or enter the **Value**, for example **In operation**.
+
+Several filters are combined with **And**.
 
 **Time-based**
 

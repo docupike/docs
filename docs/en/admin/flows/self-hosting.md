@@ -66,7 +66,7 @@ bin/console docu:addons:register "<PUBLIC_URL>" --force
 ```
 
 !!! danger "Unregistering deletes all Flows data"
-    When the add-on is unregistered with `bin/console docu:addons:unregister`, it deletes everything it stored for this i-doit up instance: flows, flow groups, logs, history, the `{{counter}}` value, and the connection to i-doit up.
+    When the add-on is unregistered with `bin/console docu:addons:unregister i-doit.flows`, it deletes everything it stored for this i-doit up instance: flows, flow groups, logs, history, the `{{counter}}` value, and the connection to i-doit up.
     It revokes the API tokens it created for flow users and removes its webhooks.
     The i-doit up user accounts stay.
     This cannot be undone.

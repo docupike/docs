@@ -46,18 +46,19 @@ Der linke Bereich von Flows zeigt:
 Die Adresse im Browser zeigt die aktuelle Ansicht.
 Sie können einen Link auf die Übersicht, eine Flow-Gruppe, die Logs oder einen einzelnen Flow als Lesezeichen speichern oder weitergeben.
 
-[![Flows-Übersicht](../img/screenshots/user/flows/flows_overview.png)](../img/screenshots/user/flows/flows_overview.png)
+[![Flows-Übersicht mit der Flow-Gruppe Rechenzentrum in der linken Leiste und zwei Flows, einer im Testmodus und einer aktiv](../img/screenshots/user/flows/flows_overview.png)](../img/screenshots/user/flows/flows_overview.png)
 
 ## Flows-Übersicht
 
-Die Übersicht listet Ihre Flows mit diesen Spalten: **Name**, **Beschreibung**, **Status**, **Erstellt am**, **Erstellt von**, **Letzte Ausführung**, **Auslöser** und **Flow-Gruppen**.
+Die Übersicht listet Ihre Flows mit diesen Spalten: **Name**, **Beschreibung**, **Status**, **Erstellt am**, **Erstellt von**, **Letzte Ausführung**, **Auslösertyp**, **Auslöserdetails** und **Flow-Gruppen**.
+Solange es keine Flows gibt, zeigt die Tabelle „Noch keine Flows vorhanden. Klicken Sie auf Flow hinzufügen, um Ihre erste Automatisierung zu erstellen.“
 
 - **Status** ist grün für **Aktiv**, gelb für **Testmodus** und rot für **Inaktiv**.
 - **Letzte Ausführung** zeigt, wann der Flow zuletzt lief.
     Ein Symbol neben der Zeit öffnet den passenden Log-Eintrag.
 - **Flow-Gruppen** bearbeiten Sie direkt in der Tabelle: Klicken Sie in die Zelle, wählen oder erstellen Sie Gruppen und bestätigen Sie mit dem Häkchen.
 
-Über der Tabelle bietet eine Filterleiste ein Suchfeld und die Filter **Status**, **Auslösertyp** und **Erstellt von**.
+Über der Tabelle bietet eine Filterleiste ein Suchfeld und die Filter **Status** (**Aktiv**, **Testmodus**, **Inaktiv**), **Auslösertyp** und **Erstellt von**.
 Alle Filter müssen zutreffen.
 **Filter zurücksetzen** setzt sie zurück.
 Die Übersicht behält Filter und Sortierung, solange Sie in derselben Sitzung zwischen den Ansichten wechseln.
@@ -74,15 +75,14 @@ Jede Zeile hat diese Aktionen:
     **Aktivieren** steht nur zur Verfügung, wenn der Flow einen Auslöser und eine Aktion hat.
 - Das Menü **Weitere Aktionen** (⋮) mit **Bearbeiten**, **Duplizieren** und je nach Status **In Testmodus wechseln** oder **Deaktivieren**.
 
-**Duplizieren** öffnet das Formular für einen neuen Flow, ausgefüllt mit der Konfiguration des ursprünglichen Flows und dem Namen "*Name des Flows* (Copy)".
-Der Zusatz "(Copy)" ist auch in der deutschen Oberfläche englisch.
+**Duplizieren** öffnet das Formular für einen neuen Flow, ausgefüllt mit der Konfiguration des ursprünglichen Flows und dem Namen des ursprünglichen Flows mit einem Zusatz, der ihn als Kopie kennzeichnet.
 Die Kopie entsteht erst, wenn Sie auf **Speichern** klicken.
 Sie startet als **Inaktiv**.
 Logs und Verlauf des ursprünglichen Flows werden nicht kopiert.
 
-Um mehrere Flows auf einmal zu bearbeiten, markieren Sie sie über die Kontrollkästchen und klicken Sie auf **Löschen**, **Deaktivieren** oder **Exportieren**.
+Um mehrere Flows auf einmal zu bearbeiten, markieren Sie sie über die Kontrollkästchen und klicken Sie auf **Löschen** oder **Exportieren**.
 Das Kontrollkästchen im Tabellenkopf markiert alle Flows der aktuellen Seite.
-Gemeinsam aktivieren lassen sich Flows nicht: Sie aktivieren sie einzeln.
+Aktivieren, Deaktivieren und den Wechsel in den Testmodus erledigen Sie für jeden Flow einzeln.
 
 **Flow hinzufügen** legt einen neuen Flow an.
 **Importieren** lädt Flows aus einer Datei, siehe [Export und Import](flows/export-import.md).

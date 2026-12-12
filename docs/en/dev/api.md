@@ -36,11 +36,9 @@ Each i-doit up instance is shipped with a built-in reference. Because of securit
 
     `https://<your_subdomain>.docupike.cloud/api/v2/docs.html`
 
-
 === "JSON"
 
     `https://<your_subdomain>.docupike.cloud/api/v2/docs.json`
-
 
 === "YAML"
 

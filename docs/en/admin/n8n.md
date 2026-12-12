@@ -42,10 +42,10 @@ n8n loads the package as a custom extension from the folder that the environment
     ```yaml
     services:
         n8n:
-        environment:
-            N8N_CUSTOM_EXTENSIONS: /home/node/custom/i-n8n-nodes
-        volumes:
-            - ./i-n8n-nodes:/home/node/custom/i-n8n-nodes:ro
+            environment:
+                N8N_CUSTOM_EXTENSIONS: /home/node/custom/i-n8n-nodes
+            volumes:
+                - ./i-n8n-nodes:/home/node/custom/i-n8n-nodes:ro
     ```
 
     Keep your existing entries, for example the volume for `/home/node/.n8n`, so that your workflows and credentials are kept.
@@ -256,7 +256,7 @@ Store the secret, it is shown only once, and your workflow needs it to verify th
 
 `triggerInfo` selects the event.
 The object and entry events accept an optional list of class identifiers under `class` to react only to objects of those classes.
-The entry events additionally take the `category` to watch.
+The entry events (`cmdb.entry.*`) additionally take the `category` to watch.
 
 | `type` | Fires when |
 |---|---|
@@ -264,7 +264,9 @@ The entry events additionally take the `category` to watch.
 | `cmdb.object.deleted` | an object was deleted |
 | `cmdb.entry.created` | a category entry was created, `category` names the category |
 | `cmdb.entry.updated` | a category entry was changed, `category` names the category |
+| `cmdb.entry.deleted` | a category entry was deleted, `category` names the category |
 | `system.user.created`, `system.user.updated`, `system.user.deleted` | a user account was created, changed, or deleted |
+| `system.user.login`, `system.user.login-failed` | a user logged in, or a login failed |
 | `system.tenant.created`, `system.tenant.updated`, `system.tenant.deleted` | a tenant was created, changed, or deleted |
 
 `GET /api/v2/webhook` lists the webhooks of the tenant, `PUT /api/v2/webhook/{id}` changes one, and `DELETE /api/v2/webhook/{id}` removes it.
