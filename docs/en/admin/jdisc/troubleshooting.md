@@ -9,6 +9,8 @@ This page lists the messages of the add-on, the reasons a device was not written
 
 The device list, **Discovery Info**, the estimate, and the matching preview read their data from JDisc through the bridge.
 When that fails, the page shows the problem, **What went wrong**, and **What you can do**, with the buttons **Open JDisc server settings** and **Try again**.
+If a sync or a discovery cannot start because of such a problem, an error notification says how to solve it and offers a button to the place to solve it, mostly **Open JDisc server settings**.
+This notification stays open for 30 seconds.
 
 | Shown | What it means | What to do |
 | --- | --- | --- |
@@ -53,6 +55,7 @@ When a sync failed, the **Overview** of its sync log says **What went wrong** an
 -   The bridge did not answer: start the bridge or its service.
 -   i-doit up did not answer in time: start the sync again later.
 -   The user who started the sync may not create or change objects in i-doit up: ask an i-doit up administrator for the CMDB rights, or start the sync as a user who has them, see [JDisc rights](rights.md#the-add-on-acts-as-you).
+-   The user of a schedule may not read all objects in i-doit up: ask an i-doit up administrator for that right, or let a user who has it save the schedule.
 -   An internal error of the add-on or any other error: start the sync again.
     If it fails again, send the downloaded log to the i-doit support at [help@i-doit.com](mailto:help@i-doit.com).
 

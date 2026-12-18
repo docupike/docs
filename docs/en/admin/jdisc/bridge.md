@@ -78,6 +78,7 @@ The service is named **i-doit up jdisc bridge (<first 8 characters of the bridge
 | Messages | `journalctl -u jdisc-agent-<agent ID>` | `/Library/Logs/jdisc-agent/<agent ID>.log` | Event Viewer, **Windows Logs → Application**, source "JDisc Agent" |
 
 Only the service account and administrators can read the data folder, so the JDisc password is not readable for other users of the machine.
+On Linux and macOS, the program and its folder belong to root, so the service cannot change its own program.
 
 If the window shows _The i-doit up jdisc bridge runs in this window and is not installed as a service_, the program works, but it stops as soon as the window is closed or the machine restarts.
 To make it a service, press Ctrl+C in that window and run the `install` command shown there with administrator rights.
@@ -174,6 +175,7 @@ Each area is shown only with its right, see [JDisc rights](rights.md).
 A bridge that stops responding stays in the list and is not removed automatically.
 Delete it when you do not need it anymore.
 If it connects again, it is shown as online again and does not have to be registered again.
+While the bridge list or a bridge page is open, the status is refreshed every 15 seconds.
 
 ### Bridge settings
 
@@ -212,6 +214,8 @@ With the right **Start JDisc discovery jobs**, the column **Actions** offers **R
 JDisc runs only one discovery job at a time.
 While a job runs, the other jobs offer **Queue** instead of **Run now**, and the add-on starts the queued jobs one after the other.
 **Remove from queue** takes a job out of the queue again.
+If JDisc refuses to start a queued job, the job shows **Refused** with the reason until you remove it from the queue.
+A job that is disabled in JDisc cannot be started or queued.
 **Start discovery** at the top of the bridge page opens a dialog to select and start a discovery job.
 
 JDisc runs the jobs on its own.
