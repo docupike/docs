@@ -1,25 +1,80 @@
 ---
-title: Objekte schnell erstellen und bearbeiten
-description: Mit i-doit up können Sie Objekte erstellen und bearbeiten, um die Informationen zu aktualisieren. Dies ist über die Listen Ihrer dokumentierten Inhalte möglich, ohne dass Sie jedes Objekt einzeln aufrufen müssen.
+title: Schnellbearbeitung in Listen
+description: Attributwerte vieler Objekte direkt in der Finder-Liste ändern
 lang: de
 ---
 
-# Objekte schnell erstellen und bearbeiten
+# Schnellbearbeitung in Listen
 
-Mit i-doit up können Sie Objekte erstellen und bearbeiten, um die Informationen zu aktualisieren. Dies ist über die Listen Ihrer dokumentierten Inhalte möglich, ohne dass Sie jedes Objekt einzeln aufrufen müssen.
+Sie können Attributwerte direkt in den Objektlisten des Finders und der Ansicht Locations ändern.
+Sie müssen dafür nicht jedes Objekt öffnen.
+Dieser Anwendungsfall zeigt, wie Sie einen Wert in einer einzelnen Zelle ändern und wie Sie denselben Wert für viele Objekte auf einmal setzen.
 
-## Voraussetzung
+## Voraussetzungen
 
-Wenn Sie etwas ändern möchten, muss es zunächst vorhanden sein. Sie können jedes Objekt manuell in beliebiger Anzahl erstellen. Alternativ können Sie auch Objekte verwenden, die über eine Importmethode erstellt wurden.
+- Die Objekte existieren – von Hand angelegt, über den [CSV-Import](import-data.md) oder über die API.
+- Das Attribut, das Sie ändern möchten, wird als Spalte in der Liste angezeigt.
+    Die Spalten stammen aus der Voreinstellung der Liste (**Default-Preset** über der Tabelle).
+    Wie Sie Spalten hinzufügen, steht unter [Voreinstellungen konfigurieren](../finder/preset-configuration.md).
+- Sie haben die Berechtigung **Bearbeiten** für die Kategorie des Attributs, siehe [Berechtigungen](../../admin/permissions.md).
+    Archivierte Objekte lassen sich nicht bearbeiten.
 
-Wenn Sie Inhalte in Ihrer Finder-Liste bearbeiten möchten, müssen Sie sicherstellen, dass das Attribut über die entsprechende Spalte verfügbar ist. Die angezeigten Attribute können über die Spaltenkonfiguration oben in der Liste geändert werden. Sobald alle erforderlichen Attribute verfügbar sind, können Sie mit der Bearbeitung beginnen.
+## Eine einzelne Zelle bearbeiten
 
-## Erste Schritte durch Ändern der Lebenszyklusphase
+1. Öffnen Sie **Inventar > Finder** und wählen Sie in der Seitenleiste eine Klasse, zum Beispiel **Drucker**.
+2. Zeigen Sie auf die Zelle, die Sie ändern möchten.
+    In der Zelle erscheinen ein Stiftsymbol (**Attribut bearbeiten**) und drei Punkte (**Weitere Optionen**).
+3. Doppelklicken Sie auf die Zelle oder klicken Sie auf das Stiftsymbol.
+    Die Zelle wird zum Eingabefeld.
+4. Geben Sie den neuen Wert ein oder wählen Sie ihn aus.
+5. Klicken Sie zum Speichern auf das Häkchen, zum Abbrechen auf das Kreuz (oder **Escape**).
 
-In unserem Fall möchten wir die Lebenszyklusphase einiger Client-Geräte ändern, die kürzlich geliefert wurden und an unsere Mitarbeiter ausgegeben werden sollen. Diese Geräte sind derzeit als "geliefert" dokumentiert. Sie können nun auf allen neuen Client-Geräten auf "Lebenszyklusphase" klicken und die STRG-Taste auf Ihrer Tastatur gedrückt halten. Dadurch werden alle diese Objekte für die Bearbeitung ausgewählt, wenn Sie die drei Punkte neben dem Feld verwenden und "Bearbeiten" auswählen. Nun können Sie beispielsweise "in Betrieb" auswählen und diese Änderung mit dem Häkchen bestätigen. Dadurch wird die Lebenszyklusphase für alle ausgewählten Geräte gleichzeitig geändert. Anschließend können Sie jedem Gerät über die Finder-Liste auch einen Benutzer zuweisen. Doppelklicken Sie auf das Feld neben dem gewünschten Gerät oder verwenden Sie erneut das Symbol mit den drei Punkten und wählen Sie "Bearbeiten". Dadurch können Sie den Benutzer für diesen Client auswählen und eine Zuweisung erstellen.
+[![Eine Zeile der Druckerliste mit dem Mauszeiger auf der leeren Zelle Description des Druckers Drucker EK-01. Die Zelle zeigt ein Stiftsymbol und drei Punkte.](../../img/screenshots/user/usecases/quick-edit/qe-cell-hover.png)](../../img/screenshots/user/usecases/quick-edit/qe-cell-hover.png)
 
-Mit dieser Funktion können Sie auch die Lebenszyklusphase ändern und die Benutzerzuweisung von Ihren alten Geräten entfernen, um anzuzeigen, dass diese nicht mehr verwendet werden.
+[![Die Zelle Description des Druckers Drucker EK-01 im Bearbeitungsmodus: ein Textfeld mit dem Platzhalter Type description und dem Zähler 0 / 10000, daneben ein Häkchen und ein Kreuz](../../img/screenshots/user/usecases/quick-edit/qe-inline-editor.png)](../../img/screenshots/user/usecases/quick-edit/qe-inline-editor.png)
 
-## Wie geht es weiter?
+Die Eingabe hängt vom Attribut ab: ein Textfeld, ein Zahlenfeld, eine Datumsauswahl oder eine Auswahlliste.
+Bei Attributen, die aus mehreren Feldern bestehen, zum Beispiel einer Adresse, öffnet der Stift stattdessen den Dialog **Eintrag bearbeiten** für den ganzen Kategorieeintrag.
 
-Die schnelle Bearbeitung von Inhalten über die Suchlisten ist unbegrenzt möglich. Sie können alles nach Bedarf anpassen, ohne auf Ihre Objekte im Detail zugreifen zu müssen. Wenn Sie wiederkehrende Attribute einzeln oder dasselbe Attribut für mehrere Objekte gleichzeitig ändern möchten, können Sie mit dieser Methode Ihr Ziel ganz einfach erreichen.
+## Denselben Wert für viele Objekte setzen
+
+Beispiel: Die drei Drucker des Einkaufs (Drucker EK-01 bis EK-03) erhalten in **Beschreibung** denselben Hinweis, zum Beispiel `Toner über Zentraleinkauf`.
+Dasselbe Vorgehen funktioniert bei Auswahllisten wie **Lebenszyklusphase**.
+
+1. Klicken Sie auf die Zelle **Beschreibung** des ersten Druckers.
+2. Halten Sie **Strg** (macOS: **Cmd**) gedrückt und klicken Sie auf dieselbe Zelle der anderen Drucker.
+    Alle markierten Zellen werden hervorgehoben.
+    **Escape** hebt die Markierung auf.
+3. Klicken Sie in einer der markierten Zellen auf die drei Punkte.
+    Das Menü zeigt **_n_ Attribute bearbeiten**, zum Beispiel **3 Attribute bearbeiten**.
+4. Klicken Sie auf **_n_ Attribute bearbeiten**, geben Sie den neuen Wert ein oder wählen Sie ihn aus und bestätigen Sie mit dem Häkchen.
+    i-doit up schreibt den Wert in alle markierten Zellen.
+
+[![Drei markierte Zellen in der Spalte Description der Drucker Drucker EK-01 bis EK-03 und das geöffnete Menü der dritten Zelle mit der Gruppe Editing und den Einträgen Copy, Edit 3 attributes und Edit entry](../../img/screenshots/user/usecases/quick-edit/qe-cells-selected-menu.png)](../../img/screenshots/user/usecases/quick-edit/qe-cells-selected-menu.png)
+
+## Das Zellenmenü
+
+Die drei Punkte in einer Zelle öffnen ein Menü mit der Gruppe **Bearbeiten**.
+Welche Einträge erscheinen, hängt vom Attribut und von der Kategorie ab:
+
+| Eintrag | Wirkung |
+|---|---|
+| **Kopieren** | Kopiert den Wert der Zelle. |
+| **Einfügen** / **In Auswahl einfügen** | Erscheint nach **Kopieren**. Fügt den kopierten Wert in die Zelle oder in alle markierten Zellen ein. |
+| **Attribut bearbeiten** / **_n_ Attribute bearbeiten** | Öffnet das Eingabefeld für die markierte Zelle oder die markierten Zellen. |
+| **Eintrag bearbeiten** | Öffnet den Dialog für den ganzen Kategorieeintrag dieses Objekts. |
+| **Eintrag hinzufügen** | Nur bei Multi-Value-Kategorien, zum Beispiel **Speicher** oder **Kontakte**: fügt einen neuen Eintrag hinzu. |
+| **Eintrag duplizieren** | Nur bei Multi-Value-Kategorien: öffnet eine Kopie des Eintrags als neuen Eintrag. |
+
+## Tipps und Grenzen
+
+- Bei Multi-Value-Kategorien mit mehreren Einträgen pro Objekt prüfen Sie das Ergebnis auf der Objektseite oder verwenden **Eintrag bearbeiten**.
+- Grenzen Sie die Liste zuerst mit der Suche und den Filtern des Finders auf genau die Objekte ein, die Sie ändern möchten.
+- Für Änderungen an vielen Kategorien mehrerer Objekte auf einmal verwenden Sie die Mehrfachbearbeitung (**Bearbeiten** über der Tabelle), siehe [Massenaktionen](../finder/bulk-actions.md).
+- Jede Änderung wird in der Historie des Objekts aufgezeichnet.
+
+## Weiterführende Informationen
+
+- [Finder](../finder/finder.md)
+- [Massenaktionen](../finder/bulk-actions.md)
+- [Voreinstellungen konfigurieren](../finder/preset-configuration.md)

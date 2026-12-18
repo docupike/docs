@@ -33,6 +33,7 @@ Die folgenden Kategorien sind der Klasse standardmäßig zugewiesen:
 -   Kontakte
 -   Installiertes Betriebssystem
 -   Installierte Software
+-   Zugewiesene Lizenzen
 
 ## Siehe auch
 

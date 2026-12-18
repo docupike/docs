@@ -1,160 +1,215 @@
 # IP address management
 
-A **Network** object documents an IP network, its address range, default router, DHCP scopes, and the IP addresses assigned inside it.
-The **IP addresses** category on a Network object lists every address in the network and lets you assign or unassign them.
+i-doit up documents IP networks as **Network** objects.
+A Network object holds the network definition (address, subnet mask, default router), its [DHCP scopes](dhcp-scopes.md), its subnetworks, and the table of all IP addresses inside the network.
+The **Networks** page gives you a tree of all networks of the tenant, their usage, and the tools to assign and unassign addresses.
 
-For the per-object category that records *one* address on a server or other device, see [IP networking](ip-networking.md).
+For the per-object category that records the addresses of a server, client, or other device, see [IP networking](ip-networking.md).
 
-## All networks overview
+## Open the Networks page
 
-![All networks page: a sidebar with the hierarchical All networks tree on the left and a table of every Network object on the right.](../../img/user/basics/ipam-overview.png)
+Open **Inventory > Networks** in the top bar.
+The page has two areas:
 
-Open **Inventory > Networks** at the top of the page to see a tenant-wide overview of every network and its IP usage.
+- On the left the **Overview** sidebar with the tree **All networks**, the button **Add**, and a search (*Search in all networks*).
+- On the right the content of the entry selected in the tree: for **All networks** or a section the overview of all networks, for a network its detail page.
 
-The page has two parts:
-
-### Networks table
-
-A table of every Network object with the columns:
-
-| Column | Notes |
-|---|---|
-| **Actions** | Per-row actions including opening the network detail page. |
-| **Network definition** | Name and address range of the network. Click the column header to sort. |
-| **Description** | Free-text description. |
-| **Address range** | Start to end of the network. |
-| **Usage total** | Number of addresses currently used inside the network. |
-| **Usage %** | Used addresses as a percentage of the total range. |
-
-Use **New network +** above the table to create a network or **Edit ⌄** for bulk actions on selected rows.
-The left sidebar mirrors the table as a hierarchical **All networks** tree, clicking a parent network drills down into its subnets.
-
-### IP addresses usage details
-
-Below the table, the collapsible **IP addresses usage details** section breaks the same usage numbers down by address version into two side-by-side panels:
-
-- **Usage of IPv4 addresses**
-- **Usage of IPv6 addresses**
-
-Each panel shows three rows, **Total**, **In DHCP scopes**, **Not in DHCP scopes**: with **Total**, **Used**, and **Usage %** columns.
-Use the **Hide ⌄** / **Show ⌄** toggle to collapse or expand the section.
-
-## Network detail page
-
-Click a network in the *All networks* sidebar tree (or the row arrow in the table) to open its detail page.
-
-The page header shows the network name, the class label, and the address range (for example *Network (10.10.10.0 - 10.10.10.255)*), plus a small **open-in-new** icon that links to the object's full categorized detail page.
-
-Three tabs sit below the header:
-
-- **IP addresses**: the same table described in *Open the IP addresses table* above.
-    After a Network definition is saved, the table is pre-populated with reserved entries (the network address itself, the default router, and broadcast) plus any addresses you assign.
-    Each row has a pencil **Edit** action; the **Configuration** column shows a colored indicator (for example a black bar for *Network address*) plus a status text.
-- **DHCP scopes**: DHCP-managed ranges defined for this network.
-- **Networks**: the network's subnets.
-
-### Networks tab (subnets)
-
-The **Networks** tab on a network detail page lists every Network object whose address range falls inside the parent.
-A subnet is a regular Network object, it has its own *Network definition*, IP addresses table, and donut chart.
-
-The tab shows the same columns as the all-networks table:
-
-| Column | Notes |
-|---|---|
-| **Actions** | Per-row actions including opening the subnet's detail page. |
-| **Network definition** | Name and address range of the subnet. |
-| **Address range** | Start to end of the subnet. |
-| **Usage total** | Number of addresses currently used inside the subnet. |
-| **Usage %** | Used addresses as a percentage of the subnet's range. |
-
-A **New network +** button above the table creates a child network, the parent's address range is pre-filled in the new network definition so you only need to narrow it.
-
-The same hierarchy appears in the left **All networks** sidebar tree on the all-networks overview: clicking a parent network expands its subnets; clicking a leaf opens its detail page.
-
-### Usage details (with donut chart)
-
-![Usage details panel on a Network detail page: a table with rows Total, In DHCP scopes, Not in DHCP scopes, columns IP addresses / Total / Used / Usage %, plus a donut chart on the right that visualizes the same breakdown.](../../img/user/basics/ipam-donut.png)
-
-A **Usage details** section sits below the table on the *IP addresses* tab and is the one place in IPAM that shows a graphical visualization:
-
-- A **Usage of IP addresses** table with the rows **Total**, **In DHCP scopes**, **Not in DHCP scopes** and the columns **IP addresses** / **Total** / **Used** / **Usage %**.
-- A **donut chart** on the right that visualizes the same breakdown.
-    The chart's legend matches the table rows; segments fill in as addresses get assigned, so an empty network shows the chart in a single neutral color while a populated network shows distinct slices for each row.
-- A **Hide ⌄** / **Show ⌄** toggle on the section header collapses or expands the whole panel.
+![The Networks page: on the left the Overview sidebar with Add, the search and the tree "All networks" with the network "Clients Arbeitsplätze (10.0.16.0/22)". On the right the panel "Networks" with the buttons New network and Edit and a table with the columns Actions, Network definition, Description, Address range, Usage total and Usage %, and below it the panel "IP addresses usage details" with one table each for IPv4 and IPv6.](../../img/user/basics/ipam-overview.png)
 
 ## Rights
 
-You can manage IP addresses on any Network object you have write access to.
-See [Rights and permissions](../../admin/rights-and-permissions.md).
+The Networks page has no right of its own.
+What you see and change depends on your permissions for the Network objects and their categories:
 
-## Open the IP addresses table
+- To see a network in the tree and its statistics you need read permission for the Network object.
+    A section shows its information and statistics only if you have read permission for **all** networks in it; otherwise the page shows the banner *Permission required*.
+- To create networks you need permission to create objects of the class **Network**.
+- To assign or unassign addresses, or to create DHCP scopes, you need write permission for the network.
 
-1. Open a Network object, for example by picking the **Network** collection in the *All classes* dropdown of the Finder, selecting the **Network** class in the class list, and clicking an entry.
-2. In the object's category sidebar (under **All categories**), choose **IP addresses**.
+See [Rights and permissions](../../admin/rights-and-permissions.md) and [Permissions](../../admin/permissions.md).
+
+## The tree: sections and networks
+
+The tree always starts with **All networks**.
+Below it you see sections and networks:
+
+- A **network** appears in the tree as soon as it has a [network definition](ip-networking.md#network-definition).
+    Networks inside another network appear below it as subnetworks.
+- A **section** is a folder for networks, for example per site or per purpose.
+    Every network belongs to exactly one section; the default is **All networks**.
+
+### Sections
+
+Use **Add > Section** to create a section.
+The dialog **Create new section** asks only for a **Name**.
+You assign a network to a section with the attribute **Section** of its network definition.
+
+A section that still contains networks cannot be deleted: i-doit up shows *Section cannot be deleted because it contains at least one network.*
+Move or archive the networks first.
+
+![The Add menu of the Overview sidebar with the entries Section and Network.](../../img/user/basics/ipam-add-menu.png)
+
+## All networks overview
+
+Selecting **All networks** (or a section) shows two panels.
+
+### Networks
+
+A table of all networks in the selected entry:
+
+| Column | Description |
+|---|---|
+| **Actions** | Opens the network detail page; a second icon opens it in a new tab. |
+| **Network definition** | Network address and prefix, for example `10.0.16.0/22`. |
+| **Description** | Description of the Network object. |
+| **Address range** | First and last address of the network. |
+| **Usage total** | Used addresses and size of the network, for example `3/1K`. |
+| **Usage %** | Used addresses as a percentage. |
+
+Above the table:
+
+- **New network +** opens the dialog **Create new network**, see [Create a network](#create-a-network).
+- **Edit ⌄** acts on the selected rows: **Edit**, **Change class**, and under *Change state* **Restore**, **Archive**, and **Delete**.
+    The number in brackets shows how many selected rows the action applies to.
+
+![The Edit menu of the Networks table with one network selected: under "Edit" the entries Edit (1) and Change class (1), under "Change state" Restore (0), Archive (1) and Delete (1).](../../img/user/basics/ipam-edit-menu.png)
+
+When you archive a network, i-doit up explains the consequences before you confirm:
+
+- the network is no longer visible in the network view,
+- its subnets become subnets of the parent network or of **All networks**,
+- its address range is free to use.
+
+When you restore it, the subnets are determined again and the range is reserved again.
+If the range is used by another network in the meantime, the network cannot be restored (*Cannot restore network*, with **Show conflicts**).
+
+### IP addresses usage details
+
+Below the table, the panel **IP addresses usage details** shows the usage of all networks of the selection in two tables, **Usage of IPv4 addresses** and **Usage of IPv6 addresses**.
+Each table has the rows **Total**, **In DHCP scopes**, and **Not in DHCP scopes** and the columns **IP addresses**, **Total**, **Used**, and **Usage %**.
+Use **Hide** and **Show** to collapse and expand the panel.
+
+## Create a network
+
+1. Click **Add > Network** in the sidebar, or **New network +** above a networks table.
+2. In the dialog **Create new network**, fill in:
+    - **Name**: the object name, for example `Clients 10.0.20.0/24`.
+    - **Class**: preset to **Network**.
+    - **Section**: preset to **All networks**.
+    - **Version**: **IPv4** or **IPv6**.
+    - **Network address** and **Subnetmask**.
+    - Optionally the **Default router** and, under **1 more attribute**, the **Supernet**.
+3. Click **Save**.
+
+The notification *Network created* offers **Show** to open the new network.
+i-doit up places the network in the tree by its address range: if it is inside another network of the section, it becomes its subnetwork, and the attribute **Supernet** is set automatically.
+When you start from a networks table, **Section** and **Version** are preset from where you started.
+On a page with the button **New network +**, the key `n` opens the same dialog.
+
+![The dialog "Create new network" with the fields Name, Class (preset to Network), Section (preset to All networks), Version (IPv4), Network address, Subnetmask and Default router, the collapsed area "1 more attribute" and the buttons Save and Cancel.](../../img/user/basics/ipam-create-network.png)
+
+## Network detail page
+
+Click a network in the tree, or the arrow in the **Actions** column, to open its detail page.
+The header shows the object name, the class, and the address range, for example *Network (10.10.10.0 - 10.10.10.255)*.
+The range runs from the network address to the last address of the network, as given by the network address and the subnet mask.
+The icon next to the name opens the object's [details page](object-details.md) with all categories.
+
+The detail page has three tabs:
+
+- **IP addresses**: the address table of the network, see below.
+- **DHCP scopes**: the [DHCP scopes](dhcp-scopes.md) of the network.
+- **Networks**: the subnetworks (panel **Subnetworks**) with the same columns as the overview and the buttons **New network +** and **Edit ⌄**.
+
+Below each tab, the panel **Usage details** shows the table **Usage of IP addresses** (rows **Total**, **In DHCP scopes**, **Not in DHCP scopes**) next to a donut chart of the same values.
+Use **Hide** and **Show** to collapse and expand the panel.
+
+![The panel "Usage details" of a network: the table "Usage of IP addresses" with the rows Total, In DHCP scopes and Not in DHCP scopes, each with total, used, and usage in percent, and next to it a donut chart of the same values with the legend "Not in DHCP scopes".](../../img/user/basics/ipam-donut.png)
+
+![The detail page of the network "Clients Arbeitsplätze (10.0.16.0/22)" with the tab IP addresses: the buttons Add and Unassign, the filter "All IP addresses" and "Expand ranges", a table with the default router 10.0.16.1 (router icon), the addresses 10.0.16.10 and 10.0.16.11 assigned statically to PC-GF-001 and NB-MOBIL-001, and grouped free ranges; below it the panel "Usage details" with table and donut chart.](../../img/user/basics/ipam-network-detail.png)
 
 ## Network definition is a prerequisite
 
-Before any IP addresses can exist on a Network object, the network itself must be described.
-If the **Network definition** category is empty, the IP addresses table shows the prompt:
+The IP addresses of a network can only be managed after its network definition has been saved.
+As long as the **Network definition** category is empty, the tabs show *Missing network definition* with the text *Please enter network definition first to be able to create IP addresses.* and a button **Add** that opens the network definition.
+The attributes of the network definition are listed in [IP networking](ip-networking.md#network-definition).
 
-> *Missing network definition, Please enter network definition first to be able to create IP addresses.*
+## The IP addresses table
 
-The **Add +** and **Unassign** buttons stay disabled until a network definition is saved.
-Click **Add** in the prompt (or open the **Network definition** category in the sidebar) to fill in:
+The same table appears in the tab **IP addresses** of the detail page and in the category **IP addresses** of the Network object.
 
-- **Section**: the address class or zone the network belongs to.
-- **Version**: IPv4 or IPv6.
-- **Network address**: the base address of the network.
-- **Subnetmask**: the CIDR of the network.
-- **Default router**: the IP reserved as the default gateway.
-
-After the definition is saved, the IP addresses table activates.
-
-## What the table shows
-
-Once Network definition is in place the table has the following columns:
-
-| Column | Notes |
+| Column | Description |
 |---|---|
-| (checkbox) | Selects rows for the **Unassign** action. |
-| **Actions** | Per-row actions. |
-| **IP address** | The address. Click the column header to sort. |
-| **Configuration** | How the address is configured (for example *Static*). |
-| **Objects** | The object or objects the address is assigned to. |
+| (check box) | Selects rows for **Unassign**. |
+| **Actions** | The pencil opens the dialog **Edit IP assignment**. |
+| **IP address** | The address, or a range of free addresses such as `10.0.16.12 - 10.0.19.254` with the number of addresses (`1011 IPs`). The default router is marked with a router icon. |
+| **Configuration** | A colored bar and the status, for example **Statically assigned**, a DHCP entry type, or **Not configured** for free addresses. |
+| **Objects** | The object the address is assigned to, with a link to it. |
 
-The table is paginated at the bottom, with a page-size selector to switch how many entries are shown.
+Controls above the table:
 
-Two filter controls live above the right edge of the table:
+- **Add +** opens the dialog **Add IP address**.
+- **Unassign** removes the assignment of the selected addresses. It is disabled until you select an assigned address.
+- **All IP addresses ⌄** filters the table: **All IP addresses**, **Assigned IP addresses**, **Unassigned IP addresses**.
+- **Expand ranges** shows every free address as its own row; **Group ranges** groups consecutive free addresses into one row again.
 
-- **All IP addresses ⌄**: filter the table view (for example to show only assigned, unassigned, or grouped empty ranges).
-- **Expand ranges ↕**: toggle whether unassigned ranges are shown as one row per range or expanded into individual addresses.
+The table is sorted numerically by IP address, for example 10.0.16.2 before 10.0.16.10.
+It covers the whole network, up to the last usable address.
+The number of results is shown below the table, with paging and a selector for the page size.
 
-## Assign an IP address
+### Assign an address
 
-1. Hover the row of an unassigned address (or an unassigned range).
-2. Click **Edit** in the row's **Actions** cell.
-3. In the **Edit IP address** modal, fill in the **Object** the address belongs to and the **Configuration** (for example *Static assigned*).
+1. In the row of a free address, click the pencil in the **Actions** column.
+2. In the dialog **Edit IP assignment**, select the **Object**.
+    The button next to the field opens an object browser.
+    **IP address** is prefilled with the address of the row.
+3. Click **Save**.
+
+The notification *IP address … assigned successfully* confirms the assignment.
+The address now appears in the [IP networking](ip-networking.md) category of the object.
+
+### Add an address for an object
+
+1. Click **Add +** above the table.
+2. In the dialog **Add IP address**, select the **Object**.
+3. Type the **IP address**, or check **Select next free IP address**.
 4. Click **Save**.
 
-## Unassign one or more addresses
+![The dialog "Add IP address" with the required fields Object (with a button for the object browser) and IP address, the check box "Select next free IP address" and the buttons Save and Cancel.](../../img/user/basics/ipam-add-ip.png)
 
-1. Select the addresses to unassign using their checkboxes.
-2. Click **Unassign** above the table.
-3. Confirm in the dialog.
+### Unassign addresses
 
-The button is disabled until at least one row is selected.
-Already unassigned rows in your selection are ignored.
+1. Select the addresses with their check boxes.
+2. Click **Unassign**.
+3. Confirm the dialog **Unassign IP address** with **Confirm**.
+    The dialog explains that the linked object is removed and the address becomes unassigned.
 
-## Related categories on a Network object
+For archived networks, **Unassign** is disabled (*Restore this object to be able to make changes.*).
 
-In addition to **IP addresses** and **Network definition**, a Network object exposes:
+## Categories of a Network object
 
-- **DHCP scopes**: DHCP-managed address ranges.
-- **Subnets**: child networks contained within this network.
+On the object's details page, a Network object has these categories:
+
+| Category | Content |
+|---|---|
+| **General** | Name, description and the other general attributes. |
+| **Network definition** | Section, version, network address, subnet mask, default router, supernet. See [IP networking](ip-networking.md#network-definition). |
+| **IP addresses** | The address table described above. |
+| **DHCP scopes** | See [DHCP scopes](dhcp-scopes.md). |
+| **Subnetworks** | The networks inside this network, with **New network** and **Edit**. |
+
+## Limits and pitfalls
+
+- A network appears in the tree only with a saved network definition.
+    Objects of other classes, for example a class *Supernetwork* you created yourself, do not appear on the Networks page even if their name looks like a network.
+- An address can only be assigned once per network.
+- The statistics count used addresses against the size of the network; network and broadcast address are not counted as usable.
+    The overview, the panel **Usage details**, and the column **Usage total** show the same figures for a network.
 
 ## Further readings
 
-- [IP networking](ip-networking.md), the per-object category that stores an individual address on a server or other device.
+- [IP networking](ip-networking.md), the per-object category and the network definition
+- [DHCP scopes](dhcp-scopes.md)
+- [Object details page](object-details.md)
 - [Objects](objects.md)
 - [Categories and attributes](categories-and-attributes.md)

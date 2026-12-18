@@ -49,7 +49,7 @@ A [CVE](https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures) is v
 ## Contact us
 
 You can contact the security team in **English** and **German** directly via e-mail:
-[`security@docupike.com`](mailto:security@docupike.com)
+[`security@i-doit.com`](mailto:security@i-doit.com)
 
 We highly recommend to sign and encrypt your e-mail with GPG/OpenPGP.
 Our public key is available on [`keys.openpgp.org`](https://keys.openpgp.org/) and can be downloaded from [`docupike.com/security_key.asc`](https://docupike.com/security_key.asc).

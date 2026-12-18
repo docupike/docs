@@ -20,9 +20,11 @@ Diese Seite listet sie auf, zeigt, welches Recht welche Seite öffnet, und erkl�
 **JDisc-Einstellungen verwalten** ist das Basisrecht.
 Benutzer ohne dieses Recht sehen keine Bridges, keine JDisc-Geräte und keine Sync-Protokolle, auch nicht über die API des Add-ons.
 
-Um die Rechte zu vergeben, öffnen Sie **Einstellungen → Benutzerverwaltung → Rechte** und wählen _Add-on-Rechte → JDisc Add-on_, siehe [Rechte und Berechtigungen](../rights-and-permissions.md).
+Um die Rechte zu vergeben, öffnen Sie **Einstellungen → Benutzerverwaltung → Rechte** und wählen _Add-on rights → JDisc Add-on_, siehe [Rechte und Berechtigungen](../rights-and-permissions.md).
 Wenn das Add-on zum ersten Mal eingerichtet wird, erhält die Admin-Rolle alle Rechte des Add-ons.
 Spätere Updates des Add-ons lassen die Rechte so, wie Sie sie gesetzt haben.
+
+![Die Rechte von "JDisc Add-on" unter Einstellungen, Benutzerverwaltung, Rechte mit der Schaltfläche "Neues Recht", den Filtern "Benutzer / Rolle / Gruppe" und "Recht" und einer Zeile, die dem Benutzer "admin" "Alle Rechte" gibt.](../../img/admin/jdisc/jdisc-rights.png)
 
 ## Welches Recht welche Seite öffnet
 

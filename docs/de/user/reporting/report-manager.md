@@ -1,55 +1,92 @@
-# Berichtsmanager
+# Report Manager
 
-Der **Berichtsmanager** ist die zentrale Anlaufstelle zum Speichern, Durchsuchen und Ausführen von Objektberichten.
-Ein Bericht ist eine gespeicherte Kombination aus einem Filter (welche Objekte sollen einbezogen werden) und einem Spaltensatz (welche Informationen sollen angezeigt werden), sodass dieselbe Abfrage jederzeit erneut gestellt werden kann, ohne den Filter neu erstellen zu müssen.
+Der **Berichtsmanager** ist der Ort, an dem Sie Objektberichte speichern, durchsuchen und ausführen.
+Ein Bericht speichert, welche Objekte enthalten sind (Filter) und was über sie angezeigt wird (Spalten), sodass Sie dieselbe Frage jederzeit erneut stellen können.
+Wie Filter, Operatoren und Spalten funktionieren, beschreibt die [Übersicht über Berichte](../reporting.md).
 
-Öffnen Sie ihn über **Berichte > Berichtsmanager** in der oberen Navigationsleiste.
+Öffnen Sie ihn in der oberen Navigation über **Berichte > Berichtsmanager**, oder rufen Sie `/report` auf.
+Wenn Sie die Seite zum ersten Mal öffnen, erklärt eine kurze Tour das Konzept in zwei Schritten (_Bericht erstellen_, _Bericht ausführen_).
 
-## Was Sie beantworten können
+## Rechte
 
-Ein Bericht beantwortet in der Regel Fragen wie *Welche IT-Ressourcen wurden im letzten Quartal angeschafft?* oder *Wie viele Laptops befinden sich derzeit in Reparatur?*
-Wenn Sie die Seite zum ersten Mal öffnen, führt Sie eine Kurzanleitung in zwei Schritten durch das Konzept.
+Sie benötigen das Recht **Berichte verwalten** in den Rechten **Berichte** von i-doit up, siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
+Der Report Manager, die Seiten zum Erstellen und Bearbeiten von Berichten und die Berichts-API prüfen alle dieses Recht.
 
-## Layout
+Die Zahl der Berichte kann begrenzt sein.
+Ist die Grenze erreicht, ist **Hinzufügen** deaktiviert und sein Tooltip zeigt die Grenze.
 
-Die Seite besteht aus einer einzigen Tabelle innerhalb einer Karte mit dem Titel **Berichte** und folgenden Spalten:
+## Die Liste der Berichte
 
-| Spalte | Anmerkungen |
+![Der Report Manager mit der Karte „Reports“, den Buttons „Add“ und „Delete“ (deaktiviert) und einer leeren Tabelle mit den Spalten Actions, Title, Description, Created by, Creation date, Last modified by und Last modified date.](../../img/user/reporting/report-manager.png)
+
+Die Karte **Berichte** enthält eine Tabelle mit diesen Spalten:
+
+| Spalte | Inhalt |
 |---|---|
-| (Kontrollkästchen) | Wählt Zeilen für die Massenaktion **Löschen** aus. |
-| **Aktionen** | Zeilenbezogene Aktionen, einschließlich des Öffnens des Berichts. |
-| **Titel** | Name des Berichts. Zum Sortieren auf die Spaltenüberschrift klicken. |
-| **Zuletzt geändert von** | Benutzer, der den Bericht zuletzt geändert hat. |
-| **Datum der letzten Änderung** | Zeitstempel der letzten Änderung. |
+| (Kontrollkästchen) | Wählt Berichte für **Löschen** aus. Das Kontrollkästchen in der Kopfzeile wählt alle aus. |
+| **Aktionen** | **Öffnen**, **Bearbeiten** und **Teilen** für den Bericht |
+| **Titel** | Name des Berichts. Klicken Sie auf die Spaltenüberschrift, um zu sortieren. |
+| **Beschreibung** | Beschreibung des Berichts |
+| **Erstellt von**, **Erstellungsdatum** | Wer den Bericht wann erstellt hat |
+| **Zuletzt geändert von**, **Letztes Änderungsdatum** | Wer den Bericht zuletzt wann geändert hat |
 
-Über dem Tisch:
-
-- **Hinzufügen +** öffnet den Berichtsgenerator.
-- **Löschen** entfernt die über die Kontrollkästchen ausgewählten Zeilen.
+Über der Tabelle stehen **Hinzufügen** und **Löschen**; die Fußzeile zeigt die Anzahl der Berichte, zum Beispiel _0 Berichte_, oder die Auswahl, und die Seitennavigation.
 
 ## Bericht erstellen
 
-1. Klicken Sie auf **Hinzufügen +**.
-2. Wählen Sie die Attribute aus, nach denen Sie **filtern** möchten.
-    Sie können jedes Attribut aus jeder Kategorie als Filter verwenden; ein Objekt wird für den Bericht berücksichtigt, wenn es allen von Ihnen festgelegten Filtern entspricht.
-3. Wählen Sie die Attribute aus, die Sie **als Spalten anzeigen** möchten.
-    Dies funktioniert genauso wie bei [Voreingestellte Konfiguration](../finder/preset-configuration.md).
-4. Geben Sie dem Bericht einen Namen und speichern Sie ihn.
+1. Klicken Sie auf **Hinzufügen**.
+    Die Seite **Bericht erstellen** öffnet sich.
+2. Geben Sie einen **Titel** ein (Pflichtfeld, Platzhalter _Berichtsnamen eingeben_) und optional eine **Beschreibung**.
+3. Fügen Sie unter **Welche Objekte sollen in Ihren Bericht aufgenommen werden?** Filter mit **Filter hinzufügen** oder **Schnellfilter** hinzu.
+    Ohne Filter enthält der Bericht alle Objekte.
+4. Fügen Sie unter **Welche Attribute sollen in Ihrem Bericht angezeigt werden?** die Spalten mit **Attribut hinzufügen** hinzu.
+    Mindestens ein Attribut ist erforderlich.
+5. Prüfen Sie das Ergebnis unter **Vorschau**.
+6. Klicken Sie auf **Speichern**.
 
-Der neue Bericht wird in der Liste angezeigt und kann geöffnet, bearbeitet oder dupliziert werden.
+i-doit up bestätigt mit _Bericht erfolgreich erstellt_ und bietet **Anzeigen** an, um den Bericht zu öffnen.
+**Abbrechen** oder der Pfeil zurück verlässt die Seite, ohne zu speichern.
+Fehlen Pflichtfelder, zeigt i-doit up _Speichern fehlgeschlagen. Bericht konnte nicht gespeichert werden. Bitte überprüfen Sie die markierten Felder._
 
-## Einen Bericht erstellen
+Details zu Filtern, Operatoren und Spalten: [Übersicht über Berichte](../reporting.md).
 
-Klicken Sie auf den Titel des Berichts (oder auf die Schaltfläche „Öffnen“ in der Zeile), um ihn auszuführen.
-Der Bericht zeigt die entsprechenden Objekte in einer Tabelle an, die Sie filtern, sortieren, exportieren und als Grundlage für weitere Suchvorgänge verwenden können.
+## Bericht ausführen
 
-## Einen Bericht löschen
+Klicken Sie auf den Titel eines Berichts oder in der Spalte **Aktionen** auf **Öffnen**.
+Die Seite des Berichts zeigt:
 
-Markieren Sie die Zeilen, die Sie entfernen möchten, und klicken Sie oberhalb der Tabelle auf **Löschen**.
-Bestätigen Sie die Abfrage, um den gespeicherten Bericht zu löschen.
-Durch das Löschen eines Berichts werden die darin enthaltenen Objekte nicht gelöscht.
+- eine Werkzeugleiste mit dem Pfeil zurück, dem Titel, einem Papierkorb-Symbol, **Bearbeiten** und **Teilen**,
+- links die **Details** des Berichts (Titel, Beschreibung, Ersteller, Datumsangaben),
+- rechts die Tabelle **Ergebnisse** mit einer Zeile je Objekt und einer Spalte je ausgewähltem Attribut.
 
-## Siehe auch
+Der Bericht wird beim Öffnen ausgewertet und zeigt deshalb immer die aktuellen Daten.
 
-- [Voreinstellung](../finder/preset-configuration.md)
+## Teilen und exportieren
+
+**Teilen** (im Bericht oder in der Spalte **Aktionen**) bietet:
+
+| Eintrag | Wirkung |
+|---|---|
+| **Link kopieren** | Kopiert die Adresse des Berichts in die Zwischenablage (_Link in die Zwischenablage kopiert_). Benutzer mit dem Recht **Berichte verwalten** können ihn öffnen. |
+| **Als CSV exportieren** | Erstellt eine CSV-Datei des Ergebnisses. i-doit up zeigt _CSV wird für den Download vorbereitet_ und danach _Datei steht zum Download bereit_ mit dem Button **Herunterladen**. |
+
+## Bericht bearbeiten
+
+Klicken Sie im Bericht oder in der Spalte **Aktionen** auf **Bearbeiten**.
+Die Seite **Bericht bearbeiten** hat dieselben Abschnitte wie **Bericht erstellen**.
+Klicken Sie auf **Speichern**; i-doit up bestätigt mit _Bericht erfolgreich aktualisiert_.
+
+## Berichte löschen
+
+1. Aktivieren Sie die Berichte in der Liste, oder öffnen Sie einen Bericht.
+2. Klicken Sie über der Tabelle auf **Löschen**, oder im Bericht auf das Papierkorb-Symbol.
+3. Bestätigen Sie den Dialog **Bericht löschen** (_Möchten Sie {title} wirklich löschen?_, oder bei mehreren _Möchten Sie n Berichte wirklich löschen?_).
+
+Das Löschen eines Berichts löscht keine Objekte.
+
+## Weiterführende Informationen
+
+- [Übersicht über Berichte](../reporting.md)
+- [Suche, Filter und Berichte](../finder/search-filters-and-reports.md)
 - [Suche speichern](../finder/saved-views.md)
+- [Anwendungsbeispiel: Berichte](../usecases/reports.md)

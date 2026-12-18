@@ -19,7 +19,6 @@ a general idea of the API and its functionalities especially if you plan to impl
 For this purpose you can refer to the API documentation on your own instance which is accessible under `https://example.docupike.cloud/api/v2/docs.html`.
 It is strongly advised to read the "General Section" which will give you an overall understanding of the API and its capabilities.
 
-
 ## PHP API Client
 
 You might have noticed that our [Link Checker add-on](https://bitbucket.org/synetics/addon-link-health-checker/src/main/README.md)

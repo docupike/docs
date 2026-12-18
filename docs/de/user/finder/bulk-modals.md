@@ -1,68 +1,72 @@
 # Massenaktion-Dialoge
 
-Wenn Sie über das Dropdown-Menü **Bearbeiten ⌄** oberhalb der Finder-Tabelle eine Massenaktion auslösen (siehe [Massenaktionen](bulk-actions.md)), öffnen sich bei den Menüpunkten, die Daten ändern, ein Folge-Modalfenster, in dem Sie die Änderung bestätigen oder anpassen können.
-Auf dieser Seite werden die einzelnen Modalfenster beschrieben.
+Die Aktionen im Menü **Bearbeiten** über der Finder-Tabelle (siehe [Massenaktionen](bulk-actions.md)) öffnen eine Seite oder einen Dialog, in dem Sie die Änderung vornehmen oder bestätigen.
+Diese Seite beschreibt sie.
 
-## Modales Fenster für die Bearbeitung mehrerer Elemente, *Bearbeiten (n)*
+## Seite zur Mehrfachbearbeitung, Edit (n)
 
-Ausgelöst durch **Bearbeiten (n)** im Dropdown-Menü.
+**Bearbeiten** oder **Bearbeiten (n)** öffnet die ausgewählten Objekte auf einer eigenen Seite.
 
-Das Modalfenster listet die Attribute auf, die bei **jedem** ausgewählten Objekt vorhanden sind; klassenspezifische Attribute werden automatisch herausgefiltert.
-Für jedes Attribut wählen Sie eine von drei Aktionen aus:
+![Die Seite zur Mehrfachbearbeitung „Edit General of Abteilung Einkauf, Abteilung ...“ mit den Buttons „Save“ und „Save and close“. Links die Liste „Objects“ mit „Select all“ und drei aktivierten Personengruppen. In der Mitte die Liste „Categories“ mit „Contacts (linked objects)“, „General“ (ausgewählt) und „Person group members“. Rechts die Kategorie „General“ als Tabelle mit einer Zeile je Objekt und den Spalten Name, System ID, Lifecycle stage, Purpose und Tags.](../../img/user/finder/multi-edit-page.png)
 
-- **Unverändert lassen**: Standard; das Attribut behält seinen aktuellen Wert pro Objekt bei.
-- **Wert festlegen**: Geben Sie einmalig einen neuen Wert ein; dieser wird auf alle ausgewählten Objekte angewendet.
-- **Wert löschen**: Löscht das Attribut bei allen ausgewählten Objekten.
+| Bereich | Inhalt |
+|---|---|
+| **Kopfzeile** | Pfeil zurück, Titel _Edit {category} of {objects}_, **Speichern**, **Speichern und schließen** |
+| **Objekte** | Die ausgewählten Objekte mit Kontrollkästchen und **Alle auswählen**. Deaktivieren Sie Objekte, um sie aus der Tabelle herauszunehmen. |
+| **Kategorien** | Die Kategorien der Klasse. Klicken Sie auf eine Kategorie, um sie zu bearbeiten. |
+| **Tabelle** | Eine Zeile je Objekt, eine Spalte je Attribut der Kategorie. Bearbeiten Sie die Werte direkt in den Zellen. |
 
-Ein Übersichtsbanner oben zeigt die Anzahl der betroffenen Objekte an.
-Klicken Sie auf **Speichern**, um die Änderungen zu übernehmen; klicken Sie auf **Abbrechen**, um den Vorgang ohne Änderungen zu beenden.
+1. Wählen Sie die Objekte im Finder aus und klicken Sie auf **Bearbeiten** oder **Bearbeiten (n)**.
+2. Klicken Sie in der Liste **Kategorien** auf die Kategorie.
+3. Ändern Sie die Werte in den Zeilen der Objekte.
+4. Klicken Sie auf **Speichern**, oder auf **Speichern und schließen**, um zum Finder zurückzukehren.
 
-## Duplikat
+i-doit up bestätigt mit _Änderungen gespeichert_.
+Sind Werte ungültig, zeigt die Seite _Es gibt Validierungsfehler_ und markiert die Kategorien und Felder; korrigieren Sie sie und speichern Sie erneut.
+Verlassen Sie die Seite mit ungespeicherten Änderungen, fragt i-doit up: _Alle nicht gespeicherten Änderungen gehen verloren. Möchten Sie diese Seite wirklich verlassen?_
 
-Ausgelöst durch **Duplikat** im Dropdown-Menü.
+Grenzen:
 
-Das Dialogfeld fragt nach einem **Namenszusatz**, der an jede Kopie angehängt wird.
-Der Standardzusatz lautet *(Kopie)*; bei mehreren Kopien wird automatisch ein numerischer Zähler (`(copy 1)`, `(copy 2)`, …) angehängt.
+- Alle Objekte müssen zur selben Klasse gehören, sonst zeigt i-doit up _Objekte unterschiedlicher Klassen können nicht bearbeitet werden_.
+- Archivierte Objekte und Objekte, die Sie nicht bearbeiten dürfen, werden aus der Liste entfernt (_Ein oder mehrere Objekte können nicht bearbeitet werden_).
+- Neue Einträge in Kategorien mit mehreren Werten lassen sich nur hinzufügen, wenn ein einzelnes Objekt ausgewählt ist (_Wählen Sie ein einzelnes Objekt aus, um einen neuen Eintrag zu erstellen_).
 
-Jedes Exemplar enthält:
+## Duplicate
 
-- alle Attributwerte aus dem Original;
-- eine neue **Objekt-ID**;
-- den Lebenszyklusstatus *Aktiv* (die Kopie wird bei der Erstellung niemals archiviert oder gelöscht).
+**Duplizieren** funktioniert immer nur für ein Objekt.
+Die Aktion steht nur zur Verfügung, wenn genau ein Objekt ausgewählt ist.
 
-Verweise von anderen Objekten werden nicht kopiert; das Duplikat ist ein eigenständiges Objekt.
+![Der Dialog „Duplicate Abteilung Finanzen“ mit dem Feld „Name“ (Pflichtfeld, vorbelegt mit „Abteilung Finanzen“), dem aktivierten Kontrollkästchen „Duplicate all Object Categories“, dem Schalter „Show Categories“ und den Buttons „Save“ und „Cancel“.](../../img/user/finder/duplicate-object.png)
 
-## Klasse wechseln, *Klasse wechseln (n)*
+| Feld | Bedeutung |
+|---|---|
+| **Name** | Name der Kopie, vorbelegt mit dem Namen des Originals. Pflichtfeld. |
+| **Alle Objektkategorien duplizieren** | Kopiert die Daten aller Kategorien des Originals. **Kategorien anzeigen** listet die Kategorien auf. |
 
-Ausgelöst durch **Klasse ändern (n)** im Dropdown-Menü.
+Manche Kategorien lassen sich aus technischen Gründen nicht kopieren; der Dialog zeigt dann _Einige Kategorien können aufgrund technischer Abhängigkeiten nicht dupliziert werden._
+**Speichern** legt die Kopie an; i-doit up bestätigt mit _Ein Objekt wurde dupliziert._ und _Ein neues Objekt "{name}" wurde erfolgreich erstellt._
+**Abbrechen** schließt den Dialog.
 
-Das Modalfenster fragt in einem einzigen Kombinationsfeld nach der **Zielklasse**.
-Eine Warnung weist darauf hin, dass:
+## Klasse ändern, Change class (n)
 
-- Kategorien, die in der Quellklasse, aber nicht in der Zielklasse vorhanden sind, verlieren ihre Daten.
-- Kategorien, die in der Zielklasse, aber nicht in der Quellklasse vorhanden sind, sind zunächst leer.
-- Objekt-IDs und der Verlauf bleiben erhalten.
+**Klasse ändern (n)** verschiebt die ausgewählten Objekte in eine andere Klasse.
 
-Klicken Sie auf **Ja, Klasse ändern**, um die Änderung zu übernehmen.
+![Der Dialog „Change class“ mit dem Pflichtfeld „Class“ (Platzhalter „Select an object class“) und den Buttons „Save“ und „Cancel“.](../../img/user/finder/change-class.png)
 
-## Löschbestätigung, *Löschen (n)*
+1. Wählen Sie unter **Klasse** die Zielklasse aus.
+2. Hat die Zielklasse nicht alle Kategorien der aktuellen Klasse, zeigt der Dialog den Hinweis _Einige Kategorien fehlen in der ausgewählten Klasse_.
+    **Fehlende Kategorien anzeigen** listet sie auf.
+    Ihr Inhalt geht nicht verloren: Er bleibt ausgeblendet, bis die Kategorien der Zielklasse zugeordnet werden.
+3. Klicken Sie auf **Speichern**.
 
-Ausgelöst durch **Löschen (n)** im Dropdown-Menü.
-Eine vollständige Beschreibung finden Sie unter [Massenaktionen](bulk-actions.md).
-Im Dialogfeld steht *Sie sind dabei, den Status in löschen zu ändern. Möchten Sie N Objekte wirklich löschen?* und die Bestätigung erfolgt mit **Ja, löschen**.
+i-doit up zeigt den Fortschritt (_Klasse wird geändert (n/m)_) und danach _Die Klasse für n Objekte wurde in {class} geändert_.
+Objekte, die Sie nicht ändern dürfen, werden ausgelassen (_Eingeschränkte Berechtigung_); archivierte Objekte lassen sich nicht ändern.
 
-## Feedback zu Toast
+## Archivieren, löschen, wiederherstellen
 
-Bei jeder erfolgreichen Massenaktion erscheint unten links eine Meldung:
+Die Statusänderungen fragen in einem Dialog nach einer Bestätigung, zum Beispiel _Objekt archivieren?_, siehe [Massenaktionen](bulk-actions.md#statusanderung-bestatigen).
 
-- *N Objekte wurden bearbeitet.*
-- *N Objekte wurden dupliziert.*
-- *N Objekte wurden in die Klasse X verschoben.*
-- *N Objekte wurden gelöscht.*
-
-Den Toast-Katalog finden Sie unter [Benachrichtigungen](../basics/notifications.md).
-
-## Siehe auch
+## Weiterführende Informationen
 
 - [Massenaktionen](bulk-actions.md)
 - [Benachrichtigungen](../basics/notifications.md)

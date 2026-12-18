@@ -24,18 +24,17 @@ Wie Sie das Add-on selbst betreiben und registrieren, beschreibt [Flows selbst b
 Nachdem das Add-on registriert ist:
 
 - erscheint **Flows** in der Navigation unter **Add-ons**,
-- erscheint **Flow users** in den Einstellungen in der Gruppe **Flows**,
+- erscheint **Flow-Benutzer** in den Einstellungen in der Gruppe **Flows**,
 - erscheinen die Rechte **Manage Flows** und **Select Flow Operator** in den Add-on-Rechten,
 - erscheint das Widget **Flows** an Objekten für Flows mit Button-Auslöser.
 
-Die Namen der Menüeinträge und Rechte sind englisch, auch in der deutschen Oberfläche.
-Das Add-on selbst folgt der Sprache von i-doit up.
+Das Add-on folgt der Sprache von i-doit up.
 
 ## Bevor Benutzer loslegen
 
 1. Vergeben Sie das Recht **Manage Flows** an die Benutzer, die Flows erstellen.
     Die Admin-Rolle erhält **Manage Flows** und **Select Flow Operator** bei der Installation von Flows automatisch.
-    Anderen Rollen vergeben Sie die Rechte unter **Einstellungen → Benutzerverwaltung → Rechte**, *Add-on rights → Flows*.
+    Anderen Rollen vergeben Sie die Rechte unter **Einstellungen → Benutzerverwaltung → Rechte**, *Add-on-Rechte → Flows*.
 2. Geben Sie dem Standard-Flow-Benutzer den Zugriff, den er braucht.
     Wenn ein Administrator mit dem Recht **Select Flow Operator** Flows zum ersten Mal öffnet, bietet ein Dialog das an.
 3. Fügen Sie optional weitere Flow-Benutzer hinzu und vergeben Sie **Select Flow Operator**.

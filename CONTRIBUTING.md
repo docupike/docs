@@ -259,7 +259,7 @@ If you are new to open source software read this guide:
 [admonition]: https://python-markdown.github.io/extensions/admonition/
 [codehilite]: https://python-markdown.github.io/extensions/code_hilite/
 [commonmark]: https://commonmark.org/
-[docs]: https://docs.docupike.com/
+[docs]: https://docs.up.i-doit.com/
 [git]: https://git-scm.com/
 [gitbook]: https://git-scm.com/book/en/v2
 [github]: https://github.com/

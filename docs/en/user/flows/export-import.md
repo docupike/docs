@@ -8,7 +8,7 @@ This page describes both steps.
 1. In the overview, select the flows with the check boxes.
 2. Click **Export**.
 
-i-doit up downloads the selected flows as a JSON file.
+i-doit up downloads the selected flows as the JSON file `flows.json`.
 
 ## Import flows
 

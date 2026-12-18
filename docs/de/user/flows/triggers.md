@@ -37,7 +37,7 @@ Ein Benutzer klickt auf den Button, um den Flow für dieses Objekt auszuführen.
         Wählen Sie sie unter **Objekte** oder mit **Objekte durchsuchen** aus.
 - **in**: **Beliebige vorhandene Kategorie** zeigt den Button überall, **Nur ausgewählte Kategorien** beschränkt ihn auf die ausgewählten Kategorien.
 - **Bestätigung anzeigen, wenn der Button geklickt wird**: optional.
-    Ist die Option eingeschaltet, erscheint vor der Ausführung ein Dialog mit **OK** und **Abbrechen**.
+    Ist die Option eingeschaltet, erscheint vor der Ausführung der Dialog **Bestätigen** mit **OK** und **Abbrechen**.
     Unter **Bestätigungstext (optional)** können Sie einen eigenen Text eingeben.
     Ohne eigenen Text zeigt der Dialog "Möchten Sie diesen Flow wirklich ausführen?".
 
@@ -59,40 +59,44 @@ Erscheint das Widget **Flows** gar nicht, wenden Sie sich an Ihren Administrator
 
 Ein Button kann auch wegen einer Bedingung des Flows deaktiviert oder ausgeblendet sein, siehe [Bedingungen](conditions.md#bedingungen-und-buttons).
 
-[![Flows-Widget in der Objektansicht](../../img/screenshots/user/flows/flows_widget_buttons.png)](../../img/screenshots/user/flows/flows_widget_buttons.png)
+[![Flows-Widget im Widget-Bereich eines Servers: oben der Button Wartungshinweis setzen eines aktiven Flows, darunter unter der Überschrift Test-Flows der Button Prüfvermerk setzen eines Flows im Testmodus](../../img/screenshots/user/flows/flows_widget_buttons.png)](../../img/screenshots/user/flows/flows_widget_buttons.png)
 
-[![Bestätigungsdialog für eine Schaltfläche](../../img/screenshots/user/flows/flows_button_confirmation.png)](../../img/screenshots/user/flows/flows_button_confirmation.png)
+[![Der Dialog Bestätigen mit dem Text "Möchten Sie diesen Flow wirklich ausführen?" und den Buttons OK und Abbrechen](../../img/screenshots/user/flows/flows_button_confirmation.png)](../../img/screenshots/user/flows/flows_button_confirmation.png)
 
 ### Button-Gruppen
 
 Ein Button kann zu einer oder mehreren Button-Gruppen gehören.
-Wählen Sie vorhandene Gruppen aus oder geben Sie einen neuen Namen ein und klicken Sie auf **Hinzufügen**.
+Wählen Sie unter **Button-Gruppen** vorhandene Gruppen aus oder geben Sie einen neuen Namen ein und wählen Sie in der Liste **„*Name*“ erstellen**.
 
 Teilen sich zwei oder mehr Buttons eine Gruppe, zeigt das Widget **Flows** sie als einen Button mit dem Namen der Gruppe:
 
 - Ein Klick auf den Gruppen-Button führt alle Flows der Gruppe aus.
-- Ein Klick auf den Pfeil am Gruppen-Button zeigt die einzelnen Buttons.
+- Ein Klick auf den Pfeil am Gruppen-Button (**Gruppierte Flows anzeigen**) zeigt die einzelnen Buttons.
     Ein Klick auf einen davon führt nur diesen Flow aus.
+    Ein einzelner Button, dessen Bedingung nicht erfüllt ist, ist deaktiviert, siehe [Bedingungen](conditions.md#bedingungen-und-buttons).
 
 **Gruppen-Icon** legt das Icon des Gruppen-Buttons fest.
 Das Gruppen-Icon gilt für die ganze Gruppe: Ändern oder leeren Sie es an einem Button, ändert es sich für alle Buttons der Gruppe.
 Ohne Gruppen-Icon zeigt der Gruppen-Button ein Play-Icon.
 
-[![Gruppen-Button "Review" im Flows-Widget](../../img/screenshots/user/flows/flows_widget_button_group.png)](../../img/screenshots/user/flows/flows_widget_button_group.png)
+Teilt ein Flow im Testmodus eine Button-Gruppe mit einem aktiven Flow, erscheint sein Button zusammen mit dem aktiven im Gruppen-Button und nicht unter **Test-Flows**.
+
+[![Flows-Widget mit dem Gruppen-Button Wartung: ein Play-Icon, der Gruppenname und der Pfeil, der die gruppierten Flows zeigt](../../img/screenshots/user/flows/flows_widget_button_group.png)](../../img/screenshots/user/flows/flows_widget_button_group.png)
 
 ## Zeitbasiert
 
 Ein zeitbasierter Auslöser startet den Flow nach Zeitplan.
 
-- **Datum der ersten Ausführung** und **Uhrzeit der Ausführung**: wann der Flow zum ersten Mal läuft.
+- **Datum der ersten Ausführung** und **Uhrzeit der Ausführung** unter **Ausführung starten**: wann der Flow zum ersten Mal läuft.
 - **Nicht wiederholen**: Der Flow läuft einmal.
-- **Wiederholt sich alle**: Der Flow wiederholt sich alle *n* Tage, Wochen, Monate oder Jahre.
-    Bei Wochen wählen Sie unter **Wiederholen an** die Wochentage.
+- **Wiederholt sich alle**: Der Flow wiederholt sich alle *n* Tage, Wochen, Monate oder Jahre (**Tag**, **Woche**, **Monat**, **Jahr**).
+    Bei Wochen wählen Sie unter **Wiederholen an** die Wochentage; mindestens ein Wochentag ist Pflicht.
 
 ## Objektereignis
 
-Ein Objektereignis-Auslöser startet den Flow, wenn sich irgendwo in i-doit up ein Objekt ändert.
-Wählen Sie das Ereignis: **Erstellt**, **Aktualisiert**, **Gelöscht**, **Archiviert** oder **Wiederhergestellt**.
+Ein Objektereignis-Auslöser startet den Flow, wenn sich ein Objekt in der Oberfläche von i-doit up ändert.
+Änderungen durch Importe oder über die API starten den Flow nicht.
+Wählen Sie unter **Objektereignis** das Ereignis: **Erstellt**, **Aktualisiert**, **Gelöscht**, **Archiviert** oder **Wiederhergestellt**.
 Das Objekt des Ereignisses ist das Objekt, mit dem der Flow arbeitet.
 
 Unter **Ereignis hinzufügen zu** wählen Sie, auf welche Objekte der Auslöser reagiert:

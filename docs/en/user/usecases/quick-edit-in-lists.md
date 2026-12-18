@@ -1,19 +1,80 @@
-# Create and edit objects quickly
+---
+title: Quick edit in lists
+description: Change attribute values of many objects directly in the Finder list
+lang: en
+---
 
-With i-doit up you can create and edit objects to update the information. This is possible through the lists of your documented content and you do not have to access every object one by one.
+# Quick edit in lists
 
-## Precondition
+You can change attribute values directly in the object lists of the Finder and the Locations view.
+You do not have to open every object.
+This use case shows how to change one value in a single cell and how to set the same value for many objects at once.
 
-If you want to change anything, it has to exist in the first place. You can manually create any object in any amount you need. Alternatively, you can also use objects that are created via an import method.
+## Requirements
 
-If you want to edit any content in your finder list, you have to make sure the attribute is available via the corresponding column. The shown attributes can be modified via the “column”-configuration at the top of the list. As soon as all needed attributes are available, you can start the editing process.
+- The objects exist, created by hand, with the [CSV import](import-data.md) or through the API.
+- The attribute you want to change is shown as a column in the list.
+    Columns come from the preset of the list (**Class default** above the table).
+    To add columns, see [Preset configuration](../finder/preset-configuration.md).
+- You have the permission **Edit** for the category of the attribute, see [Permissions](../../admin/permissions.md).
+    Archived objects cannot be edited.
 
-## Getting started by changing the lifecycle stage
+## Edit a single cell
 
-For our case, we want to change the lifecycle stage of a couple of client devices which have recently been delivered and will be handed out to our staff. These devices are currently documented as “delivered”. You can now click on the “lifecycle stage” on all new client devices and hold “CTRL” on your keyboard. This will select all these objects for editing when using the three dots next to the field and pick “edit”. Now, you can pick for example “in operation” and confirm this change via the check mark. This will change the lifecycle stage for all selected devices at once. After that, you can assign the user to every device as well via the finder list. Perform a double click on the field next to your desired device or use the three dots icon again and pick “edit”. This will enable you to pick the user for this client and create an assignment.
+1. Open **Inventory > Finder** and select a class in the sidebar, for example **Printer**.
+2. Point at the cell you want to change.
+    A pencil icon (**Edit attribute**) and three dots (**More options**) appear in the cell.
+3. Double-click the cell, or click the pencil icon.
+    The cell turns into an input field.
+4. Enter or select the new value.
+5. Click the check mark to save, or the cross (or **Escape**) to cancel.
 
-You can also use this function to change the lifecycle stage and remove the user assignment from your old devices, to show that these are no longer in use.
+[![A row of the printer list with the pointer on the empty cell Description of the printer Drucker EK-01. The cell shows a pencil icon and three dots.](../../img/screenshots/user/usecases/quick-edit/qe-cell-hover.png)](../../img/screenshots/user/usecases/quick-edit/qe-cell-hover.png)
 
-## What’s next?
+[![The cell Description of the printer Drucker EK-01 in edit mode: a text field with the placeholder Type description and the counter 0 / 10000, next to it a check mark and a cross](../../img/screenshots/user/usecases/quick-edit/qe-inline-editor.png)](../../img/screenshots/user/usecases/quick-edit/qe-inline-editor.png)
 
-There is no limit to quickly editing content via the finder lists. You can adjust anything you need without having to access your objects in detail. Any time you want to change repeating attributes one by one or the same attribute for multiple objects at the same time, you can use this method to reach your goal with ease.
+The input depends on the attribute: a text field, a number field, a date picker or a selection list.
+For attributes that consist of several fields, for example an address, the pencil opens the dialog **Edit entry** for the whole category entry instead.
+
+## Set the same value for many objects
+
+Example: the three printers of the purchasing office (Drucker EK-01 to EK-03) get the same note in **Description**, for example `Toner via central purchasing`.
+The same procedure works for selection lists such as **Lifecycle stage**.
+
+1. Click the cell **Description** of the first printer.
+2. Hold **Ctrl** (macOS: **Cmd**) and click the same cell of the other printers.
+    All selected cells are highlighted.
+    **Escape** clears the selection.
+3. Click the three dots in one of the selected cells.
+    The menu shows **Edit _n_ attributes**, for example **Edit 3 attributes**.
+4. Click **Edit _n_ attributes**, enter or select the new value, and confirm with the check mark.
+    i-doit up writes the value into all selected cells.
+
+[![Three selected cells in the column Description of the printers Drucker EK-01 to EK-03 and the open menu of the third cell with the group Editing and the entries Copy, Edit 3 attributes, and Edit entry](../../img/screenshots/user/usecases/quick-edit/qe-cells-selected-menu.png)](../../img/screenshots/user/usecases/quick-edit/qe-cells-selected-menu.png)
+
+## The cell menu
+
+The three dots in a cell open a menu with the group **Editing**.
+Which entries appear depends on the attribute and the category:
+
+| Entry | Effect |
+|---|---|
+| **Copy** | Copies the value of the cell. |
+| **Paste** / **Paste to selection** | Appears after **Copy**. Inserts the copied value into the cell or into all selected cells. |
+| **Edit attribute** / **Edit _n_ attributes** | Opens the input field for the selected cell or cells. |
+| **Edit entry** | Opens the dialog for the whole category entry of this object. |
+| **Add entry** | Only for multi-value categories, for example **Memory** or **Contacts**: adds a new entry. |
+| **Duplicate entry** | Only for multi-value categories: opens a copy of the entry as a new entry. |
+
+## Tips and limits
+
+- For multi-value categories with several entries per object, check the result on the object page, or use **Edit entry**.
+- Use the search and the filters of the Finder first to list exactly the objects you want to change.
+- For changes to many categories of several objects at once, use the multi-edit page (**Edit** above the table), see [Bulk actions](../finder/bulk-actions.md).
+- Every change is recorded in the history of the object.
+
+## Further readings
+
+- [Finder](../finder/finder.md)
+- [Bulk actions](../finder/bulk-actions.md)
+- [Preset configuration](../finder/preset-configuration.md)

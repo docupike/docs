@@ -1,118 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
-    <link type="text/html" rel="alternate" href="https://docs.docupike.com/ref/version-history.html"/>
-    <link type="application/atom+xml" rel="self" href="https://docs.docupike.com/releases.atom"/>
+    <link type="text/html" rel="alternate" href="https://docs.up.i-doit.com/ref/version-history.html"/>
+    <link type="application/atom+xml" rel="self" href="https://docs.up.i-doit.com/releases.atom"/>
     <title>docupike releases</title>
     <updated>2026-12-03T11:22:16Z</updated>
     <id>releases.docupike.com:docupike</id>
     <entry>
         <updated>2026-12-03T00:00:00+00:00</updated>
-        <link rel="alternate" type="text/html" href="https://docs.docupike.com/ref/release-notes/v3.4.0.html"/>
+        <link rel="alternate" type="text/html" href="https://docs.up.i-doit.com/ref/release-notes/v3.4.0.html"/>
         <title>v3.4.0</title>
-        <content type="html">&lt;a href=&#34;https://docs.docupike.com/en/ref/changelog.html#340-2026-12-03&#34;&gt;Changelog&lt;/a&gt;</content>
+        <content type="html">&lt;a href=&#34;https://docs.up.i-doit.com/en/ref/changelog.html#340-2026-12-03&#34;&gt;Changelog&lt;/a&gt;</content>
         <author>
             <name>docupike team</name>
         </author>
-        <media:thumbnail height="32" width="32" url="https://docs.docupike.com/img/favicon-32x32.png"/>
+        <media:thumbnail height="32" width="32" url="https://docs.up.i-doit.com/img/favicon-32x32.png"/>
         <id>releases.docupike.com:docupike:v3.4.0</id>
     </entry>
     <entry>
         <updated>2026-11-23T00:00:00+00:00</updated>
-        <link rel="alternate" type="text/html" href="https://docs.docupike.com/ref/release-notes/v3.3.0.html"/>
+        <link rel="alternate" type="text/html" href="https://docs.up.i-doit.com/ref/release-notes/v3.3.0.html"/>
         <title>v3.3.0</title>
-        <content type="html">&lt;a href=&#34;https://docs.docupike.com/en/ref/changelog.html#330-2026-11-23&#34;&gt;Changelog&lt;/a&gt;</content>
+        <content type="html">&lt;a href=&#34;https://docs.up.i-doit.com/en/ref/changelog.html#330-2026-11-23&#34;&gt;Changelog&lt;/a&gt;</content>
         <author>
             <name>docupike team</name>
         </author>
-        <media:thumbnail height="32" width="32" url="https://docs.docupike.com/img/favicon-32x32.png"/>
+        <media:thumbnail height="32" width="32" url="https://docs.up.i-doit.com/img/favicon-32x32.png"/>
         <id>releases.docupike.com:docupike:v3.3.0</id>
     </entry>
     <entry>
         <updated>2026-11-03T00:00:00+00:00</updated>
-        <link rel="alternate" type="text/html" href="https://docs.docupike.com/ref/release-notes/v3.2.1.html"/>
+        <link rel="alternate" type="text/html" href="https://docs.up.i-doit.com/ref/release-notes/v3.2.1.html"/>
         <title>v3.2.1</title>
-        <content type="html">&lt;a href=&#34;https://docs.docupike.com/en/ref/changelog.html#321-2026-11-03&#34;&gt;Changelog&lt;/a&gt;</content>
+        <content type="html">&lt;a href=&#34;https://docs.up.i-doit.com/en/ref/changelog.html#321-2026-11-03&#34;&gt;Changelog&lt;/a&gt;</content>
         <author>
             <name>docupike team</name>
         </author>
-        <media:thumbnail height="32" width="32" url="https://docs.docupike.com/img/favicon-32x32.png"/>
+        <media:thumbnail height="32" width="32" url="https://docs.up.i-doit.com/img/favicon-32x32.png"/>
         <id>releases.docupike.com:docupike:v3.2.1</id>
     </entry>
     <entry>
         <updated>2026-10-22T00:00:00+00:00</updated>
-        <link rel="alternate" type="text/html" href="https://docs.docupike.com/ref/release-notes/v3.2.0.html"/>
+        <link rel="alternate" type="text/html" href="https://docs.up.i-doit.com/ref/release-notes/v3.2.0.html"/>
         <title>v3.2.0</title>
-        <content type="html">&lt;a href=&#34;https://docs.docupike.com/en/ref/changelog.html#320-2026-10-22&#34;&gt;Changelog&lt;/a&gt;</content>
+        <content type="html">&lt;a href=&#34;https://docs.up.i-doit.com/en/ref/changelog.html#320-2026-10-22&#34;&gt;Changelog&lt;/a&gt;</content>
         <author>
             <name>docupike team</name>
         </author>
-        <media:thumbnail height="32" width="32" url="https://docs.docupike.com/img/favicon-32x32.png"/>
+        <media:thumbnail height="32" width="32" url="https://docs.up.i-doit.com/img/favicon-32x32.png"/>
         <id>releases.docupike.com:docupike:v3.2.0</id>
     </entry>
     <entry>
         <updated>2026-05-28T00:00:00+00:00</updated>
-        <link rel="alternate" type="text/html" href="https://docs.docupike.com/ref/release-notes/v3.1.1.html"/>
+        <link rel="alternate" type="text/html" href="https://docs.up.i-doit.com/ref/release-notes/v3.1.1.html"/>
         <title>v3.1.1</title>
-        <content type="html">&lt;a href=&#34;https://docs.docupike.com/en/ref/changelog.html#311-2026-05-28&#34;&gt;Changelog&lt;/a&gt;</content>
+        <content type="html">&lt;a href=&#34;https://docs.up.i-doit.com/en/ref/changelog.html#311-2026-05-28&#34;&gt;Changelog&lt;/a&gt;</content>
         <author>
             <name>docupike team</name>
         </author>
-        <media:thumbnail height="32" width="32" url="https://docs.docupike.com/img/favicon-32x32.png"/>
+        <media:thumbnail height="32" width="32" url="https://docs.up.i-doit.com/img/favicon-32x32.png"/>
         <id>releases.docupike.com:docupike:v3.1.1</id>
     </entry>
     <entry>
         <updated>2026-04-09T00:00:00+00:00</updated>
-        <link rel="alternate" type="text/html" href="https://docs.docupike.com/ref/release-notes/v3.1.0.html"/>
+        <link rel="alternate" type="text/html" href="https://docs.up.i-doit.com/ref/release-notes/v3.1.0.html"/>
         <title>v3.1.0</title>
-        <content type="html">&lt;a href=&#34;https://docs.docupike.com/en/ref/changelog.html#310-2026-04-09&#34;&gt;Changelog&lt;/a&gt;</content>
+        <content type="html">&lt;a href=&#34;https://docs.up.i-doit.com/en/ref/changelog.html#310-2026-04-09&#34;&gt;Changelog&lt;/a&gt;</content>
         <author>
             <name>docupike team</name>
         </author>
-        <media:thumbnail height="32" width="32" url="https://docs.docupike.com/img/favicon-32x32.png"/>
+        <media:thumbnail height="32" width="32" url="https://docs.up.i-doit.com/img/favicon-32x32.png"/>
         <id>releases.docupike.com:docupike:v3.1.0</id>
     </entry>
     <entry>
         <updated>2026-01-21T00:00:00+00:00</updated>
-        <link rel="alternate" type="text/html" href="https://docs.docupike.com/ref/release-notes/v3.0.0.html"/>
+        <link rel="alternate" type="text/html" href="https://docs.up.i-doit.com/ref/release-notes/v3.0.0.html"/>
         <title>v3.0.0</title>
-        <content type="html">&lt;a href=&#34;https://docs.docupike.com/en/ref/changelog.html#300-2026-01-21&#34;&gt;Changelog&lt;/a&gt;</content>
+        <content type="html">&lt;a href=&#34;https://docs.up.i-doit.com/en/ref/changelog.html#300-2026-01-21&#34;&gt;Changelog&lt;/a&gt;</content>
         <author>
             <name>docupike team</name>
         </author>
-        <media:thumbnail height="32" width="32" url="https://docs.docupike.com/img/favicon-32x32.png"/>
+        <media:thumbnail height="32" width="32" url="https://docs.up.i-doit.com/img/favicon-32x32.png"/>
         <id>releases.docupike.com:docupike:v3.0.0</id>
     </entry>
     <entry>
         <updated>2025-09-30T00:00:00+00:00</updated>
-        <link rel="alternate" type="text/html" href="https://docs.docupike.com/ref/release-notes/v2.8.0.html"/>
+        <link rel="alternate" type="text/html" href="https://docs.up.i-doit.com/ref/release-notes/v2.8.0.html"/>
         <title>v2.8.0</title>
-        <content type="html">&lt;a href=&#34;https://docs.docupike.com/en/ref/changelog.html#280-2025-09-30&#34;&gt;Changelog&lt;/a&gt;</content>
+        <content type="html">&lt;a href=&#34;https://docs.up.i-doit.com/en/ref/changelog.html#280-2025-09-30&#34;&gt;Changelog&lt;/a&gt;</content>
         <author>
             <name>docupike team</name>
         </author>
-        <media:thumbnail height="32" width="32" url="https://docs.docupike.com/img/favicon-32x32.png"/>
+        <media:thumbnail height="32" width="32" url="https://docs.up.i-doit.com/img/favicon-32x32.png"/>
         <id>releases.docupike.com:docupike:v2.8.0</id>
     </entry>
     <entry>
         <updated>2025-06-27T00:00:00+00:00</updated>
-        <link rel="alternate" type="text/html" href="https://docs.docupike.com/ref/release-notes/v2.7.0.html"/>
+        <link rel="alternate" type="text/html" href="https://docs.up.i-doit.com/ref/release-notes/v2.7.0.html"/>
         <title>v2.7.0</title>
-        <content type="html">&lt;a href=&#34;https://docs.docupike.com/en/ref/changelog.html#270-2025-06-27&#34;&gt;Changelog&lt;/a&gt;</content>
+        <content type="html">&lt;a href=&#34;https://docs.up.i-doit.com/en/ref/changelog.html#270-2025-06-27&#34;&gt;Changelog&lt;/a&gt;</content>
         <author>
             <name>docupike team</name>
         </author>
-        <media:thumbnail height="32" width="32" url="https://docs.docupike.com/img/favicon-32x32.png"/>
+        <media:thumbnail height="32" width="32" url="https://docs.up.i-doit.com/img/favicon-32x32.png"/>
         <id>releases.docupike.com:docupike:v2.7.0</id>
     </entry>
     <entry>
         <updated>2025-04-01T00:00:00+00:00</updated>
-        <link rel="alternate" type="text/html" href="https://docs.docupike.com/ref/release-notes/v2.6.3.html"/>
+        <link rel="alternate" type="text/html" href="https://docs.up.i-doit.com/ref/release-notes/v2.6.3.html"/>
         <title>v2.6.3</title>
-        <content type="html">&lt;a href=&#34;https://docs.docupike.com/en/ref/changelog.html#263-2025-04-01&#34;&gt;Changelog&lt;/a&gt;</content>
+        <content type="html">&lt;a href=&#34;https://docs.up.i-doit.com/en/ref/changelog.html#263-2025-04-01&#34;&gt;Changelog&lt;/a&gt;</content>
         <author>
             <name>docupike team</name>
         </author>
-        <media:thumbnail height="32" width="32" url="https://docs.docupike.com/img/favicon-32x32.png"/>
+        <media:thumbnail height="32" width="32" url="https://docs.up.i-doit.com/img/favicon-32x32.png"/>
         <id>releases.docupike.com:docupike:v2.6.3</id>
     </entry>
 </feed>

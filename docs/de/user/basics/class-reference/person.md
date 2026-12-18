@@ -30,6 +30,7 @@ Die folgenden Kategorien sind der Klasse standardmäßig zugewiesen:
 -   Mitarbeiter
 -   Kontakte (verknüpfte Objekte)
 -   Personengruppen
+-   Zugewiesene Lizenzen
 
 ## Siehe auch
 

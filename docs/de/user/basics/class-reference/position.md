@@ -19,7 +19,7 @@ Ein Standort dieser Klasse ist ein Standort-Container mit eigener Adresse.
 
 Standardmäßig gehört die Klasse zu den folgenden Kollektionen:
 
--   Lokation
+-   Standort
 
 ## Zugewiesene Kategorien
 

@@ -1,87 +1,133 @@
 # Kategorie-Builder
 
-Mit dem **Kategorien-Generator** können Administratoren benutzerdefinierte Kategorien direkt in der i-doit-Benutzeroberfläche erstellen und bearbeiten, ohne dass ein Entwickler oder Zugriff auf die Befehlszeile erforderlich ist.
+Der **Kategorie-Builder** ist der Editor für Kategorien in i-doit up.
+Mit ihm legen Sie eine [benutzerdefinierte Kategorie](custom-categories.md) an und ändern sie später.
+Diese Seite beschreibt die Oberfläche, die Attributtypen und die Attributeinstellungen.
+Die Validierungen eines Attributs haben eine eigene Seite, [Attributvalidierung](attribute-validation.md).
 
-Eine Einführung in Kategorien und Attribute finden Sie unter [Benutzerdefinierte Kategorien und Attribute](custom-categories.md).
+## Benötigtes Recht
 
-## Rechte
+Sie benötigen das Recht **Kategorien verwalten** (_Manage Categories_) in den Rechten **CMDB**, siehe [Rechte und Berechtigungen](rights-and-permissions.md).
+Der Kategorie-Builder und die Liste **Einstellungen > CMDB-Konfiguration > Kategorien** sind nur mit diesem Recht erreichbar.
 
-Um benutzerdefinierte Kategorien zu erstellen oder zu bearbeiten, benötigen Sie:
+## Kategorie-Builder öffnen
 
-- **Rechte > CMDB > Kategorien verwalten**: zum Erstellen und Bearbeiten von Kategorien.
-- **Rechte > CMDB > Klassen verwalten**: zum Zuweisen von Kategorien zu Klassen.
+Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **CMDB-Konfiguration > Kategorien**.
 
-Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und gehen Sie zu **Benutzerverwaltung > Rechte**, um die Rechte zu konfigurieren.
+- Um eine Kategorie anzulegen, klicken Sie über der Liste auf **Neue Kategorie +**.
+    Der Kategorie-Builder öffnet sich mit der Überschrift **Kategorie erstellen**.
+- Um eine benutzerdefinierte Kategorie zu ändern, wählen Sie sie in der Liste aus und klicken neben ihrem Namen auf **Kategorie bearbeiten**.
+    Der Kategorie-Builder öffnet sich mit der Überschrift **Kategorie bearbeiten**.
 
-## Den Kategorie-Builder öffnen
+Der Pfeil neben der Überschrift führt zur vorherigen Seite zurück.
+Verlassen Sie den Kategorie-Builder mit ungespeicherten Änderungen, fragt i-doit up: _Alle nicht gespeicherten Änderungen gehen verloren. Möchten Sie diese Seite wirklich verlassen?_
 
-Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen**, gehen Sie zu **CMDB-Konfiguration > Kategorien** und klicken Sie auf **Neue Kategorie +**, um den Kategorie-Builder für eine neue Kategorie zu öffnen.
+## Aufbau
 
-Um eine vorhandene benutzerdefinierte Kategorie zu bearbeiten, klicken Sie in der Liste auf den Namen der Kategorie und anschließend auf **Bearbeiten**.
+![Der Kategorie-Builder für eine neue Kategorie mit dem Namen „Maintenance contract“. Links stehen die Felder Name, Type (Single value) und Classes, darunter die Überschrift „Add attribute to category“ mit Buttons für die Attributtypen, gruppiert nach Text attributes, Number attributes und Pulldown attributes. Der mittlere Bereich zeigt den Namen der Kategorie und das Banner „Start building your category“. Rechts steht im Bereich „Attribute Settings“ der Hinweis „Select an attribute to see and adjust its setting.“](../img/admin/category-builder-new.png)
 
-## Kategorie-Details
+Der Kategorie-Builder hat drei Bereiche:
 
-Stellen Sie oben im Category Builder Folgendes ein:
+| Bereich | Inhalt |
+|---|---|
+| Links | Die Einstellungen der Kategorie und die Buttons, mit denen Sie Attribute hinzufügen. |
+| Mitte | Die Attribute der Kategorie in der Reihenfolge, in der Benutzer sie sehen. Klicken Sie ein Attribut an, um es auszuwählen. |
+| Rechts, **Attribut-Einstellungen** | Die Einstellungen und Validierungen des ausgewählten Attributs. |
+
+**Speichern** neben der Überschrift speichert die Kategorie mit allen Attributen.
+Vor dem Klick auf **Speichern** wird nichts gespeichert.
+
+## Kategorie-Einstellungen
 
 | Feld | Beschreibung |
 |---|---|
-| **Name** | Der Anzeigename der Kategorie. |
-| **Kategorietyp** | **Einzelwert** (ein Eintrag pro Objekt) oder **Mehrfachwert** (mehrere Einträge pro Objekt). |
+| **Name** | Pflichtfeld, höchstens 255 Zeichen. |
+| **Typ** | **Einwertig**: ein Satz Werte je Objekt. **Mehrwertig**: eine Liste von Einträgen je Objekt. Der Typ lässt sich nur ändern, solange die Kategorie keine Attribute hat. |
+| **Benutzer kann mehrere Einträge gleichzeitig erstellen** | Nur bei **Mehrwertig**. Erlaubt Benutzern, mehrere Einträge in einem Schritt anzulegen. |
+| **Klassen** | Die [Klassen](../user/basics/classes.md), deren Objekte die Kategorie zeigen. Sie können die Kategorie auch später Klassen zuordnen, siehe [Benutzerdefinierte Klassen erstellen](custom-classes.md#kategorien-zuordnen-oder-entfernen). |
 
-!!! Hinweis
-    Der Kategorietyp kann nach dem ersten Speichern der Kategorie nicht mehr geändert werden.
+Die Buttons der Attributtypen erscheinen, sobald die Kategorie einen Namen hat.
+Bis dahin fordert das Banner _Erste Schritte_ zur Eingabe des Namens auf.
 
-## Attribute hinzufügen
+## Attributtypen
 
-Klicken Sie auf **Neues Attribut**, um der Kategorie ein Attribut hinzuzufügen. Für jedes Attribut müssen ein **Name** und ein **Typ** angegeben werden.
+Klicken Sie unter **Attribut zur Kategorie hinzufügen** auf einen Button, um ein Attribut dieses Typs am Ende der Liste hinzuzufügen.
+Das neue Attribut ist sofort ausgewählt, sodass Sie rechts seinen Titel eingeben können.
 
-### Attributtypen
+| Gruppe | Button | Eingabe für Benutzer | Typspezifische Einstellungen |
+|---|---|---|---|
+| Textattribute | **Kurzer Text** | Eine Zeile Text | **Präfix**, **Suffix** |
+| | **Langer Text** | Mehrere Zeilen Text | keine |
+| | **Maskierter Text** | Text, der maskiert angezeigt wird, zum Beispiel ein Passwort | **Präfix**, **Suffix** |
+| | **URL** | Eine Webadresse | keine |
+| | **E-Mail** | Eine E-Mail-Adresse | keine |
+| Zahlenattribute | **Zahl** | Eine Zahl | **Präfix**, **Suffix** |
+| | **Datum** | Ein Datum (`YYYY-MM-DD`) | keine |
+| | **Uhrzeit** | Eine Uhrzeit | keine |
+| | **Datum und Uhrzeit** | Ein Datum mit Uhrzeit | keine |
+| | **Währung** | Ein Betrag | **Währung**, **Als Präfix anzeigen** |
+| | **Telefonnummer** | Eine Telefonnummer | keine |
+| Pulldown-Attribute | **Dialog+** | Ein Wert aus einer Liste, die Benutzer erweitern können | **Pulldown-Optionen** |
+| | **Mehrfach-Dialog+** | Mehrere Werte aus einer Liste, die Benutzer erweitern können | **Pulldown-Optionen** |
+| | **Einzelauswahl** | Ein Wert aus einer festen Liste | **Pulldown-Optionen** |
+| | **Mehrfachauswahl** | Mehrere Werte aus einer festen Liste | **Pulldown-Optionen** |
+| Objektreferenzattribute | **Einzel-Objektbrowser** | Eine Verknüpfung zu einem Objekt | **Klassen für Objektbereich** |
+| | **Mehrfach-Objektbrowser** | Verknüpfungen zu mehreren Objekten | **Klassen für Objektbereich** |
+| Andere Attribute | **Wahr/Falsch** | Ja oder Nein | **Wert für Wahr**, **Wert für Falsch** (Standard _Ja_ und _Nein_) |
+| | **Farbe** | Eine Farbe | keine |
 
-| Typ | Beschreibung |
+**Klassen für Objektbereich** beschränkt die auswählbaren Objekte auf die gewählten Klassen.
+Ist keine Klasse ausgewählt, können Benutzer jedes Objekt auswählen, für das sie Berechtigungen oder Rechte haben.
+
+Welche Validierungen es gibt, hängt vom Typ ab, siehe [Attributvalidierung](attribute-validation.md#validierungen-je-attributtyp).
+
+## Attributeinstellungen
+
+![Der Kategorie-Builder mit drei neuen Attributen: Date, Number und Short text. Das Short-text-Attribut ist ausgewählt und hat den Titel „Contract number“. Rechts zeigen die Attribute Settings die Felder Attribute title, Prefix und Suffix, die Checkboxen Hide attribute und Disable attribute sowie den Abschnitt Validations mit General validations, Operator validations (Minimum Length, Maximum Length) und Other validations (Regular expression, Case insensitive).](../img/admin/category-builder-attribute.png)
+
+| Einstellung | Beschreibung |
 |---|---|
-| Text | Einzeiliger Klartext. |
-| Mehrzeiliger Text | Mehrzeiliger Klartext. |
-| Zahl | Dezimalzahl. |
-| Boolescher Wert | Ja/Nein-Schalter. |
-| Datum | Datumsauswahl. |
-| Datum und Uhrzeit | Datums- und Uhrzeitauswahl. |
-| Uhrzeit | Zeitauswahl. |
-| Währung | Numerischer Wert mit Währungseinheit. |
-| Farbe | Hex-Farbcode oder Farbauswahl. |
-| Passwort | Maskierte Texteingabe. |
-| URL | Anklickbarer Link. |
-| E-Mail | E-Mail-Adresse. |
-| Telefon | Telefonnummer. |
-| Einfachauswahl | Dropdown-Menü mit einer auswählbaren Option aus einer vordefinierten Liste. |
-| Mehrfachauswahl | Dropdown-Menü mit mehreren auswählbaren Optionen aus einer vordefinierten Liste. |
-| Objektreferenz | Verweis auf ein einzelnes Objekt in der CMDB. |
-| Mehrfachobjektreferenz | Verweis auf mehrere Objekte in der CMDB. |
+| **Attributtitel** | Pflichtfeld, höchstens 255 Zeichen. Wird als Beschriftung des Feldes angezeigt. |
+| Typspezifische Einstellungen | Siehe die Tabelle [Attributtypen](#attributtypen). |
+| **Attribut ausblenden** | Blendet das Attribut aus. In der Kategorienliste stehen ausgeblendete Attribute unter **Verborgene Attribute**. |
+| **Attribut deaktivieren** | Deaktiviert das Attribut. |
+| **Validierungen** | Regeln, die ein Wert erfüllen muss, siehe [Attributvalidierung](attribute-validation.md). |
 
-### Attribute neu anordnen
+Im mittleren Bereich zeigt ein ausgeblendetes Attribut ein Augensymbol und ein deaktiviertes Attribut einen durchgestrichenen Kreis.
 
-Ziehe die Attribute in der Liste per Drag & Drop, um ihre Anzeigereihenfolge innerhalb der Kategorie zu ändern.
+## Attribute anordnen und entfernen
 
-### Ein Attribut entfernen
+- **Reihenfolge ändern:** Ziehen Sie ein Attribut am Griff auf seiner linken Seite an die neue Position.
+- **Neues Attribut entfernen:** Klicken Sie auf das Papierkorbsymbol des Attributs.
+    Es verschwindet sofort, weil es nie gespeichert wurde.
+- **Gespeichertes benutzerdefiniertes Attribut entfernen:** Klicken Sie auf das Papierkorbsymbol des Attributs.
+    Das Attribut wird zum Löschen markiert, und das Banner _Attribut wird nach dem Speichern dauerhaft aus dieser Kategorie gelöscht._ erscheint.
+    **Wiederherstellen** hebt die Markierung auf.
+    Beim Klick auf **Speichern** listet der Dialog **Änderungen speichern und Attribute löschen** die Attribute auf und warnt, dass sich das nicht rückgängig machen lässt.
 
-Klicken Sie auf die Schaltfläche **×** auf einer Attributkarte, um diese zum Löschen zu markieren.
-Das Attribut bleibt bis zum Speichern markiert.
-Wenn Sie ein Attribut löschen, für das bereits Daten gespeichert sind, werden Sie vor dem Speichern darauf hingewiesen.
+!!! warning "Datenverlust"
+    Wenn Sie ein Attribut löschen, werden seine Werte in allen Objekten gelöscht.
+    Das kann zu Datenverlust oder Abhängigkeitsproblemen führen und lässt sich nicht rückgängig machen.
 
-## Einer Klasse eine Kategorie zuweisen
+## Speichern
 
-Benutzerdefinierte Kategorien müssen mindestens einer Klasse zugewiesen werden, bevor sie bei Objekten angezeigt werden.
+Klicken Sie auf **Speichern**.
+Bevor etwas gesendet wird, prüft i-doit up den Namen der Kategorie und die Titel aller Attribute.
+Fehlt einer oder ist er zu lang, erscheint die Benachrichtigung **Speichern fehlgeschlagen**, und die Felder werden markiert.
 
-1. Öffnen Sie im Benutzermenü die **Einstellungen** und navigieren Sie zu **CMDB-Konfiguration > Klassen**.
-2. Öffnen Sie die Klasse und klicken Sie auf **Bearbeiten**.
-3. Fügen Sie der Klasse die benutzerdefinierte Kategorie hinzu und speichern Sie die Änderungen.
+Nach dem Speichern erscheint die Benachrichtigung **Kategorie erstellt** oder **Kategorie aktualisiert**.
+Eine neue Kategorie steht danach in der Liste **Einstellungen > CMDB-Konfiguration > Kategorien**, in der Gruppe **Klassen zugewiesen** oder **Noch keiner Klasse zugewiesen**.
 
-## Speichern und verwerfen
+## Grenzen und Fallstricke
 
-Klicken Sie auf **Speichern**, um Ihre Änderungen zu übernehmen.
-Wenn Sie den Kategorie-Builder verlassen, ohne die Änderungen zu speichern, werden Sie in einem Bestätigungsdialog gefragt, ob Sie diese verwerfen möchten.
+- Der Typ einer Kategorie (**Einwertig** oder **Mehrwertig**) ist gesperrt, sobald die Kategorie ein Attribut hat.
+    Legen Sie den Typ zuerst fest.
+- Eine Kategorie ohne Klassen erscheint an keinem Objekt.
 
 ## Siehe auch
 
 - [Benutzerdefinierte Kategorien erstellen](custom-categories.md)
+- [Attributvalidierung](attribute-validation.md)
 - [Benutzerdefinierte Klassen erstellen](custom-classes.md)
+- [Klassen und Kollektionen verwalten](class-collection-management.md)
 - [Kategorien und Attribute](../user/basics/categories-and-attributes.md)

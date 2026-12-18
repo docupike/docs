@@ -12,9 +12,9 @@ in order. See [Triggers, conditions, and actions](../reference.md) for the full 
 
 ## Create object: a notebook with a meaningful name
 
-**Scenario:** the button flow creates a notebook whose title contains a counter and the trigger object.
+**Scenario:** the button flow creates a notebook of the class **Client** whose title contains a counter and the trigger object.
 
-- Choose the **Create object** action and pick the **Object class** from the searchable list (each option shows its type icon).
+- Choose the **Create object** action and pick the **Object class** from the searchable list, here **Client**.
 - Set the **Object title** with placeholders, for example `Notebook {{counter}} for {{object-name}}`.
 - Use **Add attributes** to set fields (the attribute picker groups them by category).
 

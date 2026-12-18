@@ -1,47 +1,111 @@
 # Rights and permissions
 
-i-doit up uses two complementary concepts to control what users can do.
+i-doit up uses two complementary concepts to control what users can do:
 
-- **Rights** are global flags that decide which UI surfaces and bulk actions a user can reach.
-    Examples: *Manage Users*, *Manage Tenants*, *Manage Categories*, *Edit configuration*.
-    They are assigned to roles, groups, or individual users.
-- **Permissions** are object- and class-level rules that decide what a user can read, edit, archive, or delete on the data itself.
-    They are evaluated at every action and combined with rights.
+- **Rights** decide which functions and settings pages a user can use, for example creating users, managing classes, or exporting data.
+    Rights apply to the whole instance, in every tenant.
+- **Permissions** decide what a user may do with the objects themselves: read, create, edit, or delete category entries, and create, archive, delete, or restore objects.
+    Permissions can be limited to a class, an object, a location, or a tenant.
+    See [Permissions](permissions.md).
+
+You grant both to a user directly, to a role, or to a user group.
 
 ## Where to manage them
 
-Both surfaces live under **Settings ▸ User management** in the sidebar (open via the user menu at the top right):
+Both live under **Settings > User management** (open **Settings** from the user menu at the top right):
 
 | Page | Purpose |
 |---|---|
-| Users | Create, edit, deactivate users; assign roles, groups, default tenant. |
-| User groups | Bundles of users; rights granted on a group apply to every member. |
-| Roles | Reusable named rights bundles. Assigning a role to a user (directly or via a group) grants every right in the role. |
-| Rights | The flat list of all rights in the instance. Use it to grant single rights to a role or directly to a user. |
-| Permissions | Per-scope rules (e.g. *user X can read Object lifecycle on All Objects*), the granular per-object permission table. |
+| **Users** | Create, edit, disable users; assign roles, groups, tenants. See [User management](user-management.md). |
+| **User groups** | Bundles of users; a group passes its roles to every member. |
+| **Roles** | Named sets of rights and permissions. |
+| **Rights** | Grant rights, sorted by topic and method. |
+| **Permissions** | Grant permissions on objects, see [Permissions](permissions.md). |
 
-See [User management](user-management.md) for day-to-day workflows.
+The pages **Rights** and **Permissions** need the rights **Manage Rights** and **Manage Permissions**.
 
 ## How they combine
 
-A user is allowed to do something if **all** the following are true:
+A user may do something if both apply:
 
-1. The user has the **right** that gates the action (for example *Manage Categories* to open Category Builder).
-2. The relevant **permission** allows the action on the affected object scope (for example *Read* on the *All Objects* scope or on the specific object).
+1. The user has the **right** for the function, for example **Manage Categories** to open the Category Builder.
+2. A **permission** allows the action on the affected objects, for example **Read** on **All Objects** or on the specific object.
 
-Rights are additive, they accumulate from direct assignments, group memberships, and roles.
-There is no deny override.
+Rights and permissions are additive: they add up from direct assignments, roles, and the roles of user groups.
+There is nothing that denies a right or a permission.
 
-## Inheritance example
+**Example:** User *Jane* is a member of the group *Network engineers*, which has the role *admin*.
+Jane gets every right of *admin* through *Network engineers*; a direct assignment is not needed.
 
-User *Jane* is a member of group *Network engineers*, which is assigned the role *Admin*.
-Jane inherits every right of *Admin* through *Network engineers*.
-No direct right assignment is needed.
+## The Rights page
+
+Go to **Settings > User management > Rights**.
+The left column lists the rights by topic and method: the topic **i-doit up**, the topic **Worlds and Islands**, and under **Add-on rights** one entry per installed add-on.
+Use **Search in rights** at the bottom of the column to find a method.
+Click a method to see who holds which of its rights.
+
+![The Rights page with the method Administration selected. The left column lists the topics "i-doit up" (Automation, Administration, CMDB, Users, Views and themes, Reports, Tenants, Export, Import, Relations, Addons), "Worlds and Islands" (Worlds, Islands), and "Add-on rights" (DMS Add-on). On the right, the table for Administration has the filters "User / Role / Group" and "Right" and one row: admin with "All rights". Above the table is the button "New right".](../img/admin/rights.png)
+
+The table of a method has the columns **User / Role / Group** and **Right** and the filters **User / Role / Group** and **Right**.
+**All rights** means that the entry holds every right of the method, including rights that later versions add.
+
+### Grant a right
+
+1. Click the method, for example **Administration**.
+2. Click **New right**.
+    The dialog **Create new right** opens.
+3. Select one or more users, roles, or groups in **User / Role / Group**.
+4. Select the rights under **Rights**, or select **All available Rights (Including future updates)**.
+5. Click **Save**.
+
+![The dialog "Create new right" for the method Administration with the empty field "User / Role / Group", the option "All available Rights (Including future updates)", and the checkboxes "Manage Licenses", "Shop", "Manage Permissions", "Manage Rights", "Manage Roles", "Manage two-factor authentication", and "Manage whitelabeling".](../img/admin/rights-new-right.png)
+
+### Remove a right
+
+Click the trash icon in the row and confirm with **Yes, delete**.
+The change applies when the user loads the next page.
+
+## All rights
+
+The following rights exist in i-doit up 4.0, grouped by topic and method as on the **Rights** page:
+
+| Method | Right | What it allows |
+|---|---|---|
+| **Automation** | **Manage** | Create, edit, and delete automations. |
+| | **View** | View automations. |
+| **Administration** | **Manage Licenses** | Open the [Licenses](licenses.md) page. |
+| | **Shop** | Access to the shop functions. |
+| | **Manage Permissions** | Open the **Permissions** page and grant or remove permissions. |
+| | **Manage Rights** | Open the **Rights** page and grant or remove rights. |
+| | **Manage Roles** | Open the **Roles** page; create, edit, and delete roles. |
+| | **Manage two-factor authentication** | Configure [two-factor authentication](two-factor-authentication.md). |
+| | **Manage whitelabeling** | Open the [Whitelabeling](whitelabeling.md) page. |
+| **CMDB** | **Manage Collections** | Manage collections. |
+| | **Manage Classes** | Manage classes. |
+| | **Manage Categories** | Manage categories and their attributes in the [Category Builder](category-builder.md). |
+| **Users** | **Add users** | Create users and app tokens. |
+| | **Edit users** | Change users, reset passwords and 2FA, rename and delete app tokens. |
+| | **Remove users** | Delete users. |
+| | **Add user groups** | Create user groups. |
+| | **Edit user groups** | Change user groups. |
+| | **Remove user groups** | Delete user groups. |
+| **Views and themes** | **Manage** | Does not restrict any function. [Presets](../user/finder/preset-configuration.md) and [saved searches](../user/finder/saved-views.md) need no right. |
+| **Reports** | **Manage reports** | Create, edit, and delete reports. |
+| **Tenants** | **Manage** | Open the [Tenants](tenants.md) page; create, rename, and delete tenants and assign users. |
+| **Export** | **Export data** | Use [Export data](export-data.md). |
+| **Import** | **Process** | Run imports. |
+| **Relations** | **Manage relations** | Create, edit, and delete relation types and relation rules, see [Relations](../user/basics/relations.md#rights). |
+| **Addons** | **Manage** | Open the [Add-on management](addons.md) page. |
+| **Worlds** | **Access all Worlds** | See [Rights for Worlds and Islands](#rights-for-worlds-and-islands). |
+| **Islands** | **Access all Islands** | See [Rights for Worlds and Islands](#rights-for-worlds-and-islands). |
+
+Add-ons add their own rights under **Add-on rights**, for example **DMS Add-on** with the right **Access DMS**, see [Add-on management](addons.md#add-on-rights).
 
 ## Tenant scope
 
-Permissions and rights are evaluated within the **currently active tenant**: see [Tenants](tenants.md) and [Switch between tenants](../user/basics/tenant-switcher.md).
-A user with rights in tenant A does not automatically have the same rights in tenant B.
+Rights apply in every tenant: a right that a user holds is valid in all tenants the user is assigned to.
+Permissions can be limited to one tenant with the field **Tenant**, see [Permissions](permissions.md#tenants).
+A user only sees objects of the tenants assigned to the user, see [Tenants](tenants.md) and [Switch between tenants](../user/basics/tenant-switcher.md).
 
 ## Rights for Worlds and Islands
 
@@ -49,7 +113,7 @@ A user with rights in tenant A does not automatically have the same rights in te
 
 | Method | Right | Grants |
 |---|---|---|
-| Worlds | Access all Worlds | The menu item **Worlds** and every World, for example the License World. |
+| Worlds | Access all Worlds | The world entries in the **Inventory** menu and every World, for example the License World. |
 | Islands | Access all Islands | The group **Islands** in the object sidebar and every Island, for example the License Island. |
 
 There are no rights for single Worlds or single Islands.
@@ -79,12 +143,13 @@ To grant a right:
 
 Granting and removing these rights takes effect when the user reloads the page.
 A new login is not necessary.
-Without **Access all Worlds**, the menu item **Worlds** disappears and a World page shows a message that starts with "You shall not see!".
+Without **Access all Worlds**, the world entries disappear from the **Inventory** menu and a World page shows an error page with the code 403: the user has no permission to access this URL.
 Without **Access all Islands**, the group **Islands** disappears from the object sidebar.
 
 ## Further readings
 
 - [User management](user-management.md)
+- [Permissions](permissions.md)
 - [Tenants](tenants.md)
 - [Switch between tenants](../user/basics/tenant-switcher.md)
 - [Worlds and Islands](../user/worlds-and-islands.md)

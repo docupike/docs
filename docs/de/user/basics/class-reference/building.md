@@ -21,7 +21,7 @@ Ein Gebäude ist ein Standort-Container: Räume, Etagen und weitere Objekte werd
 Standardmäßig gehört die Klasse zu den folgenden Kollektionen:
 
 -   Infrastruktur
--   Lokation
+-   Standort
 
 ## Zugewiesene Kategorien
 

@@ -18,8 +18,16 @@ Um eine Bedingung hinzuzufügen, öffnen Sie den Flow und klicken Sie auf **Bedi
 
 **Objektbasiert**
 
-Der Flow läuft nur, wenn das Objekt des Auslösers den Regeln entspricht, die Sie unter **Einschränken auf Objekte, die übereinstimmen mit:** anlegen, zum Beispiel einem bestimmten CMDB-Status.
+Der Flow läuft nur, wenn das Objekt des Auslösers den Regeln entspricht, die Sie unter **Einschränken auf Objekte, die übereinstimmen mit:** anlegen, zum Beispiel einer bestimmten Lebenszyklusphase.
 i-doit up prüft die Regeln am Objekt des Auslösers.
+
+1. Klicken Sie auf **Filter hinzufügen**.
+2. Wählen Sie das Attribut, zum Beispiel **Allgemein → Lebenszyklusphase**.
+    Die Liste zeigt die Kategorien mit der Zahl ihrer Attribute; das Feld **Nach Attributen suchen** findet Attribute über den Namen.
+3. Wählen Sie den **Operator**: **is**, **like**, **is not**, **in list** oder **not in list**.
+4. Wählen oder geben Sie den **Wert** ein, zum Beispiel **In Betrieb**.
+
+Mehrere Filter werden mit **Und** verknüpft.
 
 **Zeitbasiert**
 

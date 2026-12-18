@@ -122,7 +122,7 @@ Eine Klasse kann zu mehreren Kollektionen gehören und erscheint dann in mehrere
 | [Scanner](scanner.md) | `scanner` |
 | [Tastatur](keyboard.md) | `keyboard` |
 
-## Anzeigegeräte
+## Anzeigegerät
 
 | Klasse | Schlüssel |
 | --- | --- |
@@ -176,7 +176,7 @@ Eine Klasse kann zu mehreren Kollektionen gehören und erscheint dann in mehrere
 | [Stromverteilereinheit](power-distribution-unit.md) | `power_distribution_unit` |
 | [Tank](tank.md) | `tank` |
 
-## Lokation
+## Standort
 
 | Klasse | Schlüssel |
 | --- | --- |

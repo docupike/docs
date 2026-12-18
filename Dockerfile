@@ -11,7 +11,7 @@ ARG no_proxy
 LABEL org.opencontainers.image.vendor="i-doit GmbH"
 LABEL org.opencontainers.image.title="docs/environment"
 LABEL org.opencontainers.image.description="Docs environment"
-LABEL org.opencontainers.image.documentation="https://docs.docupike.com/"
+LABEL org.opencontainers.image.documentation="https://docs.up.i-doit.com/"
 
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 

@@ -1,116 +1,231 @@
 # User management
 
-Users, groups, and roles control who can log in to i-doit up and what they are allowed to do.
-This page covers the day-to-day management of users.
+Users, user groups, and roles control who can log in to i-doit up and what they are allowed to do.
+This page explains how administrators create and maintain users, user groups, and roles.
+What a user may do is set with [rights and permissions](rights-and-permissions.md), which you assign to users, groups, or roles.
 
-For the conceptual overview including rights and permissions, see [Rights and permissions](rights-and-permissions.md).
+## Where to find user management
 
-## Rights
+Open **Settings** from the user menu (top right).
+The group **User management** in the settings sidebar contains five pages:
 
-To manage users you need the **Rights > Administration > Manage Users** right.
+| Page | Purpose |
+|---|---|
+| **Users** | Create, edit, disable, and delete user accounts; assign tenants, roles, and user groups; manage passwords, 2FA, and [app tokens](app-tokens.md). |
+| **User groups** | Bundle users. A group passes its roles to all its members. |
+| **Roles** | Named sets of rights and permissions. |
+| **Rights** | Grant rights to users, roles, or groups, see [Rights and permissions](rights-and-permissions.md). |
+| **Permissions** | Grant permissions on objects, see [Permissions](permissions.md). |
 
-To manage groups and roles you need the **Rights > Administration > Manage Groups** and **Rights > Administration > Manage Roles** rights.
+## Required rights
 
-Open **Settings** from the user menu (top right) and go to **User management > Rights** to configure rights.
+The rights for users and user groups are in the method **Users**, the right for roles is in the method **Administration** (both in the topic **i-doit up**):
 
-The **User management** section of Settings contains five pages: **Users**, **User groups**, **Roles**, **Rights**, and **Permissions**.
+| Task | Right |
+|---|---|
+| Open the **Users** page | **Add users**, **Edit users**, or **Remove users** |
+| Create a user | **Add users** |
+| Change a user, reset the password or 2FA of a user | **Edit users** |
+| Delete a user | **Remove users** |
+| Open the **User groups** page | **Add user groups**, **Edit user groups**, or **Remove user groups** |
+| Create, change, or delete a user group | **Add user groups**, **Edit user groups**, **Remove user groups** |
+| Open the **Roles** page, create, change, or delete roles | **Manage Roles** |
 
 ## Users
+
+### The user list
+
+Go to **Settings > User management > Users**.
+
+![The page Users in the settings of i-doit up. Above the list are the filters "Name", "User group", and "Role", and, after a click on "More", "Tenants", "Username", "E-Mail", and "Status". The list has the columns "Actions", "Name", "Username", "Email address", "Role", "User group", "Status", and "Tenants" and shows the user Admin with the role admin, the status Enabled, and the tenant Default.](../img/admin/users-list.png)
+
+The list has the columns **Name**, **Username**, **Email address**, **Role**, **User group**, **Status**, and **Tenants**.
+In the column **Actions**, the arrow icon opens the user and the trash icon deletes the user.
+
+Use the filters above the list to find users by **Name**, **User group**, or **Role**.
+Click **More** to show the filters **Tenants**, **Username**, **E-Mail**, and **Status**; **Less** hides them again.
 
 ### Create a user
 
 1. Go to **Settings > User management > Users**.
 2. Click **New user**.
-3. Fill in the required fields: **First name**, **Last name**, and **Email address**.
-4. Set a temporary password or send an invitation email.
-5. Save.
+    The dialog **Create new user** opens.
+3. Fill in the fields, see the table below.
+4. Click **Save**.
 
-### Edit a user
+![The dialog "Create new user" with the required fields "Name", "Username", "Email address", "Password", "Repeat password", and "Status" (preset to "Enabled"), the optional fields "Roles" and "User groups", and the buttons "Save" and "Cancel".](../img/admin/users-new-user.png)
 
-Open a user from the list and click **Edit**.
-You can change the user's name, email, password, default tenant, and role/group assignments.
+| Field | Description |
+|---|---|
+| **Name** | Display name of the user, required. |
+| **Username** | Name for the login, required. |
+| **Email address** | Required. The email address is used for the email method of [two-factor authentication](two-factor-authentication.md) and for resetting a forgotten password. |
+| **Password** and **Repeat password** | The initial password, see [Password rules](#password-rules). The eye icon shows the password. |
+| **Status** | **Enabled** or **Disabled**. A disabled user cannot log in. |
+| **Roles** | One or more [roles](#roles). |
+| **User groups** | One or more [user groups](#user-groups). |
+| **Tenants** | Only shown if the instance has more than one tenant: the tenants the user may access. |
 
-### Assign roles to a user
+If the instance has only one tenant, i-doit up assigns the new user to this tenant automatically.
+If there are several tenants and you select none, the user has no tenant and cannot access any objects; assign one on the **Tenants** page of the user.
 
-Open the user details page and go to the **Roles** section.
-Add one or more roles.
-The user inherits all rights assigned to those roles.
+i-doit up confirms with _User {name} created_.
+The user logs in with the username and the password you set.
 
-### Assign groups to a user
+!!! info "No invitation email, no forced password change"
+    i-doit up does not send an invitation email, and it does not ask the new user to change the initial password at the first login.
+    Tell the new user the username and the initial password yourself.
+    Users can set a password of their own with **Reset Password** on the login page, see [Reset your password](../user/login.md#reset-your-password).
 
-Open the user details page and go to the **Groups** section.
-Add one or more groups.
-The user inherits all rights assigned to those groups.
+### Open and edit a user
+
+Click the arrow icon in the row of the user.
+The user page has the sections **Account**, **Tenants**, **Roles**, **Groups**, **Security**, and **Apps** in the sidebar.
+The arrow next to **Users** in the breadcrumb takes you back to the list.
+
+![The page of the user admin with the section Account. The sidebar contains Account, Tenants, Roles, Groups, Security, and Apps. The section shows the fields Name, Username, Email address, Roles (admin), User groups, Status (Enabled), and Time zone (UTC). At the top right is the button Delete.](../img/admin/users-account.png)
+
+You edit every field directly on the page: hover over the field, click the pencil icon, change the value, and confirm.
+i-doit up saves the change immediately and confirms with _Changes saved._
+
+| Section | Content |
+|---|---|
+| **Account** | **Name**, **Username**, **Email address**, **Roles**, **User groups**, **Status**, and **Time zone**. |
+| **Tenants** | **Default tenant** and the table **Assigned tenants**, see [Tenants of a user](#tenants-of-a-user). |
+| **Roles** | The table **Assigned roles** with **Role** and **Number of users**. Use **Assign** and **Unassign** to change the roles. |
+| **Groups** | The table **Assigned groups** with **Group name** and **Number of users**. Use **Assign** and **Unassign** to change the groups. |
+| **Security** | The **Password** of the user and the section **Two-factor authentication**, see [Set or change a password](#set-or-change-a-password) and [Reset two-factor authentication](#reset-two-factor-authentication). |
+| **Apps** | The app tokens of the user with the column **2FA status**, see [App tokens](app-tokens.md). |
+
+When you unassign a role, i-doit up asks for confirmation, because the user loses the rights and permissions of that role.
+
+### Tenants of a user
+
+![The section Tenants of the user admin. At the top is the field "Default tenant" with the value Default. Below is the table "Assigned tenants" with the buttons "Assign" and "Unassign" and the columns "Tenant name", "Number of objects", "Number of users", and "Set as default"; the tenant Default has 256 objects, 1 user, and "Yes" in "Set as default".](../img/admin/users-tenants.png)
+
+- **Default tenant** is the tenant that is active after the login.
+- **Assign** opens the dialog **Assign tenants**; select one or more tenants and save.
+- The column **Set as default** shows which assigned tenant is the default tenant (_Yes_).
+    To change it, edit the field **Default tenant** and select another assigned tenant.
+- To remove tenants, select them and click **Unassign**, then confirm with **Yes, unassign**.
+
+A user without a tenant sees _Your user account is not assigned to any tenant, so you can't access any objects._ after the login.
+See [Tenants](tenants.md).
+
+### Disable a user
+
+Set **Status** on the **Account** page to **Disabled**.
+A disabled user can no longer log in; the account, its assignments, and its app tokens are kept.
+Set the status back to **Enabled** to allow the login again.
 
 ### Delete a user
 
-Open the user details page and click **Delete**.
-Confirm the dialog.
-Deleted users can no longer log in.
+1. Click the trash icon in the row of the user, or open the user and click **Delete** at the top right.
+2. Confirm the question _Are you sure you want to delete user {name}?_.
 
-## Groups
+If you delete your own account, i-doit up warns _This will delete your account._ and logs you out.
 
-Groups allow you to assign the same rights to multiple users at once.
+### Set or change a password
 
-### Create a group
+Open the user and go to **Security**.
+Click the pencil icon in the field **Password**.
+The dialog **Change password** opens; enter the **New Password** twice and confirm.
+i-doit up confirms with _Password changed for user {username}_.
+
+#### Password rules
+
+A password must have at least 8 and at most 64 characters, contain at least one number, and use a mix of upper- and lowercase letters.
+Special characters make the password stronger.
+
+Users without the right **Edit users** set a new password of their own with **Reset Password** on the login page, see [Reset your password](../user/login.md#reset-your-password).
+
+### Reset two-factor authentication
+
+If a user has lost the second factor and the recovery code, you can reset the [two-factor authentication](two-factor-authentication.md) (2FA) of the user.
+Open the user, go to **Security**, and click **Reset two-factor authentication** in the section **Two-factor authentication**.
+Confirm the question _Reset two-factor authentication for this user?_.
+
+The reset removes the authenticator, the email verification, and the recovery code of the user.
+The user must set up 2FA again at the next login.
+The section is shown only to users with the right **Edit users**.
+
+## User groups
+
+A user group bundles users.
+The roles of a group apply to all its members, so you assign roles once for many users.
+
+### Create a user group
 
 1. Go to **Settings > User management > User groups**.
-2. Click **New group**.
-3. Enter a name and assign users and rights.
-4. Save.
+2. Click **New user group**.
+3. Fill in the dialog **Create new user group**:
+    - **Name** (required)
+    - **Role**: the roles of the group
+    - **Users**: the members
+    - **Description**
+4. Click **Save**.
 
-### Add users to a group
+![The dialog "Create new user group" with the required field "Name", the fields "Role" and "Users" as selection lists, the field "Description", and the buttons "Save" and "Cancel".](../img/admin/user-groups-new.png)
 
-Open a group and go to the **Users** section.
-Add one or more users.
-They immediately inherit the group's rights.
+i-doit up confirms with _User group {name} created_.
+
+### Edit a user group
+
+The list on the **User groups** page has the columns **User group**, **Role**, **Number of users**, and **Description**, and the filters **User group** and **Role**.
+Click the arrow icon in the row of a group to open the page **{group} details**, where you edit the group and assign or unassign users with **Assign** and **Unassign**.
+You can also add a user to groups on the **Groups** page of the user.
+
+To delete a group, click the trash icon in its row and confirm with **Yes, delete**.
+The members lose the roles of the group, their accounts are kept.
 
 ## Roles
 
-Roles are named sets of rights that can be assigned to users or groups.
+A role is a named set of rights and permissions.
+You do not add rights to a role on the role itself: you select the role as **User / Role / Group** when you grant a right on the **Rights** page or a permission on the **Permissions** page.
+
+![The page Roles with the filter "Role" and the list of the two roles admin (1 user) and user (0 users) in the columns "Role", "Description", and "Number of users".](../img/admin/roles-list.png)
+
+A new instance has two roles:
+
+| Role | Rights and permissions |
+|---|---|
+| **admin** | **All rights** in every rights method, the permission **All permissions** on **All Objects**, and **Create, Archive / Delete / Restore** in **Object lifecycle**. |
+| **user** | The permission **Read** on **All Objects**, no rights. |
 
 ### Create a role
 
 1. Go to **Settings > User management > Roles**.
 2. Click **New role**.
-3. Enter a name and add rights.
-4. Save.
+3. Enter a **Name** (required) and a **Description**, and select the **Users** who get the role.
+4. Click **Save**.
+5. Grant rights to the role on the **Rights** page and permissions on the **Permissions** page.
 
-### Add users to a role
+![The dialog "Create new role" with the required field "Name", the fields "Description" and "Users", and the buttons "Save" and "Cancel".](../img/admin/roles-new.png)
 
-Open a role and go to the **Users** section.
-You can add individual users or entire groups to the role.
+### Edit a role
+
+Click the arrow icon in the row of the role.
+The page **Edit role {name}** shows **Name**, **Description**, and the table **Assigned users**.
+Use **Assign** to give the role to more users and **Unassign** to take it away.
+
+![The page "Edit role admin" with the fields Name (admin) and Description and the table "Assigned users" with the buttons "Assign" and "Unassign" and the user Admin.](../img/admin/roles-details.png)
 
 ### Delete a role
 
-Open a role and click **Delete**.
-Users and groups that had this role assigned lose the associated rights immediately.
+Click the trash icon in the row of the role and confirm the dialog **Delete Role**.
+Users and groups that had the role lose its rights and permissions immediately.
 
-## Set or change a password
+## How users get their rights
 
-When creating a user you are prompted for an initial password.
-To change an existing user's password, open the user and click **Security**.
-Enter the new password twice to confirm.
+A user gets rights and permissions from three sources:
 
-Passwords must be at least 8 characters (max 64), contain at least one number, and use a mix of upper- and lowercase letters.
-Adding special characters makes the password stronger.
+- assigned **directly** to the user,
+- from the user's **roles**,
+- from the roles of the user's **user groups**.
 
-## Reset two-factor authentication
-
-If a user has lost the second factor and the recovery code, you can reset the [two-factor authentication](two-factor-authentication.md) (2FA) of the user.
-Open the user, click **Security**, and click **Reset two-factor authentication** in the **Two-factor authentication** section.
-The reset removes the authenticator, the email verification, and the recovery code of the user.
-The user must set up 2FA again at the next login.
-
-## Inheritance
-
-Rights in i-doit up are additive and inherited:
-
-- A user gets rights assigned **directly** or via **groups** and **roles**.
-- All sources are combined, there is no deny/override mechanism.
-
-**Example:** User *Jane* is in group *Network engineers*, which has the role *Admin*.
-Jane inherits all rights of the *Admin* role through the group.
+All sources are added up; there is no rule that denies something.
+**Example:** User *Jane* is in the group *Network engineers*, which has the role *admin*.
+Jane gets all rights of the role *admin* through the group.
 
 ## Further readings
 
@@ -118,3 +233,4 @@ Jane inherits all rights of the *Admin* role through the group.
 - [Permissions](permissions.md)
 - [Tenants](tenants.md)
 - [Two-factor authentication](two-factor-authentication.md)
+- [App tokens](app-tokens.md)

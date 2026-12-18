@@ -29,3 +29,10 @@ allow:
   - bigger
   - colored
   - coloured
+  - failed
+  - actor-actress
+  # Technical terms (flow executions, retention periods):
+  - executions
+  - periods
+  # German example data quoted verbatim:
+  - bis

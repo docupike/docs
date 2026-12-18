@@ -11,10 +11,10 @@ reason in the Logs. See [Triggers, conditions, and actions](../reference.md) for
 
 ## Object-based: only for objects in operation
 
-**Scenario:** a flow should run only when the trigger object has a specific CMDB status or attribute value.
+**Scenario:** a flow should run only when the trigger object has a specific lifecycle stage or attribute value.
 
 - Choose the **Object-based** condition.
-- Build a rule in the filter builder with **Add filter** and **Select operation** (for example, "CMDB status is in operation"); several filters are joined with _And_.
+- Click **Add filter**, select the attribute (for example **General → Lifecycle stage**), the **Operator** (for example **is**), and the **Value** (for example **In operation**); several filters are joined with _And_.
 
 [![The object-based condition with a visual filter builder](../../../img/screenshots/flows/condition-object.png)](../../../img/screenshots/flows/condition-object.png)
 **Object-based condition:** a visual filter builder with _And_ logic and operations.
@@ -32,10 +32,10 @@ reason in the Logs. See [Triggers, conditions, and actions](../reference.md) for
 
 ## User / user group: allow only certain people to trigger
 
-**Scenario:** the flow should run only when a member of the "IT team" group triggers it.
+**Scenario:** the flow should run only when certain people trigger it, for example two administrators of the IT department.
 
 - Choose the **User / user group** condition.
-- Select users and user groups from the list (group membership is resolved automatically).
+- Select users and user groups in **Users / user groups** (group membership is resolved automatically).
 
 [![The user and user-group condition](../../../img/screenshots/flows/condition-user.png)](../../../img/screenshots/flows/condition-user.png)
 **User / user group condition:** restrict who may trigger the flow.

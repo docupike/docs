@@ -19,7 +19,7 @@ Eine Fläche ist ein Standort-Container, auf dem Gebäude und weitere Objekte pl
 
 Standardmäßig gehört die Klasse zu den folgenden Kollektionen:
 
--   Lokation
+-   Standort
 
 ## Zugewiesene Kategorien
 

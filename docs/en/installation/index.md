@@ -134,14 +134,6 @@ DOCU_SESSION_COOKIE_SECURE=Off
 
 When running over HTTPS (recommended for production), the default value `On` stays in place.
 
-### License
-
-If a license token is available, set it in `.env`:
-
-```
-DOCU_LICENSE_TOKEN=<token>
-```
-
 ## Step 5: Start
 
 ```bash
@@ -207,7 +199,6 @@ docker compose down --rmi all --volumes
 
 ## Further readings
 
-- [Subscription, billing, and upgrade](../admin/subscription.md)
 - [User management](../admin/user-management.md)
 - [Rights and permissions](../admin/rights-and-permissions.md)
 - [Suite+ guide to setting up i-doit up](https://suiteplus-wikijs.i-doit.com/de/integration/i-doit-up-einrichtung): installation as part of the Suite+ bundle.

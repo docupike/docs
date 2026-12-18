@@ -1,60 +1,70 @@
 # Massenaktionen
 
-Das Dropdown-Menü **Bearbeiten ⌄** oberhalb der Finder-Tabelle ist der Einstiegspunkt für Aktionen, die auf mehrere Objekte gleichzeitig angewendet werden können.
-Das Dropdown-Menü ist deaktiviert, bis mindestens eine Zeile ausgewählt ist.
-Wählen Sie Zeilen über das Kontrollkästchen in der Spaltenüberschrift aus oder markieren Sie einzelne Zeilen.
+Der Button **Bearbeiten** über der Finder-Tabelle und der Pfeil daneben sind der Einstieg für Aktionen auf die ausgewählten Objekte: bearbeiten, duplizieren, die Klasse ändern und den Status ändern (archivieren, löschen, wiederherstellen).
+Beide sind deaktiviert, bis mindestens eine Zeile ausgewählt ist.
 
-## Menü öffnen
+## Objekte auswählen
 
-1. Suchen oder filtern Sie, damit nur die für Sie relevanten Zeilen angezeigt werden (optional).
-2. Aktivieren Sie das Kontrollkästchen in der Tabellenkopfzeile, um alle sichtbaren Zeilen auszuwählen, oder aktivieren Sie die Kontrollkästchen einzelner Zeilen.
-3. Klicken Sie auf das kleine **⌄**-Caret-Symbol neben der Schaltfläche **Bearbeiten**.
+1. Suchen oder filtern Sie, sodass nur die benötigten Zeilen angezeigt werden (optional).
+2. Aktivieren Sie die Kontrollkästchen der Zeilen, oder aktivieren Sie das Kontrollkästchen in der Spaltenüberschrift, um alle Zeilen der aktuellen Seite auszuwählen.
+3. Die Fußzeile zeigt die Auswahl, zum Beispiel _3 von 256 ausgewählt_.
 
-## Menüstruktur
+Die Auswahl bleibt erhalten, wenn Sie die Seite wechseln.
+**Auswahl aufheben** hebt sie auf.
+Solange Objekte ausgewählt sind, zeigt der Bereich **Widgets** rechts die Widgets der ausgewählten Objekte.
 
-Das Menü ist in zwei Gruppen unterteilt.
+## Das Menü Edit
 
-### Bearbeiten
+Klicken Sie auf **Bearbeiten**, um die ausgewählten Objekte direkt auf der Seite zur Mehrfachbearbeitung zu öffnen.
+Klicken Sie auf den Pfeil neben **Bearbeiten**, um das Menü zu öffnen:
 
-| Aktion | Anmerkungen |
+![Der Finder mit drei ausgewählten Personengruppen und dem geöffneten Menü des Pfeils neben „Edit“. Die Gruppe „Edit“ enthält „Edit (3)“, „Duplicate“ und „Change class (3)“, die Gruppe „Change state“ enthält „Restore (0)“, „Archive (3)“ und „Delete (3)“.](../../img/user/finder/bulk-edit-dropdown.png)
+
+### Gruppe Edit
+
+| Aktion | Wirkung |
 |---|---|
-| **Bearbeiten (n)** | Öffnet das Formular zur Mehrfachbearbeitung der ausgewählten Objekte. |
-| **Duplizieren** | Erstellt eine Kopie jedes ausgewählten Objekts. Die Kopie erhält den ursprünglichen Namen mit einem numerischen Suffix. |
-| **Klasse ändern (n)** | Weist jedem ausgewählten Objekt eine andere Klasse zu. Ein Bestätigungsdialog warnt vor möglichem Attributverlust. |
+| **Bearbeiten (n)** | Öffnet die ausgewählten Objekte auf der Seite zur Mehrfachbearbeitung. Alle Objekte müssen zur selben Klasse gehören. Siehe [Massenaktion-Dialoge](bulk-modals.md#seite-zur-mehrfachbearbeitung-edit-n). |
+| **Duplizieren** | Öffnet den Dialog **Duplikat von {object}** für das ausgewählte Objekt. Die Aktion steht nur zur Verfügung, wenn genau ein Objekt ausgewählt ist. Siehe [Massenaktion-Dialoge](bulk-modals.md#duplicate). |
+| **Klasse ändern (n)** | Öffnet den Dialog **Klasse ändern** für die ausgewählten Objekte. Siehe [Massenaktion-Dialoge](bulk-modals.md#klasse-andern-change-class-n). |
 
-### Status ändern
+### Gruppe Change state
 
-| Aktion | Anmerkungen |
+| Aktion | Wirkung |
 |---|---|
-| **Wiederherstellen (n)** | Versetzt archivierte Objekte wieder in den *aktiven* Zustand. Deaktiviert, wenn Ihre Auswahl keine archivierten Objekte enthält. |
-| **Archivieren (n)** | Markiert die ausgewählten Objekte als *archiviert*: Sie bleiben durchsuchbar, sind jedoch optisch hervorgehoben. |
-| **Löschen (n)** | Markiert die ausgewählten Objekte dauerhaft zum Löschen. Öffnet das unten beschriebene Bestätigungsfenster. |
+| **Wiederherstellen (n)** | Setzt archivierte oder gelöschte Objekte zurück in den Status _Aktiv_. |
+| **Archivieren (n)** | Setzt die Objekte in den Status _Archiviert_. Der Inhalt archivierter Objekte lässt sich erst ändern, wenn sie wiederhergestellt sind. |
+| **Löschen (n)** | Setzt die Objekte in den Status _Gelöscht_. Gelöschte Objekte lassen sich mit **Wiederherstellen** wiederherstellen. |
 
-Die Zahl in Klammern gibt immer an, auf wie viele der ausgewählten Objekte sich die Aktion auswirkt.
+Die Zahl in Klammern zählt die ausgewählten Objekte, die noch nicht im Zielstatus sind.
+Eine Aktion mit der Zahl 0 ist deaktiviert, zum Beispiel **Wiederherstellen (0)**, wenn alle ausgewählten Objekte aktiv sind.
 
-## Löschbestätigung
+Archivierte und gelöschte Objekte bleiben in der Datenbank.
+Nach einer Statusänderung meldet die Benachrichtigung sinngemäß, dass Sie Ihre archivierten (oder gelöschten) Einträge sehen, wenn Sie den Filter für das Attribut „Status“ setzen, und **Anzeigen** setzt diesen Filter für Sie.
 
-Wenn Sie **Löschen (n)** auswählen, wird ein Modalfenster geöffnet:
+## Statusänderung bestätigen
 
-> **Objekt löschen?
-> ***Sie sind dabei, den Status auf „Löschen“ zu ändern.
-> **Möchten Sie wirklich {n} Objekte löschen?*
+**Archivieren**, **Löschen** und **Wiederherstellen** fragen nach einer Bestätigung:
 
-Das Modalfenster enthält:
+![Der Dialog „Archive object?“ mit dem Text „You're about to change the state to archive. Are you sure you want to archive 3 objects?“, dem Kontrollkästchen „Don't show again“ und den Buttons „Yes, archive“ und „Cancel“.](../../img/user/finder/archive-confirm.png)
 
-- Ein Kontrollkästchen „**Nicht mehr anzeigen**“ (benutzerspezifische Einstellung).
-- Eine Schaltfläche „**Abbrechen**“ (schließt das Modalfenster).
-- Eine Hauptschaltfläche „**Ja, löschen**“.
+- Der Titel nennt die Aktion, zum Beispiel _Objekt archivieren?_ oder _Objekt löschen?_.
+- Der Text nennt die Anzahl der Objekte, oder den Objektnamen, wenn Sie ein Objekt ausgewählt haben.
+- **Ja, archivieren**, **Ja, löschen** oder **Ja, wiederherstellen** führt die Änderung aus; **Abbrechen** schließt den Dialog.
+- **Nicht mehr anzeigen** überspringt die Bestätigung für Statusänderungen ab sofort.
+    Das ist eine persönliche Einstellung (`ui.ask_ranking_confirmation`); mit ihr wird die Änderung ausgeführt, sobald Sie auf den Menüeintrag klicken.
 
-Nach der Bestätigung erscheint in der unteren linken Ecke die Meldung *N Objekte wurden gelöscht*: und die Tabelle wird ohne die gelöschten Zeilen neu geladen.
+Nach der Änderung zeigt i-doit up eine Benachrichtigung, zum Beispiel _3 Objekte wurden archiviert_, und aktualisiert die Tabelle.
 
-## Tipps
+## Rechte und Grenzen
 
-- Eine Zeile bleibt auch dann ausgewählt, wenn Sie die Paginierung ändern; der Auswahlzähler unten (*N von M Objekten sind ausgewählt*) zeigt die laufende Gesamtzahl an.
-- Klicken Sie auf **Auswahl aufheben** (neben dem Auswahlzähler), um alle Auswahlen auf einmal zu löschen.
-- Die gleichen Aktionen stehen auch auf den Detailseiten der einzelnen Objekte zur Verfügung, indem Sie auf das Caret-Symbol neben der Schaltfläche **Bearbeiten** in der Kopfzeile klicken.
+- Für **Bearbeiten**, **Duplizieren** und **Klasse ändern** benötigen Sie das Recht, die Objekte zu bearbeiten, und für die Statusänderungen das Recht **Archivieren / Löschen / Wiederherstellen**, siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
+    Objekte ohne Berechtigung werden ausgelassen; i-doit up zeigt _Eingeschränkte Berechtigung_ oder einen Hinweis, dass die Berechtigung fehlt.
+- Archivierte Objekte lassen sich nicht bearbeiten und werden von der Seite zur Mehrfachbearbeitung und aus **Klasse ändern** entfernt; stellen Sie sie zuerst wieder her.
+- **Bearbeiten (n)** funktioniert nur für Objekte einer Klasse: _Objekte unterschiedlicher Klassen können nicht bearbeitet werden_.
 
-## Siehe auch
+## Weiterführende Informationen
 
+- [Massenaktion-Dialoge](bulk-modals.md)
 - [Objektdetailseite](../basics/object-details.md)
 - [Finder filtern](set-filter.md)

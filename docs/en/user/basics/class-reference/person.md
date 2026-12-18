@@ -30,6 +30,7 @@ The following categories are assigned to the class by default:
 -   Employee
 -   Contacts (linked objects)
 -   Person groups
+-   Assigned licenses
 
 ## Further readings
 

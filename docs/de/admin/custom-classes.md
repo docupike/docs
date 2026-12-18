@@ -1,45 +1,117 @@
 # Benutzerdefinierte Klassen erstellen
 
-Die in i-doit up enthaltenen Klassen decken den Großteil der Anforderungen an die IT-Dokumentation ab.
-Wenn im Standardmodell ein Konzept fehlt, kann ein Administrator eine **benutzerdefinierte Klasse** definieren: einen neuen Objekttyp mit eigenem Symbol, eigenen zugeordneten Kategorien und eigenen Kollektionszugehörigkeiten.
+Die Klassen, die i-doit up mitbringt, decken die meisten Anforderungen der IT-Dokumentation ab.
+Fehlt im Standardmodell ein Konzept, kann ein Administrator eine **benutzerdefinierte Klasse** anlegen: einen neuen Objekttyp mit eigenem Symbol, eigenen Kategorien und eigenen Kollektionszugehörigkeiten.
+Diese Seite beschreibt, wie Sie eine Klasse anlegen und welche Einstellungen eine Klasse hat.
+Das Löschen von Klassen und die Verwaltung von Kollektionen beschreibt [Klassen und Kollektionen verwalten](class-collection-management.md).
 
-## Rechte
+## Benötigtes Recht
 
-Zum Erstellen oder Bearbeiten einer Klasse ist die Berechtigung *Klassen verwalten* unter *Verwaltung* erforderlich.
-Siehe [Rechte und Berechtigungen](rights-and-permissions.md).
+Sie benötigen das Recht **Klassen verwalten** (_Manage Classes_) in den Rechten **CMDB**, siehe [Rechte und Berechtigungen](rights-and-permissions.md).
+Die Seite **Einstellungen > CMDB-Konfiguration > Klassen** ist nur mit diesem Recht erreichbar.
 
-## Den Klasseneditor öffnen
+## Klassenliste öffnen
 
-1. Öffnen Sie **Einstellungen** über das Benutzermenü (Avatar oben rechts).
-2. Gehen Sie zu **CMDB-Konfiguration ▸ Klassen**.
-3. Klicken Sie oberhalb der Liste auf **Neue Klasse +**.
+Öffnen Sie im Benutzermenü (oben rechts) die **Einstellungen** und navigieren Sie zu **CMDB-Konfiguration > Klassen**.
+Den Aufbau der Liste beschreibt [Klassen und Kollektionen verwalten](class-collection-management.md#klassen).
+
+## Klasse anlegen
+
+1. Klicken Sie über der Liste auf **Neue Klasse +**.
+    Der Dialog **Neue Klasse erstellen** öffnet sich.
+2. Geben Sie den **Name** ein.
+3. Wählen Sie unter **Kollektion** eine oder mehrere [Kollektionen](../user/basics/collections.md) aus.
+4. Klicken Sie auf **Speichern**.
+
+![Der Dialog „Create new class“ mit dem Pflichtfeld Name („Type a name“), dem Feld Collection („Select collection“) und dem dunklen Banner „No Collection selected: Classes without any collections remain hidden in the system and users are unable to use the class.“ Der Button Save ist deaktiviert, daneben steht Cancel.](../img/admin/cmdb-class-new.png)
+
+**Speichern** bleibt deaktiviert, solange der Name leer ist.
+Solange keine Kollektion ausgewählt ist, warnt das Banner **Keine Kollektion ausgewählt**, dass die Klasse verborgen bleibt und Benutzer sie nicht verwenden können.
+Sie können die Klasse trotzdem speichern und Kollektionen später hinzufügen.
+
+Nach dem Speichern wählt i-doit up die neue Klasse in der Liste aus und zeigt ihre Details.
+Neue Klassen erscheinen im [Finder](../user/finder/finder.md), sobald sie mindestens einer Kollektion angehören.
 
 ## Klassendetails
 
-Im Formular **Neue Klasse** werden folgende Angaben abgefragt:
+Wählen Sie eine Klasse in der Liste aus, um ihre Details zu sehen.
+Der Reiter **Details** enthält die Einstellungen der Klasse, der Reiter **Statistiken** zeigt, wie viele Objekte sie verwenden.
 
-| Feld | Anmerkungen |
+![Die Klasse Server in den Einstellungen. Die Liste links zeigt die Klassen mit Symbol und Anzahl der Kategorien; Server ist ausgewählt. Die Details zeigen den Button Delete, die Reiter Details und Statistics, die Felder Location Class („Disable“) und Collections („Hardware“), den Abschnitt „Table columns“ mit den Buttons Edit und Reset default und einer Vorschautabelle sowie die Liste „Containing categories (19)“ mit dem Button Add category. Die Vorschautabelle ist von einer Ladeanzeige überdeckt.](../img/admin/cmdb-classes.png)
+
+| Feld | Beschreibung |
 |---|---|
-| **Name** | Pflichtfeld. Der in der Klassenliste des Finders und in der Kopfzeile der Detailseite jedes Objekts angezeigte Name. |
-| **Kollektion** | Eine oder mehrere [Kollektionen](../user/basics/collections.md), zu denen die Klasse gehört. Eine Klasse ohne Kollektion bleibt verborgen und Benutzer können sie nicht verwenden. |
+| **Titel** | Nur bei benutzerdefinierten Klassen, Pflichtfeld. Der Name der Klasse. |
+| **Symbol** | Nur bei benutzerdefinierten Klassen. Das Symbol neben dem Klassennamen, ausgewählt aus einer vorgegebenen Liste. |
+| **Standortklasse** | **Wird als Standort verwendet**: Objekte dieser Klasse können Standort anderer Objekte sein, zum Beispiel Etagen oder Racks, siehe [Standorte](../user/basics/locations.md). **Deaktivieren**: Objekte dieser Klasse können kein Standort sein. |
+| **Kollektionen** | Die Kollektionen, zu denen die Klasse gehört. Eine Klasse ohne Kollektion ist für Benutzer verborgen. |
+| **Tabellenspalten** | Die Standardspalten der Objektliste dieser Klasse, siehe [Tabellenspalten](#tabellenspalten). |
+| **Enthaltene Kategorien (n)** | Die Kategorien der Klasse, siehe [Kategorien zuordnen oder entfernen](#kategorien-zuordnen-oder-entfernen). |
 
-Speichern Sie, um die Klasse zu erstellen.
-Neue Klassen erscheinen im Finder, sobald sie mindestens einer Kollektion angehören.
+Bei Klassen, die i-doit up mitbringt, werden **Titel** und **Symbol** nicht angezeigt und lassen sich nicht ändern.
 
-Öffnen Sie die Klasse anschließend in der Liste und vervollständigen Sie sie auf der Registerkarte **Details**:
+### Feld ändern
 
-- **Symbol**: Wählen Sie aus einem vordefinierten Symbolsatz. Das Symbol wird überall neben dem Klassennamen angezeigt.
-- **Enthält Kategorien**: Klicken Sie auf **Kategorie hinzufügen**, um integrierte oder [benutzerdefinierte Kategorien](custom-categories.md) zuzuordnen, siehe [Kategorien und Attribute](../user/basics/categories-and-attributes.md).
+Änderungen im Reiter **Details** werden feldweise gespeichert, ohne eigenen Speichern-Button:
 
-## Bearbeiten und löschen
+1. Bewegen Sie den Mauszeiger über den Wert und klicken Sie auf das Bearbeiten-Symbol, das erscheint.
+2. Ändern Sie den Wert.
+3. Klicken Sie auf **Bestätigen**, um ihn zu speichern, oder auf **Abbrechen**, um ihn zu verwerfen.
 
-Öffnen Sie eine vorhandene Klasse aus der Liste, um ihr Symbol, ihre Kollektionszugehörigkeiten oder ihre Kategorieneinstellungen zu ändern.
-Informationen zum Löschvorgang und zu den Auswirkungen, wenn noch Objekte dieser Klasse vorhanden sind, finden Sie unter [Klassen und Kollektionen verwalten](class-collection-management.md).
+Eine Benachrichtigung bestätigt die Änderung, zum Beispiel _Klasse Server aktualisiert_.
+
+## Tabellenspalten
+
+Der Abschnitt **Tabellenspalten** legt fest, welche Attribute die Objektliste dieser Klasse standardmäßig zeigt, siehe [Preset-Konfiguration](../user/finder/preset-configuration.md).
+Unter der Überschrift zeigt eine Vorschautabelle die aktuellen Spalten mit einem Beispielobjekt.
+
+- **Bearbeiten** öffnet den Dialog **Tabellenspalten bearbeiten**.
+- **Zurücksetzen** öffnet den Dialog **Tabellenspalten auf den Standard zurücksetzen?**: _Alle Änderungen werden auf die Standardtabellenkonfiguration dieser Klasse zurückgesetzt. Diese Aktion kann nicht rückgängig gemacht werden_ **Ja, zurücksetzen** bestätigt.
+
+![Der Dialog „Edit table columns“ für die Klasse Server. Unter dem Hinweis „Select attributes to be shown in table columns of this class.“ stehen die Klassenauswahl und das Suchfeld „Search for attributes“. Die linke Liste „Available attributes (308)“ gruppiert die Attribute nach Kategorien, die rechte Liste „Columns in table (8)“ zeigt die gewählten Spalten, gruppiert nach General, Model und IP networking. Zwischen den Listen stehen zwei Pfeil-Buttons. Darunter folgen die „Table columns preview“ mit den Spalten Name, Lifecycle stage, Purpose, Vendor, Model und IP address sowie die Buttons Save und Cancel.](../img/admin/cmdb-class-table-columns.png)
+
+Im Dialog **Tabellenspalten bearbeiten**:
+
+1. Wählen Sie in **Verfügbare Attribute** Attribute aus und verschieben Sie sie mit dem Pfeil-Button nach **Spalten in der Tabelle**, oder ziehen Sie sie hinüber.
+2. Wählen Sie in **Spalten in der Tabelle** Spalten aus und verschieben Sie sie zurück, um sie zu entfernen.
+3. Prüfen Sie das Ergebnis in **Vorschau der Tabellenspalten**.
+4. Klicken Sie auf **Speichern**.
+
+Eine Benachrichtigung bestätigt _Tabellenspalten der Klasse … wurden aktualisiert_.
+
+## Kategorien zuordnen oder entfernen
+
+Die Liste **Enthaltene Kategorien (n)** zeigt die Kategorien, die Objekte dieser Klasse haben.
+
+**Kategorien hinzufügen:**
+
+1. Klicken Sie auf **Kategorie hinzufügen +**.
+2. Suchen Sie im Dialog **Kategorie hinzufügen** nach Kategorien und haken Sie sie an.
+    Angehakte Kategorien stehen unter **Hinzugefügte Kategorien**, die übrigen unter **Nicht hinzugefügte Kategorien**.
+3. Klicken Sie auf **Bestätigen**.
+
+![Der Dialog „Add category“ mit einem Suchfeld und der Liste „Added categories (19)“. Alle Kategorien der Klasse Server sind angehakt, zum Beispiel Access, Accounting, CPU, General und Memory. Unten stehen die Buttons Confirm und Cancel.](../img/admin/cmdb-class-add-category.png)
+
+**Kategorie entfernen:**
+Bewegen Sie den Mauszeiger über die Kategorie in der Liste und klicken Sie auf das runde **×**.
+Die Kategorie wird sofort aus dieser Klasse entfernt, die Kategorie selbst wird nicht gelöscht.
+Die Kategorie **Allgemein** lässt sich so nicht entfernen.
+
+Eine Kategorie können Sie auch im [Kategorie-Builder](category-builder.md#kategorie-einstellungen) im Feld **Klassen** Klassen zuordnen.
+
+## Statistik
+
+Der Reiter **Statistiken** zeigt die Tabelle **Nutzungsdetails** mit einer Zeile je Mandant: **Mandant** und **Anzahl der Objekte**.
+Das Symbol in der ersten Spalte (Tooltip _Mandanten in neuem Tab öffnen_) öffnet den Finder dieses Mandanten in einem neuen Tab, gefiltert auf die Klasse.
+Wird die Klasse in Mandanten verwendet, auf die Sie keinen Zugriff haben, weist ein Hinweis darauf hin.
+
+![Der Reiter Statistics der Klasse Server mit der Überschrift „Usage details“ und einer Tabelle mit einer Aktionsspalte und den Spalten Tenant und Number of objects. Eine Zeile zeigt den Mandanten Default mit 1 Objekt.](../img/admin/cmdb-class-statistics.png)
 
 ## Siehe auch
 
+- [Klassen und Kollektionen verwalten](class-collection-management.md)
 - [Klassen](../user/basics/classes.md)
 - [Kollektionen](../user/basics/collections.md)
 - [Kategorien und Attribute](../user/basics/categories-and-attributes.md)
-- [Klassen und Kollektionen verwalten](class-collection-management.md)
 - [Benutzerdefinierte Kategorien erstellen](custom-categories.md)
+- [Preset-Konfiguration](../user/finder/preset-configuration.md)

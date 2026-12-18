@@ -1,75 +1,85 @@
 # Benachrichtigungen
 
-i-doit up zeigt zwei Arten von Benachrichtigungen: kurze **Toast**-Meldungen, die nach einer Aktion unten links erscheinen, und den **History**-Feed, der Änderungen pro Objekt und pro Mandant protokolliert.
+Nach vielen Aktionen zeigt i-doit up unten links auf der Seite eine **Benachrichtigung**: eine kurze Meldung, die die Aktion bestätigt, eine Folgeaktion anbietet oder einen Fehler meldet.
+Diese Seite erklärt, wie sich Benachrichtigungen verhalten, und listet die häufigsten auf.
 
-Diese Seite beschäftigt sich mit den Toasts.
-Den History-Feed dokumentieren der Abschnitt *History* unter [Obere Leiste](top-bar.md) und [Object Tools](object-tools.md).
+Zur Aufzeichnung von Änderungen siehe den Abschnitt *Verlauf* in der [oberen Leiste](top-bar.md#history) und die [Objekt-Tools](object-tools.md).
 
-## Aufbau eines Toasts
+Die Meldungstexte folgen der deutschen Oberfläche.
 
-Jeder Toast erscheint **unten links** auf der Seite.
-Ein Toast enthält:
+## Aufbau einer Benachrichtigung
 
-- ein farbiges Icon, üblicherweise ein grünes Häkchen für Erfolg und ein rotes Dreieck für Fehler,
-- eine **Überschrift** in Fett,
-- einen optionalen **Textblock** mit Details,
-- optionale **Aktions-Buttons**, die eine Folgeaktion auslösen,
-- einen **×**-Button zum Schließen.
+Eine Benachrichtigung hat:
 
-Toasts schließen sich nach wenigen Sekunden automatisch; mit Klick auf **×** schließen Sie sie früher.
-
-## Katalog
-
-Die häufigsten Toasts und wodurch sie ausgelöst werden.
-
-### Objekt erstellt
-
-| Auslöser | Überschrift | Text |
-|---|---|---|
-| **New object +** in einer Finder-artigen Tabelle | *New object was created.* | *A new object was successfully created.* |
-
-Der Toast bietet zwei Folge-Buttons:
-
-- **Filter**: setzt einen temporären Filter, der nur die gerade erstellten Objekte zeigt.
-- **Open**: springt direkt auf die Objektdetailseite. (Nur, wenn genau ein Objekt entstanden ist.)
-
-### Objekte gelöscht
-
-| Auslöser | Überschrift |
-|---|---|
-| **Edit ▸ Delete (n)** im Finder | *N objects were deleted.* |
-
-Body ist leer; der Toast verschwindet von selbst.
-
-### Eintrag erstellt
-
-| Auslöser | Überschrift |
-|---|---|
-| Speichern eines neuen Eintrags in einer Mehrwert-Kategorie, zum Beispiel *Network definition* auf einem Netzwerk-Objekt oder einer IP-Adresse im Tab *IP addresses* | *Entry created* |
-
-### IP-Adresse zugewiesen
-
-| Auslöser | Überschrift | Text |
-|---|---|---|
-| Speichern des Dialogs *Edit IP address* mit gesetztem Objekt und Configuration | *IP address {address} successfully assigned* | *IP address {address} was successfully assigned to object {object name}* |
-
-### Validierungsfehler in einem Modal
-
-| Auslöser | Banner |
-|---|---|
-| Speichern eines Modals mit leeren Pflichtfeldern | *An error occurred. Please check the highlighted fields.* |
-
-Diese Meldung erscheint als roter Banner innerhalb des Modals, nicht als Toast unten links.
+- ein **Symbol**: meist ein grünes Häkchen bei Erfolg, ein rotes Warnzeichen bei Fehlern;
+- eine **Überschrift** in Fettschrift;
+- einen optionalen **Text** mit Details;
+- optionale **Buttons** für eine Folgeaktion, zum Beispiel **Öffnen** oder **Anzeigen**;
+- einen Button **×** zum Schließen.
 
 ## Verhalten
 
-- Mehrere Toasts stapeln sich vertikal; ältere blenden zuerst aus.
-- Aktions-Buttons in einem Toast bleiben klickbar, bis der Toast geschlossen oder automatisch ausgeblendet wird.
-- Fehler- und Warn-Toasts bleiben stehen, bis Sie sie mit dem **×** schließen.
+- Benachrichtigungen erscheinen unten links untereinander, die neueste unten.
+- Sie bleiben sichtbar, bis Sie sie schließen: entweder mit **×** oder mit einem Klick irgendwo auf die Seite außerhalb der Benachrichtigungen.
+    Ein Klick außerhalb schließt alle offenen Benachrichtigungen auf einmal.
+- Buttons in einer Benachrichtigung lassen sich klicken, solange sie offen ist; viele davon schließen die Benachrichtigung zugleich.
+- Manche Benachrichtigungen erscheinen nur einmal, auch wenn die Ursache sich wiederholt, zum Beispiel *Verbindungsfehler* während eines Netzausfalls.
 
-## Siehe auch
+## Häufige Benachrichtigungen
 
-- [Obere Leiste](top-bar.md): globaler History-Feed.
-- [Object Tools](object-tools.md): objektbezogener History-Feed.
+### Objekte
+
+| Aktion | Überschrift | Text | Buttons |
+|---|---|---|---|
+| Ein Objekt mit **Neues Objekt +** angelegt | *Neues Objekt wurde erstellt.* | *Ein neues Objekt wurde erfolgreich erstellt.* | **Filter**, **Öffnen** |
+| Mehrere Objekte angelegt | *Neue Objekte wurden erstellt.* | *… neue Objekte wurden erfolgreich erstellt.* | **Filter** |
+| Objekt dupliziert | *Ein Objekt wurde dupliziert.* | *Ein neues Objekt "…" wurde erfolgreich erstellt.* | **Öffnen** |
+| Objekte im Finder oder in der Standortansicht archiviert oder wiederhergestellt | zum Beispiel *2 Objekte wurden archiviert*, bei einem einzelnen Objekt dessen Name, zum Beispiel *PC-GF-001 wurde archiviert* | *Sehen Sie Ihre archivierten Einträge, indem Sie den Filter für das Attribut „Status“ setzen oder auf Anzeigen klicken.* | **Anzeigen** |
+| Objekte im Finder oder in der Standortansicht gelöscht | zum Beispiel *2 Objekte wurden gelöscht* | — | — |
+| Netzwerke auf der Seite Netzwerke archiviert, gelöscht oder wiederhergestellt | zum Beispiel *Clients 10.0.20.0/24 wurde archiviert* (ein Netzwerk) oder *2 Objekte wurden archiviert* | bei Archivieren und Wiederherstellen: *Sehen Sie Ihre archivierten Einträge, indem Sie den Filter für das Attribut „Status“ setzen.* | — |
+
+**Filter** setzt im Finder einen vorübergehenden Filter *Kürzlich*, der nur die gerade angelegten Objekte zeigt.
+**Öffnen** öffnet die Detailseite des Objekts.
+**Anzeigen** setzt einen Filter auf den Zustand, sodass die Tabelle die archivierten oder wiederhergestellten Objekte zeigt.
+Siehe [Objekt erstellen](create-object.md) und [Massenaktionen](../finder/bulk-actions.md).
+
+### Kategorieeinträge
+
+| Aktion | Überschrift |
+|---|---|
+| Neuer Eintrag in einer mehrwertigen Kategorie gespeichert | *Eintrag erstellt* |
+| Einträge gelöscht | *Eintrag erfolgreich gelöscht.* oder *… Einträge erfolgreich gelöscht.* |
+
+### Netzwerke und IP-Adressen
+
+| Aktion | Überschrift | Text | Buttons |
+|---|---|---|---|
+| Adresse in der IP-Adresstabelle zugeordnet | *IP-Adresse … erfolgreich zugewiesen* | *IP-Adresse … wurde Objekt … erfolgreich zugewiesen* | — |
+| Adresse mit **Hinzufügen +** in der IP-Adresstabelle hinzugefügt | *IPv4-Adresse erfolgreich hinzugefügt* | *IPv4-Adresse … wurde Objekt … zugewiesen* | — |
+| Nächste freie Adresse in **IP-Netzwerk** vergeben | *Neue IPv4-Adresse erfolgreich hinzugefügt* | *Die nächste freie IPv4-Adresse … wurde diesem Objekt zugewiesen.* | **Anzeigen** |
+| Netzwerk für eine neue Adresse automatisch angelegt | *Neue IPv4-Adresse erfolgreich hinzugefügt* | *Ein geeignetes Netzwerk … wurde erstellt* | **Netzwerk anzeigen** |
+| Zuordnungen aufgehoben | *IP-Zuweisung erfolgreich aufgehoben.* | — | — |
+| Netzwerk angelegt | *Netzwerk erstellt* | *Netzwerk „…“ wurde erfolgreich erstellt.* | **Anzeigen** |
+
+Siehe [IP-Adressverwaltung](ipam.md) und [IP-Vernetzung](ip-networking.md).
+
+### Fehler
+
+| Situation | Überschrift | Text | Buttons |
+|---|---|---|---|
+| Fehlende Berechtigung für eine Aktion | *Zugriff verweigert* | *Leider haben Sie keine Berechtigung, diese Aktion für dieses Objekt auszuführen.* (bzw. *… für diese Kategorie auszuführen.*) | — |
+| Serverfehler | *Serverfehler* | *Der Vorgang ist aufgrund von Serverfehlern fehlgeschlagen. Bitte wenden Sie sich an das Support-Team.* | **Support kontaktieren** |
+| Server nicht erreichbar | *Verbindungsfehler* | *Der Server ist nicht erreichbar. Bitte überprüfen Sie Ihre Netzwerkverbindung und versuchen Sie es erneut.* | — |
+
+## Meldungen in Dialogen
+
+Fehler in einem Formular erscheinen nicht als Benachrichtigung, sondern im Dialog.
+Speichern Sie zum Beispiel einen Dialog mit fehlenden oder ungültigen Werten, zeigt er das Banner *Ein Fehler ist aufgetreten, bitte überprüfen Sie die markierten Felder*, und die betroffenen Felder sind markiert.
+
+## Weiterführende Informationen
+
+- [Obere Leiste](top-bar.md), globaler Verlauf
+- [Objekt-Tools](object-tools.md), Verlauf eines Objekts
 - [Massenaktionen](../finder/bulk-actions.md)
 - [Objekt erstellen](create-object.md)
+- [Leere Zustände](empty-states.md)

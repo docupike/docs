@@ -1,44 +1,91 @@
 # Objekt-Tools
 
-Der Eintrag **Tools** am unteren Rand der Sidebar der [Objektdetailseite](object-details.md) fasst die objektbezogenen Verwaltungsfunktionen zusammen, die nicht zu den regulären Kategorien gehören.
-Klicken Sie in der Sidebar *Overview* auf **Tools**, um die Gruppe aufzuklappen.
+Der Abschnitt **Werkzeuge** am Ende der Seitenleiste der [Objektdetailseite](object-details.md) fasst Seiten zusammen, die keine Kategorien sind: **Verlauf**, **Berechtigungen** und **Beziehungen**.
+Diese Seite erklärt den Verlauf und die Berechtigungen eines Objekts; die Beziehungen haben eine eigene Seite.
 
-Aktuell enthält sie zwei Unterseiten.
+## Tools öffnen
 
-## History
+1. Öffnen Sie das Objekt.
+2. Scrollen Sie an das Ende der Seitenleiste **Übersicht** und klicken Sie auf **Werkzeuge**.
+3. Klicken Sie auf **Verlauf**, **Berechtigungen** oder **Beziehungen**.
 
-Die objektbezogene **History** listet jede Änderung an diesem Objekt: wer hat sie wann gemacht, und was hat sich geändert.
+Die Adresse wechselt zu `/object/{object-id}/history`, `/object/{object-id}/permissions` oder `/object/{object-id}/relations`.
 
-| Spalte | Anmerkungen |
+## Verlauf (History)
+
+Der Verlauf listet jede Änderung an diesem Objekt: wer was wann geändert hat.
+
+![Tools > History des Servers SRV-RZ01-U01. Über der Tabelle die Filter „Type of change“, „Changed by“ und „Affected categories“. Die Tabelle hat die Spalten Actions, Date of change, Type of change, Affected category und Changed by und listet zehn Änderungen der Art „Set data“ von Admin, zum Beispiel in den Kategorien Contacts, Installed OS, Location und Devices. Unter der Tabelle „18 entries“ und die Seitennavigation.](../../img/user/basics/object-tools-history.png)
+
+### Spalten
+
+| Spalte | Inhalt |
 |---|---|
-| Aktion | *Set data*, *Created*, *Deleted*, *Restored*, *Archived*, … |
-| Feld / Kategorie | Welches Attribut oder welche Kategorie betroffen ist. |
-| Alter Wert | Wert vor der Änderung. |
-| Neuer Wert | Wert nach der Änderung. |
-| Benutzer | Wer die Änderung vorgenommen hat. |
-| Zeitstempel | Wann die Änderung passierte (Mandanten-Zeitzone). |
+| **Aktionen** | Pfeilsymbol, das die Details der Änderung öffnet. |
+| **Änderungsdatum** | Datum und Uhrzeit der Änderung. Die Liste ist danach sortiert, die neueste zuerst. |
+| **Änderungstyp** | Zum Beispiel **Daten gesetzt**, **Zuweisung aufgehoben**, **Objekt archiviert** oder **Objekt wiederhergestellt**. |
+| **Betroffene Kategorie** | Die Kategorie, in der die Änderung stattfand. |
+| **Geändert von** | Der Benutzer, der die Änderung vorgenommen hat. |
 
-Dieselben Daten fasst das **History**-Widget zusammen, das standardmäßig im rechten *Widgets*-Bereich der Objektdetailseite eingeblendet ist.
+### Filter
 
-Das globale **History**-Popup oben rechts in der Seite (siehe [Obere Leiste](top-bar.md)) ist der mandantenweite Feed; diese objektbezogene Seite zeigt dieselben Daten, gefiltert auf ein einzelnes Objekt.
+| Filter | Beschreibung |
+|---|---|
+| **Änderungstyp** | Zeigt nur Änderungen der gewählten Arten. |
+| **Geändert von** | Zeigt nur Änderungen der gewählten Benutzer. |
+| **Betroffene Kategorien** | Zeigt nur Änderungen in den gewählten Kategorien. |
 
-## Permissions
+### Details einer Änderung
 
-Die objektbezogene Seite **Permissions** listet jede Regel, die Zugriff auf dieses Objekt gewährt oder implizit verweigert.
-Eine Zeile zeigt das **Subject** (Benutzer, Gruppe oder Rolle), den **Scope** (dieses Objekt, die Klasse oder *All Objects*) und die **Aktion**, die die Regel steuert (*Read*, *Edit*, *Archive*, *Delete*, *Object lifecycle*, …).
+Klicken Sie auf das Pfeilsymbol in der Spalte **Aktionen**.
+Die Seite **Änderungsdetails in _Name_** zeigt **Betroffene Kategorie**, **Änderungstyp**, **Änderungsdatum** und **Geändert von** und unter **Überblick über Änderungen** jedes geänderte **Attribut** mit seinem Wert vor (**Vorheriger Wert**) und nach der Änderung (**Geändert zu**).
 
-Verwaltet werden Berechtigungen zentral unter **Einstellungen ▸ Benutzerverwaltung ▸ Berechtigungen**; siehe [Berechtigungen](../../admin/permissions.md).
-Die objektbezogene Ansicht ist read-only und beantwortet schnell die Frage *"Wer kann dieses Objekt ändern?"*, ohne dass Sie das Objekt verlassen müssen.
+### Verlauf an anderen Stellen
 
-## Wann Tools, wann reguläre Kategorien?
+- Das Widget **Verlauf** rechts auf der Objektseite zeigt die letzten Änderungen; **Vollständigen Verlauf anzeigen** öffnet diese Seite.
+- **Verlauf** in der oberen Leiste öffnet den Verlauf des ganzen Mandanten, siehe [Obere Leiste](top-bar.md).
 
-- **Tools ▸ History**, wenn Sie *wer was* an diesem Objekt geändert hat nachvollziehen wollen.
-- **Tools ▸ Permissions**, wenn Sie *wer was* an diesem Objekt tun darf prüfen oder klären wollen.
-- Alles andere (Attributwerte, IP-Adressen, Verträge, …) lebt in den regulären [Kategorien](categories-and-attributes.md).
+## Berechtigungen (Permissions)
 
-## Siehe auch
+Die Seite **Berechtigungen für Objekt** listet jede Berechtigung, die für dieses Objekt gilt: für das Objekt selbst, für seine Klasse, seinen Standort oder für alle Objekte.
+Damit beantworten Sie die Frage _Wer darf dieses Objekt lesen oder ändern?_, ohne die Berechtigungseinstellungen zu durchsuchen.
+
+![Tools > Permissions des Servers SRV-RZ01-U01 mit der Überschrift „Permissions on object“ und einem Symbol, das die Berechtigungseinstellungen öffnet. Die Tabelle hat die Spalten „User / Role / Group“, Scope, Scope Details, Permission und Category und listet drei Berechtigungen: admin mit All Objects und All permissions, admin mit Object lifecycle und Create, Delete sowie user mit All Objects und Read. Unter der Tabelle „3 permissions“.](../../img/user/basics/object-tools-permissions.png)
+
+### Voraussetzungen
+
+Sie brauchen das Recht **Berechtigungen verwalten** in den Rechten **Administration**.
+Ohne dieses Recht zeigt die Seite _Keine Berechtigung_.
+
+### Spalten
+
+| Spalte | Inhalt |
+|---|---|
+| **Benutzer / Rolle / Gruppe** | Wem die Berechtigung erteilt ist. |
+| **Bereich** | Was die Berechtigung umfasst, zum Beispiel **Alle Objekte**, **Objekte in Klasse**, **Objekte am Standort (und Unterstandorte)**, **Bestimmtes Objekt**, **Eigene erstellte Objekte** oder **Objektlebenszyklus**. |
+| **Bereichsdetails** | Die Klasse, der Standort oder das Objekt des Geltungsbereichs. Bereiche ohne Details, etwa **Alle Objekte** oder **Objektlebenszyklus**, haben hier keinen Wert. |
+| **Berechtigung** | Die Operationen, zum Beispiel **Lesen**, **Bearbeiten**, **Erstellen**, **Löschen**, **Archivieren / Löschen / Wiederherstellen** oder **Alle Berechtigungen**. |
+| **Kategorie** | Die Kategorie, auf die die Berechtigung beschränkt ist; _n. z._, wenn sie für alle Kategorien gilt. |
+
+Die Tabelle ist schreibgeschützt.
+Um Berechtigungen anzulegen oder zu ändern, klicken Sie auf das Symbol neben der Überschrift; es öffnet **Einstellungen > Benutzerverwaltung > Berechtigungen** in einem neuen Tab, siehe [Berechtigungen](../../admin/permissions.md).
+
+## Beziehungen (Relations)
+
+**Beziehungen** zeigt die Beziehungen dieses Objekts zu anderen Objekten und legt neue an.
+Siehe [Beziehungen](relations.md).
+
+## Welches Tool wofür
+
+- **Werkzeuge > Verlauf**: Sie wollen wissen, wer was an diesem Objekt geändert hat, zum Beispiel nach einer unerwarteten Änderung.
+- **Werkzeuge > Berechtigungen**: Sie wollen prüfen oder klären, wer dieses Objekt lesen oder ändern darf.
+- **Werkzeuge > Beziehungen**: Sie wollen sehen oder dokumentieren, wie dieses Objekt von anderen Objekten abhängt.
+- Für Attributwerte, IP-Adressen, Verträge usw. nutzen Sie die normalen [Kategorien](categories-and-attributes.md).
+
+## Weiterführende Informationen
 
 - [Objektdetailseite](object-details.md)
-- [Obere Leiste](top-bar.md): der globale History-Feed.
+- [Beziehungen](relations.md)
+- [Obere Leiste](top-bar.md)
 - [Berechtigungen](../../admin/permissions.md)
 - [Rechte und Berechtigungen](../../admin/rights-and-permissions.md)

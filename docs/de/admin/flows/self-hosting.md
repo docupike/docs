@@ -66,7 +66,7 @@ bin/console docu:addons:register "<PUBLIC_URL>" --force
 ```
 
 !!! danger "Abmelden löscht alle Daten von Flows"
-    Wenn das Add-on mit `bin/console docu:addons:unregister` abgemeldet wird, löscht es alles, was es für diese i-doit-up-Instanz gespeichert hat: Flows, Flow-Gruppen, Logs, Verlauf, den Wert von `{{counter}}` und die Verbindung zu i-doit up.
+    Wenn das Add-on mit `bin/console docu:addons:unregister i-doit.flows` abgemeldet wird, löscht es alles, was es für diese i-doit-up-Instanz gespeichert hat: Flows, Flow-Gruppen, Logs, Verlauf, den Wert von `{{counter}}` und die Verbindung zu i-doit up.
     Es widerruft die API-Tokens, die es für Flow-Benutzer erstellt hat, und entfernt seine Webhooks.
     Die Benutzerkonten in i-doit up bleiben erhalten.
     Das lässt sich nicht rückgängig machen.

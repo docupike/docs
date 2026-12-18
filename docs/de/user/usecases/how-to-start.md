@@ -1,6 +1,6 @@
 ---
 title: Erste Schritte
-description: Anwendungsfall für Datenschutz erstellen / Anwendungsfall für die Datenschutz-Grundverordnung
+description: Wie Sie mit der IT-Dokumentation beginnen
 lang: de
 ---
 
@@ -44,7 +44,7 @@ Eine der wichtigsten Fragen lautet: Wer arbeitet mit der IT-Dokumentation? Wer p
 
 ## Kennen Sie Ihre bestehende Dokumentation
 
-Selten fängt man wirklich bei Null an. Grob geschätzt verwenden etwa 100 Prozent unserer Kunden das Konkurrenzprodukt von i-doit up namens Excel. Listen mit IP-Adressen, Raum- und Kontaktlisten, Rack-Pläne ... wir haben schon alles in zweidimensionaler Form dokumentiert gesehen. Vielleicht haben Sie auch andere Spezialtools, die die aktuelle ITSM-Landschaft prägen. Möchten Sie diese durch i-doit up ersetzen? Können gesammelte Daten wiederverwendet werden? Gibt es Exporte oder Schnittstellen? In diesem Zusammenhang ist Datenintegration ein wichtiges Stichwort.
+Selten fängt man wirklich bei Null an. Grob geschätzt verwenden etwa 100 Prozent unserer Kunden das Konkurrenzprodukt von i-doit up namens Excel. Listen mit IP-Adressen, Raum- und Kontaktlisten, Rack-Pläne ... wir haben schon alles in zweidimensionaler Form dokumentiert gesehen. Vielleicht haben Sie auch andere Spezialtools, die die aktuelle ITSM-Landschaft prägen. Möchten Sie diese durch i-doit up ersetzen? Können gesammelte Daten wiederverwendet werden? Gibt es Exporte oder Schnittstellen? In diesem Zusammenhang ist Datenintegration ein wichtiges Stichwort: Mit dem [CSV-Import](import-data.md) übernehmen Sie vorhandene Listen in i-doit up.
 Aber müssen Sie die Daten in jedem Fall manuell eingeben oder können sie automatisch verarbeitet werden?
 
 ## Kennen Sie Ihre IT
@@ -84,3 +84,14 @@ Und wenn Sie einen starken (Service-)Partner benötigen, bieten wir und unsere P
 "Wo fange ich jetzt an?" Diese Frage ist nicht ganz einfach zu beantworten. Sonst hätten wir Ihnen die ausführliche Erläuterung dieses Themas ersparen können.
 
 Tatsächlich hängt die Antwort von vielen Faktoren ab, die berücksichtigt werden müssen. Jede IT-Organisation und -Infrastruktur ist anders und unterliegt einer gewissen Dynamik. Daher können wir Ihnen keine allgemeine Antwort geben. Die Implementierung einer IT-Dokumentation ist und bleibt eine individuelle Aufgabe. Kontaktieren Sie uns gerne! Wir helfen Ihnen gerne weiter!
+
+## Nächste Schritte in i-doit up
+
+Diese Anwendungsfälle helfen Ihnen bei den ersten Schritten:
+
+- [IT-Dokumentation und Namenskonventionen](it-documentation-and-naming-conventions.md): Einigen Sie sich auf Namen, bevor Sie die ersten Objekte anlegen.
+- [Standorte](locations.md): Bauen Sie den Standortbaum von Gebäuden bis zu Räumen und Schränken auf.
+- [Daten importieren](import-data.md): Importieren Sie vorhandene Listen aus CSV-Dateien.
+- [Arbeitsplatzdokumentation](workplace-documentation.md): Dokumentieren Sie einen vollständigen Arbeitsplatz mit Person, Geräten und Standort.
+- [Rechtezuweisung](rights-assignment.md): Geben Sie Kollegen genau den Zugriff, den sie brauchen.
+- [Reports](reports.md): Werten Sie Ihre Dokumentation aus.

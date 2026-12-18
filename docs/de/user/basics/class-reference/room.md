@@ -21,7 +21,7 @@ Ein Raum ist ein Standort-Container: Racks, Arbeitsplätze und Geräte werden da
 Standardmäßig gehört die Klasse zu den folgenden Kollektionen:
 
 -   Infrastruktur
--   Lokation
+-   Standort
 
 ## Zugewiesene Kategorien
 

@@ -26,6 +26,8 @@ To grant the rights, open **Settings → User management → Rights** and choose
 When the add-on is set up for the first time, the admin role receives all rights of the add-on.
 Later updates of the add-on keep the rights as you set them.
 
+![The rights of "JDisc Add-on" under Settings, Rights, with the button "New right", the filters "User / Role / Group" and "Right", and one row that grants the user "admin" "All rights".](../../img/admin/jdisc/jdisc-rights.png)
+
 ## Which right opens which page
 
 The add-on checks the rights itself, also for every request a page sends.

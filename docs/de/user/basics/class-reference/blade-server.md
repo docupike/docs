@@ -42,6 +42,7 @@ Die folgenden Kategorien sind der Klasse standardmäßig zugewiesen:
 -   Garantie
 -   Installiertes Betriebssystem
 -   Installierte Software
+-   Zugewiesene Lizenzen
 
 ## Siehe auch
 
