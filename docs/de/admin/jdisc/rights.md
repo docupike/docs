@@ -55,6 +55,7 @@ Ohne eines der Profilrechte wird die Gruppe **JDisc** in den Einstellungen nicht
 Ein Sync, den Sie starten, die Aktionen des Objekt-Widgets und die Geräteliste lesen und schreiben i-doit up mit Ihren eigenen i-doit-up-Rechten, vom Anfang bis zum Ende.
 Wenn jemand anderes in der Zwischenzeit eine JDisc-Seite öffnet, ändert das daran nichts.
 Neben den Rechten des Add-ons braucht die Person, die einen Sync startet, daher die i-doit-up-Rechte, die Objekte und Kategorien zu lesen, anzulegen und zu ändern, die der Sync schreibt, siehe [Berechtigungen](../permissions.md).
+Weil ein Sync jedes Objekt liest, braucht das Starten außerdem das i-doit-up-Recht, alle Objekte zu lesen.
 
 -   Lehnt i-doit up nur einzelne Objekte ab, läuft der Sync mit den übrigen weiter, und das Sync-Protokoll nennt jedes abgelehnte Objekt.
 -   Lehnt i-doit up Schreibvorgänge an drei verschiedenen Objekten nacheinander ab, ohne dazwischen etwas anzunehmen, hält der Sync an und schlägt mit einer Zeile fehl, die den Benutzer nennt, zum Beispiel _Synchronisierung fehlgeschlagen: Anna Admin darf in i-doit up keine Objekte anlegen oder ändern, deshalb wurde die Synchronisierung angehalten._

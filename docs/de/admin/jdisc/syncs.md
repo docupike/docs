@@ -7,6 +7,8 @@ Die Profile, die ein Sync verwendet, beschreibt [Sync- und Matching-Profile](pro
 ## Einen Sync starten
 
 Ein Sync legt mit einem Sync-Profil fest, welche Geräte in welche Klasse synchronisiert werden, und erkennt mit einem Matching-Profil Geräte, die in i-doit up bereits existieren.
+Weil der Sync jedes Objekt von i-doit up liest, braucht die Person, die ihn startet, das i-doit-up-Recht, alle Objekte zu lesen.
+Ohne dieses Recht ist **Synchronisierung starten** nicht verfügbar und nennt den Grund.
 
 1.  Öffnen Sie die Bridge aus der Bridge-Liste und klicken Sie auf **Synchronisierung starten**.
 2.  Wählen Sie das **Sync-Profil** und das **Matching-Profil**.
@@ -22,6 +24,7 @@ Einen Sync zu starten, erfordert das Recht **JDisc-Synchronisierungen starten**.
 
 Öffnen Sie **Geräteliste** in der Seitenleiste der Bridge-Seite oder **Geräteliste anzeigen** in der Bridge-Liste, um alle Geräte zu durchsuchen, die JDisc erkannt hat.
 Die Liste zeigt Name, Gerätetyp, Domäne, Betriebssystem, den Support-Status des Betriebssystems (**Betriebssystem-Support**), IP-Adresse, Seriennummer, das Objekt in i-doit up (**i-doit up-Objekt**) und wann JDisc das Gerät zuletzt gesehen hat.
+Darf Ihr i-doit-up-Benutzer nicht jedes Objekt lesen, weist ein Hinweis über der Liste darauf hin, und die Sync-Aktionen sind nicht verfügbar.
 
 -   **Filter** durchsucht Name, Typ, Betriebssystem, Hersteller, Modell, Seriennummer, IP-Adresse, Objekttitel und JDisc-ID.
 -   **Bereiche** zeigt nur die gewählten Domänen, und **Synchronisierungsstatus** zeigt nur Geräte, die **Nicht synchronisiert** oder **Synchronisiert** sind.
@@ -139,6 +142,7 @@ Weil während der Ausführung niemand angemeldet ist, legt das Speichern eines Z
 Das Token anzulegen, erfordert das i-doit-up-Recht, Benutzer zu verwalten, daher speichert in der Regel ein Administrator die Zeitpläne.
 Bearbeitet jemand anderes einen Zeitplan, läuft er ab dann in dessen Namen.
 Geplante Syncs erfordern die Rechte **Geplante Synchronisierungen verwalten**, **JDisc-Synchronisierungen starten** und **JDisc-Einstellungen verwalten**.
+Darf der Benutzer, als der der Zeitplan läuft, nicht alle Objekte in i-doit up lesen, schlägt der Lauf fehl, und sein Protokoll nennt den Grund.
 
 ## Sync-Protokolle
 

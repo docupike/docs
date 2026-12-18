@@ -9,6 +9,8 @@ The profiles a sync uses are described in [Sync and matching profiles](profiles.
 ## Start a sync
 
 A sync uses a sync profile to decide which devices are synced and into which class, and a matching profile to recognize devices that already exist in i-doit up.
+Because the sync reads every object of i-doit up, the person who starts it needs the i-doit up right to read all objects.
+Without it, **Start sync** is unavailable and says why.
 
 1.  Open the bridge from the bridge list and click **Start sync**.
 2.  Choose the **Sync profile** and the **Matching profile**.
@@ -24,6 +26,7 @@ Starting a sync needs the right **Start JDisc syncs**.
 
 Open **Device list** in the sidebar of the bridge page, or **Show device list** in the bridge list, to browse all devices JDisc has discovered.
 The list shows the name, device type, domain, operating system, the support status of the operating system (**OS support**), IP address, serial number, the object in i-doit up (**i-doit up object**), and when JDisc last saw the device.
+If your i-doit up user may not read every object, a notice above the list says so, and the sync actions are unavailable.
 
 -   **Filter** searches the name, type, operating system, manufacturer, model, serial number, IP address, object title, and JDisc ID.
 -   **Domains** shows only the chosen domains, and **Sync status** shows only devices that are **Not synced** or **Synced**.
@@ -147,6 +150,7 @@ Because no one is logged in when it runs, saving a schedule creates an i-doit up
 Creating the token needs the i-doit up right to manage users, so usually an administrator saves schedules.
 When someone else edits a schedule, it runs as that person from then on.
 Scheduled syncs need the rights **Manage scheduled syncs**, **Start JDisc syncs**, and **Manage JDisc settings**.
+If the user the schedule runs as may not read all objects in i-doit up, the run fails, and its log says so.
 
 ## Sync logs
 
