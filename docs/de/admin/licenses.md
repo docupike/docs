@@ -88,6 +88,8 @@ Metriken von Add-ons und anderen Produkten, zum Beispiel Suite+, erscheinen unte
 Eine On-Premises-Installation von i-doit up erhält ihre Lizenz vom Lizenzdienst des i-doit Shops.
 Um Ihre Installation zu verbinden, brauchen Sie den Lizenzschlüssel, den Sie über den Shop oder von Ihrem Vertriebskontakt erhalten.
 Der Schlüssel beginnt mit `sfm_`.
+Die On-Premises-Lizenz umfasst i-doit up selbst.
+Add-ons sind für On-Premises-Installationen derzeit nicht erhältlich.
 
 1. Öffnen Sie die Datei `.env` im Verzeichnis Ihrer Installation.
 2. Setzen Sie die folgenden zwei Werte:
