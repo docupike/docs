@@ -86,7 +86,8 @@ Metrics of add-ons and of other products, for example Suite+, appear under **Oth
 ## License an on-premises installation
 
 An on-premises installation of i-doit up gets its license from the license service of the i-doit shop.
-To connect your installation, you need the license key that you receive from the shop or from your sales contact.
+After your on-premises order has been approved, you receive a license key for your i-doit up instance from i-doit.
+You need this key to connect your installation.
 The key starts with `sfm_`.
 The on-premises license covers i-doit up itself.
 Add-ons are currently not available for on-premises installations.
