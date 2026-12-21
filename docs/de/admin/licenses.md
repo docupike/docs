@@ -112,9 +112,6 @@ Add-ons sind für On-Premises-Installationen derzeit nicht erhältlich.
    Erscheinen die Produkte noch nicht oder zeigt die Seite noch die bisherige Lizenz, klicken Sie auf **Jetzt aktualisieren**.
    Die Seite zeigt die neuen Lizenzdaten kurz darauf an.
 
-Der Lizenzschlüssel ist keine Anmeldung für Ihr Shop-Konto.
-Die Anmeldung im Shop fragt Ihre E-Mail-Adresse und Ihr Passwort ab.
-
 i-doit up liest die Variable `DOCU_LICENSE_TOKEN` nicht mehr.
 Verwenden Sie stattdessen die beiden Werte oben.
 

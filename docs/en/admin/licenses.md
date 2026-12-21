@@ -112,9 +112,6 @@ Add-ons are currently not available for on-premises installations.
    If the products do not appear yet or the page still shows the previous license, click **Refresh now**.
    The page shows the new license data a moment later.
 
-The license key is not a login for your shop account.
-The shop login asks for your email address and your password.
-
 i-doit up no longer reads the variable `DOCU_LICENSE_TOKEN`.
 Use the two values above instead.
 
