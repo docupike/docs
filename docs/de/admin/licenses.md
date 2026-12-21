@@ -94,7 +94,7 @@ Add-ons sind für On-Premises-Installationen derzeit nicht erhältlich.
 
 1. Öffnen Sie die Datei `.env` im Installationsverzeichnis, also dem Verzeichnis mit der Datei `compose.yaml`.
 2. Setzen Sie die folgenden zwei Werte.
-   Fehlt eine Zeile, ergänzen Sie sie.
+    Fehlt eine Zeile, ergänzen Sie sie.
 
     ```
     DOCU_IDOIT_GROUP_LICENSE_SERVER=https://i-doit.shop
@@ -108,9 +108,9 @@ Add-ons sind für On-Premises-Installationen derzeit nicht erhältlich.
     ```
 
 4. Öffnen Sie die Seite **Lizenzen**.
-   Der Abschnitt **Gekaufte Produkte** listet die Produkte Ihres Abonnements, zum Beispiel das Produkt _i-doit up_ mit der Variante _i-doit up SMALL_.
-   Erscheinen die Produkte noch nicht oder zeigt die Seite noch die bisherige Lizenz, klicken Sie auf **Jetzt aktualisieren**.
-   Die Seite zeigt die neuen Lizenzdaten kurz darauf an.
+    Der Abschnitt **Gekaufte Produkte** listet die Produkte Ihres Abonnements, zum Beispiel das Produkt _i-doit up_ mit der Variante _i-doit up SMALL_.
+    Erscheinen die Produkte noch nicht oder zeigt die Seite noch die bisherige Lizenz, klicken Sie auf **Jetzt aktualisieren**.
+    Die Seite zeigt die neuen Lizenzdaten kurz darauf an.
 
 i-doit up liest die Variable `DOCU_LICENSE_TOKEN` nicht mehr.
 Verwenden Sie stattdessen die beiden Werte oben.
