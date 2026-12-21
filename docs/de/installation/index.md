@@ -134,6 +134,11 @@ DOCU_SESSION_COOKIE_SECURE=Off
 
 Bei HTTPS-Betrieb (empfohlen für Produktion) bleibt der Standardwert `On` bestehen.
 
+### Lizenz
+
+Um die Installation zu lizenzieren, setzen Sie `DOCU_IDOIT_GROUP_LICENSE_SERVER` und `DOCU_IDOIT_GROUP_LICENSE_API_KEY` in der `.env`.
+Siehe [Lizenz einer On-Premises-Installation](../admin/licenses.md#lizenz-einer-on-premises-installation).
+
 ## Schritt 5: Starten
 
 ```bash

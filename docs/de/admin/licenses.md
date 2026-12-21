@@ -1,7 +1,7 @@
 # Lizenzen
 
 Die Seite **Lizenzen** zeigt die Lizenzen Ihrer Instanz, die gekauften Produkte und die Metriken mit ihrer aktuellen Nutzung.
-Diese Seite erklärt, was die Seite zeigt und welche Buttons sie bietet.
+Diese Seite erklärt, was die Seite zeigt, welche Buttons sie bietet und wie Sie eine On-Premises-Installation lizenzieren.
 
 Eine Lizenz besteht aus **Metriken**.
 Eine Metrik ist entweder ein Limit, zum Beispiel die Anzahl der Benutzer, oder eine Funktion, die enthalten ist oder nicht, zum Beispiel der CSV-Import.
@@ -83,9 +83,40 @@ Ihre Metriken erscheinen nur in der Tabelle, wenn Ihre Lizenz sie enthält.
 
 Metriken von Add-ons und anderen Produkten, zum Beispiel Suite+, erscheinen unter **Weitere Metriken**.
 
+## Lizenz einer On-Premises-Installation
+
+Eine On-Premises-Installation von i-doit up erhält ihre Lizenz vom Lizenzdienst des i-doit Shops.
+Um Ihre Installation zu verbinden, brauchen Sie den Lizenzschlüssel, den Sie über den Shop oder von Ihrem Vertriebskontakt erhalten.
+Der Schlüssel beginnt mit `sfm_`.
+
+1. Öffnen Sie die Datei `.env` im Verzeichnis Ihrer Installation.
+2. Setzen Sie die folgenden zwei Werte:
+
+    ```
+    DOCU_IDOIT_GROUP_LICENSE_SERVER=https://i-doit.shop
+    DOCU_IDOIT_GROUP_LICENSE_API_KEY=<Ihr Lizenzschlüssel>
+    ```
+
+3. Erstellen Sie die Container `app` und `messenger` neu, damit sie die neuen Werte lesen:
+
+    ```bash
+    docker compose up -d --force-recreate app messenger
+    ```
+
+4. Öffnen Sie die Seite **Lizenzen**.
+   Der Abschnitt **Gekaufte Produkte** listet die Produkte Ihres Abonnements, zum Beispiel _i-doit up SMALL_.
+   Erscheinen die Produkte noch nicht, klicken Sie auf **Jetzt aktualisieren**.
+
+Der Lizenzschlüssel ist keine Anmeldung für Ihr Shop-Konto.
+Die Anmeldung im Shop fragt Ihre E-Mail-Adresse und Ihr Passwort ab.
+
+i-doit up liest die Variable `DOCU_LICENSE_TOKEN` nicht mehr.
+Verwenden Sie stattdessen die beiden Werte oben.
+
 ## Weiterführende Informationen
 
 - [Add-on-Verwaltung](addons.md)
+- [Installationsanleitung](../installation/index.md)
 - [Rechte und Berechtigungen](rights-and-permissions.md)
 - [Whitelabeling](whitelabeling.md)
 - [Mobile Oberfläche](../user/mobile.md)

@@ -1,7 +1,7 @@
 # Licenses
 
 The **Licenses** page shows the licenses of your instance, the purchased products, and the metrics with their current usage.
-This page explains what the page shows and which buttons it offers.
+This page explains what the page shows, which buttons it offers, and how you license an on-premises installation.
 
 A license consists of **metrics**.
 A metric is either a limit, for example the number of users, or a feature that is included or not, for example the CSV import.
@@ -83,9 +83,40 @@ Their metrics appear in the table only if your license contains them.
 
 Metrics of add-ons and of other products, for example Suite+, appear under **Other metrics**.
 
+## License an on-premises installation
+
+An on-premises installation of i-doit up gets its license from the license service of the i-doit shop.
+To connect your installation, you need the license key that you receive from the shop or from your sales contact.
+The key starts with `sfm_`.
+
+1. Open the file `.env` in the directory of your installation.
+2. Set the following two values:
+
+    ```
+    DOCU_IDOIT_GROUP_LICENSE_SERVER=https://i-doit.shop
+    DOCU_IDOIT_GROUP_LICENSE_API_KEY=<your license key>
+    ```
+
+3. Recreate the containers `app` and `messenger` so that they read the new values:
+
+    ```bash
+    docker compose up -d --force-recreate app messenger
+    ```
+
+4. Open the **Licenses** page.
+   The section **Purchased products** lists the products of your subscription, for example _i-doit up SMALL_.
+   If the products do not appear yet, click **Refresh now**.
+
+The license key is not a login for your shop account.
+The shop login asks for your email address and your password.
+
+i-doit up no longer reads the variable `DOCU_LICENSE_TOKEN`.
+Use the two values above instead.
+
 ## Further readings
 
 - [Add-on management](addons.md)
+- [Installation guide](../installation/index.md)
 - [Rights and permissions](rights-and-permissions.md)
 - [Whitelabeling](whitelabeling.md)
 - [Mobile UI](../user/mobile.md)
