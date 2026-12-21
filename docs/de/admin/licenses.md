@@ -86,8 +86,8 @@ Metriken von Add-ons und anderen Produkten, zum Beispiel Suite+, erscheinen unte
 ## Lizenz einer On-Premises-Installation
 
 Eine On-Premises-Installation von i-doit up erhält ihre Lizenz vom Lizenzdienst des i-doit Shops.
-Nachdem Ihre On-Premises-Bestellung freigegeben wurde, erhalten Sie von i-doit einen Lizenzschlüssel für Ihre i-doit up Instanz.
-Diesen Schlüssel brauchen Sie, um Ihre Installation zu verbinden.
+Nach Freigabe Ihrer On-Premises-Bestellung erhalten Sie den Lizenzschlüssel von Ihrem Ansprechpartner im Vertrieb.
+Behandeln Sie ihn wie ein Passwort und zeigen Sie ihn nicht auf Screenshots.
 Der Schlüssel beginnt mit `sfm_`.
 Die On-Premises-Lizenz umfasst i-doit up selbst.
 Add-ons sind für On-Premises-Installationen derzeit nicht erhältlich.
