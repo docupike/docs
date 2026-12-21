@@ -92,23 +92,25 @@ Der Schlüssel beginnt mit `sfm_`.
 Die On-Premises-Lizenz umfasst i-doit up selbst.
 Add-ons sind für On-Premises-Installationen derzeit nicht erhältlich.
 
-1. Öffnen Sie die Datei `.env` im Verzeichnis Ihrer Installation.
-2. Setzen Sie die folgenden zwei Werte:
+1. Öffnen Sie die Datei `.env` im Installationsverzeichnis, also dem Verzeichnis mit der Datei `compose.yaml`.
+2. Setzen Sie die folgenden zwei Werte.
+   Fehlt eine Zeile, ergänzen Sie sie.
 
     ```
     DOCU_IDOIT_GROUP_LICENSE_SERVER=https://i-doit.shop
     DOCU_IDOIT_GROUP_LICENSE_API_KEY=<Ihr Lizenzschlüssel>
     ```
 
-3. Erstellen Sie die Container `app` und `messenger` neu, damit sie die neuen Werte lesen:
+3. Erstellen Sie im selben Verzeichnis die Container `app` und `messenger` neu, damit sie die neuen Werte lesen:
 
     ```bash
     docker compose up -d --force-recreate app messenger
     ```
 
 4. Öffnen Sie die Seite **Lizenzen**.
-   Der Abschnitt **Gekaufte Produkte** listet die Produkte Ihres Abonnements, zum Beispiel _i-doit up SMALL_.
-   Erscheinen die Produkte noch nicht, klicken Sie auf **Jetzt aktualisieren**.
+   Der Abschnitt **Gekaufte Produkte** listet die Produkte Ihres Abonnements, zum Beispiel das Produkt _i-doit up_ mit der Variante _i-doit up SMALL_.
+   Erscheinen die Produkte noch nicht oder zeigt die Seite noch die bisherige Lizenz, klicken Sie auf **Jetzt aktualisieren**.
+   Die Seite zeigt die neuen Lizenzdaten kurz darauf an.
 
 Der Lizenzschlüssel ist keine Anmeldung für Ihr Shop-Konto.
 Die Anmeldung im Shop fragt Ihre E-Mail-Adresse und Ihr Passwort ab.
