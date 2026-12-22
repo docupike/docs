@@ -1,7 +1,7 @@
 # Licenses
 
 The **Licenses** page shows the licenses of your instance, the purchased products, and the metrics with their current usage.
-This page explains what the page shows and which buttons it offers.
+This page explains what the page shows, which buttons it offers, and how you license an on-premises installation.
 
 A license consists of **metrics**.
 A metric is either a limit, for example the number of users, or a feature that is included or not, for example the CSV import.
@@ -83,9 +83,42 @@ Their metrics appear in the table only if your license contains them.
 
 Metrics of add-ons and of other products, for example Suite+, appear under **Other metrics**.
 
+## License an on-premises installation
+
+An on-premises installation of i-doit up gets its license from the license service of the i-doit shop.
+After your on-premises order has been approved, you receive the license key from your sales contact at i-doit.
+Treat it like a password and do not show it in screenshots.
+The key starts with `sfm_`.
+The on-premises license covers i-doit up itself.
+Add-ons are currently not available for on-premises installations.
+
+1. Open the file `.env` in the installation directory, the directory that contains `compose.yaml`.
+2. Set the following two values.
+    If a line is missing, add it.
+
+    ```
+    DOCU_IDOIT_GROUP_LICENSE_SERVER=https://i-doit.shop
+    DOCU_IDOIT_GROUP_LICENSE_API_KEY=<your license key>
+    ```
+
+3. In the same directory, recreate the containers `app` and `messenger` so that they read the new values:
+
+    ```bash
+    docker compose up -d --force-recreate app messenger
+    ```
+
+4. Open the **Licenses** page.
+    The section **Purchased products** lists the products of your subscription, for example the product _i-doit up_ with the variant _i-doit up SMALL_.
+    If the products do not appear yet or the page still shows the previous license, click **Refresh now**.
+    The page shows the new license data a moment later.
+
+i-doit up no longer reads the variable `DOCU_LICENSE_TOKEN`.
+Use the two values above instead.
+
 ## Further readings
 
 - [Add-on management](addons.md)
+- [Installation guide](../installation/index.md)
 - [Rights and permissions](rights-and-permissions.md)
 - [Whitelabeling](whitelabeling.md)
 - [Mobile UI](../user/mobile.md)
