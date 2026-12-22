@@ -237,6 +237,7 @@ nav:
               - JDisc objects and widget: admin/jdisc/objects.md
               - Rights: admin/jdisc/rights.md
               - Troubleshooting: admin/jdisc/troubleshooting.md
+          - Time Travel add-on: admin/time-travel.md
   - Developer guide:
       - API: dev/api.md
       - Add-ons:
