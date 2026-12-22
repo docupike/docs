@@ -22,7 +22,8 @@ Der aktuelle Teil ist blau und mit **Aktueller Schritt** markiert, spätere Teil
 Ein Teil, der auf die Bridge wartet, ist gelb, pulsiert und ist mit **Wartet** markiert.
 **Weiter** ist verfügbar, sobald alle Teile des Schritts erledigt sind.
 In Schritt 1 nennt sein Tooltip, was noch fehlt.
-Die Adresse der Seite merkt sich den Schritt, daher setzt ein Neuladen dort fort, wo Sie waren.
+Die Adresse der Seite merkt sich den Schritt und die Bridge, daher bleibt der Name nach einem Neuladen erhalten.
+Die Downloads werden dabei zurückgesetzt, laden Sie daher beide Dateien erneut herunter, bevor Sie auf **Next** klicken.
 Öffnen Sie **JDisc** unter **Add-ons** erneut, bevor sich die Bridge verbunden hat, zeigt die Einrichtung Schritt 1 mit leerem Namen.
 Die Einrichtung braucht das Recht **i-doit up jdisc bridges verwalten**.
 

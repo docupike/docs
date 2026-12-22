@@ -22,7 +22,8 @@ The current part is blue and marked **Current step**, later parts are grey and m
 A part that waits for the bridge is yellow, pulses, and is marked **Waiting**.
 **Next** is available as soon as all parts of the step are done.
 In Step 1, its tooltip says what is still missing.
-The address of the page keeps the step, so a reload continues where you were.
+The address of the page keeps the step and the bridge, so the name is kept after a reload.
+The downloads are reset, so download both files again before you click **Next**.
 If you open **JDisc** under **Add-ons** again before the bridge has connected, the setup shows Step 1 with an empty name.
 The setup needs the right **Manage i-doit up jdisc bridges**.
 

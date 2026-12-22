@@ -28,7 +28,7 @@ On the object page, open **Widgets** and expand **JDisc**, see [Object details p
 The widget shows:
 
 -   **Managed by JDisc** or **Not linked to JDisc** in the header, also while the widget is collapsed.
-    The info icon names the JDisc device ID and the categories the sync writes for this object.
+    The info icon names the JDisc device ID and explains that the next sync overwrites the data it writes for this object.
 -   **Last sync**: when the last sync of this device ended.
     Before the first sync, it says **Not synced yet**.
 -   **Result**: **Successful**, **Not synced** when the device was skipped, or **Failed**, and what happened to the object: **Created**, **Updated**, or **Unchanged**.
