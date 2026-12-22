@@ -8,7 +8,7 @@ This page describes the tag and the widget of these objects, the classes and cat
 ## Objects from JDisc
 
 Every object the sync creates or updates gets the tag **JDisc**, so you can find and filter JDisc objects in i-doit up.
-This includes the **Application** and **Person** objects of the information domains.
+This includes the **Application** and **Person** objects of the information domains, and the operating system, network, and VLAN objects the sync writes.
 Your own tags stay.
 
 ### Start over
@@ -18,7 +18,7 @@ Before you delete by tag, keep in mind:
 
 -   Objects that existed before and that the sync matched and updated carry the tag too.
     Check the list and leave out the objects you want to keep.
--   The tag also marks the **Application** and **Person** objects of the information domains.
+-   The tag also marks the **Application** and **Person** objects of the information domains, and the operating system, network, and VLAN objects.
 -   Classes, categories, and profiles the add-on created stay.
     The next sync creates the objects again.
 
@@ -98,6 +98,7 @@ Creating classes and categories needs no right of its own.
 If something cannot be created, the sync log says why, and the sync continues.
 Classes and categories the add-on created can only be changed or removed in the CMDB settings of i-doit up, see [Create custom classes](../custom-classes.md).
 They stay when you no longer use them.
+If you delete a class or category that a sync still needs, the next sync creates it again.
 
 ### JDisc collection
 

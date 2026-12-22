@@ -6,7 +6,7 @@ Diese Seite beschreibt das Tag und das Widget dieser Objekte, die Klassen und Ka
 ## Objekte aus JDisc
 
 Jedes Objekt, das der Sync anlegt oder aktualisiert, erhält das Tag **JDisc**, sodass Sie JDisc-Objekte in i-doit up finden und filtern können.
-Das gilt auch für die Objekte **Application** und **Person** der Informationsbereiche.
+Das gilt auch für die Objekte **Application** und **Person** der Informationsbereiche und für die Betriebssystem-, Netz- und VLAN-Objekte, die der Sync schreibt.
 Ihre eigenen Tags bleiben erhalten.
 
 ### Neu beginnen
@@ -16,7 +16,7 @@ Bevor Sie nach Tag löschen, beachten Sie:
 
 -   Objekte, die bereits vorher existierten und die der Sync abgeglichen und aktualisiert hat, tragen das Tag ebenfalls.
     Prüfen Sie die Liste und lassen Sie die Objekte aus, die Sie behalten möchten.
--   Das Tag markiert auch die Objekte **Application** und **Person** der Informationsbereiche.
+-   Das Tag markiert auch die Objekte **Application** und **Person** der Informationsbereiche sowie die Betriebssystem-, Netz- und VLAN-Objekte.
 -   Klassen, Kategorien und Profile, die das Add-on angelegt hat, bleiben erhalten.
     Der nächste Sync legt die Objekte erneut an.
 
@@ -94,6 +94,7 @@ Klassen und Kategorien anzulegen, erfordert kein eigenes Recht.
 Wenn sich etwas nicht anlegen lässt, nennt das Sync-Protokoll den Grund, und der Sync läuft weiter.
 Klassen und Kategorien, die das Add-on angelegt hat, lassen sich nur in den CMDB-Einstellungen von i-doit up ändern oder entfernen, siehe [Benutzerdefinierte Klassen erstellen](../custom-classes.md).
 Sie bleiben erhalten, wenn Sie sie nicht mehr verwenden.
+Löschen Sie eine Klasse oder Kategorie, die ein Sync noch braucht, legt der nächste Sync sie wieder an.
 
 ### JDisc-Sammlung
 

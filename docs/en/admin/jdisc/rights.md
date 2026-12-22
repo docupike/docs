@@ -57,6 +57,7 @@ Without any of the profile rights, the group **JDisc** is not shown in the setti
 A sync you start, the actions of the object widget, and the device list read and write i-doit up with your own i-doit up rights, from start to end.
 Someone else opening a JDisc page meanwhile does not change that.
 Besides the rights of the add-on, the person who starts a sync therefore needs the i-doit up rights to read, create, and change the objects and categories the sync writes, see [Permissions](../permissions.md).
+Because a sync reads every object, starting one also needs the i-doit up right to read all objects.
 
 -   If i-doit up refuses only some objects, the sync goes on with the others, and the sync log names each refused object.
 -   If i-doit up refuses writes on three different objects in a row and accepts nothing in between, the sync stops and fails with one line that names the user, for example _Sync failed: Anna Admin may not create or change objects in i-doit up, so the sync stopped._

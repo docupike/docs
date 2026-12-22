@@ -7,6 +7,8 @@ Diese Seite listet die Meldungen des Add-ons, die Gründe, aus denen ein Gerät 
 
 Die Geräteliste, **Discovery-Info**, die Schätzung und die Matching-Vorschau lesen ihre Daten über die Bridge aus JDisc.
 Schlägt das fehl, zeigt die Seite das Problem, **Was ist schiefgegangen** und **Was Sie tun können**, mit den Schaltflächen **JDisc-Server-Einstellungen öffnen** und **Erneut versuchen**.
+Kann ein Sync oder eine Discovery wegen eines solchen Problems nicht starten, nennt eine Fehlermeldung die Lösung und bietet eine Schaltfläche zur passenden Stelle, meist **JDisc-Server-Einstellungen öffnen**.
+Diese Meldung bleibt 30 Sekunden offen.
 
 | Anzeige | Bedeutung | Was zu tun ist |
 | --- | --- | --- |
@@ -51,6 +53,7 @@ Ist ein Sync fehlgeschlagen, nennt die **Übersicht** seines Sync-Protokolls **W
 -   Die Bridge hat nicht geantwortet: Starten Sie die Bridge oder ihren Dienst.
 -   i-doit up hat nicht rechtzeitig geantwortet: Starten Sie den Sync später erneut.
 -   Der Benutzer, der den Sync gestartet hat, darf in i-doit up keine Objekte anlegen oder ändern: Bitten Sie einen Administrator von i-doit up um die CMDB-Rechte, oder starten Sie den Sync als ein Benutzer, der sie hat, siehe [JDisc-Rechte](rights.md#das-add-on-handelt-in-ihrem-namen).
+-   Der Benutzer eines Zeitplans darf nicht alle Objekte in i-doit up lesen: Bitten Sie einen i-doit-up-Administrator um dieses Recht, oder lassen Sie einen Benutzer mit diesem Recht den Zeitplan speichern.
 -   Ein interner Fehler des Add-ons oder ein anderer Fehler: Starten Sie den Sync erneut.
     Schlägt er wieder fehl, senden Sie das heruntergeladene Protokoll an den i-doit-Support unter [help@i-doit.com](mailto:help@i-doit.com).
 

@@ -78,6 +78,7 @@ Der Dienst heißt **i-doit up jdisc bridge (<die ersten 8 Zeichen der Bridge-ID>
 | Meldungen | `journalctl -u jdisc-agent-<agent ID>` | `/Library/Logs/jdisc-agent/<agent ID>.log` | Ereignisanzeige, **Windows Logs → Application**, Quelle "JDisc Agent" |
 
 Nur das Dienstkonto und Administratoren können den Datenordner lesen, daher ist das JDisc-Passwort für andere Benutzer des Rechners nicht lesbar.
+Unter Linux und macOS gehören das Programm und sein Ordner root, daher kann der Dienst sein eigenes Programm nicht ändern.
 
 Wenn das Fenster _The i-doit up jdisc bridge runs in this window and is not installed as a service_ meldet, funktioniert das Programm, endet aber, sobald das Fenster geschlossen wird oder der Rechner neu startet.
 Um daraus einen Dienst zu machen, drücken Sie in diesem Fenster Strg+C und führen Sie den dort angezeigten `install`-Befehl mit Administratorrechten aus.
@@ -174,6 +175,7 @@ Jeder Bereich erscheint nur mit dem zugehörigen Recht, siehe [JDisc-Rechte](rig
 Eine Bridge, die nicht mehr antwortet, bleibt in der Liste und wird nicht automatisch entfernt.
 Löschen Sie sie, wenn Sie sie nicht mehr brauchen.
 Verbindet sie sich erneut, wird sie wieder als online angezeigt und muss nicht erneut registriert werden.
+Solange die Bridge-Liste oder eine Bridge-Seite geöffnet ist, wird der Status alle 15 Sekunden aktualisiert.
 
 ### Einstellungen der Bridge
 
@@ -212,6 +214,8 @@ Mit dem Recht **JDisc-Discovery-Jobs starten** bietet die Spalte **Aktionen** di
 JDisc führt immer nur einen Discovery-Job gleichzeitig aus.
 Solange ein Job läuft, bieten die anderen Jobs **Einreihen** statt **Jetzt ausführen**, und das Add-on startet die eingereihten Jobs nacheinander.
 **Entfernen** nimmt einen Job wieder aus der Warteschlange.
+Lehnt JDisc den Start eines eingereihten Jobs ab, zeigt der Job **Abgelehnt** mit dem Grund, bis Sie ihn aus der Warteschlange entfernen.
+Ein Job, der in JDisc deaktiviert ist, lässt sich weder starten noch einreihen.
 **Discovery starten** oben auf der Seite der Bridge öffnet einen Dialog, in dem Sie einen Discovery-Job auswählen und starten.
 
 JDisc führt die Jobs selbstständig aus.
