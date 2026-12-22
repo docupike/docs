@@ -24,6 +24,9 @@ To grant them to the administrator role or to other users, roles, or groups, pro
 ![The "Create new right" dialog of the Time Travel add-on with the options "All available Rights (Including future updates)", "View history", and "Restore history".](../img/admin/time_travel/rights_new_right_dialog.png)
 
 Users without the right **View history** do not see the add-on.
+To export the restore history or to restore data, users also need the rights **Export** and **Revert** of i-doit up.
+You grant them under **Settings > User management > Rights** in the section **i-doit up**, entry **History**.
+Without these rights, the buttons for the export are hidden and a restore ends with the message **Restore failed**.
 For more about rights, see [Rights and permissions](rights-and-permissions.md).
 
 ## Open Time Travel
