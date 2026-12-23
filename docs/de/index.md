@@ -3,6 +3,11 @@
 Diese Dokumentation beschreibt, wie Sie i-doit up installieren, nutzen und verwalten.
 Sie beginnt mit den Neuerungen des aktuellen Release und zeigt dann, wo Sie anfangen und wie die Handbücher aufgebaut sind.
 
+## Neu in i-doit up 4.1.0
+
+- **Time-Travel-Add-on**: Das Time-Machine-Add-on heißt jetzt Time Travel.
+    Es speichert die Änderungen an Ihren Objekten, zeigt ein Objekt so, wie es zu einem früheren Zeitpunkt war, und stellt frühere Versionen und gelöschte Objekte wieder her, siehe [Time-Travel-Add-on](admin/time-travel.md).
+
 ## Neu in i-doit up 4.0.0
 
 - **Lizenzen**: Die neue Seite **Lizenzen** zeigt Ihre Lizenzen, die gekauften Produkte und die Metriken mit ihrer aktuellen Nutzung, siehe [Lizenzen](admin/licenses.md).
