@@ -249,6 +249,8 @@ Dafür brauchen Sie das Recht **Sync-Profile verwalten**.
 
 Existiert ein Profil mit demselben Namen, wählen Sie **Als neue Profile importieren** oder **Vorhandene Profile ersetzen**.
 Beim Ersetzen bleiben der Name des vorhandenen Profils, seine Eigenschaft als Vorgabe und seine geplanten Syncs erhalten.
+Wird ein Profil ersetzt, nennt der Dialog auch, wie viele geplante Syncs es verwenden.
+Nach dem Import zeigt er für jedes Profil das Ergebnis: **Angelegt**, **Ersetzt** oder **Nicht importiert**; ein Profil, das nicht importiert werden kann, behält **Nicht importierbar**.
 Klassen werden über ihre ID oder ihren Titel wiedergefunden, Standorte und Lebenszyklusphasen über ihren Titel.
 Ein importiertes Profil wird nie zur Vorgabe.
 Eine Liste fasst bis zu 200 Profile.

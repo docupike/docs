@@ -251,6 +251,8 @@ You need the right **Manage sync profiles**.
 
 When a profile with the same name exists, choose **Import as new profiles** or **Replace the existing profiles**.
 Replacing keeps the name of the existing profile, whether it is the preset, and its scheduled syncs.
+When a profile is replaced, the dialog also says how many scheduled syncs use it.
+After the import, it shows the result for every profile: **Created**, **Replaced**, or **Not imported**; a profile that can't be imported keeps **Can't be imported**.
 Classes are found again by their ID or title, locations and lifecycle stages by their title.
 An imported profile never becomes the preset.
 Up to 200 profiles fit into a list.
