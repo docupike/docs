@@ -18,6 +18,7 @@ Ein Dialog mit sechs Schritten führt Sie vom Hochladen bis zum Start des Import
 - **Dateigröße:** Die maximale Größe ist die Upload-Grenze des Servers (der kleinere Wert der PHP-Einstellungen `upload_max_filesize` und `post_max_size`).
     Der Dialog zeigt sie an, zum Beispiel _Nur CSV-Datei - max. 128 MB_.
 - **Dateityp:** Nur CSV-Dateien werden angenommen (_Hochladen fehlgeschlagen: Es können nur CSV-Dateien hochgeladen werden_).
+- **Kodierung:** Dateien in UTF-8 (mit oder ohne BOM) und Windows-1252 werden angenommen; i-doit up wandelt sie beim Import in UTF-8 um.
 - **Eine Klasse je Datei:** Alle Zeilen einer Datei werden in dieselbe Objektklasse importiert.
 
 ## Import starten
@@ -27,7 +28,8 @@ Klicken Sie in der Werkzeugleiste des [Finders](../finder/finder.md) auf das Sym
 [![Die Werkzeugleiste des Finders mit den Buttons „New object“ und „Edit“ und dem hervorgehobenen Symbol „Import from CSV file“.](../../img/screenshots/user/imports/csv.png)](../../img/screenshots/user/imports/csv.png){:target="_blank"}
 
 Der Dialog **Import aus CSV-Datei** öffnet sich.
-Die Fußzeile zeigt den Schritt (_Schritt 1 / 6_) und die Buttons **Zurück**, **Weiter** und **Abbrechen**.
+Die Fußzeile zeigt den Schritt (_Schritt 1 / 6_) und die Buttons **Weiter** und **Abbrechen**.
+Ab Schritt 2 zeigt sie zusätzlich **Vorheriger Schritt**; in Schritt 6 steht **Import starten** an der Stelle von **Weiter**.
 
 ## Schritt 1: Datei hochladen
 
@@ -95,8 +97,8 @@ Multi-Value-Kategorien (MV) enthalten Attribute, die je Objekt mehrfach dokument
 
 ## Schritt 6: Vorschau und Import
 
-**Vorschau: {file name}** zeigt die Objekte so, wie sie importiert werden; mit **Vorherige Seite** und **Nächste Seite** blättern Sie durch sie.
-Stimmt etwas nicht, gehen Sie mit **Zurück** zurück und ändern die Einstellungen.
+**Vorschau: {Klasse}** (zum Beispiel _Vorschau: Server_) zeigt die Objekte so, wie sie importiert werden; mit **Vorherige Seite** und **Nächste Seite** blättern Sie durch sie.
+Stimmt etwas nicht, gehen Sie mit **Vorheriger Schritt** zurück und ändern die Einstellungen.
 
 1. Klicken Sie auf **Import starten**.
 2. Bestätigen Sie den Dialog **Import starten** (_Möchten Sie die Daten der CSV-Datei wirklich in i-doit up importieren?_).

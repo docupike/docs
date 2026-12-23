@@ -16,7 +16,7 @@ Wenn Sie einen Bereich mit einer Tour öffnen, die Sie noch nicht gesehen haben,
 Der Dialog zeigt jeweils eine Seite der Tour:
 
 - **Schritt x / y** zeigt, wo Sie sind (nur bei Touren mit mehr als einer Seite).
-- **Weiter** und **Zurück** blättern zwischen den Seiten.
+- **Weiter** und **Vorheriger Schritt** blättern zwischen den Seiten.
 - **Fertig** auf der letzten Seite schließt die Tour.
 - **Tour überspringen** schließt die Tour vor der letzten Seite.
 - **Esc** schließt die Tour ebenfalls.
