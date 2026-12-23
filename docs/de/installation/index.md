@@ -116,6 +116,7 @@ Anschließend `.env` in einem Texteditor öffnen und mindestens die folgenden We
 | `REDIS_PASSWORD` | Redis-Passwort | sicheres Passwort |
 | `MONGO_INITDB_ROOT_PASSWORD` | MongoDB-Passwort | sicheres Passwort |
 | `DOCU_EVENTS_PASSWORD` | Muss identisch mit `MONGO_INITDB_ROOT_PASSWORD` sein | |
+| `DOCU_INSTANCE_ID` | Eindeutiger Name dieser Instanz, wird an Add-ons übermittelt | `idup-prod` |
 
 Zufällige Werte für `DOCU_APP_SECRET` und `DOCU_APP_IDENTIFIER` generieren:
 
@@ -123,6 +124,10 @@ Zufällige Werte für `DOCU_APP_SECRET` und `DOCU_APP_IDENTIFIER` generieren:
 echo "DOCU_APP_SECRET=$(openssl rand -hex 16)"
 echo "DOCU_APP_IDENTIFIER=$(openssl rand -hex 4)"
 ```
+
+Setzen Sie `DOCU_INSTANCE_ID`, bevor Sie Add-ons registrieren.
+Ohne diesen Wert werden Add-ons wie Time Travel und JDisc bei der Registrierung nicht vollständig eingerichtet.
+Wenn Sie den Wert später setzen oder ändern, registrieren Sie Ihre Add-ons erneut.
 
 ### Hinweis zu HTTPS
 
