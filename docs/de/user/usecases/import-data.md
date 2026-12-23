@@ -33,7 +33,7 @@ Dasselbe Symbol gibt es unter **Inventar > Standorte**.
 ![Der Finder mit der gewählten Klasse Person. Das Symbol „Import from CSV file“ neben den Buttons New object und Edit ist rot umrahmt.](../../img/screenshots/import-data-via-csv/button-import-csv.png)
 
 Der Dialog **Import aus CSV-Datei** führt Sie durch sechs Schritte.
-**Weiter** und **Zurück** wechseln zwischen den Schritten, **Abbrechen** schließt den Dialog; die Fußzeile zeigt den aktuellen Schritt, zum Beispiel _Schritt 1 / 6_.
+**Weiter** und **Vorheriger Schritt** wechseln zwischen den Schritten, **Abbrechen** schließt den Dialog; die Fußzeile zeigt den aktuellen Schritt, zum Beispiel _Schritt 1 / 6_.
 
 ## Schritt 1: Datei hochladen
 

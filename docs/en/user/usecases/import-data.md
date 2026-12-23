@@ -33,7 +33,7 @@ The same icon is available in **Inventory > Locations**.
 ![The Finder with the class Person selected. The icon "Import from CSV file" next to the buttons New object and Edit is framed in red.](../../img/screenshots/import-data-via-csv/button-import-csv.png)
 
 The dialog **Import from CSV file** guides you through six steps.
-**Next** and **Back** switch between the steps, **Cancel** closes the dialog; the footer shows the current step, for example _Step 1 / 6_.
+**Next** and **Previous step** switch between the steps, **Cancel** closes the dialog; the footer shows the current step, for example _Step 1 / 6_.
 
 ## Step 1: Upload the file
 

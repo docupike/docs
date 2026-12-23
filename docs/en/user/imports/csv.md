@@ -18,6 +18,7 @@ A dialog with six steps guides you from the upload to the start of the import.
 - **File size:** the maximum size is the upload limit of the server (the smaller of the PHP settings `upload_max_filesize` and `post_max_size`).
     The dialog shows it, for example _CSV file only - max. 128 MB_.
 - **File type:** only CSV files are accepted (_Upload failed: only CSV files can be uploaded_).
+- **Encoding:** UTF-8 (with or without BOM) and Windows-1252 files are accepted; i-doit up converts them to UTF-8 during the import.
 - **One class per file:** all rows of a file are imported into the same object class.
 
 ## Start the import
@@ -27,7 +28,8 @@ In the toolbar of the [Finder](../finder/finder.md), click the icon **Import fro
 [![The toolbar of the Finder with the buttons "New object" and "Edit" and the highlighted icon "Import from CSV file".](../../img/screenshots/user/imports/csv.png)](../../img/screenshots/user/imports/csv.png){:target="_blank"}
 
 The dialog **Import from CSV file** opens.
-The footer shows the step (_Step 1 / 6_) and the buttons **Back**, **Next**, and **Cancel**.
+The footer shows the step (_Step 1 / 6_) and the buttons **Next** and **Cancel**.
+From step 2 on, it also shows **Previous step**; in step 6, **Start import** takes the place of **Next**.
 
 ## Step 1: Upload the file
 
@@ -95,8 +97,8 @@ Multi-value (MV) categories contain attributes that can be documented several ti
 
 ## Step 6: Preview and import
 
-**Preview: {file name}** shows the objects as they will be imported; **Previous page** and **Next page** page through them.
-If something is wrong, go **Back** and change the settings.
+**Preview: {class}** (for example _Preview: Server_) shows the objects as they will be imported; **Previous page** and **Next page** page through them.
+If something is wrong, go back with **Previous step** and change the settings.
 
 1. Click **Start import**.
 2. Confirm the dialog **Start import** (_Are you sure you want to import the data of the CSV file into i-doit up?_).

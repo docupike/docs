@@ -52,9 +52,10 @@ Erscheint, wenn eine Adresse zu keiner Seite führt, zum Beispiel bei einer vert
 
 - **Überschrift:** *Leider konnten wir Ihre Seite nicht finden*
 - **Text:** *Die von Ihnen angeforderte Seite ist nicht verfügbar. Bitte überprüfen Sie Ihre URL und versuchen Sie es erneut. (Code: 404)*
-- **Button:** **Zurück zum Finder**
+- **Button:** **Zurück**
+    Er führt zur vorherigen Seite zurück oder, wenn es keine gibt, zum Finder.
 
-![Die 404-Seite: eine Illustration eines Detektivs mit Lupe, die Überschrift „Sorry, we could not find your page“, der Text „The page you requested is not available. Please check your URL and try again. (Code: 404)“ und der Button „Back to Finder“.](../../img/user/basics/empty-404.png)
+![Die 404-Seite: eine Illustration eines Detektivs mit Lupe, die Überschrift "Sorry, we could not find your page", der Text "The page you requested is not available. Please check your URL and try again. (Code: 404)" und der Button "Back".](../../img/user/basics/empty-404.png)
 
 ## Keine Berechtigung (403)
 
@@ -63,7 +64,7 @@ Siehe [Rechte und Berechtigungen](../../admin/rights-and-permissions.md).
 
 - **Überschrift:** *Das dürfen Sie nicht sehen!*
 - **Text:** *Sie haben keine Berechtigung, auf diese URL zuzugreifen. Wenden Sie sich an Ihren Administrator, um erweiterte Berechtigungen anzufordern. (Code: 403)*
-- **Button:** **Zurück zum Finder**
+- **Button:** **Zurück**
 
 ## Kein Mandant zugewiesen
 

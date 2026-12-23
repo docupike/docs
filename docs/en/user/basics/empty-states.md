@@ -51,9 +51,10 @@ Shown when an address does not lead to a page, for example a mistyped URL or an 
 
 - **Heading:** *Sorry, we could not find your page*
 - **Text:** *The page you requested is not available. Please check your URL and try again. (Code: 404)*
-- **Button:** **Back to Finder**
+- **Button:** **Back**
+    It returns to the previous page, or to the Finder if there is none.
 
-![The 404 page: below the top bar an illustration of a detective with a magnifying glass, the heading "Sorry, we could not find your page", the text "The page you requested is not available. Please check your URL and try again. (Code: 404)" and the button "Back to Finder".](../../img/user/basics/empty-404.png)
+![The 404 page: below the top bar an illustration of a detective with a magnifying glass, the heading "Sorry, we could not find your page", the text "The page you requested is not available. Please check your URL and try again. (Code: 404)" and the button "Back".](../../img/user/basics/empty-404.png)
 
 ## No permission (403)
 
@@ -62,7 +63,7 @@ See [Rights and permissions](../../admin/rights-and-permissions.md).
 
 - **Heading:** *You shall not see!*
 - **Text:** *You don't have the permission to access this URL. Contact your administrator to request extended permissions. (Code: 403)*
-- **Button:** **Back to Finder**
+- **Button:** **Back**
 
 ## No tenant assigned
 

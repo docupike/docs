@@ -14,7 +14,7 @@ When you open an area with a tour that you have not seen yet, the dialog **Quick
 The dialog shows one page of the tour at a time:
 
 - **Step x / y** shows where you are (only for tours with more than one page).
-- **Next** and **Back** move between the pages.
+- **Next** and **Previous step** move between the pages.
 - **Done** on the last page closes the tour.
 - **Skip tour** closes the tour before the last page.
 - **Esc** also closes the tour.
