@@ -55,8 +55,8 @@ Archivierte Dokumente listet es nicht auf.
 
 -   Klicken Sie auf den Titel eines Dokuments, um die Datei in einem neuen Browser-Tab zu öffnen.
 -   Neben jedem Dokument zeigt das Widget die Dateigröße.
--   Dokumente, die Sie nicht öffnen dürfen, erscheinen grau, und statt der Größe zeigt das Widget, dass Sie keinen Zugriff haben.
-    Der Tooltip weist darauf hin, dass Sie keinen Zugriff auf dieses Dokument haben.
+-   Dokumente, die Sie nicht öffnen dürfen, erscheinen grau und zeigen statt der Größe **No access** (kein Zugriff).
+    Der Tooltip lautet **You have no access to this document**.
 -   Sind keine Dokumente zugeordnet, zeigt das Widget einen Hinweis, dass dem Objekt keine Dokumente zugeordnet sind.
 
 Unten im Widget öffnet die Schaltfläche **Manage in DMS** das vollständige DMS.
