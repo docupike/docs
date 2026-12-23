@@ -132,7 +132,8 @@ Write characters such as `@` or `:` in them as `%40` and `%3A`.
 Only HTTP proxies are supported, because the bridge asks them for a tunnel with `CONNECT`.
 SOCKS proxies are not supported.
 
--   The connection to i-doit up goes through the proxy and stays encrypted end to end.
+-   The connection to i-doit up goes through the proxy.
+    When i-doit up runs over HTTPS, it stays encrypted end to end.
     The proxy must allow `CONNECT` to the host and port of the add-on.
 -   The connection to JDisc does not go through the proxy.
     The bridge reaches JDisc directly in your network.

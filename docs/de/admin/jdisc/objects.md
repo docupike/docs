@@ -26,7 +26,7 @@ Bevor Sie nach Tag löschen, beachten Sie:
 Das Widget zeigt:
 
 -   **Von JDisc verwaltet** oder **Nicht mit JDisc verknüpft** im Kopf, auch solange das Widget zugeklappt ist.
-    Das Info-Symbol nennt die JDisc-Geräte-ID und die Kategorien, die der Sync für dieses Objekt schreibt.
+    Das Info-Symbol nennt die JDisc-Geräte-ID und weist darauf hin, dass der nächste Sync die Daten überschreibt, die er für dieses Objekt schreibt.
 -   **Letzte Synchronisierung**: wann der letzte Sync dieses Geräts endete.
     Vor dem ersten Sync steht dort **Noch nicht synchronisiert**.
 -   **Ergebnis**: **Erfolgreich**, **Nicht synchronisiert**, wenn das Gerät übersprungen wurde, oder **Fehlgeschlagen**, und was mit dem Objekt geschehen ist: **Angelegt**, **Aktualisiert** oder **Unverändert**.
